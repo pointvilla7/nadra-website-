@@ -2,9 +2,39 @@
 
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
-import { Search, Moon, Sun, Globe, Menu, X, ChevronDown, ShieldCheck, Zap, Type } from 'lucide-react';
+import {
+  Search, Moon, Sun, Globe, Menu, X, ChevronDown, ShieldCheck, Zap, Type, ArrowRight,
+  CreditCard, Plane, GraduationCap, Calculator, Briefcase, Landmark, HeartHandshake,
+  Car, Building, Users, Award, Compass, Activity, Scale, CloudLightning, Smartphone,
+  Mail, Sprout, FileText
+} from 'lucide-react';
 import { useLanguage, Language, FontSize } from '@/lib/context/LanguageContext';
 import { CATEGORIES } from '@/lib/data/categories';
+
+function getCategoryIcon(name: string, className = 'w-3.5 h-3.5') {
+  switch (name) {
+    case 'CreditCard': return <CreditCard className={className} />;
+    case 'Plane': return <Plane className={className} />;
+    case 'GraduationCap': return <GraduationCap className={className} />;
+    case 'Calculator': return <Calculator className={className} />;
+    case 'Briefcase': return <Briefcase className={className} />;
+    case 'Landmark': return <Landmark className={className} />;
+    case 'HeartHandshake': return <HeartHandshake className={className} />;
+    case 'Car': return <Car className={className} />;
+    case 'Building': return <Building className={className} />;
+    case 'Globe': return <Globe className={className} />;
+    case 'Users': return <Users className={className} />;
+    case 'Award': return <Award className={className} />;
+    case 'Compass': return <Compass className={className} />;
+    case 'Activity': return <Activity className={className} />;
+    case 'Scale': return <Scale className={className} />;
+    case 'CloudLightning': return <CloudLightning className={className} />;
+    case 'Smartphone': return <Smartphone className={className} />;
+    case 'Mail': return <Mail className={className} />;
+    case 'Sprout': return <Sprout className={className} />;
+    default: return <FileText className={className} />;
+  }
+}
 
 interface HeaderProps {
   onOpenSearch: () => void;
@@ -226,70 +256,132 @@ export const Header: React.FC<HeaderProps> = ({ onOpenSearch }) => {
             {t('Home', 'صفحہ اول', 'Home')}
           </Link>
 
-          {/* Categories Dropdown */}
-          <div className="relative" onMouseLeave={() => setDropdownOpen(false)}>
+          {/* Categories Mega-Menu Dropdown */}
+          <div
+            className="relative"
+            onMouseEnter={() => setDropdownOpen(true)}
+            onMouseLeave={() => setDropdownOpen(false)}
+          >
             <button
               onClick={() => setDropdownOpen(!dropdownOpen)}
-              onMouseEnter={() => setDropdownOpen(true)}
-              className="flex items-center gap-1 px-3 py-2 rounded-lg text-sm font-semibold text-doc-ink dark:text-slate-200 hover:text-amber-800 dark:hover:text-amber-300 transition"
+              aria-expanded={dropdownOpen}
+              aria-haspopup="true"
+              className={`flex items-center gap-1.5 px-3 py-2 rounded-lg text-sm font-semibold transition ${
+                dropdownOpen
+                  ? 'text-doc-brass dark:text-amber-300 bg-doc-paper/80 dark:bg-slate-800'
+                  : 'text-doc-ink dark:text-slate-200 hover:text-amber-800 dark:hover:text-amber-300'
+              }`}
             >
               <span>{t('Categories', 'کیٹیگریز', 'Categories')}</span>
-              <ChevronDown className="w-4 h-4 opacity-70" />
+              <ChevronDown className={`w-4 h-4 transition-transform duration-200 ${dropdownOpen ? 'rotate-180 text-doc-brass' : 'opacity-70'}`} />
             </button>
 
             {dropdownOpen && (
-              <div
-                className="absolute top-full start-0 mt-1 w-[720px] lg:w-[800px] doc-card rounded-2xl shadow-2xl p-5 z-50 animate-fadeIn border border-doc-brass/30 bg-white dark:bg-slate-900"
-              >
-                <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
-                  {[
-                    {
-                      titleEn: 'Identity & Travel',
-                      titleUr: 'شناخت و سفر',
-                      ids: ['nadra', 'passport', 'overseas', 'hajj-umrah', 'certificates'],
-                    },
-                    {
-                      titleEn: 'Money, Land & Agriculture',
-                      titleUr: 'ٹیکس، زراعت و جائیداد',
-                      ids: ['tax', 'finance', 'business', 'property', 'loans', 'agriculture'],
-                    },
-                    {
-                      titleEn: 'Utilities, Tech & Postal',
-                      titleUr: 'یوٹیلیٹی، ٹیک و ڈاک',
-                      ids: ['bills', 'mobile-pta', 'pakistan-post', 'jobs', 'education'],
-                    },
-                    {
-                      titleEn: 'Civic, Health & Safety',
-                      titleUr: 'شہری، صحت و تحفظ',
-                      ids: ['family-registration', 'welfare', 'health', 'legal', 'traffic', 'alerts'],
-                    },
-                  ].map((group, gIdx) => (
-                    <div key={gIdx} className="space-y-2">
-                      <h4 className="text-[11px] font-mono font-bold uppercase tracking-wider text-doc-brass border-b border-slate-100 dark:border-slate-800 pb-1">
-                        {t(group.titleEn, group.titleUr)}
-                      </h4>
-                      <div className="space-y-1">
-                        {group.ids.map((id) => {
-                          const cat = CATEGORIES.find((c) => c.id === id);
-                          if (!cat) return null;
-                          return (
-                            <Link
-                              key={cat.id}
-                              href={`/${cat.slug}`}
-                              onClick={() => setDropdownOpen(false)}
-                              className="flex items-center gap-1.5 p-1.5 rounded-lg hover:bg-doc-paper dark:hover:bg-slate-800 transition text-xs font-serif font-semibold text-slate-800 dark:text-slate-200 group"
-                            >
-                              <div
-                                className="w-1.5 h-1.5 rounded-full shrink-0 group-hover:scale-125 transition-transform"
-                                style={{ backgroundColor: cat.accentColor }}
-                              />
-                              <span className="truncate">{t(cat.nameEn, cat.nameUr)}</span>
-                            </Link>
-                          );
-                        })}
-                      </div>
+              <div className="absolute top-full start-0 pt-2 w-[760px] lg:w-[860px] xl:w-[920px] z-50 animate-fadeIn">
+                <div className="doc-card rounded-2xl shadow-2xl border border-doc-brass/30 bg-white dark:bg-slate-900 overflow-hidden">
+                  {/* Mega Menu Top Banner */}
+                  <div className="px-5 py-2.5 bg-[#FAF9F6] dark:bg-slate-800/60 border-b border-slate-200/80 dark:border-slate-800 flex items-center justify-between text-xs">
+                    <div className="flex items-center gap-2">
+                      <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+                      <span className="font-mono font-bold uppercase tracking-wider text-doc-ink dark:text-slate-200">
+                        {t('All 22 Civic Service Categories', 'تمام 22 سرکاری شعبہ جات')}
+                      </span>
                     </div>
-                  ))}
+                    <span className="text-[11px] font-mono text-doc-brass dark:text-amber-300 font-bold">
+                      {t('Verified 2026 Directory', 'مصدقہ 2026 ڈائریکٹری')}
+                    </span>
+                  </div>
+
+                  {/* 4 Balanced Category Columns */}
+                  <div className="p-5 grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+                    {[
+                      {
+                        titleEn: 'Identity & Travel',
+                        titleUr: 'شناخت و سفر',
+                        ids: ['nadra', 'passport', 'overseas', 'hajj-umrah', 'certificates'],
+                      },
+                      {
+                        titleEn: 'Money, Land & Agriculture',
+                        titleUr: 'ٹیکس، زراعت و جائیداد',
+                        ids: ['tax', 'finance', 'business', 'property', 'loans', 'agriculture'],
+                      },
+                      {
+                        titleEn: 'Utilities, Tech & Postal',
+                        titleUr: 'یوٹیلیٹی، ٹیک و ڈاک',
+                        ids: ['bills', 'mobile-pta', 'pakistan-post', 'jobs', 'education'],
+                      },
+                      {
+                        titleEn: 'Civic, Health & Safety',
+                        titleUr: 'شہری، صحت و تحفظ',
+                        ids: ['family-registration', 'welfare', 'health', 'legal', 'traffic', 'alerts'],
+                      },
+                    ].map((group, gIdx) => (
+                      <div key={gIdx} className="space-y-2">
+                        <h4 className="text-[11px] font-mono font-bold uppercase tracking-wider text-doc-brass border-b border-slate-100 dark:border-slate-800 pb-1 flex items-center justify-between">
+                          <span>{t(group.titleEn, group.titleUr)}</span>
+                          <span className="text-[10px] text-slate-400 font-normal">({group.ids.length})</span>
+                        </h4>
+                        <div className="space-y-1">
+                          {group.ids.map((id) => {
+                            const cat = CATEGORIES.find((c) => c.id === id);
+                            if (!cat) return null;
+                            return (
+                              <Link
+                                key={cat.id}
+                                href={`/${cat.slug}`}
+                                onClick={() => setDropdownOpen(false)}
+                                className="flex items-center gap-2 p-1.5 rounded-lg hover:bg-[#FAF9F6] dark:hover:bg-slate-800 transition text-xs font-serif font-semibold text-slate-800 dark:text-slate-200 group border border-transparent hover:border-slate-200/60 dark:hover:border-slate-700"
+                              >
+                                <div
+                                  className="w-6 h-6 rounded-md flex items-center justify-center shrink-0 transition-transform group-hover:scale-110"
+                                  style={{
+                                    backgroundColor: `${cat.accentColor}18`,
+                                    color: cat.accentColor,
+                                  }}
+                                >
+                                  {getCategoryIcon(cat.iconName, 'w-3.5 h-3.5')}
+                                </div>
+                                <span className="truncate group-hover:text-doc-brass dark:group-hover:text-amber-300 transition-colors">
+                                  {t(cat.nameEn, cat.nameUr)}
+                                </span>
+                              </Link>
+                            );
+                          })}
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+
+                  {/* Mega Menu Footer Actions */}
+                  <div className="px-5 py-2.5 bg-slate-50 dark:bg-slate-800/80 border-t border-slate-200/80 dark:border-slate-800 flex flex-wrap items-center justify-between text-xs gap-3 font-sans">
+                    <div className="flex items-center gap-4 text-slate-600 dark:text-slate-300">
+                      <Link
+                        href="/bills/utility-bill-checker-2026"
+                        onClick={() => setDropdownOpen(false)}
+                        className="hover:text-doc-brass font-medium flex items-center gap-1"
+                      >
+                        <Zap className="w-3 h-3 text-amber-500" />
+                        <span>{t('Utility Bill Checker', 'بجلی و گیس بل چیکر')}</span>
+                      </Link>
+                      <Link
+                        href="/tracker"
+                        onClick={() => setDropdownOpen(false)}
+                        className="hover:text-doc-brass font-medium flex items-center gap-1"
+                      >
+                        <ShieldCheck className="w-3 h-3 text-emerald-500" />
+                        <span>{t('Unified Application Tracker', 'درخواست ٹریکنگ پورٹل')}</span>
+                      </Link>
+                    </div>
+
+                    <Link
+                      href="/sitemap"
+                      onClick={() => setDropdownOpen(false)}
+                      className="font-bold text-doc-brass hover:text-amber-600 dark:hover:text-amber-300 flex items-center gap-1 group/link"
+                    >
+                      <span>{t('View Complete Sitemap (260+ Guides)', 'مکمل سائٹ میپ دیکھیں')}</span>
+                      <ArrowRight className="w-3.5 h-3.5 rtl:rotate-180 transition-transform group-hover/link:translate-x-0.5" />
+                    </Link>
+                  </div>
                 </div>
               </div>
             )}
@@ -384,7 +476,15 @@ export const Header: React.FC<HeaderProps> = ({ onOpenSearch }) => {
                         onClick={() => setMobileMenuOpen(false)}
                         className="flex items-center gap-2 p-2 rounded-xl bg-doc-paper dark:bg-slate-800/80 hover:bg-white transition"
                       >
-                        <div className="w-1.5 h-1.5 rounded-full shrink-0" style={{ backgroundColor: cat.accentColor }} />
+                        <div
+                          className="w-5 h-5 rounded-md flex items-center justify-center shrink-0"
+                          style={{
+                            backgroundColor: `${cat.accentColor}20`,
+                            color: cat.accentColor,
+                          }}
+                        >
+                          {getCategoryIcon(cat.iconName, 'w-3 h-3')}
+                        </div>
                         <span className="text-xs font-bold font-serif text-slate-800 dark:text-slate-200 truncate">
                           {t(cat.nameEn, cat.nameUr)}
                         </span>

@@ -31,7 +31,7 @@ export const LiveTrustStatsWidget: React.FC = () => {
 
         <div className="flex items-center gap-1.5 text-[11px] font-mono text-emerald-600 dark:text-emerald-400">
           <CheckCircle2 className="w-3.5 h-3.5" />
-          <span>{t('100% Gazette Cross-Checked', 'سرکاری گزٹ سے مصدقہ')}</span>
+          <span>{t('Official Sources Cited • Verified Dates Shown', 'سرکاری ذرائع کے حوالے • تصدیقی تاریخیں واضح')}</span>
         </div>
       </div>
 
@@ -63,7 +63,7 @@ export const LiveTrustStatsWidget: React.FC = () => {
               {totalGuidesCount}+
             </div>
             <p className="text-[11px] text-slate-500 dark:text-slate-400 font-sans mt-1">
-              {t('Live Gazette Guides', 'مصدقہ حکومتی گائیڈز')}
+              {t('Verified Procedural Guides', 'مصدقہ عوامی گائیڈز')}
             </p>
           </div>
         </div>

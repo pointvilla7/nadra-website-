@@ -357,7 +357,7 @@ export default function HomePage() {
                       <span className="text-[11px] font-mono font-semibold text-slate-500 dark:text-slate-400 uppercase tracking-wider">
                         {t(cat.nameEn, cat.nameUr)}
                       </span>
-                      <VerifiedBadge variant="card" textEn="Verified Aug 2026" textUr="مصدقہ اگست 2026" />
+                      <VerifiedBadge variant="card" textEn={`Verified ${article.lastVerified}`} textUr={`مصدقہ ${article.lastVerified}`} />
                     </div>
 
                     <Link href={article.fullPath}>
@@ -373,7 +373,7 @@ export default function HomePage() {
 
                   <div className="pt-3 mt-3 sm:pt-4 sm:mt-4 border-t border-slate-200/70 dark:border-slate-800 flex items-center justify-between text-xs">
                     <span className="text-slate-500 dark:text-slate-400 font-sans text-[11px]">
-                      {t('Verified:', 'تصدیق:')} {article.lastVerified}
+                      {t('Source verified:', 'تصدیق شدہ:')} {article.lastVerified}
                     </span>
                     <Link
                       href={article.fullPath}
@@ -420,8 +420,8 @@ export default function HomePage() {
             </h2>
             <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed font-sans">
               {t(
-                'Designed around the "Verified Document" standard, Pakistan Info Hub eliminates clickbait rumors and unverified agent claims. Every fee figure and process step is cross-checked against official Gazette notifications.',
-                'ہماری ویب سائٹ پر آپ کو غیر متعلقہ اشتہارات کے بجائے ہمیشہ بااعتماد اور تصدیق شدہ سرکاری ڈیٹا ملے گا۔'
+                'Designed around the "Verified Document" standard, Pakistan Info Hub eliminates clickbait rumors and unverified agent claims. Official sources are cited on every guide, with clear last-verified dates shown.',
+                'ہماری ویب سائٹ پر ہر رہنمائی میں سرکاری ذرائع کے واضح لنکس اور آخری تصدیق کی تاریخ درج ہے تاکہ آپ کو ہمیشہ بااعتماد ڈیٹا ملے۔'
               )}
             </p>
           </div>

@@ -5507,7 +5507,7 @@ export const ARTICLES: Record<string, Article> = {
     "categoryId": "jobs",
     "titleEn": "Latest Govt Jobs in Pakistan September 2026: Federal & Provincial Vacancies",
     "titleUr": "پاکستان میں نئی سرکاری نوکریاں ستمبر 2026: وفاقی و صوبائی شعبہ جات",
-    "metaDescriptionEn": "Daily updated list of federal and provincial government job vacancies in Pakistan. Education department, Pakistan Army, Police, Health, Railways, and Banks.",
+    "metaDescriptionEn": "Verified directory of federal and provincial government job vacancies in Pakistan. Education department, Pakistan Army, Police, Health, Railways, and Banks.",
     "metaDescriptionUr": "حکومت پاکستان کے مختلف محکموں (تعلیم، پولیس، ہیلتھ، ریلوے اور بینکس) میں نئی جاری ہونے والی سرکاری نوکریوں کا پورٹل۔",
     "directAnswerEn": "To find verified latest government jobs in Pakistan across Federal, Punjab, Sindh, KPK, and Balochistan in 2026, browse the Pakistan Info Hub Jobs Portal or the National Job Portal at njp.gov.pk. Apply directly with zero agent fees through official commission portals (FPSC, PPSC, SPSC, KPPSC).",
     "directAnswerUr": "پاکستان میں وفاقی اور صوبائی حکومت کی تمام نئی سرکاری ملازمتوں کی تصدیق شدہ تفصیلات جاننے کے لیے پاکستان انفو ہب یا نیشنل جاب پورٹل (njp.gov.pk) دیکھیں۔ تمام بھرتیاں بغیر کسی ایجنٹ فیس کے آفیشل پورٹلز کے ذریعے کی جاتی ہیں۔",

@@ -421,8 +421,8 @@ export const CATEGORIES: Category[] = [
     "nameUr": "نوکریاں اور ملازمتیں",
     "taglineEn": "Latest Federal & Provincial Govt Vacancies",
     "taglineUr": "سرکاری نوکریاں، پی پی ایس سی اور این ٹی ایس",
-    "descriptionEn": "Daily updated announcements for Federal & Provincial government vacancies in Pakistan, PPSC upcoming tests, and NTS job alerts.",
-    "descriptionUr": "وفاقی اور صوبائی حکومت کی نئی ملازمتیں، پنجاب پبلک سروس کمیشن (PPSC) اور این ٹی ایس ٹیسٹس کی تازہ ترین معلومات۔",
+    "descriptionEn": "Official announcements for Federal & Provincial government vacancies in Pakistan, PPSC upcoming tests, and verified NTS job alerts.",
+    "descriptionUr": "وفاقی اور صوبائی حکومت کی نئی ملازمتیں، پنجاب پبلک سروس کمیشن (PPSC) اور این ٹی ایس ٹیسٹس کے مصدقہ اشتہارات۔",
     "iconName": "Briefcase",
     "accentColor": "#A02334",
     "badgeBg": "bg-doc-seal/10 dark:bg-doc-seal/20",
@@ -1084,10 +1084,10 @@ export const CATEGORIES: Category[] = [
     "slug": "hajj-umrah",
     "nameEn": "Hajj & Umrah Services",
     "nameUr": "حج و عمرہ رہنمائی ڈیسک",
-    "taglineEn": "MORA Hajj Application, Nusuk Umrah Visa, Balloting & Medical Fitness",
-    "taglineUr": "حج درخواست پورٹل، نسک عمرہ ویزا اور قرعہ اندازی رزلٹ",
-    "descriptionEn": "Ministry of Religious Affairs (MORA) Government Hajj registration, Nusuk online Umrah visa application steps, Hajj balloting result check by CNIC, and mandatory vaccination rules.",
-    "descriptionUr": "وزارت مذہبی امور کی سرکاری حج اسکیم رجسٹریشن، نسک پورٹل سے عمرہ ویزا، شناختی کارڈ سے حج قرعہ اندازی رزلٹ اور پولیو/میننجائٹس ویکسینیشن۔",
+    "taglineEn": "MORA Hajj Policy 2027–2030, Nusuk Umrah Visa & Pre-Registration",
+    "taglineUr": "حج پالیسی 2027-2030، نسک عمرہ ویزا اور پری رجسٹریشن",
+    "descriptionEn": "Ministry of Religious Affairs (MORA) Multi-Year Hajj Policy 2027–2030 pre-registration, Nusuk online Umrah visa application steps, waiting list priority, and mandatory vaccination rules.",
+    "descriptionUr": "وزارت مذہبی امور کی ملٹی ایئر حج پالیسی 2027-2030 پری رجسٹریشن، نسک پورٹل سے عمرہ ویزا، ترجیحی قطار اور پولیو/میننجائٹس ویکسینیشن۔",
     "iconName": "Compass",
     "accentColor": "#B08D57",
     "badgeBg": "bg-doc-brass/10 dark:bg-amber-950/40",
@@ -1114,8 +1114,8 @@ export const CATEGORIES: Category[] = [
         "slug": "/hajj-umrah/hajj-application-eligibility-checker-2026"
       },
       {
-        "en": "Hajj Portal Pakistan 2026",
-        "ur": "حج رجسٹریشن پورٹل 2026",
+        "en": "Hajj Policy 2027–2030 Pre-Registration",
+        "ur": "حج پالیسی 2027-2030 پری رجسٹریشن",
         "slug": "/hajj-umrah/hajj-registration-portal-pakistan-2026"
       },
       {
@@ -1124,9 +1124,9 @@ export const CATEGORIES: Category[] = [
         "slug": "/hajj-umrah/umrah-visa-apply-from-pakistan-steps"
       },
       {
-        "en": "Hajj Balloting Result CNIC",
-        "ur": "حج قرعہ اندازی رزلٹ چیک",
-        "slug": "/hajj-umrah/hajj-balloting-result-check-online"
+        "en": "Hajj 2027–2030 Priority Queue",
+        "ur": "حج 2027-2030 ترجیحی قطار",
+        "slug": "/hajj-umrah/hajj-registration-portal-pakistan-2026"
       },
       {
         "en": "Govt vs Private Umrah Cost",
@@ -1358,7 +1358,7 @@ export const CATEGORIES: Category[] = [
     "badgeText": "text-doc-ink dark:text-slate-200",
     "popularSearches": [
       {
-        "en": "PTA Mobile Registration (12.1k/mo)",
+        "en": "PTA Mobile Registration",
         "ur": "پی ٹی اے موبائل رجسٹریشن گائیڈ",
         "slug": "/mobile-pta/pta-mobile-registration-guide-2026"
       },
@@ -1399,17 +1399,17 @@ export const CATEGORIES: Category[] = [
     "badgeText": "text-doc-brass dark:text-amber-300",
     "popularSearches": [
       {
-        "en": "Pakistan Post Tracking (90.5k/mo)",
+        "en": "Pakistan Post Tracking",
         "ur": "پاکستان پوسٹ ٹریکنگ",
         "slug": "/pakistan-post/tracking-2026"
       },
       {
-        "en": "Pakistan Post Guide (135k/mo)",
+        "en": "Pakistan Post Guide",
         "ur": "پاکستان پوسٹ سروسز گائیڈ",
         "slug": "/pakistan-post/overview-guide-2026"
       },
       {
-        "en": "Post Office Near Me (GPO) (27.1k/mo)",
+        "en": "Post Office Near Me (GPO)",
         "ur": "قریبی ڈاکخانہ و جی پی او",
         "slug": "/pakistan-post/post-office-locator-2026"
       }

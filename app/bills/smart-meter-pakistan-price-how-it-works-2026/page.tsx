@@ -516,7 +516,7 @@ export default function SmartMeterPakistanGuidePage() {
               href="/bills/fesco-bill-check-online-duplicate-2026"
               className="p-4 rounded-xl border border-doc-brass/40 bg-white dark:bg-slate-900 hover:border-doc-brass transition group"
             >
-              <span className="text-xs font-mono text-doc-brass font-bold uppercase block">550K/mo Keyword</span>
+              <span className="text-xs font-mono text-doc-brass font-bold uppercase block">Faisalabad DISCO</span>
               <h3 className="font-serif font-bold text-sm text-doc-ink dark:text-white group-hover:text-doc-seal mt-1">
                 FESCO Bill Check 2026 →
               </h3>

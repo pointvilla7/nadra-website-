@@ -24,10 +24,10 @@ export const AuthorityTrustBadges: React.FC = () => {
     },
     {
       icon: <FileCheck2 className="w-6 h-6 text-blue-600 dark:text-blue-400" />,
-      titleEn: 'Cross-Checked with Official Gazette',
-      titleUr: 'سرکاری گزٹ سے تصدیق شدہ',
-      descEn: 'Every fee figure and policy step is audited directly against government gazette notifications.',
-      descUr: 'تمام فیس ریٹس اور طریقہ کار متعلقہ سرکاری نوٹیفکیشنز کے مطابق ہیں۔',
+      titleEn: 'Official Sources Cited',
+      titleUr: 'مستند سرکاری ذرائع',
+      descEn: 'Official sources cited on every guide; last-verified date shown.',
+      descUr: 'ہر رہنمائی میں سرکاری ذرائع کے حوالے اور آخری تصدیق کی تاریخ درج ہے۔',
     },
     {
       icon: <Globe2 className="w-6 h-6 text-purple-600 dark:text-purple-400" />,

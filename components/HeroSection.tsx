@@ -117,8 +117,8 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenSearch }) => {
               FBR Filer Status
             </Link>
             <span>•</span>
-            <Link href="/hajj-umrah/hajj-balloting-result-check-online" prefetch={false} className="hover:text-white transition underline underline-offset-2">
-              Hajj Balloting
+            <Link href="/hajj-umrah/hajj-registration-portal-pakistan-2026" prefetch={false} className="hover:text-white transition underline underline-offset-2">
+              Hajj Policy 2027–2030
             </Link>
             <span>•</span>
             <Link href="/health/sehat-card-eligibility-check-by-cnic" prefetch={false} className="hover:text-white transition underline underline-offset-2">

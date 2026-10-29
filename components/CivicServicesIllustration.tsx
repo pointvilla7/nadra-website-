@@ -215,26 +215,26 @@ export const CivicServicesIllustration: React.FC<{ className?: string }> = ({ cl
         {/* ══════════════════════════════════════════════════════════════════
             LAYER 4: FLOATING SAAS TRUST PILLS (Depth Overlay)
         ══════════════════════════════════════════════════════════════════ */}
-        {/* Floating Top Badge: 100% Verified Gazette */}
+        {/* Floating Top Badge: Official Sources Cited */}
         <g transform="translate(290, 12)">
           <rect width="180" height="42" rx="21" fill="#0B1120" stroke="#B8860B" strokeWidth="1.5" />
           <circle cx="22" cy="21" r="12" fill="#0F9D6D" />
           <path d="M 16 21 L 20 25 L 28 16" stroke="#FFFFFF" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
           <text x="42" y="18" fill="#FFFFFF" fontSize="8" fontFamily="sans-serif" fontWeight="bold">
-            100% GAZETTE VERIFIED
+            OFFICIAL SOURCES CITED
           </text>
           <text x="42" y="30" fill="#D4A017" fontSize="7" fontFamily="sans-serif" fontWeight="500">
             Updated September 2026
           </text>
         </g>
 
-        {/* Floating Bottom Left Badge: 1Link / Fee Verified */}
+        {/* Floating Bottom Left Badge: Fee Schedule */}
         <g transform="translate(25, 335)">
           <rect width="175" height="40" rx="12" fill="#0B1120" stroke="#334155" strokeWidth="1.2" />
           <circle cx="22" cy="20" r="11" fill="#B8860B" fillOpacity="0.2" stroke="#B8860B" strokeWidth="1.2" />
           <path d="M 22 13 L 22 27 M 17 18 L 27 18" stroke="#D4A017" strokeWidth="2" strokeLinecap="round" />
           <text x="40" y="17" fill="#F8FAFC" fontSize="8" fontFamily="sans-serif" fontWeight="bold">
-            Live Fee 2026 Schedule
+            Verified 2026 Fee Schedule
           </text>
           <text x="40" y="29" fill="#94A3B8" fontSize="7" fontFamily="sans-serif">
             Official 1Link PSID Data

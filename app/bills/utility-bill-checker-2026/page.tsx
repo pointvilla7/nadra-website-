@@ -222,7 +222,7 @@ export default function UtilityBillCheckerPage() {
               className="p-4 rounded-xl border border-doc-brass/40 bg-white dark:bg-slate-900 hover:border-doc-brass transition shadow-sm space-y-2 group"
             >
               <div className="flex items-center justify-between">
-                <span className="text-[11px] font-mono font-bold text-doc-brass uppercase">550K/mo High Volume</span>
+                <span className="text-[11px] font-mono font-bold text-doc-brass uppercase">Faisalabad DISCO</span>
                 <ArrowRight className="w-4 h-4 text-slate-400 group-hover:text-doc-brass group-hover:translate-x-1 transition" />
               </div>
               <h3 className="font-serif font-bold text-sm text-doc-ink dark:text-white group-hover:text-doc-brass transition">
