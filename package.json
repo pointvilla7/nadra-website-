@@ -5,6 +5,9 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "postbuild": "node -e \"const fs=require('fs');if(fs.existsSync('.vercel/output/static'))fs.writeFileSync('.vercel/output/static/.assetsignore','_worker.js\\n')\"",
+    "pages:build": "npx @cloudflare/next-on-pages@1 && node -e \"const fs=require('fs');if(fs.existsSync('.vercel/output/static'))fs.writeFileSync('.vercel/output/static/.assetsignore','_worker.js\\n')\"",
+    "cf:deploy": "node -e \"const fs=require('fs');if(fs.existsSync('.vercel/output/static'))fs.writeFileSync('.vercel/output/static/.assetsignore','_worker.js\\n')\" && npx wrangler deploy",
     "start": "next start",
     "lint": "next lint"
   },
