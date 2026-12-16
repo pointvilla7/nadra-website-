@@ -1,34 +1,12 @@
 import type { Metadata, Viewport } from 'next';
-import { Public_Sans, Fraunces, IBM_Plex_Mono } from 'next/font/google';
 import { Analytics } from '@vercel/analytics/next';
 import './globals.css';
 import { ClientLayout } from '@/components/ClientLayout';
 import { GoogleAnalytics } from '@/components/GoogleAnalytics';
 
-// ─── Core fonts: loaded eagerly, display: swap prevents FOIT ───────────────
-const sansFont = Public_Sans({
-  subsets: ['latin'],
-  weight: ['400', '500', '600', '700'],
-  variable: '--font-sans',
-  display: 'swap',
-  preload: true,
-});
-
-const serifFont = Fraunces({
-  subsets: ['latin'],
-  weight: ['500', '600', '700'],
-  variable: '--font-serif',
-  display: 'swap',
-  preload: true,
-});
-
-const monoFont = IBM_Plex_Mono({
-  subsets: ['latin'],
-  weight: ['400', '600', '700'],
-  variable: '--font-mono',
-  display: 'swap',
-  preload: false, // mono only used in badges/labels, not above-fold body text
-});
+// ─── Core fonts: loaded via Google Fonts stylesheet in <head> with display=swap ───
+// CSS variables (--font-sans, --font-serif, --font-mono) are defined in app/globals.css :root.
+// Avoids build-time network fetches from next/font/google on Cloudflare Pages.
 
 // ─── NOTE: Noto Nastaliq Urdu is NOT preloaded here. ────────────────────────
 // It's large (~1.5MB) and only needed when user switches to Urdu script mode.
@@ -113,9 +91,15 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={`${sansFont.variable} ${serifFont.variable} ${monoFont.variable}`}>
+    <html lang="en">
       <head>
         <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link
+          rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=IBM+Plex+Mono:wght@400;600;700&family=Public+Sans:wght@400;500;600;700&display=swap"
+        />
         <link rel="icon" href="/favicon.ico" sizes="any" />
         <link rel="icon" href="/favicon-16x16.png" sizes="16x16" type="image/png" />
         <link rel="icon" href="/favicon-32x32.png" sizes="32x32" type="image/png" />
