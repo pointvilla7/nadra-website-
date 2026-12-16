@@ -9,6 +9,8 @@ import { SchemaInjector } from '@/components/SchemaInjector';
 import { ShieldCheck, Award, Mail, BookOpen, ArrowRight, UserCheck } from 'lucide-react';
 import { VerifiedBadge } from '@/components/VerifiedBadge';
 
+export const runtime = 'edge';
+
 interface AuthorPageProps {
   params: {
     slug: string;

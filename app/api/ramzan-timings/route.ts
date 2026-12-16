@@ -1,5 +1,7 @@
 import { NextResponse } from 'next/server';
 
+export const runtime = 'edge';
+
 // Major Pakistani cities with default coordinates & fallback calculations
 interface CityInfo {
   name: string;
