@@ -688,7 +688,7 @@ export default function RoshanGharanaSolarSchemePunjabPage() {
                 <span className="text-[10px] text-slate-500">Check Bill &amp; Units</span>
               </Link>
               <Link
-                href="/bills/fesco-bill-check-online-duplicate-2026"
+                href="/bills/fesco-bill-check-online"
                 className="p-3 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-doc-brass/50 text-center transition group"
               >
                 <span className="block font-bold text-xs sm:text-sm text-slate-800 dark:text-white group-hover:text-doc-brass">

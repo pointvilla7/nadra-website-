@@ -358,7 +358,7 @@ export default function NewGasConnectionPage() {
                   <ChevronRight className="w-4 h-4" />
                 </Link>
                 <Link
-                  href="/bills/fesco-bill-check-online-duplicate-2026"
+                  href="/bills/fesco-bill-check-online"
                   className="px-5 py-2.5 bg-slate-800 hover:bg-slate-700 text-slate-200 font-bold text-sm rounded-xl border border-slate-700 transition flex items-center justify-center gap-2"
                 >
                   <span>Duplicate Bill Tools</span>

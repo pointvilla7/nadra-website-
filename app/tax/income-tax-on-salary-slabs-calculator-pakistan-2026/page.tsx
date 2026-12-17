@@ -492,7 +492,7 @@ export default function IncomeTaxOnSalaryPage() {
             </Link>
 
             <Link
-              href="/tax/fbr-active-taxpayer-atl-check-sim-block-2026"
+              href="/tax/fbr-filer-status-check-cnic"
               className="p-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-doc-brass transition group flex flex-col justify-between"
             >
               <div>
@@ -508,7 +508,7 @@ export default function IncomeTaxOnSalaryPage() {
             </Link>
 
             <Link
-              href="/tax/fbr-active-taxpayer-status-helper-2026"
+              href="/tax/fbr-filer-status-check-cnic"
               className="p-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-doc-brass transition group flex flex-col justify-between"
             >
               <div>

@@ -462,7 +462,7 @@ export default function SindhExciseVehicleVerificationPage() {
         <RelatedArticles
           explicitSlugs={[
             '/traffic/sindh-driving-license-online-apply',
-            '/traffic/token-tax-calculator-2026',
+            '/traffic/token-tax-check',
             '/traffic/vehicle-verification-online-2026',
           ]}
           titleEn="Recommended Next Steps: Vehicle & Licensing Services"

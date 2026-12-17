@@ -357,7 +357,7 @@ export default function BispSubProgramsExplainedPage() {
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
             <Link
-              href="/welfare/benazir-taleemi-wazaif-check-online-registration-2026"
+              href="/welfare/taleemi-wazaif"
               className="p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-doc-brass transition group"
             >
               <span className="text-xs font-mono text-doc-brass font-bold uppercase block">Education Stipends</span>
@@ -379,7 +379,7 @@ export default function BispSubProgramsExplainedPage() {
             </Link>
 
             <Link
-              href="/health/himmat-card-punjab-disabled-persons-apply-2026"
+              href="/welfare/punjab-himmat-card-registration"
               className="p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-doc-brass transition group"
             >
               <span className="text-xs font-mono text-doc-brass font-bold uppercase block">Disability Relief</span>
@@ -401,7 +401,7 @@ export default function BispSubProgramsExplainedPage() {
             </Link>
 
             <Link
-              href="/welfare/sehat-card-eligibility-checker-2026"
+              href="/health/sehat-card-eligibility-check-by-cnic"
               className="p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-doc-brass transition group"
             >
               <span className="text-xs font-mono text-doc-brass font-bold uppercase block">Healthcare Card</span>

@@ -549,7 +549,7 @@ export default function TrademarkRegistrationGuidePage() {
             </Link>
 
             <Link
-              href="/business/pseb-freelancer-registration-tax-benefits-2026"
+              href="/business/pseb-freelancer-it-company-registration"
               className="p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-doc-brass transition group"
             >
               <span className="text-xs font-mono text-doc-brass font-bold uppercase block">IT Exports &amp; Freelancers</span>

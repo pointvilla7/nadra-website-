@@ -428,7 +428,7 @@ export default function OverseasPakIdTransitionPage() {
               <Link href="/passport/fee-2026" className="underline font-semibold text-doc-seal dark:text-red-400">
                 official e-Passport Fee Schedule (PKR 9,000 Normal / PKR 15,000 Urgent for 36-page 5-year)
               </Link>{' '}
-              or the <Link href="/overseas/nicop-fee-usa-uk-saudi-uae-2026" className="underline font-semibold text-doc-seal dark:text-red-400">NICOP Zone Fee Chart</Link>.
+              or the <Link href="/nadra/nicop-fee-calculator" className="underline font-semibold text-doc-seal dark:text-red-400">NICOP Zone Fee Chart</Link>.
             </p>
             <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
               <strong>Short Visit to Pakistan:</strong> If you are visiting Pakistan for 2–3 weeks, you do not have to

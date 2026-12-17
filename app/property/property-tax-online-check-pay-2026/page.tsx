@@ -465,7 +465,7 @@ export default function PropertyTaxGuidePage() {
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
             <Link
-              href="/property/e-stamping-challan-32a-online-guide-2026"
+              href="/property/stamp-duty-challan-32a-online-payment"
               className="p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-doc-brass transition group"
             >
               <span className="text-xs font-mono text-doc-brass font-bold uppercase block">One-Time Tax</span>
@@ -478,7 +478,7 @@ export default function PropertyTaxGuidePage() {
             </Link>
 
             <Link
-              href="/property/punjab-land-record-fard-verifier-2026"
+              href="/property/patwari-record-online-check"
               className="p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-doc-brass transition group"
             >
               <span className="text-xs font-mono text-doc-seal font-bold uppercase block">Land Records</span>
@@ -491,7 +491,7 @@ export default function PropertyTaxGuidePage() {
             </Link>
 
             <Link
-              href="/tax/fbr-active-taxpayer-status-helper-2026"
+              href="/tax/fbr-filer-status-check-cnic"
               className="p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-doc-brass transition group"
             >
               <span className="text-xs font-mono text-emerald-600 font-bold uppercase block">Federal FBR Tax</span>

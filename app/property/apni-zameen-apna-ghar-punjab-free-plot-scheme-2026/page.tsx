@@ -561,7 +561,7 @@ export default function ApniZameenApnaGharPage() {
               </div>
               <ul className="space-y-2 text-slate-700 dark:text-slate-300 pl-1">
                 <li>• <strong>Affidavit on Rs. 200 E-Stamp Paper:</strong> An official sworn statement generated through the Punjab e-Stamping portal (Challan 32-A), attested by an Oath Commissioner, declaring that neither the applicant, spouse, nor minor dependents own any house or land anywhere in Pakistan. (See our{' '}
-                  <Link href="/property/e-stamping-challan-32a-online-guide-2026" className="font-bold underline text-blue-600 dark:text-blue-400">
+                  <Link href="/property/stamp-duty-challan-32a-online-payment" className="font-bold underline text-blue-600 dark:text-blue-400">
                     e-Stamping Challan 32-A Guide
                   </Link>).</li>
                 <li>• <strong>CNIC Copies:</strong> Valid NADRA CNIC copies of applicant and spouse.</li>
@@ -680,7 +680,7 @@ export default function ApniZameenApnaGharPage() {
                 </summary>
                 <p className="mt-3 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed border-t border-slate-100 dark:border-slate-800 pt-3">
                   The scheme strictly mandates total landlessness. Revenue authorities and the Punjab Land Record Authority (PLRA) cross-check provincial property and mutation databases against the CNICs of the applicant and spouse. If any ownership or inheritance share is discovered, the application is rejected. You can verify land record status via our{' '}
-                  <Link href="/property/punjab-land-record-fard-verifier-2026" className="text-blue-600 dark:text-blue-400 font-bold underline">
+                  <Link href="/property/patwari-record-online-check" className="text-blue-600 dark:text-blue-400 font-bold underline">
                     Punjab Fard Online Verifier
                   </Link>.
                 </p>

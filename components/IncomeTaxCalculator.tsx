@@ -457,7 +457,7 @@ export function IncomeTaxCalculator() {
           <span>How to File Form 114(I) on FBR IRIS 2.0 →</span>
         </Link>
         <Link
-          href="/tax/fbr-active-taxpayer-status-helper-2026"
+          href="/tax/fbr-filer-status-check-cnic"
           className="inline-flex items-center gap-2 text-xs font-mono font-bold text-doc-brass hover:underline transition"
         >
           <span>Check Active Taxpayer List (ATL) Status →</span>

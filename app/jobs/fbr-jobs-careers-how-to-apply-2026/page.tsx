@@ -816,7 +816,7 @@ export default function FBRJobsCareersHowToApplyPage() {
             </Link>
 
             <Link
-              href="/tax/fbr-active-taxpayer-status-helper-2026"
+              href="/tax/fbr-filer-status-check-cnic"
               className="p-4 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-doc-brass transition group shadow-sm"
             >
               <span className="text-xs font-mono font-bold text-doc-seal dark:text-red-400">FBR TAX SERVICES</span>

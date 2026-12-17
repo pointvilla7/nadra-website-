@@ -462,7 +462,7 @@ export default function IslamabadVehicleVerificationPage() {
         <RelatedArticles
           explicitSlugs={[
             '/traffic/islamabad-traffic-police-echallan',
-            '/traffic/token-tax-calculator-2026',
+            '/traffic/token-tax-check',
             '/traffic/vehicle-verification-online-2026',
           ]}
           titleEn="Recommended Next Steps: Islamabad Traffic & Vehicle Services"

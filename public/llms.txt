@@ -15,7 +15,7 @@ Pakistan Info Hub provides independent, factual, and verified step-by-step guida
 - [Universal Sehat Sahulat Card 1M Hospital Coverage](https://www.pakistaninfohub.com/health/sehat-card-eligibility-check-by-cnic): Free treatment coverage check by CNIC via SMS 8500 and panel hospital list.
 - [PTA Mobile IMEI & DIRBS Verification](https://www.pakistaninfohub.com/mobile-pta/pta-mobile-imei-check): Check mobile phone PTA approval via SMS 8484 and compare Passport vs CNIC customs duty.
 - [Overseas NADRA & Passport Services on Pak-ID (2027)](https://www.pakistaninfohub.com/overseas/overseas-nadra-passport-services-pak-id-online): Transition of routine overseas NICOP, POC, passport, and visa services to the Pak-ID platform from January 1, 2027.
-- [Punjab Land Record (PLRA) Fard & Intiqal Verification](https://www.pakistaninfohub.com/property/punjab-land-record-fard-verifier-2026): Online mutation verification and official e-stamping Challan 32-A guide.
+- [Punjab Land Record (PLRA) Fard & Intiqal Verification](https://www.pakistaninfohub.com/property/patwari-record-online-check): Online mutation verification and official e-stamping Challan 32-A guide.
 
 ---
 

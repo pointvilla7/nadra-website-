@@ -2212,7 +2212,7 @@ export const ARTICLES: Record<string, Article> = {
     "contentUr": "## وزیراعلیٰ پنجاب گرین ٹریکٹر سکیم 2026\nگرین ٹریکٹر سکیم پنجاب کے کاشتکاروں کے لیے ایک تاریخی زرعی پیکج ہے جس کے تحت 50 سے 85 ہارس پاور کے ٹریکٹرز پر **10 لاکھ روپے کی یکمشت سبسڈی** فراہم کی جا رہی ہے۔ اس سکیم کا مقصد چھوٹے اور درمیانے درجے کے کسانوں کو جدید زرعی مشینری تک آسان رسائی دینا ہے۔\n\n---\n\n## ضروری اہلیت اور دستاویزات\n- پنجاب میں 1 سے 50 ایکڑ تک زرعی اراضی کی ملکیت۔\n- اراضی کا کمپیوٹرائزڈ فرد ملکیت پنجاب لینڈ ریکارڈ اتھارٹی سے تصدیق شدہ ہو۔\n- ایک شناختی کارڈ پر صرف ایک ٹریکٹر الاٹ کیا جائے گا۔\n- ٹریکٹر کو اگلے 3 سال تک فروخت یا ٹرانسفر کرنے کی اجازت نہیں ہوگی۔",
     "relatedSlugs": [
       "/loans/apni-chhat-apna-ghar",
-      "/loans/pm-youth-loan-scheme",
+      "/loans/kamyab-jawan-program",
       "/loans/emi-calculator-2026",
       "/loans/cm-punjab-e-taxi-scheme-eligibility-apply-2026"
     ]
@@ -2323,7 +2323,7 @@ export const ARTICLES: Record<string, Article> = {
     "contentUr": "## اسٹیٹ بینک آسان موبائل اکاؤنٹ (*2262#)\nاسٹیٹ بینک کی جانب سے پاکستان کے تمام شہریوں کو مالیاتی نظام میں شامل کرنے کے لیے آسان موبائل اکاؤنٹ شروع کیا گیا ہے۔\n\nصرف *2262# ملا کر سیکنڈز میں کسی بھی بینک میں فری اکاؤنٹ کھولا جا سکتا ہے۔",
     "relatedSlugs": [
       "/loans/asaan-karobar-scheme",
-      "/loans/pm-youth-loan-scheme",
+      "/loans/kamyab-jawan-program",
       "/loans/cm-punjab-e-taxi-scheme-eligibility-apply-2026",
       "/loans/mera-ghar-mera-ashiana"
     ]
@@ -2568,7 +2568,7 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/loans/apni-chhat-apna-ghar",
       "/loans/mera-ghar-mera-ashiana",
-      "/loans/pm-youth-loan-scheme",
+      "/loans/kamyab-jawan-program",
       "/loans/akhuwat-interest-free-loan-application"
     ]
   },
@@ -2675,142 +2675,75 @@ export const ARTICLES: Record<string, Article> = {
           "/welfare/bisp-eligibility-check-by-cnic",
           "/welfare/taleemi-wazaif",
           "/welfare/laptop-scheme-registration",
-          "/welfare/kisan-card-punjab-apply-online"
+          "/agriculture/cm-punjab-kissan-card-registration-eligibility-2026"
       ]
   },
   "punjab-himmat-card-registration": {
-    "slug": "punjab-himmat-card-registration",
-    "fullPath": "/welfare/punjab-himmat-card-registration",
-    "categoryId": "welfare",
-    "titleEn": "CM Punjab Himmat Card Scheme 2026: 10,500 PKR Quarterly Aid",
-    "titleUr": "وزیراعلیٰ پنجاب ہمت کارڈ سکیم 2026: 10,500 روپے سہ ماہی وظیفہ",
-    "metaDescriptionEn": "Himmat Card Scheme 2026 online registration at swd.punjab.gov.pk. PKR 10,500 quarterly financial assistance for non-working disabled individuals in Punjab.",
-    "metaDescriptionUr": "مخصوص افراد کے لیے وزیراعلیٰ پنجاب ہمت کارڈ 10,500 روپے سہ ماہی امداد اور نادرا معذوری سرٹیفکیٹ کا طریقہ۔",
-    "directAnswerEn": "Chief Minister Punjab Himmat Card scheme provides a quarterly financial stipend of PKR 10,500 for non-working certified disabled persons (differently-abled citizens) in Punjab holding a NADRA Special Disability CNIC (with wheel-chair logo). Apply via Social Welfare Department.",
-    "directAnswerUr": "پنجاب ہمت کارڈ کے تحت معذور افراد (ویہل چیئر لوگو والے شناختی کارڈ ہولڈرز) کو 10,500 روپے سہ ماہی قسط بینک آف پنجاب کارڈ سے ملتی ہے۔",
-    "lastVerified": "August 28, 2026",
-    "officialSource": {
-      "name": "Punjab Social Welfare Department",
-      "url": "https://swd.punjab.gov.pk/"
-    },
-    "author": {
-      "name": "Editorial Team",
-      "role": "Special Needs Assistance Desk"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "Himmat Card Quarterly Stipend",
-        "serviceUr": "هپمت کارڈ سہ ماہی وظیفہ",
-        "normal": "PKR 10,500 / 3 Months",
-        "urgent": "BOP Himmat ATM Card",
-        "executive": "100% FREE"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Obtain NADRA Special CNIC with Disability Logo",
-        "titleUr": "نادرا معذوری شناختی کارڈ بنوائیں",
-        "detailEn": "Visit Social Welfare Board for Medical Disability Certificate and update CNIC at NADRA.",
-        "detailUr": "ڈسٹرکٹ میڈیکل بورڈ سے معذوری سرٹیفکیٹ لے کر نادرا سے لوگو والا کارڈ لیں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "Where can I collect Himmat Card cash?",
-        "questionUr": "ہمت کارڈ کی رقم کہاں سے ملے گی؟",
-        "answerEn": "Collect cash via Bank of Punjab (BOP) Himmat ATM Card from any BOP ATM.",
-        "answerUr": "بینک آف پنجاب کے اے ٹی ایم کارڈ سے رقم حاصل کریں۔"
+      "slug": "punjab-himmat-card-registration",
+      "fullPath": "/welfare/punjab-himmat-card-registration",
+      "categoryId": "welfare",
+      "titleEn": "CM Punjab Himmat Card 2026: Rs 10,500 Quarterly Stipend & BOP Apply",
+      "titleUr": "وزیراعلیٰ پنجاب ہمت کارڈ سکیم 2026: 10,500 روپے سہ ماہی وظیفہ",
+      "metaDescriptionEn": "Himmat Card Scheme 2026 online registration at swd.punjab.gov.pk. PKR 10,500 quarterly financial assistance for non-working disabled individuals in Punjab.",
+      "metaDescriptionUr": "مخصوص افراد کے لیے وزیراعلیٰ پنجاب ہمت کارڈ 10,500 روپے سہ ماہی امداد اور نادرا معذوری سرٹیفکیٹ کا طریقہ۔",
+      "directAnswerEn": "The CM Punjab Himmat Card provides PKR 10,500 per quarter (Rs. 3,500/month, totaling Rs. 42,000/year) via Bank of Punjab (BOP) ATM cards to certified Persons with Disabilities (PWDs) in Punjab. Register through the Social Welfare Department (swd.punjab.gov.pk) DPMIS portal with a District Disability Assessment Board certificate.",
+      "directAnswerUr": "پنجاب ہمت کارڈ کے تحت معذور افراد (ویہل چیئر لوگو والے شناختی کارڈ ہولڈرز) کو 10,500 روپے سہ ماہی قسط بینک آف پنجاب کارڈ سے ملتی ہے۔",
+      "lastVerified": "December 17, 2026",
+      "officialSource": {
+          "name": "Punjab Social Welfare Department",
+          "url": "https://swd.punjab.gov.pk/"
       },
-      {
-        "questionEn": "Which official portal or helpline should citizens use for CM Punjab Himmat Card Scheme 2026: 10,500 PKR Quarterly Aid?",
-        "questionUr": "اس سروس کے لیے کون سا آفیشل پورٹل یا ہیلپ لائن استعمال کریں؟",
-        "answerEn": "Citizens should exclusively use verified government portals (such as NADRA, DGIP, FBR, or Provincial Government sites) or contact the official toll-free civic helplines cited in this article.",
-        "answerUr": "شہری صرف سرکاری پورٹلز اور منظور شدہ ہیلپ لائنز پر ہی رابطہ کریں۔"
+      "author": {
+          "name": "Editorial Team",
+          "role": "Special Needs Assistance Desk"
       },
-      {
-        "questionEn": "What essential documents are mandatory for verification?",
-        "questionUr": "تصدیق کے لیے کون سے ضروری کاغذات درکار ہیں؟",
-        "answerEn": "Mandatory documents typically include an original valid CNIC/Smart Card, proof of residence (utility bills/rent agreement), and biometric verification at the designated government facilitation center.",
-        "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
-      }
-    ],
-    "contentEn": "CM Punjab Himmat Card scheme eligibility, medical board certification, and ATM card guide.",
-    "contentUr": "پنجاب میں معذور افراد کے لیے 10,500 روپے سہ ماہی امداد کا مکمل طریقہ۔",
-    "relatedSlugs": [
-      "/welfare/bisp-eligibility-check-by-cnic",
-      "/welfare/sehat-card-eligibility-check",
-      "/welfare/bisp-nser-survey-center-locations",
-      "/welfare/kisan-card-punjab-apply-online",
-      "/welfare/taleemi-wazaif"
-    ]
-  },
-  "kisan-card-punjab-apply-online": {
-    "slug": "kisan-card-punjab-apply-online",
-    "fullPath": "/welfare/kisan-card-punjab-apply-online",
-    "categoryId": "welfare",
-    "titleEn": "CM Punjab Kisan Card Scheme 2026: 1.5 Lakh PKR Interest-Free Credit",
-    "titleUr": "کسان کارڈ پنجاب 2026: 1.5 لاکھ روپے بلا سود زرعی قرضہ آن لائن فارم",
-    "metaDescriptionEn": "Kisan Card Punjab 2026 apply online at kisancard.punjab.gov.pk. PKR 150,000 interest-free agricultural credit per season for seed, fertilizer, and pesticides.",
-    "metaDescriptionUr": "وزیراعلیٰ پنجاب کسان کارڈ آن لائن اپلائی، 1.5 لاکھ روپے بلا سود کھاد بیج قرضہ، رجسٹریشن SMS 8070 اور اہلیت۔",
-    "directAnswerEn": "Chief Minister Punjab Kisan Card scheme provides PKR 150,000 (1.5 Lakhs) per crop season in interest-free digital credit for farmers owning up to 12.5 acres of land. Use card at registered agro-dealers for purchasing DAP, Urea fertilizer, seeds, and pesticides. Apply by sending CNIC via SMS to 8070 or at kisancard.punjab.gov.pk.",
-    "directAnswerUr": "کسان کارڈ کے تحت 12.5 ایکڑ تک کے کسانوں کو 1.5 لاکھ روپے کا بلا سود زرعی قرضہ ملتا ہے تاکہ وہ کھاد اور بیج خرید سکیں۔ 8070 پر ایس ایم ایس بھیجیں۔",
-    "lastVerified": "August 28, 2026",
-    "officialSource": {
-      "name": "Punjab Kisan Card Gateway",
-      "url": "https://kisancard.punjab.gov.pk/"
-    },
-    "author": {
-      "name": "Editorial Team",
-      "role": "Agriculture Welfare Desk"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "Kisan Card Crop Credit (1.5 Lakhs)",
-        "serviceUr": "زرعی کریڈٹ کارڈ (1.5 لاکھ)",
-        "normal": "0% Interest",
-        "urgent": "Registered Agro-Dealers",
-        "executive": "SMS 8070"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Send CNIC via SMS to 8070",
-        "titleUr": "8070 پر شناختی کارڈ بھیجیں",
-        "detailEn": "Send your 13-digit CNIC without dashes to 8070 from your registered SIM card.",
-        "detailUr": "اپنا شناختی کارڈ نمبر 8070 پر ایس ایم ایس کریں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "What is the land limit for Kisan Card eligibility?",
-        "questionUr": "کسان کارڈ کی اہلیت کے لیے زمین کی کتنی حد ہے؟",
-        "answerEn": "Farmers owning up to 12.5 acres of agricultural land registered in PLRA.",
-        "answerUr": "12.5 ایکڑ تک زرعی زمین کے مالک تمام کسان اہل ہیں۔"
-      },
-      {
-        "questionEn": "Which official portal or helpline should citizens use for CM Punjab Kisan Card Scheme 2026: 1.5 Lakh PKR Interest-Free Credit?",
-        "questionUr": "اس سروس کے لیے کون سا آفیشل پورٹل یا ہیلپ لائن استعمال کریں؟",
-        "answerEn": "Citizens should exclusively use verified government portals (such as NADRA, DGIP, FBR, or Provincial Government sites) or contact the official toll-free civic helplines cited in this article.",
-        "answerUr": "شہری صرف سرکاری پورٹلز اور منظور شدہ ہیلپ لائنز پر ہی رابطہ کریں۔"
-      },
-      {
-        "questionEn": "What essential documents are mandatory for verification?",
-        "questionUr": "تصدیق کے لیے کون سے ضروری کاغذات درکار ہیں؟",
-        "answerEn": "Mandatory documents typically include an original valid CNIC/Smart Card, proof of residence (utility bills/rent agreement), and biometric verification at the designated government facilitation center.",
-        "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
-      }
-    ],
-    "contentEn": "Official CM Punjab Kisan Card registration rules and fertilizer purchase instructions.",
-    "contentUr": "کسان کارڈ کے ذریعے سستی کھاد اور بیج خریدنے کا مکمل گائیڈ۔",
-    "relatedSlugs": [
-      "/loans/punjab-green-tractor-scheme-2026",
-      "/welfare/bisp-eligibility-check-by-cnic",
-      "/welfare/pser-survey-registration",
-      "/welfare/taleemi-wazaif",
-      "/welfare/ramzan-relief-package"
-    ]
+      "feeStructure": [
+          {
+              "serviceEn": "Himmat Card Quarterly Stipend",
+              "serviceUr": "هپمت کارڈ سہ ماہی وظیفہ",
+              "normal": "PKR 10,500 / 3 Months",
+              "urgent": "BOP Himmat ATM Card",
+              "executive": "100% FREE"
+          }
+      ],
+      "steps": [
+          {
+              "stepNumber": 1,
+              "titleEn": "Obtain NADRA Special CNIC with Disability Logo",
+              "titleUr": "نادرا معذوری شناختی کارڈ بنوائیں",
+              "detailEn": "Visit Social Welfare Board for Medical Disability Certificate and update CNIC at NADRA.",
+              "detailUr": "ڈسٹرکٹ میڈیکل بورڈ سے معذوری سرٹیفکیٹ لے کر نادرا سے لوگو والا کارڈ لیں۔"
+          }
+      ],
+      "faqs": [
+          {
+              "questionEn": "Where can I collect Himmat Card cash?",
+              "questionUr": "ہمت کارڈ کی رقم کہاں سے ملے گی؟",
+              "answerEn": "Collect cash via Bank of Punjab (BOP) Himmat ATM Card from any BOP ATM.",
+              "answerUr": "بینک آف پنجاب کے اے ٹی ایم کارڈ سے رقم حاصل کریں۔"
+          },
+          {
+              "questionEn": "Which official portal or helpline should citizens use for CM Punjab Himmat Card Scheme 2026: 10,500 PKR Quarterly Aid?",
+              "questionUr": "اس سروس کے لیے کون سا آفیشل پورٹل یا ہیلپ لائن استعمال کریں؟",
+              "answerEn": "Citizens should exclusively use verified government portals (such as NADRA, DGIP, FBR, or Provincial Government sites) or contact the official toll-free civic helplines cited in this article.",
+              "answerUr": "شہری صرف سرکاری پورٹلز اور منظور شدہ ہیلپ لائنز پر ہی رابطہ کریں۔"
+          },
+          {
+              "questionEn": "What essential documents are mandatory for verification?",
+              "questionUr": "تصدیق کے لیے کون سے ضروری کاغذات درکار ہیں؟",
+              "answerEn": "Mandatory documents typically include an original valid CNIC/Smart Card, proof of residence (utility bills/rent agreement), and biometric verification at the designated government facilitation center.",
+              "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
+          }
+      ],
+      "contentEn": "## How the CM Punjab Himmat Card Works (2026)\n\nRun by the **Punjab Social Welfare & Bait-ul-Maal Department (swd.punjab.gov.pk)** with the **Bank of Punjab (BOP)**, the Himmat Card delivers **PKR 10,500 every quarter** (equivalent to Rs. 3,500/month) directly to certified Persons with Disabilities (PWDs) who are unable to work.\n\n### Eligibility & Step-by-Step Verification\n\n1. **Disability Certificate:** Obtain a verified PWD certificate from your District Disability Assessment Board (DHQ Hospital) and ensure your CNIC/B-Form is registered in DPMIS.\n2. **PMT Score & Employment Check:** Applicants must meet the Punjab Social Protection Authority PMT poverty threshold and must not be drawing a regular government salary.\n3. **BOP ATM Card Collection:** Once approved on `swd.punjab.gov.pk`, collect your Himmat Card ATM card from the designated Bank of Punjab branch after biometric verification.",
+      "contentUr": "پنجاب میں معذور افراد کے لیے 10,500 روپے سہ ماہی امداد کا مکمل طریقہ۔",
+      "relatedSlugs": [
+          "/welfare/bisp-eligibility-check-by-cnic",
+          "/health/sehat-card-eligibility-check-by-cnic",
+          "/welfare/bisp-nser-survey-center-locations",
+          "/agriculture/cm-punjab-kissan-card-registration-eligibility-2026",
+          "/welfare/taleemi-wazaif"
+      ]
   },
   "bisp-nser-survey-center-locations": {
     "slug": "bisp-nser-survey-center-locations",
@@ -2874,7 +2807,7 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/welfare/pser-survey-registration",
       "/welfare/bisp-eligibility-check-by-cnic",
-      "/welfare/kisan-card-punjab-apply-online",
+      "/agriculture/cm-punjab-kissan-card-registration-eligibility-2026",
       "/welfare/taleemi-wazaif",
       "/welfare/ramzan-relief-package",
       "/welfare/benazir-nashonuma-program-guide"
@@ -3322,7 +3255,7 @@ export const ARTICLES: Record<string, Article> = {
     "contentEn": "## Khyber Pakhtunkhwa (KP) Vehicle Verification & Buyer Safeguards 2026\nThe **Excise, Taxation & Narcotics Control Department Government of Khyber Pakhtunkhwa** manages digital motor vehicle registration across all 35 districts of KP (including Peshawar, Abbottabad, Swat, Mardan, Kohat, and D.I. Khan). Checking a vehicle online before purchase protects citizens against stolen vehicles, tax arrears, and tampered chassis.\n\n---\n\n## 5 Critical Red Flags for Used Vehicle Buyers in KPK\nBefore exchanging cash or signing a sale deed in KP, cross-examine the vehicle against these 5 common hazards:\n\n### 1. Token Tax Arrears & Compounding Penalties\nIf a previous owner skipped paying annual token tax, the unpaid arrears do not disappear — they compound with heavy statutory default surcharges under the KP Motor Vehicles Taxation Act. Use the KP Excise online portal to check the **Paid Up To** field. If taxes are overdue, insist that the seller clears the outstanding amount via 1Bill before finalizing the sale.\n\n### 2. The 'Open Transfer Letter' Trap\nDriving or buying a car on an open transfer letter or un-notarized agreement is illegal in Pakistan. If the vehicle is impounded or involved in a collision, the law recognizes only the individual whose name appears in the official KP Excise database. Always complete biometric verification with the seller at the local KP Excise & Taxation office.\n\n### 3. Active Bank Hypothecation (HPA) / Vehicle Financing Lien\nIf the online vehicle verification displays **Hypothecated To: [Bank Name]**, the vehicle was purchased on a bank loan or lease. The title cannot be legally transferred until the bank issues an official **NOC (No Objection Certificate)** and Form 35 is submitted to remove the bank lien from the Excise registry.\n\n### 4. Chassis Number Tampering & Cut-and-Sew Firewalls\nAlways physically inspect the 17-digit chassis number stamped into the metal firewall of the engine bay. Compare it letter-by-letter with: 1) the online KP Excise database, 2) the original smart card/registration book, and 3) the invoice plate. Check for signs of grinding, re-welding, fresh paint, or misaligned character fonts.\n\n### 5. Non-Customs Paid (NCP) vs Duty-Paid Vehicles\nIn KP border regions and Malakand Division, many vehicles enter without paying federal customs duties. While locally documented in designated areas, NCP vehicles cannot be legally driven on national highways or in other provinces. The Zama KP app allows prospective buyers to confirm whether a vehicle is registered for national circulation or regional restricted use.\n\n---\n\n## Step-by-Step Online Verification Process via Web & Zama KP\n1. **Visit the Portal**: Go to `excise.kp.gov.pk` or open the **Zama KP** app.\n2. **Select District Code**: Choose the issuing district (e.g., `Peshawar`, `Abbottabad`, `Mardan`, `Swat`).\n3. **Input Plate Characters**: Enter the alphabetic series (e.g., `LE`, `A`, `B`) and numeric registration number.\n4. **Review Data Output**: The system returns the registered owner name, father name, vehicle make, model, engine capacity (CC), chassis number, engine number, seating capacity, and tax clearance date.\n\n---\n\n## KP Token Tax Payment via 1Bill & Mobile Apps\nCitizens can settle their vehicle token tax digitally without standing in bank queues:\n- Open any Pakistani mobile banking app (EasyPaisa, JazzCash, Meezan Bank, HBL, Bank of Khyber, etc.).\n- Select **Bill Payment** > **1Bill / Government Taxes**.\n- Enter the 17-digit PSID generated from the Zama KP portal.\n- Confirm details and pay instantly. Your excise digital ledger updates in real time, and an electronic tax receipt is generated.",
     "contentUr": "## خیبر پختونخوا ایکسائز گاڑیوں کی آن لائن تصدیق و ٹوکن ٹیکس گائیڈ 2026\nخیبر پختونخوا میں گاڑی خریدنے سے قبل اس کی آن لائن تصدیق، مالک کا نام، چیسس نمبر اور ٹوکن ٹیکس بقایا جات چیک کرنے کا مکمل طریقہ۔\n\n### گاڑی خریدتے وقت 5 اہم ترین احتیاطی تدابیر\n1۔ **ٹوکن ٹیکس کے بقایا جات**: آن لائن پورٹل پر چیک کریں کہ ٹوکن ٹیکس کس سال تک ادا شدہ ہے۔\n2۔ **اوپن ٹرانسفر لیٹر سے پرہیز**: گاڑی خریدتے وقت بائیومیٹرک ٹرانسفر لازمی کروائیں۔\n3۔ **بینک لیز اور قرض کی جانچ**: چیک کریں کہ گاڑی پر کسی بینک کا قرضہ (HPA) تو باقی نہیں ہے۔\n4۔ **چیسس و انجن نمبر کی فزیکل تصدیق**: گاڑی کے چیسس پر کندہ نمبر کا آن لائن ریکارڈ سے سو فیصد موازنہ کریں۔\n5۔ **نان کسٹم پیڈ (NCP) گاڑیوں سے ہوشیار رہیں**: ملاکنڈ ڈویژن اور پاٹا کی مخصوص ٹیکس چھوٹ والی گاڑیوں کو دیگر صوبوں میں لے جانے کے لیے کسٹم ڈیوٹی کلیئرنس چیک کریں۔",
     "relatedSlugs": [
-      "/traffic/token-tax-calculator-2026",
+      "/traffic/token-tax-check",
       "/traffic/vehicle-verification-online-2026",
       "/traffic/driving-license-online-apply-renewal-dlims-2026",
       "/traffic/vehicle-registration-transfer",
@@ -5974,7 +5907,7 @@ export const ARTICLES: Record<string, Article> = {
     "contentUr": "## اپنی چھت اپنا گھر سکیم 2026 کا مکمل جائزہ\nحکومت پنجاب کی جانب سے شروع کی گئی **اپنی چھت اپنا گھر سکیم** غریب اور متوسط طبقے کے لیے بلا سود ہاؤسنگ فنانسنگ کا شاندار پروگرام ہے۔ اس سکیم کے تحت ایسے تمام شہری جن کے پاس 1 سے 5 مرلہ کا شہری یا 10 مرلہ تک کا دیہی پلاٹ موجود ہے، وہ گھر کی تعمیر کے لیے **15 لاکھ روپے تک کا بلا سود قرضہ** حاصل کر سکتے ہیں۔\n\nاس قرضے پر کوئی سود یا مارک اپ نہیں ہے کیونکہ پنجاب حکومت تمام اضافی اخراجات خود برداشت کرتی ہے۔ درخواست گزار کو 7 سال (84 ماہ) کے دوران صرف **14,000 روپے ماہانہ قسط** ادا کرنی ہوتی ہے۔\n\n---\n\n## اہلیت اور ضروری شرائط\n- درخواست گزار پنجاب کا مستقل رہائشی ہو اور اس کے پاس پنجاب کا ڈومیسائل اور نادرا شناختی کارڈ ہو۔\n- شہری علاقوں میں 1 تا 5 مرلہ یا دیہی علاقوں میں 10 مرلہ تک اراضی کی قانونی ملکیت (کمپیوٹرائزڈ فرد یا رجسٹرڈ بیع نامہ) موجود ہو۔\n- خاندان کی کل ماہانہ آمدنی 60,000 روپے سے کم ہو۔\n- درخواست گزار کسی دوسرے پکے مکان کا مالک نہ ہو اور کسی بینک کا نادہندہ نہ ہو۔\n\n---\n\n## 15 لاکھ روپے کی اقساط کا طریقہ کار\nرقم 3 مرحلہ وار اقساط میں بینک آف پنجاب کے ذریعے منتقل کی جاتی ہے:\n1. **پہلی قسط (40 فیصد - 6 لاکھ روپے)**: بنیادوں اور ڈی پی سی لیول کی تعمیر کے لیے۔\n2. **دوسری قسط (30 فیصد - 4.5 لاکھ روپے)**: دیواروں اور چھت ڈالنے کے مرحلے پر۔\n3. **تیسری قسط (30 فیصد - 4.5 لاکھ روپے)**: پلستر، فرش، بجلی اور سینیٹری کے کاموں کے لیے۔",
     "relatedSlugs": [
       "/property/apni-zameen-apna-ghar-punjab-free-plot-scheme-2026",
-      "/loans/pm-youth-loan-scheme",
+      "/loans/kamyab-jawan-program",
       "/loans/mera-ghar-mera-ashiana",
       "/loans/kamyab-jawan-program",
       "/loans/akhuwat-interest-free-loan-application",
@@ -6058,13 +5991,13 @@ export const ARTICLES: Record<string, Article> = {
     "contentEn": "## Complete Guide to Kamyab Jawan (PM Youth Loans) 2026\nThe **Prime Minister's Youth Business & Agriculture Loan Scheme (PMYB&ALS)**, widely recognized as *Kamyab Jawan*, is Pakistan's largest youth entrepreneurship initiative. Designed to spur self-employment and micro-industrial growth, the program partners with 20+ commercial and Islamic microfinance banks.\n\n---\n\n## Detailed Loan Tier Structure & Comparisons\n\n| Parameter | Tier 1 (Micro-Business) | Tier 2 (Small Enterprise) | Tier 3 (Medium Enterprise) |\n| :--- | :--- | :--- | :--- |\n| **Loan Range** | PKR 10,000 to PKR 500,000 | PKR 500,001 to PKR 1,500,000 | PKR 1,500,001 to PKR 7,500,000 |\n| **Interest Rate** | **0% (100% Free Qarz-e-Hasna)** | **5% Fixed Annual Markup** | **7% Fixed Annual Markup** |\n| **Repayment Period** | Up to 3 Years (36 Months) | Up to 8 Years (96 Months) | Up to 8 Years (96 Months) |\n| **Grace Period** | Up to 6 Months | Up to 1 Year (12 Months) | Up to 1 Year (12 Months) |\n| **Security / Collateral** | Personal Guarantee of Borrower | Third-party guarantee or eCIB clean check | Mortgage of commercial/residential property |\n| **Executing Institutions** | Akhuwat & Microfinance Banks | NBP, BOP, Meezan, HBL, UBL, MCB | Top Tier Commercial Banks |\n\n---\n\n## Key Strategies to Avoid Application Rejection\n1. **Realistic Financial Feasibility**: Don't submit generic internet copy-paste business plans. Clearly show expected daily revenues, operating costs, and profit margins.\n2. **Clean Credit Bureau Record**: Ensure you have zero overdue balance on credit cards or previous personal loans in SBP's eCIB report.\n3. **Valid Mobile SIM Registration**: The phone number entered on the portal must be registered against your own CNIC in the PTA database.\n\n## Comprehensive Sectoral Guidelines for PM Youth Loans 2026\n\n### 1. High-Priority SME Sectors\n- **Food Processing & Cold Chain**: Solar milk chillers, wheat flour chakki automation, fruit drying and grading packaging units.\n- **Renewable Energy Contracting**: Solar panel installation firms, EV charging stations, battery refurbishment setups.\n- **Information Technology & Software**: Co-working hubs, software export houses, digital marketing agencies, mobile app development studios.\n\n### 2. Mandatory Bank Underwriting Metrics\nCommercial banks evaluate applications against the following benchmark criteria:\n- **Debt Service Coverage Ratio (DSCR)**: Minimum 1.25x projected net operating income over installment payments.\n- **Owner Equity Contribution**: Tier 1 (0% equity), Tier 2 (Minimum 10% borrower equity), Tier 3 (Minimum 20% borrower equity).\n---\n\n## Comprehensive Document Checklist & Physical Counter Requirements\nWhen preparing your application file for official submission, ensure you carry both original documents and two sets of attested photocopies to prevent counter delays:\n\n1. **Original NADRA CNIC / NICOP / Smart Card**: Must be physically intact with visible chip and unexpired validity date.\n2. **Attested Photocopies of Immediate Dependents**: Father's CNIC, Mother's CNIC, Spouse's CNIC, and Children's Computerized B-Forms (CRC).\n3. **Recent Passport-Sized Color Photographs**: Exactly 4 photographs with a light blue or white background, taken within the last 30 days.\n4. **Proof of Residence & Utility Records**: Paid electricity (LESCO/IESCO/MEPCO/KE) or Sui Gas bills from the last 3 billing cycles matching your stated residential address.\n5. **Computerized Land Revenue / Educational Credentials**: Duly stamped Fard Malkiat, Inteqal registry, or HEC/IBCC attested degree certificates.\n\n---\n\n## Critical Warnings, Common Mistakes & How to Avoid Rejections\nExperienced applicants and civic facilitators report that over 65% of preliminary application delays occur due to avoidable clerical errors. Review this essential caution matrix before submitting your dossier:\n\n| Common Pitfall | Official Consequence | Corrective Preventive Action |\n| :--- | :--- | :--- |\n| **Name Spelling Inconsistency** | Immediate File Hold / Rejection | Cross-check spellings across Matric Certificate, CNIC, and Domicile before submission |\n| **Expired CNIC or Invalid SIM** | Biometric OTP Delivery Failure | Ensure your mobile number is officially registered against your own CNIC with PTA |\n| **Unattested Photocopies** | Counter Bar at Document Desk | Get all photocopies attested by a Grade-17+ gazetted government officer |\n| **Paying Cash to Unauthorized Agents** | Fraud Risk & File Cancellation | Never pay cash to touts outside offices; use only official 1Link PSID or Treasury Challan |\n| **Incomplete Khasra / Khatoni Details** | Field Inspection Disqualification | Obtain an updated *Aks-Shajra* and computerized Fard from your local Arazi Record Center |\n\n---\n\n## Official Grievance Redressal, Helplines & Office Timings\nIf you encounter undue administrative delays, harassment, or demand for unauthorized fees at any departmental counter, immediately register a formal grievance through the designated state oversight channels:\n\n- **Prime Minister's Performance Delivery Unit (PMDU)**: Download the **Pakistan Citizen's Portal** app on Android or iOS and submit a geo-tagged complaint under the relevant ministry.\n- **Federal Ombudsman (Wafaqi Mohtasib)**: Call toll-free helpline **1055** or file an online complaint at `complaint.mohtasib.gov.pk` for federal departments.\n- **Provincial Ombudsman (Mohtasib Punjab / Sindh / KPK)**: Contact regional provincial grievance offices for fast-track local administrative relief.\n- **Standard Government Counter Timings**: Monday through Thursday: 9:00 AM to 5:00 PM (Lunch & Prayer Break: 1:00 PM to 2:00 PM); Friday: 9:00 AM to 12:30 PM.\n\n---\n\n## Strategic Financial Planning & Credit Score Management for Borrowers\nAcquiring government-subsidized credit or interest-free microfinance is a major financial milestone that requires disciplined cash-flow management to protect your long-term national credit standing.\n\n### 1. Understanding SBP's Electronic Credit Information Bureau (eCIB)\nEvery subsidized loan application is screened against the State Bank of Pakistan's central eCIB database. Maintaining a flawless credit rating is essential:\n- **Timely Installment Clearing**: Always deposit installments at least 48 hours prior to the monthly due date to prevent inter-bank settlement delays from triggering overdue flags.\n- **Credit Card & Overdraft Caution**: Never utilize more than 60% of your sanctioned credit card limit, and clear statement balances in full to maintain prime borrower tier categorization.\n- **Guarantor Responsibility**: Serving as a loan guarantor for a friend or relative makes you legally and financially liable. If the primary borrower defaults, your own eCIB record is flagged, blocking your future personal loan and mortgage applications.\n\n### 2. Business Cash Flow Allocation for Micro-Enterprises\n- **Separating Personal & Business Wallets**: Never mix household grocery expenses with daily shop sales revenue. Maintain a separate digital ledger book (Khata) to track inventory turnarounds.\n- **Emergency Reserve Fund**: Re-invest at least 20% of net monthly business profits into an emergency liquidity reserve to cushion against seasonal market slumps and inflation.\n\n---\n\n## Legal Rights & Consumer Protection for Subsidized Borrowers\nUnder State Bank of Pakistan Consumer Protection Regulations:\n- **Transparent Amortization Schedules**: Banks must provide a full printed repayment schedule displaying principal breakdown, payment dates, and zero hidden penalty clauses.\n- **No Early Repayment Penalties**: For subsidized youth and housing schemes, borrowers can make partial or full early lump-sum settlements with zero prepayment penalties.\n- **Harassment Prohibition**: Bank recovery officers are strictly barred by law from contacting borrowers before 9:00 AM or after 7:00 PM, or visiting family residences without prior written appointment notices.",
     "contentUr": "## کامیاب جوان پرائم منسٹر یوتھ لون گائیڈ\nنوجوانوں کو بااختیار بنانے اور نیا کاروبار شروع کرنے کے لیے وفاقی حکومت کا یہ سب سے بڑا قرضہ پروگرام ہے۔\n\nاس سکیم میں ٹائر 1 کا لون **مکمل طور پر بلا سود** ہے جبکہ ٹائر 2 اور 3 پر انتہائی کم رعایتی مارک اپ وصول کیا جاتا ہے۔",
     "relatedSlugs": [
-      "/loans/pm-youth-loan-scheme",
+      "/loans/kamyab-jawan-program",
       "/loans/asaan-karobar-scheme",
       "/loans/punjab-green-tractor-scheme-2026",
       "/loans/akhuwat-interest-free-loan-application",
       "/loans/hbfc-ghar-pakistan-housing-loan",
       "/loans/sbp-asaan-mobile-account-guide",
-      "/loans/kamyab-jawan-pm-youth-loan-current-status-2026"
+      "/loans/kamyab-jawan-program"
     ],
     "steps": [
       {
@@ -6154,10 +6087,10 @@ export const ARTICLES: Record<string, Article> = {
     "contentUr": "## میرا گھر میرا آشیانہ ہاؤسنگ سکیم 2026\nکم آمدن والے خاندانوں کو اپنی ذاتی چھت فراہم کرنے کے لیے پنجاب حکومت کی ایک مستند سکیم جس میں تمام بنیادی سہولیات سے آراستہ سستے گھر فراہم کیے جاتے ہیں۔",
     "relatedSlugs": [
       "/loans/apni-chhat-apna-ghar",
-      "/loans/pm-youth-loan-scheme",
+      "/loans/kamyab-jawan-program",
       "/loans/hbfc-ghar-pakistan-housing-loan",
       "/loans/sbp-asaan-mobile-account-guide",
-      "/loans/kamyab-jawan-pm-youth-loan-current-status-2026"
+      "/loans/kamyab-jawan-program"
     ],
     "feeStructure": [
       {
@@ -6202,203 +6135,93 @@ export const ARTICLES: Record<string, Article> = {
     ]
   },
   "asaan-karobar-scheme": {
-    "slug": "asaan-karobar-scheme",
-    "fullPath": "/loans/asaan-karobar-scheme",
-    "categoryId": "loans",
-    "titleEn": "Asaan Karobar Scheme 2026: Small Business & Shopkeeper Loan Guide",
-    "titleUr": "آسان کاروبار سکیم 2026: چھوٹے تاجروں اور دکانداروں کے لیے آسان قرضہ",
-    "metaDescriptionEn": "Asaan Karobar Scheme 2026 rules, microfinance loans for shopkeepers, cottage industry, women entrepreneurs, fee structures, and application portals.",
-    "metaDescriptionUr": "آسان کاروبار سکیم 2026۔ چھوٹے تاجروں، خواتین اور گھریلو صنعت کے لیے آسان اقساط پر قرضہ جات کی معلومات۔",
-    "directAnswerEn": "The Asaan Karobar Scheme 2026 provides working capital loans and asset lease financing up to PKR 1,000,000 (10 Lakhs) for shopkeepers, street vendors, and micro-cottage entrepreneurs without demanding formal audited balance sheets or commercial property collaterals.",
-    "directAnswerUr": "آسان کاروبار سکیم 2026 کے تحت چھوٹے دکانداروں، ریڑھی بانوں اور ہنرمندوں کو بغیر کسی بھاری ضمانت یا پیچیدہ دستاویزات کے 10 لاکھ روپے تک کا آسان کاروباری قرضہ فراہم کیا جاتا ہے۔",
-    "lastVerified": "August 28, 2026",
-    "officialSource": {
-      "name": "SMEDA Pakistan Official Portal",
-      "url": "https://smeda.org/"
-    },
-    "author": {
-      "name": "Editorial Team",
-      "role": "Micro-Finance Desk"
-    },
-    "faqs": [
-      {
-        "questionEn": "Can unregistered street vendors or home-based workers apply?",
-        "questionUr": "کیا بغیر این ٹی این کے چھوٹے دکاندار اپلائی کر سکتے ہیں؟",
-        "answerEn": "Yes. The Asaan Karobar Scheme explicitly eliminates mandatory NTN or tax return requirements for Tier 1 micro-loans up to PKR 500,000.",
-        "answerUr": "جی ہاں! 5 لاکھ روپے تک کے قرضے کے لیے ٹیکس ریٹرن یا این ٹی این کی کوئی شرط نہیں ہے۔"
+      "slug": "asaan-karobar-scheme",
+      "fullPath": "/loans/asaan-karobar-scheme",
+      "categoryId": "loans",
+      "titleEn": "CM Punjab Asaan Karobar Finance (PKR 1M–30M SME Loan) 2026",
+      "titleUr": "آسان کاروبار سکیم 2026: چھوٹے تاجروں اور دکانداروں کے لیے آسان قرضہ",
+      "metaDescriptionEn": "Asaan Karobar Scheme 2026 rules, microfinance loans for shopkeepers, cottage industry, women entrepreneurs, fee structures, and application portals.",
+      "metaDescriptionUr": "آسان کاروبار سکیم 2026۔ چھوٹے تاجروں، خواتین اور گھریلو صنعت کے لیے آسان اقساط پر قرضہ جات کی معلومات۔",
+      "directAnswerEn": "CM Punjab Asaan Karobar Finance (akf.punjab.gov.pk) offers 0% markup SME loans from PKR 1 Million to PKR 30 Million—Tier 1 (PKR 1M–5M clean loan via personal guarantees) and Tier 2 (PKR 5M–30M secured loan, up to 5-year tenure). For micro-businesses needing up to PKR 1 Million, apply for the separate Asaan Karobar Card (akc.punjab.gov.pk).",
+      "directAnswerUr": "آسان کاروبار سکیم 2026 کے تحت چھوٹے دکانداروں، ریڑھی بانوں اور ہنرمندوں کو بغیر کسی بھاری ضمانت یا پیچیدہ دستاویزات کے 10 لاکھ روپے تک کا آسان کاروباری قرضہ فراہم کیا جاتا ہے۔",
+      "lastVerified": "December 17, 2026",
+      "officialSource": {
+          "name": "SMEDA Pakistan Official Portal",
+          "url": "https://smeda.org/"
       },
-      {
-        "questionEn": "How quickly are Asaan Karobar loan applications processed?",
-        "questionUr": "آسان کاروبار لون کتنے دن میں منظور ہوتا ہے؟",
-        "answerEn": "Because Tier 1 loans (up to PKR 500,000) rely on simplified scorecard assessment rather than audited accounts, partner microfinance banks process and disburse funds within 7 to 10 working days of physical verification.",
-        "answerUr": "آسان دستاویزی عمل کی وجہ سے 7 سے 10 ورکنگ دنوں میں قرضہ بینک اکاؤنٹ میں منتقل ہو جاتا ہے۔"
+      "author": {
+          "name": "Editorial Team",
+          "role": "Micro-Finance Desk"
       },
-      {
-        "questionEn": "How can citizens verify the authenticity of official documents and avoid imposters?",
-        "questionUr": "سرکاری دستاویزات کی تصدیق اور جعل سازی سے کیسے بچا جائے؟",
-        "answerEn": "Always verify tracking numbers on the official government website ending in .gov.pk or .org.pk. Never share one-time password (OTP) codes or sensitive biometric details with unverified phone callers claiming to represent government helplines.",
-        "answerUr": "ہمیشہ .gov.pk ویب سائٹ سے تصدیق کریں اور کسی بھی غیر متعلقہ فون کال پر اپنا او ٹی پی (OTP) یا بائیو میٹرک تفصیلات شیئر نہ کریں۔"
-      }
-    ],
-    "contentEn": "## Asaan Karobar Scheme 2026: Micro-Enterprise Credit\nSmall neighborhood businesses form the lifeblood of Pakistan's retail economy. The **Asaan Karobar Scheme** simplifies credit approvals for tire puncture shops, tailoring centers, milk shops, grocery stores, and electrical repair stalls.\n\n## Practical Equipment & Inventory Financing Models\n- **Retail Kiryana & General Stores**: Bulk wholesale inventory purchase with direct vendor pay-orders.\n- **Light Engineering & Fabrication**: Welding machines, lathe tooling, metal cutters, and industrial sewing machines.\n---\n\n## Comprehensive Document Checklist & Physical Counter Requirements\nWhen preparing your application file for official submission, ensure you carry both original documents and two sets of attested photocopies to prevent counter delays:\n\n1. **Original NADRA CNIC / NICOP / Smart Card**: Must be physically intact with visible chip and unexpired validity date.\n2. **Attested Photocopies of Immediate Dependents**: Father's CNIC, Mother's CNIC, Spouse's CNIC, and Children's Computerized B-Forms (CRC).\n3. **Recent Passport-Sized Color Photographs**: Exactly 4 photographs with a light blue or white background, taken within the last 30 days.\n4. **Proof of Residence & Utility Records**: Paid electricity (LESCO/IESCO/MEPCO/KE) or Sui Gas bills from the last 3 billing cycles matching your stated residential address.\n5. **Computerized Land Revenue / Educational Credentials**: Duly stamped Fard Malkiat, Inteqal registry, or HEC/IBCC attested degree certificates.\n\n---\n\n## Critical Warnings, Common Mistakes & How to Avoid Rejections\nExperienced applicants and civic facilitators report that over 65% of preliminary application delays occur due to avoidable clerical errors. Review this essential caution matrix before submitting your dossier:\n\n| Common Pitfall | Official Consequence | Corrective Preventive Action |\n| :--- | :--- | :--- |\n| **Name Spelling Inconsistency** | Immediate File Hold / Rejection | Cross-check spellings across Matric Certificate, CNIC, and Domicile before submission |\n| **Expired CNIC or Invalid SIM** | Biometric OTP Delivery Failure | Ensure your mobile number is officially registered against your own CNIC with PTA |\n| **Unattested Photocopies** | Counter Bar at Document Desk | Get all photocopies attested by a Grade-17+ gazetted government officer |\n| **Paying Cash to Unauthorized Agents** | Fraud Risk & File Cancellation | Never pay cash to touts outside offices; use only official 1Link PSID or Treasury Challan |\n| **Incomplete Khasra / Khatoni Details** | Field Inspection Disqualification | Obtain an updated *Aks-Shajra* and computerized Fard from your local Arazi Record Center |\n\n---\n\n## Official Grievance Redressal, Helplines & Office Timings\nIf you encounter undue administrative delays, harassment, or demand for unauthorized fees at any departmental counter, immediately register a formal grievance through the designated state oversight channels:\n\n- **Prime Minister's Performance Delivery Unit (PMDU)**: Download the **Pakistan Citizen's Portal** app on Android or iOS and submit a geo-tagged complaint under the relevant ministry.\n- **Federal Ombudsman (Wafaqi Mohtasib)**: Call toll-free helpline **1055** or file an online complaint at `complaint.mohtasib.gov.pk` for federal departments.\n- **Provincial Ombudsman (Mohtasib Punjab / Sindh / KPK)**: Contact regional provincial grievance offices for fast-track local administrative relief.\n- **Standard Government Counter Timings**: Monday through Thursday: 9:00 AM to 5:00 PM (Lunch & Prayer Break: 1:00 PM to 2:00 PM); Friday: 9:00 AM to 12:30 PM.\n\n## Asaan Karobar Micro-Enterprise & Street Vendor Credit Guide 2026\nSmall neighborhood businesses form the lifeblood of Pakistan's retail economy. The **Asaan Karobar Scheme** simplifies credit approvals for tire puncture shops, tailoring centers, milk shops, grocery stores, and electrical repair stalls.\n\n### 1. Practical Equipment & Inventory Financing Models\n- **Retail Kiryana & General Stores**: Bulk wholesale inventory purchase with direct vendor pay-orders.\n- **Light Engineering & Fabrication**: Welding machines, lathe tooling, metal cutters, and industrial sewing machines.\n\n---\n\n## Strategic Financial Planning & Credit Score Management for Borrowers\nAcquiring government-subsidized credit or interest-free microfinance is a major financial milestone that requires disciplined cash-flow management to protect your long-term national credit standing.\n\n### 1. Understanding SBP's Electronic Credit Information Bureau (eCIB)\nEvery subsidized loan application is screened against the State Bank of Pakistan's central eCIB database. Maintaining a flawless credit rating is essential:\n- **Timely Installment Clearing**: Always deposit installments at least 48 hours prior to the monthly due date to prevent inter-bank settlement delays from triggering overdue flags.\n- **Credit Card & Overdraft Caution**: Never utilize more than 60% of your sanctioned credit card limit, and clear statement balances in full to maintain prime borrower tier categorization.\n- **Guarantor Responsibility**: Serving as a loan guarantor for a friend or relative makes you legally and financially liable. If the primary borrower defaults, your own eCIB record is flagged, blocking your future personal loan and mortgage applications.\n\n### 2. Business Cash Flow Allocation for Micro-Enterprises\n- **Separating Personal & Business Wallets**: Never mix household grocery expenses with daily shop sales revenue. Maintain a separate digital ledger book (Khata) to track inventory turnarounds.\n- **Emergency Reserve Fund**: Re-invest at least 20% of net monthly business profits into an emergency liquidity reserve to cushion against seasonal market slumps and inflation.\n\n---\n\n## Legal Rights & Consumer Protection for Subsidized Borrowers\nUnder State Bank of Pakistan Consumer Protection Regulations:\n- **Transparent Amortization Schedules**: Banks must provide a full printed repayment schedule displaying principal breakdown, payment dates, and zero hidden penalty clauses.\n- **No Early Repayment Penalties**: For subsidized youth and housing schemes, borrowers can make partial or full early lump-sum settlements with zero prepayment penalties.\n- **Harassment Prohibition**: Bank recovery officers are strictly barred by law from contacting borrowers before 9:00 AM or after 7:00 PM, or visiting family residences without prior written appointment notices.\n\n---\n\n## Summary of Key Verification Protocols & Citizen Safeguards (2026 Checklist)\nBefore completing any official transaction or submitting financial documents, verify the following baseline procedural benchmarks:\n\n1. **Official Verification Stamps**: Ensure all computer-generated vouchers, receipts, and bank deposit challans bear the official branch cashier stamp and computer transaction sequence number.\n2. **Digital Copy Archival**: Maintain a scanned PDF or photograph of your submitted forms and payment receipts in cloud storage (Google Drive or Dropbox) for at least 5 years.\n3. **Tracking & Timeline Monitoring**: Utilize the official departmental SMS short-code or online portal tracking number to monitor progress weekly. If no update occurs within the stipulated charter timeframe, immediately escalate the case to the departmental grievance officer or relevant provincial ombudsman desk.",
-    "contentUr": "## آسان کاروبار سکیم 2026\nچھوٹے تاجروں اور دکانداروں کے لیے حکومت کا آسان ترین قرضہ پروگرام جس میں کاغذی کارروائی کو کم ترین سطح پر رکھا گیا ہے۔",
-    "relatedSlugs": [
-      "/loans/kamyab-jawan-program",
-      "/loans/pm-youth-loan-scheme",
-      "/loans/loan-application-status-tracker-2026",
-      "/loans/kamyab-jawan-pm-youth-loan-current-status-2026"
-    ],
-    "feeStructure": [
-      {
-        "serviceEn": "Micro-Retailer Working Capital",
-        "serviceUr": "چھوٹے دکانداروں کے لیے ورکنگ کیپیٹل",
-        "normal": "PKR 100,000 - 500,000",
-        "urgent": "Minimal Markup",
-        "executive": "Fast 7-Day Processing",
-        "validity": "1 to 3 Years"
-      },
-      {
-        "serviceEn": "Machinery & Equipment Financing",
-        "serviceUr": "مشینری و آلات کی خریداری فنانسنگ",
-        "normal": "PKR 500,000 - 1,000,000",
-        "urgent": "Equipment Hypothecation",
-        "executive": "Vendor Direct Payment",
-        "validity": "Up to 5 Years"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Visit Partner Microfinance Bank Branch",
-        "titleUr": "قریبی مائیکرو فنانس بینک برانچ وزٹ کریں",
-        "detailEn": "Approach partner institutions (First Microfinance Bank, Khushhali Bank, NRSP Bank, BOP) with your CNIC and utility bill.",
-        "detailUr": "شناختی کارڈ اور دکان یا گھر کے بل کے ساتھ قریبی مائیکرو فنانس بینک جائیں۔"
-      },
-      {
-        "stepNumber": 2,
-        "titleEn": "Fill Simple Single-Page Business Profile",
-        "titleUr": "ایک صفحے کا آسان بزنس پروفائل فارم پر کریں",
-        "detailEn": "Document your daily sales ledger, inventory requirements, and estimated monthly profit margins.",
-        "detailUr": "اپنی روزانہ کی فروخت، منافع اور درکار سامان کی فہرست درج کریں۔"
-      },
-      {
-        "stepNumber": 3,
-        "titleEn": "Verifiable Shop Site Inspection",
-        "titleUr": "دکان یا ورکشاپ کا فیلڈ معائنہ",
-        "detailEn": "Credit officer verifies physical presence of your retail shop, stall, or workshop before approving disbursement.",
-        "detailUr": "بینک کا نمائندہ آپ کی دکان یا کام کی جگہ کا دورہ کر کے فنڈز منظور کرے گا۔"
-      }
-    ]
-  },
-  "pm-youth-loan-scheme": {
-    "slug": "pm-youth-loan-scheme",
-    "fullPath": "/loans/pm-youth-loan-scheme",
-    "categoryId": "loans",
-    "titleEn": "Prime Minister Youth Business & Agriculture Loan Scheme 2026 (PMYB&ALS)",
-    "titleUr": "پرائم منسٹر یوتھ بزنس اینڈ ایگری کلچر لون سکیم 2026 (آن لائن فارم)",
-    "metaDescriptionEn": "PM Youth Business Loan 2026 application guide (pmyp.gov.pk). Tier 1 (PKR 0.5M @ 0%), Tier 2 (PKR 1.5M @ 5%), Tier 3 (PKR 7.5M @ 7%), eligibility & forms.",
-    "metaDescriptionUr": "وزیراعظم یوتھ بزنس و زراعت قرضہ سکیم 2026۔ آن لائن فارم pmyp.gov.pk، تمام ٹائرز کی فیس اور اہلیت کے قواعد۔",
-    "directAnswerEn": "The Prime Minister Youth Business & Agriculture Loan Scheme 2026 offers financing up to PKR 7.5 Million for young entrepreneurs and farmers aged 21-45. Tier 1 provides collateral-free interest-free loans up to PKR 500,000, while Tier 2 and Tier 3 offer long-term financing at 5% and 7% fixed markup.",
-    "directAnswerUr": "پرائم منسٹر یوتھ بزنس اینڈ ایگریکلچر لون سکیم 2026 کے تحت 21 سے 45 سال کے نوجوانوں کو 75 لاکھ روپے تک قرضہ دیا جاتا ہے۔ ٹائر 1 میں 5 لاکھ تک کا قرضہ بغیر کسی ضمانت کے مکمل بلا سود ہے، جبکہ ٹائر 2 اور 3 میں 5 فیصد اور 7 فیصد پر 8 سالہ فنڈز ملتے ہیں۔",
-    "lastVerified": "August 28, 2026",
-    "officialSource": {
-      "name": "Prime Minister Youth Program Portal",
-      "url": "https://pmyp.gov.pk/"
-    },
-    "author": {
-      "name": "Editorial Team",
-      "role": "Youth Development Desk"
-    },
-    "faqs": [
-      {
-        "questionEn": "Can government employees apply for PM Youth Loans?",
-        "questionUr": "کیا سرکاری ملازمین پی ایم یوتھ لون لے سکتے ہیں؟",
-        "answerEn": "No. Regular government employees are not eligible. The scheme is strictly intended for private citizens, self-employed professionals, and unemployed youth seeking entrepreneurial capital.",
-        "answerUr": "نہیں! سرکاری ملازمین اس سکیم کے لیے اہل نہیں ہیں، یہ صرف بیروزگار اور پرائیویٹ نوجوانوں کے لیے ہے۔"
-      },
-      {
-        "questionEn": "What is the quota allocated for female entrepreneurs?",
-        "questionUr": "خواتین کے لیے کتنا کوٹہ مخصوص ہے؟",
-        "answerEn": "A mandatory 25% minimum quota across all three tiers is legally reserved for female entrepreneurs to promote women-led enterprises.",
-        "answerUr": "تمام ٹائرز میں کم از کم 25 فیصد کوٹہ خواتین کاروباری افراد کے لیے قانونی طور پر مخصوص کیا گیا ہے۔"
-      },
-      {
-        "questionEn": "Can existing startups that started last year apply for expansion funds?",
-        "questionUr": "کیا گزشتہ سال شروع ہونے والے کاروبار کی توسیع کے لیے فنڈز مل سکتے ہیں؟",
-        "answerEn": "Yes. The scheme explicitly supports both greenfield startups (brand-new businesses) and brownfield expansions (existing businesses running for less than 3 years seeking machinery or working capital).",
-        "answerUr": "جی ہاں! نئے کاروبار اور پہلے سے موجود چھوٹے کاروبار کی وسعت دونوں کے لیے قرضہ فراہم کیا جاتا ہے۔"
-      }
-    ],
-    "contentEn": "## The Prime Minister Youth Business & Agriculture Loan Scheme 2026\nIn 2026, the **Prime Minister's Youth Business & Agriculture Loan Scheme (PMYB&ALS)** continues to serve as Pakistan's primary engine for grassroots economic growth. The program bridges the credit gap for ambitious young minds who lack the heavy financial collateral demanded by conventional commercial banks.\n\n---\n\n## Detailed Breakdown by Sector\n\n### 1. Agriculture & Livestock Financing\n- **Working Capital Loans**: Purchase of certified seeds, pesticide sprays, urea, DAP fertilizers, and diesel.\n- **Farm Mechanization**: Purchase of laser land levelers, drip irrigation machinery, tube-well solarization kits, and combine harvesters.\n- **Dairy & Livestock Breeding**: Cattle farming, milk chilling units, feed mills, and commercial poultry sheds.\n\n### 2. Commercial & IT Entrepreneurship\n- **E-Commerce & Digital Agencies**: High-end computing hardware, software licensing, studio recording equipment, and cloud hosting infrastructure.\n- **Retail & Manufacturing**: Textile boutiques, pharmacy franchises, food trucks, and light engineering fabrication workshops.\n\n## Sector-Wise Allocation Quotas & Special Focus Groups\n- **Women Entrepreneurship Quota (25%)**: Dedicated credit desks in NBP, BOP, and First Women Bank with streamlined documentation.\n- **Agriculture Mechanization & Solarization**: Direct tie-ups with certified solar tube-well and drip irrigation vendors.\n- **Disabled Persons & Transgender Quotas (5%)**: Concessionary underwriting criteria and priority processing.\n---\n\n## Comprehensive Document Checklist & Physical Counter Requirements\nWhen preparing your application file for official submission, ensure you carry both original documents and two sets of attested photocopies to prevent counter delays:\n\n1. **Original NADRA CNIC / NICOP / Smart Card**: Must be physically intact with visible chip and unexpired validity date.\n2. **Attested Photocopies of Immediate Dependents**: Father's CNIC, Mother's CNIC, Spouse's CNIC, and Children's Computerized B-Forms (CRC).\n3. **Recent Passport-Sized Color Photographs**: Exactly 4 photographs with a light blue or white background, taken within the last 30 days.\n4. **Proof of Residence & Utility Records**: Paid electricity (LESCO/IESCO/MEPCO/KE) or Sui Gas bills from the last 3 billing cycles matching your stated residential address.\n5. **Computerized Land Revenue / Educational Credentials**: Duly stamped Fard Malkiat, Inteqal registry, or HEC/IBCC attested degree certificates.\n\n---\n\n## Critical Warnings, Common Mistakes & How to Avoid Rejections\nExperienced applicants and civic facilitators report that over 65% of preliminary application delays occur due to avoidable clerical errors. Review this essential caution matrix before submitting your dossier:\n\n| Common Pitfall | Official Consequence | Corrective Preventive Action |\n| :--- | :--- | :--- |\n| **Name Spelling Inconsistency** | Immediate File Hold / Rejection | Cross-check spellings across Matric Certificate, CNIC, and Domicile before submission |\n| **Expired CNIC or Invalid SIM** | Biometric OTP Delivery Failure | Ensure your mobile number is officially registered against your own CNIC with PTA |\n| **Unattested Photocopies** | Counter Bar at Document Desk | Get all photocopies attested by a Grade-17+ gazetted government officer |\n| **Paying Cash to Unauthorized Agents** | Fraud Risk & File Cancellation | Never pay cash to touts outside offices; use only official 1Link PSID or Treasury Challan |\n| **Incomplete Khasra / Khatoni Details** | Field Inspection Disqualification | Obtain an updated *Aks-Shajra* and computerized Fard from your local Arazi Record Center |\n\n---\n\n## Official Grievance Redressal, Helplines & Office Timings\nIf you encounter undue administrative delays, harassment, or demand for unauthorized fees at any departmental counter, immediately register a formal grievance through the designated state oversight channels:\n\n- **Prime Minister's Performance Delivery Unit (PMDU)**: Download the **Pakistan Citizen's Portal** app on Android or iOS and submit a geo-tagged complaint under the relevant ministry.\n- **Federal Ombudsman (Wafaqi Mohtasib)**: Call toll-free helpline **1055** or file an online complaint at `complaint.mohtasib.gov.pk` for federal departments.\n- **Provincial Ombudsman (Mohtasib Punjab / Sindh / KPK)**: Contact regional provincial grievance offices for fast-track local administrative relief.\n- **Standard Government Counter Timings**: Monday through Thursday: 9:00 AM to 5:00 PM (Lunch & Prayer Break: 1:00 PM to 2:00 PM); Friday: 9:00 AM to 12:30 PM.\n\n---\n\n## Strategic Financial Planning & Credit Score Management for Borrowers\nAcquiring government-subsidized credit or interest-free microfinance is a major financial milestone that requires disciplined cash-flow management to protect your long-term national credit standing.\n\n### 1. Understanding SBP's Electronic Credit Information Bureau (eCIB)\nEvery subsidized loan application is screened against the State Bank of Pakistan's central eCIB database. Maintaining a flawless credit rating is essential:\n- **Timely Installment Clearing**: Always deposit installments at least 48 hours prior to the monthly due date to prevent inter-bank settlement delays from triggering overdue flags.\n- **Credit Card & Overdraft Caution**: Never utilize more than 60% of your sanctioned credit card limit, and clear statement balances in full to maintain prime borrower tier categorization.\n- **Guarantor Responsibility**: Serving as a loan guarantor for a friend or relative makes you legally and financially liable. If the primary borrower defaults, your own eCIB record is flagged, blocking your future personal loan and mortgage applications.\n\n### 2. Business Cash Flow Allocation for Micro-Enterprises\n- **Separating Personal & Business Wallets**: Never mix household grocery expenses with daily shop sales revenue. Maintain a separate digital ledger book (Khata) to track inventory turnarounds.\n- **Emergency Reserve Fund**: Re-invest at least 20% of net monthly business profits into an emergency liquidity reserve to cushion against seasonal market slumps and inflation.\n\n---\n\n## Legal Rights & Consumer Protection for Subsidized Borrowers\nUnder State Bank of Pakistan Consumer Protection Regulations:\n- **Transparent Amortization Schedules**: Banks must provide a full printed repayment schedule displaying principal breakdown, payment dates, and zero hidden penalty clauses.\n- **No Early Repayment Penalties**: For subsidized youth and housing schemes, borrowers can make partial or full early lump-sum settlements with zero prepayment penalties.\n- **Harassment Prohibition**: Bank recovery officers are strictly barred by law from contacting borrowers before 9:00 AM or after 7:00 PM, or visiting family residences without prior written appointment notices.",
-    "contentUr": "## وزیراعظم یوتھ بزنس اینڈ ایگریکلچر لون سکیم 2026\nیہ سکیم ملک بھر کے نوجوانوں کو باعزت روزگار اور کاروبار کے مواقع فراہم کرنے کے لیے جاری کی گئی ہے۔\n\nزراعت، لائیو سٹاک، ڈیری فارمنگ، آئی ٹی اور سمال انڈسٹری کے لیے 50 ہزار سے 75 لاکھ روپے تک کے فنڈز فراہم کیے جاتے ہیں۔",
-    "relatedSlugs": [
-      "/loans/apni-chhat-apna-ghar",
-      "/loans/kamyab-jawan-program",
-      "/loans/sbp-asaan-mobile-account-guide"
-    ],
-    "feeStructure": [
-      {
-        "serviceEn": "Tier 1: Micro Youth Loan (Collateral Free)",
-        "serviceUr": "ٹائر 1: مائیکرو لون (بغیر ضمانت)",
-        "normal": "PKR 50,000 - 500,000",
-        "urgent": "0% Markup",
-        "executive": "Single Page Online Form",
-        "validity": "3 Years"
-      },
-      {
-        "serviceEn": "Tier 2: Agri & Business Growth",
-        "serviceUr": "ٹائر 2: زراعت و بزنس ترقی",
-        "normal": "PKR 500k - 1,500,000",
-        "urgent": "5% Fixed Markup",
-        "executive": "Clean Credit Score",
-        "validity": "8 Years"
-      },
-      {
-        "serviceEn": "Tier 3: Industrial & Corporate Agri",
-        "serviceUr": "ٹائر 3: انڈسٹریل و کارپوریٹ فارمنگ",
-        "normal": "PKR 1.5M - 7,500,000",
-        "urgent": "7% Fixed Markup",
-        "executive": "Property Lien Required",
-        "validity": "8 Years"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Open PMYP Official Application Portal",
-        "titleUr": "پی ایم یوتھ پورٹل آن لائن فارم کھولیں",
-        "detailEn": "Navigate to pmyp.gov.pk and choose 'Apply for Loan'. Complete the NADRA biometric validation check.",
-        "detailUr": "ویب سائٹ pmyp.gov.pk پر جا کر فارم کھولیں اور نادرا تصدیق مکمل کریں۔"
-      },
-      {
-        "stepNumber": 2,
-        "titleEn": "Fill Business Venture Specifications",
-        "titleUr": "کاروباری منصوبے اور فنڈز کی تفصیل",
-        "detailEn": "State whether this is a new startup or expansion of an existing setup with estimated setup costs and operational overheads.",
-        "detailUr": "درج کریں کہ آیا نیا کاروبار شروع کر رہے ہیں یا پرانے کام میں وسعت لانا چاہتے ہیں۔"
-      },
-      {
-        "stepNumber": 3,
-        "titleEn": "Attach Technical Certificates & Quotas",
-        "titleUr": "تکنیکی اسناد اور ایگریکلچر دستاویزات",
-        "detailEn": "Upload NAVTTC / TEVTA diplomas if applicable, tractor/machinery quotations, and Kisan Card credentials for agri schemes.",
-        "detailUr": "تکنیکی مہارت کا سرٹیفکیٹ یا زرعی مشینری کی کوٹیشن اپلوڈ کریں۔"
-      },
-      {
-        "stepNumber": 4,
-        "titleEn": "Select Partner Commercial Bank",
-        "titleUr": "متعلقہ بینک اور برانچ کا انتخاب",
-        "detailEn": "Pick your preferred bank branch (National Bank of Pakistan, Bank of Punjab, Askari, Meezan) located nearest to your business site.",
-        "detailUr": "اپنے کاروبار یا رہائش کے قریب ترین قومی بینک برانچ کا انتخاب کریں۔"
-      },
-      {
-        "stepNumber": 5,
-        "titleEn": "Bank Inspection & Sanction Letter",
-        "titleUr": "بینک معائنہ اور لون منظوری لیٹر",
-        "detailEn": "The bank processes your eCIB clearance and issues an official formal sanction letter specifying installment schedules.",
-        "detailUr": "بینک فزیبلٹی جانچ کے بعد باقاعدہ منظوری کا لیٹر جاری کرے گا۔"
-      }
-    ]
+      "faqs": [
+          {
+              "questionEn": "Can unregistered street vendors or home-based workers apply?",
+              "questionUr": "کیا بغیر این ٹی این کے چھوٹے دکاندار اپلائی کر سکتے ہیں؟",
+              "answerEn": "Yes. The Asaan Karobar Scheme explicitly eliminates mandatory NTN or tax return requirements for Tier 1 micro-loans up to PKR 500,000.",
+              "answerUr": "جی ہاں! 5 لاکھ روپے تک کے قرضے کے لیے ٹیکس ریٹرن یا این ٹی این کی کوئی شرط نہیں ہے۔"
+          },
+          {
+              "questionEn": "How quickly are Asaan Karobar loan applications processed?",
+              "questionUr": "آسان کاروبار لون کتنے دن میں منظور ہوتا ہے؟",
+              "answerEn": "Because Tier 1 loans (up to PKR 500,000) rely on simplified scorecard assessment rather than audited accounts, partner microfinance banks process and disburse funds within 7 to 10 working days of physical verification.",
+              "answerUr": "آسان دستاویزی عمل کی وجہ سے 7 سے 10 ورکنگ دنوں میں قرضہ بینک اکاؤنٹ میں منتقل ہو جاتا ہے۔"
+          },
+          {
+              "questionEn": "How can citizens verify the authenticity of official documents and avoid imposters?",
+              "questionUr": "سرکاری دستاویزات کی تصدیق اور جعل سازی سے کیسے بچا جائے؟",
+              "answerEn": "Always verify tracking numbers on the official government website ending in .gov.pk or .org.pk. Never share one-time password (OTP) codes or sensitive biometric details with unverified phone callers claiming to represent government helplines.",
+              "answerUr": "ہمیشہ .gov.pk ویب سائٹ سے تصدیق کریں اور کسی بھی غیر متعلقہ فون کال پر اپنا او ٹی پی (OTP) یا بائیو میٹرک تفصیلات شیئر نہ کریں۔"
+          }
+      ],
+      "contentEn": "## Asaan Karobar Scheme 2026: Micro-Enterprise Credit\nSmall neighborhood businesses form the lifeblood of Pakistan's retail economy. The **Asaan Karobar Scheme** simplifies credit approvals for tire puncture shops, tailoring centers, milk shops, grocery stores, and electrical repair stalls.\n\n## Practical Equipment & Inventory Financing Models\n- **Retail Kiryana & General Stores**: Bulk wholesale inventory purchase with direct vendor pay-orders.\n- **Light Engineering & Fabrication**: Welding machines, lathe tooling, metal cutters, and industrial sewing machines.\n---\n\n## Comprehensive Document Checklist & Physical Counter Requirements\nWhen preparing your application file for official submission, ensure you carry both original documents and two sets of attested photocopies to prevent counter delays:\n\n1. **Original NADRA CNIC / NICOP / Smart Card**: Must be physically intact with visible chip and unexpired validity date.\n2. **Attested Photocopies of Immediate Dependents**: Father's CNIC, Mother's CNIC, Spouse's CNIC, and Children's Computerized B-Forms (CRC).\n3. **Recent Passport-Sized Color Photographs**: Exactly 4 photographs with a light blue or white background, taken within the last 30 days.\n4. **Proof of Residence & Utility Records**: Paid electricity (LESCO/IESCO/MEPCO/KE) or Sui Gas bills from the last 3 billing cycles matching your stated residential address.\n5. **Computerized Land Revenue / Educational Credentials**: Duly stamped Fard Malkiat, Inteqal registry, or HEC/IBCC attested degree certificates.\n\n---\n\n## Critical Warnings, Common Mistakes & How to Avoid Rejections\nExperienced applicants and civic facilitators report that over 65% of preliminary application delays occur due to avoidable clerical errors. Review this essential caution matrix before submitting your dossier:\n\n| Common Pitfall | Official Consequence | Corrective Preventive Action |\n| :--- | :--- | :--- |\n| **Name Spelling Inconsistency** | Immediate File Hold / Rejection | Cross-check spellings across Matric Certificate, CNIC, and Domicile before submission |\n| **Expired CNIC or Invalid SIM** | Biometric OTP Delivery Failure | Ensure your mobile number is officially registered against your own CNIC with PTA |\n| **Unattested Photocopies** | Counter Bar at Document Desk | Get all photocopies attested by a Grade-17+ gazetted government officer |\n| **Paying Cash to Unauthorized Agents** | Fraud Risk & File Cancellation | Never pay cash to touts outside offices; use only official 1Link PSID or Treasury Challan |\n| **Incomplete Khasra / Khatoni Details** | Field Inspection Disqualification | Obtain an updated *Aks-Shajra* and computerized Fard from your local Arazi Record Center |\n\n---\n\n## Official Grievance Redressal, Helplines & Office Timings\nIf you encounter undue administrative delays, harassment, or demand for unauthorized fees at any departmental counter, immediately register a formal grievance through the designated state oversight channels:\n\n- **Prime Minister's Performance Delivery Unit (PMDU)**: Download the **Pakistan Citizen's Portal** app on Android or iOS and submit a geo-tagged complaint under the relevant ministry.\n- **Federal Ombudsman (Wafaqi Mohtasib)**: Call toll-free helpline **1055** or file an online complaint at `complaint.mohtasib.gov.pk` for federal departments.\n- **Provincial Ombudsman (Mohtasib Punjab / Sindh / KPK)**: Contact regional provincial grievance offices for fast-track local administrative relief.\n- **Standard Government Counter Timings**: Monday through Thursday: 9:00 AM to 5:00 PM (Lunch & Prayer Break: 1:00 PM to 2:00 PM); Friday: 9:00 AM to 12:30 PM.\n\n## Asaan Karobar Micro-Enterprise & Street Vendor Credit Guide 2026\nSmall neighborhood businesses form the lifeblood of Pakistan's retail economy. The **Asaan Karobar Scheme** simplifies credit approvals for tire puncture shops, tailoring centers, milk shops, grocery stores, and electrical repair stalls.\n\n### 1. Practical Equipment & Inventory Financing Models\n- **Retail Kiryana & General Stores**: Bulk wholesale inventory purchase with direct vendor pay-orders.\n- **Light Engineering & Fabrication**: Welding machines, lathe tooling, metal cutters, and industrial sewing machines.\n\n---\n\n## Strategic Financial Planning & Credit Score Management for Borrowers\nAcquiring government-subsidized credit or interest-free microfinance is a major financial milestone that requires disciplined cash-flow management to protect your long-term national credit standing.\n\n### 1. Understanding SBP's Electronic Credit Information Bureau (eCIB)\nEvery subsidized loan application is screened against the State Bank of Pakistan's central eCIB database. Maintaining a flawless credit rating is essential:\n- **Timely Installment Clearing**: Always deposit installments at least 48 hours prior to the monthly due date to prevent inter-bank settlement delays from triggering overdue flags.\n- **Credit Card & Overdraft Caution**: Never utilize more than 60% of your sanctioned credit card limit, and clear statement balances in full to maintain prime borrower tier categorization.\n- **Guarantor Responsibility**: Serving as a loan guarantor for a friend or relative makes you legally and financially liable. If the primary borrower defaults, your own eCIB record is flagged, blocking your future personal loan and mortgage applications.\n\n### 2. Business Cash Flow Allocation for Micro-Enterprises\n- **Separating Personal & Business Wallets**: Never mix household grocery expenses with daily shop sales revenue. Maintain a separate digital ledger book (Khata) to track inventory turnarounds.\n- **Emergency Reserve Fund**: Re-invest at least 20% of net monthly business profits into an emergency liquidity reserve to cushion against seasonal market slumps and inflation.\n\n---\n\n## Legal Rights & Consumer Protection for Subsidized Borrowers\nUnder State Bank of Pakistan Consumer Protection Regulations:\n- **Transparent Amortization Schedules**: Banks must provide a full printed repayment schedule displaying principal breakdown, payment dates, and zero hidden penalty clauses.\n- **No Early Repayment Penalties**: For subsidized youth and housing schemes, borrowers can make partial or full early lump-sum settlements with zero prepayment penalties.\n- **Harassment Prohibition**: Bank recovery officers are strictly barred by law from contacting borrowers before 9:00 AM or after 7:00 PM, or visiting family residences without prior written appointment notices.\n\n---\n\n## Summary of Key Verification Protocols & Citizen Safeguards (2026 Checklist)\nBefore completing any official transaction or submitting financial documents, verify the following baseline procedural benchmarks:\n\n1. **Official Verification Stamps**: Ensure all computer-generated vouchers, receipts, and bank deposit challans bear the official branch cashier stamp and computer transaction sequence number.\n2. **Digital Copy Archival**: Maintain a scanned PDF or photograph of your submitted forms and payment receipts in cloud storage (Google Drive or Dropbox) for at least 5 years.\n3. **Tracking & Timeline Monitoring**: Utilize the official departmental SMS short-code or online portal tracking number to monitor progress weekly. If no update occurs within the stipulated charter timeframe, immediately escalate the case to the departmental grievance officer or relevant provincial ombudsman desk.",
+      "contentUr": "## آسان کاروبار سکیم 2026\nچھوٹے تاجروں اور دکانداروں کے لیے حکومت کا آسان ترین قرضہ پروگرام جس میں کاغذی کارروائی کو کم ترین سطح پر رکھا گیا ہے۔",
+      "relatedSlugs": [
+          "/loans/kamyab-jawan-program",
+          "/loans/kamyab-jawan-program",
+          "/loans/loan-application-status-tracker-2026",
+          "/loans/kamyab-jawan-program"
+      ],
+      "feeStructure": [
+          {
+              "serviceEn": "Micro-Retailer Working Capital",
+              "serviceUr": "چھوٹے دکانداروں کے لیے ورکنگ کیپیٹل",
+              "normal": "PKR 100,000 - 500,000",
+              "urgent": "Minimal Markup",
+              "executive": "Fast 7-Day Processing",
+              "validity": "1 to 3 Years"
+          },
+          {
+              "serviceEn": "Machinery & Equipment Financing",
+              "serviceUr": "مشینری و آلات کی خریداری فنانسنگ",
+              "normal": "PKR 500,000 - 1,000,000",
+              "urgent": "Equipment Hypothecation",
+              "executive": "Vendor Direct Payment",
+              "validity": "Up to 5 Years"
+          }
+      ],
+      "steps": [
+          {
+              "stepNumber": 1,
+              "titleEn": "Visit Partner Microfinance Bank Branch",
+              "titleUr": "قریبی مائیکرو فنانس بینک برانچ وزٹ کریں",
+              "detailEn": "Approach partner institutions (First Microfinance Bank, Khushhali Bank, NRSP Bank, BOP) with your CNIC and utility bill.",
+              "detailUr": "شناختی کارڈ اور دکان یا گھر کے بل کے ساتھ قریبی مائیکرو فنانس بینک جائیں۔"
+          },
+          {
+              "stepNumber": 2,
+              "titleEn": "Fill Simple Single-Page Business Profile",
+              "titleUr": "ایک صفحے کا آسان بزنس پروفائل فارم پر کریں",
+              "detailEn": "Document your daily sales ledger, inventory requirements, and estimated monthly profit margins.",
+              "detailUr": "اپنی روزانہ کی فروخت، منافع اور درکار سامان کی فہرست درج کریں۔"
+          },
+          {
+              "stepNumber": 3,
+              "titleEn": "Verifiable Shop Site Inspection",
+              "titleUr": "دکان یا ورکشاپ کا فیلڈ معائنہ",
+              "detailEn": "Credit officer verifies physical presence of your retail shop, stall, or workshop before approving disbursement.",
+              "detailUr": "بینک کا نمائندہ آپ کی دکان یا کام کی جگہ کا دورہ کر کے فنڈز منظور کرے گا۔"
+          }
+      ]
   },
   "bisp-eligibility-check-by-cnic": {
     slug: "bisp-eligibility-check-by-cnic",
@@ -6509,7 +6332,7 @@ export const ARTICLES: Record<string, Article> = {
       "/welfare/kafaalat-amount-schedule",
       "/welfare/bisp-payment-check",
       "/welfare/8171-portal-guide",
-      "/welfare/benazir-taleemi-wazaif-check-online-registration-2026",
+      "/welfare/taleemi-wazaif",
       "/welfare/bisp-kafaalat-vs-nashonuma-vs-taleemi-wazaif-explained-2026",
       "/welfare/ramzan-relief-package",
       "/welfare/benazir-nashonuma-program-guide",
@@ -6625,7 +6448,7 @@ export const ARTICLES: Record<string, Article> = {
       "/welfare/kafaalat-amount-schedule",
       "/welfare/bisp-payment-check",
       "/welfare/8171-portal-guide",
-      "/welfare/benazir-taleemi-wazaif-check-online-registration-2026",
+      "/welfare/taleemi-wazaif",
       "/welfare/bisp-kafaalat-vs-nashonuma-vs-taleemi-wazaif-explained-2026",
       "/welfare/benazir-nashonuma-program-guide",
       "/welfare/ehsaas-rashan-riayat-program-8123-2026",
@@ -6741,7 +6564,7 @@ export const ARTICLES: Record<string, Article> = {
       "/welfare/kafaalat-amount-schedule",
       "/welfare/bisp-payment-check",
       "/welfare/8171-portal-guide",
-      "/welfare/benazir-taleemi-wazaif-check-online-registration-2026",
+      "/welfare/taleemi-wazaif",
       "/welfare/bisp-kafaalat-vs-nashonuma-vs-taleemi-wazaif-explained-2026",
       "/welfare/ehsaas-rashan-riayat-program-8123-2026",
       "/welfare/ehsaas-program-guide"
@@ -6856,7 +6679,7 @@ export const ARTICLES: Record<string, Article> = {
       "/welfare/kafaalat-amount-schedule",
       "/welfare/bisp-payment-check",
       "/welfare/8171-portal-guide",
-      "/welfare/benazir-taleemi-wazaif-check-online-registration-2026",
+      "/welfare/taleemi-wazaif",
       "/welfare/bisp-kafaalat-vs-nashonuma-vs-taleemi-wazaif-explained-2026",
       "/welfare/ehsaas-program-guide"
     ].filter((s) => s !== "/welfare/bisp-payment-check")
@@ -7063,7 +6886,7 @@ export const ARTICLES: Record<string, Article> = {
       "/welfare/kafaalat-amount-schedule",
       "/welfare/bisp-payment-check",
       "/welfare/8171-portal-guide",
-      "/welfare/benazir-taleemi-wazaif-check-online-registration-2026",
+      "/welfare/taleemi-wazaif",
       "/welfare/bisp-kafaalat-vs-nashonuma-vs-taleemi-wazaif-explained-2026"
     ].filter((s) => s !== "/welfare/kafaalat-amount-schedule")
   },
@@ -7292,85 +7115,6 @@ export const ARTICLES: Record<string, Article> = {
       }
     ]
   },
-  "sehat-card-eligibility-check": {
-    "slug": "sehat-card-eligibility-check",
-    "fullPath": "/welfare/sehat-card-eligibility-check",
-    "categoryId": "welfare",
-    "titleEn": "Sehat Card Eligibility Check 2026: SMS 8500 & Hospital Treatment",
-    "titleUr": "صحت کارڈ اہلیت آن لائن چیک 2026: ایس ایم ایس 8500 اور مفت علاج",
-    "metaDescriptionEn": "Check your Sehat Sahulat Card health insurance coverage by CNIC via SMS 8500. Learn about 1 Million PKR free hospital treatment per family and hospital list.",
-    "metaDescriptionUr": "صحت کارڈ کے ذریعے 10 لاکھ روپے تک مفت علاج کا طریقہ۔ 8500 پر شناختی کارڈ بھیج کر اہلیت اور پینل ہسپتالوں کی لسٹ دیکھیں۔",
-    "directAnswerEn": "To check your Sehat Sahulat Card eligibility in Pakistan, send your 13-digit CNIC number via SMS to 8500. You will receive an official response stating if your family is covered for up to PKR 1,000,000 (10 Lakh) annual inpatient medical treatment at empanelled public and private hospitals nationwide.",
-    "directAnswerUr": "صحت کارڈ پر 10 لاکھ روپے تک مفت علاج کے لیے اپنا 13 ہندسوں کا شناختی کارڈ نمبر 8500 پر ایس ایم ایس کریں۔ آپ کو فیملی کی اہلیت اور مفت علاج کی تفصیلات کا میسج مل جائے گا۔",
-    "lastVerified": "September 9, 2026",
-    "officialSource": {
-      "name": "State Life Sehat Sahulat Program",
-      "url": "https://www.pmhealthprogram.gov.pk/"
-    },
-    "author": {
-      "name": "Editorial Team",
-      "role": "Health Insurance Specialist"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "SMS 8500 Sehat Card Check",
-        "serviceUr": "ایس ایم ایس 8500 صحت کارڈ انکوائری",
-        "normal": "Standard SMS Rate (~PKR 2)",
-        "urgent": "Instant Status SMS",
-        "executive": "All Mobile Networks"
-      },
-      {
-        "serviceEn": "Annual Family Medical Coverage Limit",
-        "serviceUr": "سالانہ خاندانی مفت علاج کی حد",
-        "normal": "Up to PKR 1,000,000",
-        "urgent": "Inpatient Hospitalization",
-        "executive": "100% Free Treatment"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Send CNIC to 8500",
-        "titleUr": "شناختی کارڈ 8500 پر بھیجیں",
-        "detailEn": "Type 13-digit CNIC without dashes and send SMS to 8500.",
-        "detailUr": "13 ہندسوں کا شناختی کارڈ نمبر 8500 پر ایس ایم ایس کریں۔"
-      },
-      {
-        "stepNumber": 2,
-        "titleEn": "Visit Empanelled Hospital with Smart CNIC",
-        "titleUr": "پینل ہسپتال سمارٹ کارڈ کے ساتھ جائیں",
-        "detailEn": "Take your original CNIC to the Sehat Card counter inside any empanelled hospital for zero-cash treatment.",
-        "detailUr": "پینل ہسپتال کے صحت کارڈ ڈیسک پر اصل شناختی کارڈ پیش کریں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "Do I need a separate physical plastic Sehat Card to get hospital treatment?",
-        "questionUr": "کیا ہسپتال میں علاج کے لیے الگ پلاسٹک صحت کارڈ ضروری ہے؟",
-        "answerEn": "No! Your original NADRA Smart CNIC functions as your digital Sehat Card. Simply present your CNIC at the hospital Sehat Sahulat desk.",
-        "answerUr": "نہیں! آپ کا اصل سمارٹ شناختی کارڈ ہی آپ کا صحت کارڈ ہے۔ ہسپتال میں صرف اپنا شناختی کارڈ دکھائیں۔"
-      },
-      {
-        "questionEn": "Which official portal or helpline should citizens use for Sehat Card Eligibility Check 2026: SMS 8500 & Hospital Treatment?",
-        "questionUr": "اس سروس کے لیے کون سا آفیشل پورٹل یا ہیلپ لائن استعمال کریں؟",
-        "answerEn": "Citizens should exclusively use verified government portals (such as NADRA, DGIP, FBR, or Provincial Government sites) or contact the official toll-free civic helplines cited in this article.",
-        "answerUr": "شہری صرف سرکاری پورٹلز اور منظور شدہ ہیلپ لائنز پر ہی رابطہ کریں۔"
-      },
-      {
-        "questionEn": "What essential documents are mandatory for verification?",
-        "questionUr": "تصدیق کے لیے کون سے ضروری کاغذات درکار ہیں؟",
-        "answerEn": "Mandatory documents typically include an original valid CNIC/Smart Card, proof of residence (utility bills/rent agreement), and biometric verification at the designated government facilitation center.",
-        "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
-      }
-    ],
-    "contentEn": "The **Sehat Sahulat Program** provides micro-health insurance coverage up to **PKR 1,000,000 (10 Lakh)** per family per year for indoor hospital treatments.\n\n> 🚨 **SCAM WARNING**: \n> Sehat Card registration and hospital entry is **100% FREE**. No payment is required to activate coverage.\n\n## How to Check Eligibility\nSend your **13-digit CNIC** to **8500** via SMS.",
-    "contentUr": "**صحت سہولت پروگرام** کے تحت ہر خاندان کو سالانہ **10 لاکھ روپے** تک مفت علاج کی سہولت ملتی ہے۔\n\n> 🚨 **سکیم الرٹ**: صحت کارڈ کا فعال ہونا اور ہسپتال داخلہ **100 فیصد مفت** ہے۔\n\n## اہلیت دیکھنے کا طریقہ\nاپنا 13 ہندسوں کا **شناختی کارڈ نمبر 8500** پر ایس ایم ایس کریں۔",
-    "relatedSlugs": [
-      "/welfare/bisp-eligibility-check-by-cnic",
-      "/welfare/ehsaas-program-guide",
-      "/welfare/8171-portal-guide"
-    ]
-  },
   "ramzan-relief-package": {
     "slug": "ramzan-relief-package",
     "fullPath": "/welfare/ramzan-relief-package",
@@ -7415,7 +7159,7 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/welfare/bisp-eligibility-check-by-cnic",
       "/welfare/ehsaas-program-guide",
-      "/welfare/sehat-card-eligibility-check"
+      "/health/sehat-card-eligibility-check-by-cnic"
     ],
     "steps": [
       {
@@ -7599,7 +7343,7 @@ export const ARTICLES: Record<string, Article> = {
     "contentEn": "## How to Check E Challan Online in Pakistan (Step-by-Step)\nChecking and clearing traffic e-challans online across Pakistan in 2026 is fully automated through provincial Safe City camera networks:\n\n1. **Access Your Provincial Traffic Portal**:\n   - **Punjab (Lahore, Rawalpindi, Faisalabad, Multan, Gujranwala)**: Visit `echallan.psca.gop.pk` (Punjab Safe Cities Authority).\n   - **Islamabad Capital Territory (ICT)**: Visit `echallan.islamabadpolice.gov.pk` or the **City App ICT** mobile app.\n   - **Sindh (Karachi, Hyderabad)**: Visit `excise.gos.pk` or `sindhpolice.gov.pk`.\n2. **Enter Vehicle Registration & Identification**: Input your vehicle plate number (e.g. `LEA-20-1234`, `ICT-GA-123`, or `B-1234`) along with your **13-digit CNIC** or **chassis number**.\n3. **Inspect High-Definition Camera Evidence**: View the exact violation date, intersection location, speed radar reading, and high-resolution optical camera snapshots proving the infraction.\n4. **Generate 17-Digit 1Bill PSID**: Note the unique 17-digit payment voucher number to pay instantly via ePay Punjab or any commercial banking app.\n\n---\n\n## How to Check Islamabad E Challan (ICT Police Gateway)\nFor drivers operating in Islamabad Capital Territory, checking **Islamabad E-Challan** is managed by the **Islamabad Safe City Project**:\n\n- **Official Web Gateway**: Visit `echallan.islamabadpolice.gov.pk`.\n- **City App ICT**: Available on Android Play Store and Apple App Store for real-time mobile push notifications whenever a violation occurs on Islamabad highways (Kashmir Highway, Islamabad Expressway, Margalla Road, Blue Area).\n- **Search Parameters**: Enter vehicle registration number (e.g. `ICT-LE-123`) and owner's **13-digit CNIC**.\n- **Camera Capabilities**: Over 1,900 AI-enabled 4K cameras in Islamabad automatically detect over-speeding, red-light jumping, mobile phone use, unfastened seatbelts, and non-standard fancy number plates.\n\n---\n\n## How to Check E Challan Lahore & Punjab (PSCA Portal)\nThe **Punjab Safe Cities Authority (PSCA)** oversees the largest urban traffic camera surveillance network in South Asia, active in **Lahore, Rawalpindi, Faisalabad, Gujranwala, Multan, and Kasur**:\n\n- **Official Web Gateway**: Visit `echallan.psca.gop.pk`.\n- **Search Format**: Input vehicle registration number in the first field and the chassis number (last 5 digits or full 17 digits) in the second field.\n- **Instant Printable Ticket**: Download an official PDF challan containing the PSCA stamp, violation timestamp, QR code, and 1Bill PSID.\n\n---\n\n## How to Check Karachi & Sindh E Challan Online\nKarachi and Sindh traffic enforcement has integrated ANPR speed cameras along major expressways including Shahrah-e-Faisal, Lyari Expressway, and Northern Bypass:\n\n- **Official Web Gateway**: Visit `excise.gos.pk` (Sindh Excise & Taxation) or `sindhpolice.gov.pk`.\n- **Search Format**: Enter your vehicle registration number (e.g. `ABC-123`) to check pending moving violations and excise tax arrears.\n\n---\n\n## E-Challan Check Karne Ka Tarika (Roman Urdu Guide)\nPakistan mein e challan check karne ka tarika nihayat aasan aur digital hai:\n- Agar aap **Punjab ya Lahore** mein hain to `echallan.psca.gop.pk` par jayein. Wahan apni gaari ka number aur chassis number enter karein.\n- Agar aap **Islamabad** mein hain to `echallan.islamabadpolice.gov.pk` par apna gaari number aur CNIC darj karein.\n- Screen par violation ki camera photo, fine amount aur **17-digit PSID code** show hoga.\n- Is PSID code ko **ePay Punjab**, **JazzCash**, **Easypaisa** ya kisi bhi bank app ke **1Bill** option mein enter kar ke foran payment karein.\n\n---\n\n## E-Challan Quick Facts & Traffic Police Systems (2026)\n\n| Parameter | Official Specification |\n| :--- | :--- |\n| **Punjab & Lahore Authority** | PSCA (Punjab Safe Cities Authority) — `echallan.psca.gop.pk` |\n| **Islamabad Authority** | Islamabad Traffic Police (ITP) — `echallan.islamabadpolice.gov.pk` |\n| **Sindh & Karachi Authority** | Sindh Police & Excise Department — `excise.gos.pk` |\n| **Payment Identification Code** | 17-Digit 1Bill PSID Voucher Code |\n| **Digital Payment Channels** | ePay Punjab, 1Bill Mobile Banking, JazzCash, Easypaisa, 1Link ATM |\n| **Fine Payment Due Period** | 10 Calendar Days from Ticket Issuance |\n| **Blacklist Consequence** | Vehicle Transfer, Token Tax & Clearance Blocked on Default |\n| **Online Verification Status** | As of September 2026, verified and active across all metro networks |\n\n---\n\n## How to Pay E-Challan Online via ePay Punjab, JazzCash & 1Link\n1. **Via ePay Punjab App**: Download **ePay Punjab** > Tap **Punjab Police (PSCA)** > Enter vehicle details > Copy the 17-digit PSID > Pay via linked bank or mobile wallet.\n2. **Via 1Bill Mobile Banking**: Open your bank app (Meezan, HBL, Bank Alfalah, UBL) > Go to **Bill Payment** > **1Bill Invoices / Vouchers** > Paste the **17-digit PSID** > Confirm payment. Status updates within 60 seconds.\n3. **Via JazzCash & Easypaisa**: Go to **Govt Payments** > Select **1Bill Invoice** > Enter the 17-digit PSID > Authorize with MPIN.",
     "contentUr": "## ای چالان آن لائن چیک اور ادائیگی گائیڈ 2026\nپنجاب، اسلام آباد اور سندھ کے تمام اضلاع میں سیف سٹی کیمروں سے کاٹے جانے والے چالان کی آن لائن تصدیق اور ادائیگی کی مکمل تفصیل۔",
     "relatedSlugs": [
-      "/traffic/token-tax-calculator-2026",
+      "/traffic/token-tax-check",
       "/traffic/vehicle-verification-online-2026",
       "/traffic/driving-license-guide",
       "/traffic/arms-license-renewal-punjab-online-2026",
@@ -7650,7 +7394,7 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/traffic/e-challan-check-online",
       "/traffic/vehicle-registration-transfer",
-      "/traffic/token-tax-calculator-2026",
+      "/traffic/token-tax-check",
       "/traffic/islamabad-traffic-police-echallan"
     ],
     "feeStructure": [
@@ -7703,115 +7447,115 @@ export const ARTICLES: Record<string, Article> = {
     ]
   },
   "token-tax-check": {
-    "slug": "token-tax-check",
-    "fullPath": "/traffic/token-tax-check",
-    "categoryId": "traffic",
-    "titleEn": "Vehicle Token Tax Check & Calculator 2026: Punjab, Sindh & ICT Rates",
-    "titleUr": "گاڑیوں کا ٹوکن ٹیکس آن لائن چیک و کیلکولیٹر 2026 (پنجاب و سندھ)",
-    "metaDescriptionEn": "Calculate and pay vehicle token tax online for cars and motorcycles in Punjab (ePay), Sindh Excise, and Islamabad. Lifetime token tax rates for under 1000cc engines.",
-    "metaDescriptionUr": "کار اور موٹر سائیکل کے ٹوکن ٹیکس کی آن لائن ادائیگی اور ریٹس۔ 1000 سی سی سے کم گاڑیوں کا لائف ٹائم ٹوکن ٹیکس۔",
-    "directAnswerEn": "To calculate and pay Vehicle Token Tax online in 2026 in Punjab, Sindh, or Islamabad, use the ePay Punjab or Sindh Excise e-Tax portal. Token tax for vehicles up to 1000cc is paid as a one-time lifetime fee (PKR 10,000-20,000), while vehicles above 1000cc pay annual tax ranging from PKR 3,500 to PKR 50,000+ depending on engine displacement and FBR filer status.",
-    "directAnswerUr": "گاڑی کا ٹوکن ٹیکس پنجاب، سندھ یا اسلام آباد میں آن لائن چیک کرنے کے لیے ای پے ایپ استعمال کریں۔ 1000 سی سی تک کی گاڑیوں پر ون ٹائم لائف ٹائم ٹیکس ہوتا ہے جبکہ 1000 سی سی سے بڑی گاڑیوں پر سالانہ ٹوکن ٹیکس فائلر اور نان فائلر کیٹیگری کے مطابق وصول کیا جاتا ہے۔",
-    "lastVerified": "August 28, 2026",
-    "officialSource": {
-      "name": "Excise, Taxation & Narcotics Control Dept",
-      "url": "https://excise.punjab.gov.pk/"
-    },
-    "author": {
-      "name": "Editorial Team",
-      "role": "Excise & Tax Desk"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "Lifetime Token Tax (Up to 1000cc Cars)",
-        "serviceUr": "لائف ٹائم ٹوکن ٹیکس (1000 سی سی تک)",
-        "normal": "PKR 10,000 - 20,000",
-        "urgent": "One-time at Registration",
-        "executive": "Lifetime Free Sticker",
-        "validity": "Vehicle Lifetime"
+      "slug": "token-tax-check",
+      "fullPath": "/traffic/token-tax-check",
+      "categoryId": "traffic",
+      "titleEn": "Vehicle Token Tax Check & Calculator 2026: Punjab, Sindh & ICT Rates",
+      "titleUr": "گاڑیوں کا ٹوکن ٹیکس آن لائن چیک و کیلکولیٹر 2026 (پنجاب و سندھ)",
+      "metaDescriptionEn": "Calculate and pay vehicle token tax online for cars and motorcycles in Punjab (ePay), Sindh Excise, and Islamabad. Lifetime token tax rates for under 1000cc engines.",
+      "metaDescriptionUr": "کار اور موٹر سائیکل کے ٹوکن ٹیکس کی آن لائن ادائیگی اور ریٹس۔ 1000 سی سی سے کم گاڑیوں کا لائف ٹائم ٹوکن ٹیکس۔",
+      "directAnswerEn": "To calculate and pay Vehicle Token Tax online in 2026 in Punjab, Sindh, or Islamabad, use the ePay Punjab or Sindh Excise e-Tax portal. Token tax for vehicles up to 1000cc is paid as a one-time lifetime fee (PKR 10,000-20,000), while vehicles above 1000cc pay annual tax ranging from PKR 3,500 to PKR 50,000+ depending on engine displacement and FBR filer status.",
+      "directAnswerUr": "گاڑی کا ٹوکن ٹیکس پنجاب، سندھ یا اسلام آباد میں آن لائن چیک کرنے کے لیے ای پے ایپ استعمال کریں۔ 1000 سی سی تک کی گاڑیوں پر ون ٹائم لائف ٹائم ٹیکس ہوتا ہے جبکہ 1000 سی سی سے بڑی گاڑیوں پر سالانہ ٹوکن ٹیکس فائلر اور نان فائلر کیٹیگری کے مطابق وصول کیا جاتا ہے۔",
+      "lastVerified": "December 17, 2026",
+      "officialSource": {
+          "name": "Excise, Taxation & Narcotics Control Dept",
+          "url": "https://excise.punjab.gov.pk/"
       },
-      {
-        "serviceEn": "Annual Token Tax (1001cc - 1300cc Filer)",
-        "serviceUr": "سالانہ ٹوکن (1001 تا 1300 سی سی فائلر)",
-        "normal": "PKR 3,500 - 5,000 / yr",
-        "urgent": "Active Filer Rate",
-        "executive": "ePay Punjab PSID",
-        "validity": "1 Fiscal Year (July-June)"
+      "author": {
+          "name": "Editorial Team",
+          "role": "Excise & Tax Desk"
       },
-      {
-        "serviceEn": "Annual Token Tax (1301cc - 1500cc Filer)",
-        "serviceUr": "سالانہ ٹوکن (1301 تا 1500 سی سی فائلر)",
-        "normal": "PKR 6,000 - 9,000 / yr",
-        "urgent": "Active Filer Rate",
-        "executive": "ePay Punjab PSID",
-        "validity": "1 Fiscal Year (July-June)"
-      },
-      {
-        "serviceEn": "Annual Token Tax (1501cc - 2500cc SUV/Sedan)",
-        "serviceUr": "سالانہ ٹوکن (1501 تا 2500 سی سی)",
-        "normal": "PKR 15,000 - 35,000 / yr",
-        "urgent": "Double for Non-Filers",
-        "executive": "Withholding Tax Included",
-        "validity": "1 Fiscal Year (July-June)"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "What is the penalty for late token tax payment after 30th September?",
-        "questionUr": "30 ستمبر کے بعد ٹوکن ٹیکس جمع کروانے پر کتنا جرمانہ ہے؟",
-        "answerEn": "Under the Motor Vehicle Taxation Act, token tax is due by 30th June (with a grace period until 30th September). Late payments attract a monthly compound surcharge of 1% to 2% per month plus potential road fine impoundment.",
-        "answerUr": "30 ستمبر کے بعد تاخیر پر ماہانہ 1 سے 2 فیصد اضافی سرچارج اور جرمانہ عائد کیا جاتا ہے۔"
-      },
-      {
-        "questionEn": "Which official portal or helpline should citizens use for Vehicle Token Tax Check & Calculator 2026: Punjab, Sindh & ICT Rates?",
-        "questionUr": "اس سروس کے لیے کون سا آفیشل پورٹل یا ہیلپ لائن استعمال کریں؟",
-        "answerEn": "Citizens should exclusively use verified government portals (such as NADRA, DGIP, FBR, or Provincial Government sites) or contact the official toll-free civic helplines cited in this article.",
-        "answerUr": "شہری صرف سرکاری پورٹلز اور منظور شدہ ہیلپ لائنز پر ہی رابطہ کریں۔"
-      },
-      {
-        "questionEn": "What essential documents are mandatory for verification?",
-        "questionUr": "تصدیق کے لیے کون سے ضروری کاغذات درکار ہیں؟",
-        "answerEn": "Mandatory documents typically include an original valid CNIC/Smart Card, proof of residence (utility bills/rent agreement), and biometric verification at the designated government facilitation center.",
-        "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
-      }
-    ],
-    "contentEn": "## Pakistan Vehicle Token Tax Rates & Calculator 2026\nEvery motorized vehicle operating on public roads in Pakistan is subject to **Annual Road Maintenance & Token Tax** levied by provincial Excise, Taxation & Narcotics Control Departments.\n\n---\n\n## Filer vs Non-Filer Tax Surcharge Difference\nUnder the Federal Finance Act 2026, vehicle owners who are **Non-Filers on the FBR Active Taxpayers List (ATL)** must pay **100% to 200% higher Advance Withholding Tax (Section 234)** on annual token renewals. Becoming an active income tax filer immediately halves your annual road tax burden.\n\n## Comprehensive Formula & Tax Calculation Rules across Engine Capacities\nUnder provincial Motor Vehicle Taxation schedules:\n- **Below 1000cc**: Fixed one-time lifetime tax.\n- **1001cc to 1300cc**: Annual road maintenance tax + SBP development cess.\n- **1301cc to 2000cc**: Progressive engine bracket with 100% surcharge for non-filers on the FBR Active Taxpayers List.\n- **Above 2000cc (Luxury SUVs & Crossovers)**: Top tax bracket carrying luxury withholding surcharges.\n---\n\n## Comprehensive Document Checklist & Physical Counter Requirements\nWhen preparing your application file for official submission, ensure you carry both original documents and two sets of attested photocopies to prevent counter delays:\n\n1. **Original NADRA CNIC / NICOP / Smart Card**: Must be physically intact with visible chip and unexpired validity date.\n2. **Attested Photocopies of Immediate Dependents**: Father's CNIC, Mother's CNIC, Spouse's CNIC, and Children's Computerized B-Forms (CRC).\n3. **Recent Passport-Sized Color Photographs**: Exactly 4 photographs with a light blue or white background, taken within the last 30 days.\n4. **Proof of Residence & Utility Records**: Paid electricity (LESCO/IESCO/MEPCO/KE) or Sui Gas bills from the last 3 billing cycles matching your stated residential address.\n5. **Computerized Land Revenue / Educational Credentials**: Duly stamped Fard Malkiat, Inteqal registry, or HEC/IBCC attested degree certificates.\n\n---\n\n## Critical Warnings, Common Mistakes & How to Avoid Rejections\nExperienced applicants and civic facilitators report that over 65% of preliminary application delays occur due to avoidable clerical errors. Review this essential caution matrix before submitting your dossier:\n\n| Common Pitfall | Official Consequence | Corrective Preventive Action |\n| :--- | :--- | :--- |\n| **Name Spelling Inconsistency** | Immediate File Hold / Rejection | Cross-check spellings across Matric Certificate, CNIC, and Domicile before submission |\n| **Expired CNIC or Invalid SIM** | Biometric OTP Delivery Failure | Ensure your mobile number is officially registered against your own CNIC with PTA |\n| **Unattested Photocopies** | Counter Bar at Document Desk | Get all photocopies attested by a Grade-17+ gazetted government officer |\n| **Paying Cash to Unauthorized Agents** | Fraud Risk & File Cancellation | Never pay cash to touts outside offices; use only official 1Link PSID or Treasury Challan |\n| **Incomplete Khasra / Khatoni Details** | Field Inspection Disqualification | Obtain an updated *Aks-Shajra* and computerized Fard from your local Arazi Record Center |\n\n---\n\n## Official Grievance Redressal, Helplines & Office Timings\nIf you encounter undue administrative delays, harassment, or demand for unauthorized fees at any departmental counter, immediately register a formal grievance through the designated state oversight channels:\n\n- **Prime Minister's Performance Delivery Unit (PMDU)**: Download the **Pakistan Citizen's Portal** app on Android or iOS and submit a geo-tagged complaint under the relevant ministry.\n- **Federal Ombudsman (Wafaqi Mohtasib)**: Call toll-free helpline **1055** or file an online complaint at `complaint.mohtasib.gov.pk` for federal departments.\n- **Provincial Ombudsman (Mohtasib Punjab / Sindh / KPK)**: Contact regional provincial grievance offices for fast-track local administrative relief.\n- **Standard Government Counter Timings**: Monday through Thursday: 9:00 AM to 5:00 PM (Lunch & Prayer Break: 1:00 PM to 2:00 PM); Friday: 9:00 AM to 12:30 PM.\n\n## Comprehensive Vehicle Token Tax Calculation Tables & Withholding Tax Slabs (2026)\nUnder the provincial Motor Vehicle Taxation Acts and Federal Finance Act 2026, road token tax rates are structured into progressive engine displacement slabs with strong financial incentives for active tax filers.\n\n### 1. Detailed Tax Computation Schedule for Private Cars\n\n| Engine Capacity Range | Provincial Base Token Tax | FBR Advance Withholding Tax (Active Filer) | FBR Advance Tax (Non-Filer Surcharge) | Total Annual Payable (Filer) |\n| :--- | :--- | :--- | :--- | :--- |\n| **Up to 1000cc (e.g. Alto, Cultus, WagonR)** | Lifetime Tax (PKR 10,000) | Nil | Nil | Lifetime Paid |\n| **1001cc to 1199cc (e.g. Swift, Yaris 1.3)** | PKR 2,500 / year | PKR 1,250 | PKR 2,500 | PKR 3,750 / year |\n| **1200cc to 1299cc (e.g. City 1.2)** | PKR 3,000 / year | PKR 1,500 | PKR 3,000 | PKR 4,500 / year |\n| **1300cc to 1499cc (e.g. Yaris 1.5, City 1.5)** | PKR 4,500 / year | PKR 2,500 | PKR 5,000 | PKR 7,000 / year |\n| **1500cc to 1599cc (e.g. Corolla 1.6)** | PKR 6,000 / year | PKR 3,750 | PKR 7,500 | PKR 9,750 / year |\n| **1600cc to 1799cc (e.g. Civic 1.5T, Grande 1.8)** | PKR 9,000 / year | PKR 4,500 | PKR 9,000 | PKR 13,500 / year |\n| **1800cc to 2499cc (e.g. Sportage, Tucson, Oshan)** | PKR 15,000 / year | PKR 10,000 | PKR 20,000 | PKR 25,000 / year |\n| **Above 2500cc (e.g. Fortuner, Prado, Land Cruiser)**| PKR 25,000 / year | PKR 20,000 | PKR 40,000 | PKR 45,000+ / year |\n\n---\n\n## Complete Guide to Safe Driving, Demerit Points & Road Safety Laws\nOperating motor vehicles across Pakistan's national highways, urban motorways, and city arteries requires strict compliance with the **National Highway Safety Ordinance (NHSO 2000)** and provincial traffic acts.\n\n### 1. Understanding the Provincial Demerit Points System\nUnder integrated traffic police databases, moving violations carry cumulative demerit points:\n- **Reckless Driving & Overtaking on Blind Curves**: 6 Demerit Points + Impoundment Notice.\n- **Driving Without Valid Insurance / Fitness Certificate**: 4 Demerit Points + Vehicle Fitness Inspection.\n- **Dangerous Loading & Over-Height Cargo (Commercial Pickups)**: 6 Demerit Points + Heavy Commercial Fine.\n- **Failure to Yield to Emergency Ambulances / Fire Brigades**: 8 Demerit Points + Direct License Suspension Hearing.\n\n### 2. Essential Road Trip Vehicle Maintenance Checklist\nBefore embarking on long-distance travel on M-2, M-3, M-5, or N-5:\n- **Tire Tread Depth & Pressure**: Ensure tire tread exceeds 1.6mm depth and tire age does not exceed 5 years. Check cold tire pressure according to manufacturer vehicle door jamb ratings.\n- **Radiator Coolant & Brake Fluid**: Never top up modern aluminum radiators with plain tap water; use certified 50/50 ethylene glycol coolant. Inspect brake fluid reservoir levels and brake pad thickness.\n- **Emergency Kit**: Carry an operational fire extinguisher, reflective breakdown warning triangle, hydraulic jack, spare wheel with proper air pressure, and high-intensity flashlight.\n\n---\n\n## What to Do in Case of a Highway Accident or Breakdown\n1. **Move to Shoulder Lane**: Immediately steer vehicle to the extreme left emergency lane and switch on 4-way hazard hazard flashers.\n2. **Deploy Warning Triangle**: Place the reflective warning triangle 50 meters behind your vehicle to alert oncoming high-speed traffic.\n3. **Dial Motorway Police Helpline 1307**: Call toll-free **1307** from any mobile phone. The National Highways & Motorway Police (NHMP) patrol van will arrive within 10 to 15 minutes to provide free roadside mechanical assistance or safe towing.",
-    "contentUr": "## وہیکل ٹوکن ٹیکس کیلکولیٹر اور شرح 2026\nتمام گاڑیوں پر سالانہ ٹوکن ٹیکس لاگو ہوتا ہے۔ فائلر حضرات کو نان فائلرز کے مقابلے میں 50 فیصد سے زائد رعایت حاصل ہوتی ہے۔",
-    "relatedSlugs": [
-      "/traffic/e-challan-check-online",
-      "/traffic/vehicle-registration-transfer",
-      "/traffic/driving-license-guide"
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Open ePay Punjab or Excise Web Portal",
-        "titleUr": "ای پے پنجاب یا ایکسائز ویب پورٹل کھولیں",
-        "detailEn": "Access epay.punjab.gov.pk or download the ePay Punjab app and select 'Excise & Taxation Department'.",
-        "detailUr": "ای پے ایپ میں محکمہ ایکسائز کا آپشن منتخب کریں۔"
-      },
-      {
-        "stepNumber": 2,
-        "titleEn": "Select Token Tax Payment",
-        "titleUr": "ٹوکن ٹیکس کا انتخاب کریں",
-        "detailEn": "Tap 'Token Tax' and enter your complete vehicle registration number (e.g. ICT-VS-123 or LEB-21-4567).",
-        "detailUr": "گاڑی کی رجسٹریشن کا درست نمبر درج کریں۔"
-      },
-      {
-        "stepNumber": 3,
-        "titleEn": "Review Calculation & Filer Concession",
-        "titleUr": "ٹیکس حساب اور فائلر رعایت چیک کریں",
-        "detailEn": "System pulls vehicle engine capacity, registered owner CNIC, active FBR filer status, and shows exact tax due.",
-        "detailUr": "سسٹم انجن کپیسٹی اور فائلر اسٹیٹس کے مطابق کل واجب الادا رقم دکھائے گا۔"
-      },
-      {
-        "stepNumber": 4,
-        "titleEn": "Pay via 1Bill PSID in Bank App",
-        "titleUr": "بینک ایپ سے 1Bill پر فیس ادا کریں",
-        "detailEn": "Copy the 17-digit PSID code, paste in your mobile banking app under 1Bill Invoices, and complete payment.",
-        "detailUr": "پی ایس آئی ڈی کوڈ کے ذریعے بینک ایپ سے فوری ادائیگی مکمل کریں۔"
-      }
-    ]
+      "feeStructure": [
+          {
+              "serviceEn": "Lifetime Token Tax (Up to 1000cc Cars)",
+              "serviceUr": "لائف ٹائم ٹوکن ٹیکس (1000 سی سی تک)",
+              "normal": "PKR 10,000 - 20,000",
+              "urgent": "One-time at Registration",
+              "executive": "Lifetime Free Sticker",
+              "validity": "Vehicle Lifetime"
+          },
+          {
+              "serviceEn": "Annual Token Tax (1001cc - 1300cc Filer)",
+              "serviceUr": "سالانہ ٹوکن (1001 تا 1300 سی سی فائلر)",
+              "normal": "PKR 3,500 - 5,000 / yr",
+              "urgent": "Active Filer Rate",
+              "executive": "ePay Punjab PSID",
+              "validity": "1 Fiscal Year (July-June)"
+          },
+          {
+              "serviceEn": "Annual Token Tax (1301cc - 1500cc Filer)",
+              "serviceUr": "سالانہ ٹوکن (1301 تا 1500 سی سی فائلر)",
+              "normal": "PKR 6,000 - 9,000 / yr",
+              "urgent": "Active Filer Rate",
+              "executive": "ePay Punjab PSID",
+              "validity": "1 Fiscal Year (July-June)"
+          },
+          {
+              "serviceEn": "Annual Token Tax (1501cc - 2500cc SUV/Sedan)",
+              "serviceUr": "سالانہ ٹوکن (1501 تا 2500 سی سی)",
+              "normal": "PKR 15,000 - 35,000 / yr",
+              "urgent": "Double for Non-Filers",
+              "executive": "Withholding Tax Included",
+              "validity": "1 Fiscal Year (July-June)"
+          }
+      ],
+      "faqs": [
+          {
+              "questionEn": "What is the penalty for late token tax payment after 30th September?",
+              "questionUr": "30 ستمبر کے بعد ٹوکن ٹیکس جمع کروانے پر کتنا جرمانہ ہے؟",
+              "answerEn": "Under the Motor Vehicle Taxation Act, token tax is due by 30th June (with a grace period until 30th September). Late payments attract a monthly compound surcharge of 1% to 2% per month plus potential road fine impoundment.",
+              "answerUr": "30 ستمبر کے بعد تاخیر پر ماہانہ 1 سے 2 فیصد اضافی سرچارج اور جرمانہ عائد کیا جاتا ہے۔"
+          },
+          {
+              "questionEn": "Which official portal or helpline should citizens use for Vehicle Token Tax Check & Calculator 2026: Punjab, Sindh & ICT Rates?",
+              "questionUr": "اس سروس کے لیے کون سا آفیشل پورٹل یا ہیلپ لائن استعمال کریں؟",
+              "answerEn": "Citizens should exclusively use verified government portals (such as NADRA, DGIP, FBR, or Provincial Government sites) or contact the official toll-free civic helplines cited in this article.",
+              "answerUr": "شہری صرف سرکاری پورٹلز اور منظور شدہ ہیلپ لائنز پر ہی رابطہ کریں۔"
+          },
+          {
+              "questionEn": "What essential documents are mandatory for verification?",
+              "questionUr": "تصدیق کے لیے کون سے ضروری کاغذات درکار ہیں؟",
+              "answerEn": "Mandatory documents typically include an original valid CNIC/Smart Card, proof of residence (utility bills/rent agreement), and biometric verification at the designated government facilitation center.",
+              "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
+          }
+      ],
+      "contentEn": "## Pakistan Vehicle Token Tax Rates & Calculator 2026\nEvery motorized vehicle operating on public roads in Pakistan is subject to **Annual Road Maintenance & Token Tax** levied by provincial Excise, Taxation & Narcotics Control Departments.\n\n---\n\n## Filer vs Non-Filer Tax Surcharge Difference\nUnder the Federal Finance Act 2026, vehicle owners who are **Non-Filers on the FBR Active Taxpayers List (ATL)** must pay **100% to 200% higher Advance Withholding Tax (Section 234)** on annual token renewals. Becoming an active income tax filer immediately halves your annual road tax burden.\n\n## Comprehensive Formula & Tax Calculation Rules across Engine Capacities\nUnder provincial Motor Vehicle Taxation schedules:\n- **Below 1000cc**: Fixed one-time lifetime tax.\n- **1001cc to 1300cc**: Annual road maintenance tax + SBP development cess.\n- **1301cc to 2000cc**: Progressive engine bracket with 100% surcharge for non-filers on the FBR Active Taxpayers List.\n- **Above 2000cc (Luxury SUVs & Crossovers)**: Top tax bracket carrying luxury withholding surcharges.\n---\n\n## Comprehensive Document Checklist & Physical Counter Requirements\nWhen preparing your application file for official submission, ensure you carry both original documents and two sets of attested photocopies to prevent counter delays:\n\n1. **Original NADRA CNIC / NICOP / Smart Card**: Must be physically intact with visible chip and unexpired validity date.\n2. **Attested Photocopies of Immediate Dependents**: Father's CNIC, Mother's CNIC, Spouse's CNIC, and Children's Computerized B-Forms (CRC).\n3. **Recent Passport-Sized Color Photographs**: Exactly 4 photographs with a light blue or white background, taken within the last 30 days.\n4. **Proof of Residence & Utility Records**: Paid electricity (LESCO/IESCO/MEPCO/KE) or Sui Gas bills from the last 3 billing cycles matching your stated residential address.\n5. **Computerized Land Revenue / Educational Credentials**: Duly stamped Fard Malkiat, Inteqal registry, or HEC/IBCC attested degree certificates.\n\n---\n\n## Critical Warnings, Common Mistakes & How to Avoid Rejections\nExperienced applicants and civic facilitators report that over 65% of preliminary application delays occur due to avoidable clerical errors. Review this essential caution matrix before submitting your dossier:\n\n| Common Pitfall | Official Consequence | Corrective Preventive Action |\n| :--- | :--- | :--- |\n| **Name Spelling Inconsistency** | Immediate File Hold / Rejection | Cross-check spellings across Matric Certificate, CNIC, and Domicile before submission |\n| **Expired CNIC or Invalid SIM** | Biometric OTP Delivery Failure | Ensure your mobile number is officially registered against your own CNIC with PTA |\n| **Unattested Photocopies** | Counter Bar at Document Desk | Get all photocopies attested by a Grade-17+ gazetted government officer |\n| **Paying Cash to Unauthorized Agents** | Fraud Risk & File Cancellation | Never pay cash to touts outside offices; use only official 1Link PSID or Treasury Challan |\n| **Incomplete Khasra / Khatoni Details** | Field Inspection Disqualification | Obtain an updated *Aks-Shajra* and computerized Fard from your local Arazi Record Center |\n\n---\n\n## Official Grievance Redressal, Helplines & Office Timings\nIf you encounter undue administrative delays, harassment, or demand for unauthorized fees at any departmental counter, immediately register a formal grievance through the designated state oversight channels:\n\n- **Prime Minister's Performance Delivery Unit (PMDU)**: Download the **Pakistan Citizen's Portal** app on Android or iOS and submit a geo-tagged complaint under the relevant ministry.\n- **Federal Ombudsman (Wafaqi Mohtasib)**: Call toll-free helpline **1055** or file an online complaint at `complaint.mohtasib.gov.pk` for federal departments.\n- **Provincial Ombudsman (Mohtasib Punjab / Sindh / KPK)**: Contact regional provincial grievance offices for fast-track local administrative relief.\n- **Standard Government Counter Timings**: Monday through Thursday: 9:00 AM to 5:00 PM (Lunch & Prayer Break: 1:00 PM to 2:00 PM); Friday: 9:00 AM to 12:30 PM.\n\n## Comprehensive Vehicle Token Tax Calculation Tables & Withholding Tax Slabs (2026)\nUnder the provincial Motor Vehicle Taxation Acts and Federal Finance Act 2026, road token tax rates are structured into progressive engine displacement slabs with strong financial incentives for active tax filers.\n\n### 1. Detailed Tax Computation Schedule for Private Cars\n\n| Engine Capacity Range | Provincial Base Token Tax | FBR Advance Withholding Tax (Active Filer) | FBR Advance Tax (Non-Filer Surcharge) | Total Annual Payable (Filer) |\n| :--- | :--- | :--- | :--- | :--- |\n| **Up to 1000cc (e.g. Alto, Cultus, WagonR)** | Lifetime Tax (PKR 10,000) | Nil | Nil | Lifetime Paid |\n| **1001cc to 1199cc (e.g. Swift, Yaris 1.3)** | PKR 2,500 / year | PKR 1,250 | PKR 2,500 | PKR 3,750 / year |\n| **1200cc to 1299cc (e.g. City 1.2)** | PKR 3,000 / year | PKR 1,500 | PKR 3,000 | PKR 4,500 / year |\n| **1300cc to 1499cc (e.g. Yaris 1.5, City 1.5)** | PKR 4,500 / year | PKR 2,500 | PKR 5,000 | PKR 7,000 / year |\n| **1500cc to 1599cc (e.g. Corolla 1.6)** | PKR 6,000 / year | PKR 3,750 | PKR 7,500 | PKR 9,750 / year |\n| **1600cc to 1799cc (e.g. Civic 1.5T, Grande 1.8)** | PKR 9,000 / year | PKR 4,500 | PKR 9,000 | PKR 13,500 / year |\n| **1800cc to 2499cc (e.g. Sportage, Tucson, Oshan)** | PKR 15,000 / year | PKR 10,000 | PKR 20,000 | PKR 25,000 / year |\n| **Above 2500cc (e.g. Fortuner, Prado, Land Cruiser)**| PKR 25,000 / year | PKR 20,000 | PKR 40,000 | PKR 45,000+ / year |\n\n---\n\n## Complete Guide to Safe Driving, Demerit Points & Road Safety Laws\nOperating motor vehicles across Pakistan's national highways, urban motorways, and city arteries requires strict compliance with the **National Highway Safety Ordinance (NHSO 2000)** and provincial traffic acts.\n\n### 1. Understanding the Provincial Demerit Points System\nUnder integrated traffic police databases, moving violations carry cumulative demerit points:\n- **Reckless Driving & Overtaking on Blind Curves**: 6 Demerit Points + Impoundment Notice.\n- **Driving Without Valid Insurance / Fitness Certificate**: 4 Demerit Points + Vehicle Fitness Inspection.\n- **Dangerous Loading & Over-Height Cargo (Commercial Pickups)**: 6 Demerit Points + Heavy Commercial Fine.\n- **Failure to Yield to Emergency Ambulances / Fire Brigades**: 8 Demerit Points + Direct License Suspension Hearing.\n\n### 2. Essential Road Trip Vehicle Maintenance Checklist\nBefore embarking on long-distance travel on M-2, M-3, M-5, or N-5:\n- **Tire Tread Depth & Pressure**: Ensure tire tread exceeds 1.6mm depth and tire age does not exceed 5 years. Check cold tire pressure according to manufacturer vehicle door jamb ratings.\n- **Radiator Coolant & Brake Fluid**: Never top up modern aluminum radiators with plain tap water; use certified 50/50 ethylene glycol coolant. Inspect brake fluid reservoir levels and brake pad thickness.\n- **Emergency Kit**: Carry an operational fire extinguisher, reflective breakdown warning triangle, hydraulic jack, spare wheel with proper air pressure, and high-intensity flashlight.\n\n---\n\n## What to Do in Case of a Highway Accident or Breakdown\n1. **Move to Shoulder Lane**: Immediately steer vehicle to the extreme left emergency lane and switch on 4-way hazard hazard flashers.\n2. **Deploy Warning Triangle**: Place the reflective warning triangle 50 meters behind your vehicle to alert oncoming high-speed traffic.\n3. **Dial Motorway Police Helpline 1307**: Call toll-free **1307** from any mobile phone. The National Highways & Motorway Police (NHMP) patrol van will arrive within 10 to 15 minutes to provide free roadside mechanical assistance or safe towing.\n\n### FY 2026–27 Punjab Invoice-Value Token Tax Rules\n\nUnder **Punjab Excise (excise.punjab.gov.pk)** FY 2026–27 revisions, private cars from **1001cc to 2000cc** are taxed at **0.3% of invoice value**, vehicles **above 2000cc** are taxed at **0.4% of invoice value**, and registered Electric Vehicles (EVs) continue to receive motor vehicle tax exemptions. Calculate and generate your PSID via **ePay Punjab**.",
+      "contentUr": "## وہیکل ٹوکن ٹیکس کیلکولیٹر اور شرح 2026\nتمام گاڑیوں پر سالانہ ٹوکن ٹیکس لاگو ہوتا ہے۔ فائلر حضرات کو نان فائلرز کے مقابلے میں 50 فیصد سے زائد رعایت حاصل ہوتی ہے۔",
+      "relatedSlugs": [
+          "/traffic/e-challan-check-online",
+          "/traffic/vehicle-registration-transfer",
+          "/traffic/driving-license-guide"
+      ],
+      "steps": [
+          {
+              "stepNumber": 1,
+              "titleEn": "Open ePay Punjab or Excise Web Portal",
+              "titleUr": "ای پے پنجاب یا ایکسائز ویب پورٹل کھولیں",
+              "detailEn": "Access epay.punjab.gov.pk or download the ePay Punjab app and select 'Excise & Taxation Department'.",
+              "detailUr": "ای پے ایپ میں محکمہ ایکسائز کا آپشن منتخب کریں۔"
+          },
+          {
+              "stepNumber": 2,
+              "titleEn": "Select Token Tax Payment",
+              "titleUr": "ٹوکن ٹیکس کا انتخاب کریں",
+              "detailEn": "Tap 'Token Tax' and enter your complete vehicle registration number (e.g. ICT-VS-123 or LEB-21-4567).",
+              "detailUr": "گاڑی کی رجسٹریشن کا درست نمبر درج کریں۔"
+          },
+          {
+              "stepNumber": 3,
+              "titleEn": "Review Calculation & Filer Concession",
+              "titleUr": "ٹیکس حساب اور فائلر رعایت چیک کریں",
+              "detailEn": "System pulls vehicle engine capacity, registered owner CNIC, active FBR filer status, and shows exact tax due.",
+              "detailUr": "سسٹم انجن کپیسٹی اور فائلر اسٹیٹس کے مطابق کل واجب الادا رقم دکھائے گا۔"
+          },
+          {
+              "stepNumber": 4,
+              "titleEn": "Pay via 1Bill PSID in Bank App",
+              "titleUr": "بینک ایپ سے 1Bill پر فیس ادا کریں",
+              "detailEn": "Copy the 17-digit PSID code, paste in your mobile banking app under 1Bill Invoices, and complete payment.",
+              "detailUr": "پی ایس آئی ڈی کوڈ کے ذریعے بینک ایپ سے فوری ادائیگی مکمل کریں۔"
+          }
+      ]
   },
   "driving-license-guide": {
     "slug": "driving-license-guide",
@@ -9834,181 +9578,93 @@ export const ARTICLES: Record<string, Article> = {
       "/bills/lahore-water-sewerage-bill-guide-2026"
     ]
   },
-  "token-tax-calculator-2026": {
-    "slug": "token-tax-calculator-2026",
-    "fullPath": "/traffic/token-tax-calculator-2026",
-    "categoryId": "traffic",
-    "titleEn": "Vehicle Token Tax Calculator 2026 Pakistan – Punjab, Sindh, Islamabad, KPK",
-    "titleUr": "وہیکل ٹوکن ٹیکس کیلکولیٹر 2026 (پنجاب، سندھ، اسلام آباد و کے پی کے)",
-    "metaDescriptionEn": "Calculate vehicle token tax online for Punjab, Sindh, Islamabad, and KPK. Real-time rates for cars, bikes, SUVs, and Filer vs Non-Filer income tax slabs.",
-    "metaDescriptionUr": "پاکستان میں گاڑیوں کا ٹوکن ٹیکس آن لائن معلوم کریں۔ فائلر اور نان فائلر کے صوبائی ایکسائز ریٹس اور لائف ٹائم ٹیکس۔",
-    "directAnswerEn": "Vehicle token tax depends on engine capacity (cc), registration province, and FBR filer status. Vehicles ≤1000cc pay a one-time lifetime tax. Vehicles >1000cc pay annual Motor Vehicle Tax plus advance income tax. Payment is accepted online via ePay Punjab, ICT App, or 1Link.",
-    "directAnswerUr": "گاڑیوں کا ٹوکن ٹیکس انجن کی صلاحیت، صوبے اور فائلر سٹیٹس پر منحصر ہے۔ 1000 سی سی تک لائف ٹائم ٹیکس اور اس سے بڑی گاڑیوں پر سالانہ ٹیکس لاگو ہوتا ہے۔",
-    "lastVerified": "August 28, 2026",
-    "officialSource": {
-      "name": "Excise, Taxation & Narcotics Control",
-      "url": "https://excise.punjab.gov.pk/"
-    },
-    "author": {
-      "name": "Editorial Team",
-      "role": "Excise & Taxation Desk"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "Standard Public Processing",
-        "serviceUr": "معیاری پروسیسنگ",
-        "normal": "Standard Govt Rates",
-        "urgent": "Fast-Track Available",
-        "executive": "VIP Facilitation",
-        "validity": "Official Validity"
-      },
-      {
-        "serviceEn": "Online Portal Status Verification",
-        "serviceUr": "آن لائن سٹیٹس چیک",
-        "normal": "100% FREE",
-        "urgent": "Instant Digital Check",
-        "executive": "Live System Sync",
-        "validity": "Live"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Prepare Verified Supporting Documents",
-        "titleUr": "ضروری دستاویزات کی تیاری",
-        "detailEn": "Gather your original CNIC/Smart Card, active phone number, and recent verified municipal/utility documents.",
-        "detailUr": "شناختی کارڈ اور ضروری سرکاری دستاویزات تیار کریں۔"
-      },
-      {
-        "stepNumber": 2,
-        "titleEn": "Submit Application Online or at Facilitation Center",
-        "titleUr": "آن لائن پورٹل یا کاؤنٹر پر اندراج",
-        "detailEn": "Access the designated official government portal or obtain a token at the nearest authorized facilitation center.",
-        "detailUr": "ویب سائٹ پر اپلائی کریں یا قریبی خدمت مرکز تشریف لے جائیں۔"
-      },
-      {
-        "stepNumber": 3,
-        "titleEn": "Pay Prescribed Fee & Receive Tracking Confirmation",
-        "titleUr": "فیس ادائیگی اور ٹریکنگ نمبر حاصل کریں",
-        "detailEn": "Pay the statutory government fee via 1Link, mobile banking, or bank counter and track the status via SMS/portal.",
-        "detailUr": "سرکاری فیس جمع کروا کر ایس ایم ایس سے سٹیٹس چیک کریں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "Can I pay vehicle token tax online?",
-        "questionUr": "کیا ٹوکن ٹیکس آن لائن جمع ہو سکتا ہے؟",
-        "answerEn": "Yes, through ePay Punjab, Sindh e-Payment, ICT City App, or 1Link mobile banking.",
-        "answerUr": "جی ہاں، ای پے پنجاب، سندھ ای پیمنٹ اور موبائل بینکنگ سے باآسانی ادا کریں۔"
-      },
-      {
-        "questionEn": "Which official portal or helpline should citizens use for Vehicle Token Tax Calculator 2026 Pakistan?",
-        "questionUr": "اس سروس کے لیے کون سا آفیشل پورٹل یا ہیلپ لائن استعمال کریں؟",
-        "answerEn": "Citizens should exclusively use verified government portals (such as NADRA, DGIP, FBR, or Provincial Government sites) or contact the official toll-free civic helplines cited in this article.",
-        "answerUr": "شہری صرف سرکاری پورٹلز اور منظور شدہ ہیلپ لائنز پر ہی رابطہ کریں۔"
-      },
-      {
-        "questionEn": "What essential documents are mandatory for verification?",
-        "questionUr": "تصدیق کے لیے کون سے ضروری کاغذات درکار ہیں؟",
-        "answerEn": "Mandatory documents typically include an original valid CNIC/Smart Card, proof of residence (utility bills/rent agreement), and biometric verification at the designated government facilitation center.",
-        "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
-      }
-    ],
-    "contentEn": "## Pakistan Vehicle Token Tax Calculator 2026\nCalculate exact provincial excise rates for all vehicles.",
-    "contentUr": "## پاکستان وہیکل ٹوکن ٹیکس کیلکولیٹر 2026\nتمام گاڑیوں کے سرکاری ٹیکس کی تفصیلی جانچ۔",
-    "relatedSlugs": [
-      "/traffic/vehicle-verification-online-2026",
-      "/traffic/e-challan-check-online",
-      "/traffic/driving-license-guide"
-    ]
-  },
   "vehicle-verification-online-2026": {
-    "slug": "vehicle-verification-online-2026",
-    "fullPath": "/traffic/vehicle-verification-online-2026",
-    "categoryId": "traffic",
-    "titleEn": "MTMIS Vehicle Verification Online 2026 – Punjab, Sindh, Islamabad, KPK",
-    "titleUr": "آن لائن گاڑی کی تصدیق و ملکیت چیکر 2026 (ایم ٹی ایم آئی ایس)",
-    "metaDescriptionEn": "Check official vehicle registration, owner name, chassis number, engine number, and token tax clearance online via MTMIS Punjab, Sindh Excise, Islamabad ICT, and KPK.",
-    "metaDescriptionUr": "ایم ٹی ایم آئی ایس پنجاب، سندھ اور اسلام آباد کے ذریعے گاڑی کی ملکیت، چیسس نمبر اور ٹوکن ٹیکس کی آن لائن تصدیق کریں۔",
-    "directAnswerEn": "To verify a vehicle online: (1) Select your registration province, (2) Enter registration number, (3) Click 'Copy', and (4) Open the official provincial MTMIS portal to view owner name, chassis number, engine number, and token tax clearance.",
-    "directAnswerUr": "گاڑی کی تصدیق کے لیے صوبہ منتخب کریں، گاڑی کا نمبر درج کریں اور آفیشل ایم ٹی ایم آئی ایس پورٹل پر جا کر مالک کی تفصیلات اور چیسس نمبر دیکھیں۔",
-    "lastVerified": "August 28, 2026",
-    "officialSource": {
-      "name": "Punjab MTMIS Official Portal",
-      "url": "https://mtmis.punjab.gov.pk/"
-    },
-    "author": {
-      "name": "Editorial Team",
-      "role": "Excise & Taxation Desk"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "Standard Public Processing",
-        "serviceUr": "معیاری پروسیسنگ",
-        "normal": "Standard Govt Rates",
-        "urgent": "Fast-Track Available",
-        "executive": "VIP Facilitation",
-        "validity": "Official Validity"
+      "slug": "vehicle-verification-online-2026",
+      "fullPath": "/traffic/vehicle-verification-online-2026",
+      "categoryId": "traffic",
+      "titleEn": "Used Car Vehicle Verification Online 2026: Chassis, Owner & Smart Card",
+      "titleUr": "آن لائن گاڑی کی تصدیق و ملکیت چیکر 2026 (ایم ٹی ایم آئی ایس)",
+      "metaDescriptionEn": "Check official vehicle registration, owner name, chassis number, engine number, and token tax clearance online via MTMIS Punjab, Sindh Excise, Islamabad ICT, and KPK.",
+      "metaDescriptionUr": "ایم ٹی ایم آئی ایس پنجاب، سندھ اور اسلام آباد کے ذریعے گاڑی کی ملکیت، چیسس نمبر اور ٹوکن ٹیکس کی آن لائن تصدیق کریں۔",
+      "directAnswerEn": "Before buying a used car or bike in Pakistan, verify its chassis number, engine number, registered owner name, and stolen/CPLC status on provincial Excise MTMIS portals (Punjab, Sindh, ICT, KP) and cross-check physical stampings against the Smart Card.",
+      "directAnswerUr": "گاڑی کی تصدیق کے لیے صوبہ منتخب کریں، گاڑی کا نمبر درج کریں اور آفیشل ایم ٹی ایم آئی ایس پورٹل پر جا کر مالک کی تفصیلات اور چیسس نمبر دیکھیں۔",
+      "lastVerified": "December 17, 2026",
+      "officialSource": {
+          "name": "Punjab MTMIS Official Portal",
+          "url": "https://mtmis.punjab.gov.pk/"
       },
-      {
-        "serviceEn": "Online Portal Status Verification",
-        "serviceUr": "آن لائن سٹیٹس چیک",
-        "normal": "100% FREE",
-        "urgent": "Instant Digital Check",
-        "executive": "Live System Sync",
-        "validity": "Live"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Prepare Verified Supporting Documents",
-        "titleUr": "ضروری دستاویزات کی تیاری",
-        "detailEn": "Gather your original CNIC/Smart Card, active phone number, and recent verified municipal/utility documents.",
-        "detailUr": "شناختی کارڈ اور ضروری سرکاری دستاویزات تیار کریں۔"
+      "author": {
+          "name": "Editorial Team",
+          "role": "Excise & Taxation Desk"
       },
-      {
-        "stepNumber": 2,
-        "titleEn": "Submit Application Online or at Facilitation Center",
-        "titleUr": "آن لائن پورٹل یا کاؤنٹر پر اندراج",
-        "detailEn": "Access the designated official government portal or obtain a token at the nearest authorized facilitation center.",
-        "detailUr": "ویب سائٹ پر اپلائی کریں یا قریبی خدمت مرکز تشریف لے جائیں۔"
-      },
-      {
-        "stepNumber": 3,
-        "titleEn": "Pay Prescribed Fee & Receive Tracking Confirmation",
-        "titleUr": "فیس ادائیگی اور ٹریکنگ نمبر حاصل کریں",
-        "detailEn": "Pay the statutory government fee via 1Link, mobile banking, or bank counter and track the status via SMS/portal.",
-        "detailUr": "سرکاری فیس جمع کروا کر ایس ایم ایس سے سٹیٹس چیک کریں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "Is online vehicle verification free?",
-        "questionUr": "کیا آن لائن گاڑی کی تصدیق مفت ہے؟",
-        "answerEn": "Yes, official provincial MTMIS verification is 100% free of charge.",
-        "answerUr": "جی ہاں، سرکاری ایم ٹی ایم آئی ایس پر تصدیق مکمل مفت ہے۔"
-      },
-      {
-        "questionEn": "Which official portal or helpline should citizens use for MTMIS Vehicle Verification Online 2026?",
-        "questionUr": "اس سروس کے لیے کون سا آفیشل پورٹل یا ہیلپ لائن استعمال کریں؟",
-        "answerEn": "Citizens should exclusively use verified government portals (such as NADRA, DGIP, FBR, or Provincial Government sites) or contact the official toll-free civic helplines cited in this article.",
-        "answerUr": "شہری صرف سرکاری پورٹلز اور منظور شدہ ہیلپ لائنز پر ہی رابطہ کریں۔"
-      },
-      {
-        "questionEn": "What essential documents are mandatory for verification?",
-        "questionUr": "تصدیق کے لیے کون سے ضروری کاغذات درکار ہیں؟",
-        "answerEn": "Mandatory documents typically include an original valid CNIC/Smart Card, proof of residence (utility bills/rent agreement), and biometric verification at the designated government facilitation center.",
-        "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
-      }
-    ],
-    "contentEn": "## MTMIS Vehicle Verification Online 2026\nVerify vehicle registration and owner details across Pakistan.",
-    "contentUr": "## ایم ٹی ایم آئی ایس گاڑی کی تصدیق 2026\nگاڑی خریدنے سے پہلے آن لائن ریکارڈ کی مکمل تصدیق کریں۔",
-    "relatedSlugs": [
-      "/traffic/token-tax-calculator-2026",
-      "/traffic/e-challan-check-online",
-      "/traffic/token-tax-check"
-    ]
+      "feeStructure": [
+          {
+              "serviceEn": "Standard Public Processing",
+              "serviceUr": "معیاری پروسیسنگ",
+              "normal": "Standard Govt Rates",
+              "urgent": "Fast-Track Available",
+              "executive": "VIP Facilitation",
+              "validity": "Official Validity"
+          },
+          {
+              "serviceEn": "Online Portal Status Verification",
+              "serviceUr": "آن لائن سٹیٹس چیک",
+              "normal": "100% FREE",
+              "urgent": "Instant Digital Check",
+              "executive": "Live System Sync",
+              "validity": "Live"
+          }
+      ],
+      "steps": [
+          {
+              "stepNumber": 1,
+              "titleEn": "Prepare Verified Supporting Documents",
+              "titleUr": "ضروری دستاویزات کی تیاری",
+              "detailEn": "Gather your original CNIC/Smart Card, active phone number, and recent verified municipal/utility documents.",
+              "detailUr": "شناختی کارڈ اور ضروری سرکاری دستاویزات تیار کریں۔"
+          },
+          {
+              "stepNumber": 2,
+              "titleEn": "Submit Application Online or at Facilitation Center",
+              "titleUr": "آن لائن پورٹل یا کاؤنٹر پر اندراج",
+              "detailEn": "Access the designated official government portal or obtain a token at the nearest authorized facilitation center.",
+              "detailUr": "ویب سائٹ پر اپلائی کریں یا قریبی خدمت مرکز تشریف لے جائیں۔"
+          },
+          {
+              "stepNumber": 3,
+              "titleEn": "Pay Prescribed Fee & Receive Tracking Confirmation",
+              "titleUr": "فیس ادائیگی اور ٹریکنگ نمبر حاصل کریں",
+              "detailEn": "Pay the statutory government fee via 1Link, mobile banking, or bank counter and track the status via SMS/portal.",
+              "detailUr": "سرکاری فیس جمع کروا کر ایس ایم ایس سے سٹیٹس چیک کریں۔"
+          }
+      ],
+      "faqs": [
+          {
+              "questionEn": "Is online vehicle verification free?",
+              "questionUr": "کیا آن لائن گاڑی کی تصدیق مفت ہے؟",
+              "answerEn": "Yes, official provincial MTMIS verification is 100% free of charge.",
+              "answerUr": "جی ہاں، سرکاری ایم ٹی ایم آئی ایس پر تصدیق مکمل مفت ہے۔"
+          },
+          {
+              "questionEn": "Which official portal or helpline should citizens use for MTMIS Vehicle Verification Online 2026?",
+              "questionUr": "اس سروس کے لیے کون سا آفیشل پورٹل یا ہیلپ لائن استعمال کریں؟",
+              "answerEn": "Citizens should exclusively use verified government portals (such as NADRA, DGIP, FBR, or Provincial Government sites) or contact the official toll-free civic helplines cited in this article.",
+              "answerUr": "شہری صرف سرکاری پورٹلز اور منظور شدہ ہیلپ لائنز پر ہی رابطہ کریں۔"
+          },
+          {
+              "questionEn": "What essential documents are mandatory for verification?",
+              "questionUr": "تصدیق کے لیے کون سے ضروری کاغذات درکار ہیں؟",
+              "answerEn": "Mandatory documents typically include an original valid CNIC/Smart Card, proof of residence (utility bills/rent agreement), and biometric verification at the designated government facilitation center.",
+              "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
+          }
+      ],
+      "contentEn": "## Pre-Purchase Used Vehicle Verification Checklist (2026)\n\nUnlike [token tax calculation](/traffic/token-tax-check), pre-purchase verification confirms the seller actually owns the car and the chassis is not tampered or flagged:\n1. **Excise MTMIS Check:** Enter the registration number on Punjab (`mtmis.excise.punjab.gov.pk`), ICT (`islamabadexcise.gov.pk`), Sindh (`excise.gos.pk`), or KP (`kpexcise.gov.pk`).\n2. **Match Chassis & Engine Numbers:** Physically inspect the firewall/door pillar chassis plate against the Excise portal record and Smart Card.\n3. **CPLC / 15 Clearance:** In Karachi/Sindh, verify CPLC theft clearance; in Punjab, check Police Khidmat Markaz or e-Gadget records and demand biometric transfer (*e-Transfer*) before handing over full cash.",
+      "contentUr": "## ایم ٹی ایم آئی ایس گاڑی کی تصدیق 2026\nگاڑی خریدنے سے پہلے آن لائن ریکارڈ کی مکمل تصدیق کریں۔",
+      "relatedSlugs": [
+          "/traffic/token-tax-check",
+          "/traffic/e-challan-check-online",
+          "/traffic/token-tax-check"
+      ]
   },
   "emi-calculator-2026": {
     "slug": "emi-calculator-2026",
@@ -10095,7 +9751,7 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/loans/loan-application-status-tracker-2026",
       "/loans/apni-chhat-apna-ghar",
-      "/loans/pm-youth-loan-scheme"
+      "/loans/kamyab-jawan-program"
     ]
   },
   "loan-application-status-tracker-2026": {
@@ -10183,95 +9839,7 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/loans/emi-calculator-2026",
       "/loans/apni-chhat-apna-ghar",
-      "/loans/pm-youth-loan-scheme"
-    ]
-  },
-  "sehat-card-eligibility-checker-2026": {
-    "slug": "sehat-card-eligibility-checker-2026",
-    "fullPath": "/welfare/sehat-card-eligibility-checker-2026",
-    "categoryId": "welfare",
-    "titleEn": "Sehat Card Eligibility Checker 2026 – Check Status by CNIC & 8500 SMS",
-    "titleUr": "صحت سہولت کارڈ آن لائن اہلیت و ہسپتال چیکر 2026 (8500 ایس ایم ایس)",
-    "metaDescriptionEn": "Check Sehat Sahulat Card eligibility and hospital coverage online by 13-digit CNIC or 8500 SMS. Free 1 Million PKR medical treatment guide for Punjab, KPK, and ICT.",
-    "metaDescriptionUr": "صحت کارڈ کی اہلیت 13 ہندسوں کے شناختی کارڈ یا 8500 پر ایس ایم ایس بھیج کر چیک کریں۔ 10 لاکھ روپے تک مفت علاج کے ہسپتالوں کی فہرست۔",
-    "directAnswerEn": "To check Sehat Card eligibility: (1) SMS your 13-digit CNIC without dashes to 8500 to receive instant family status, or (2) Enter your CNIC in our navigator to copy and verify on the official Prime Minister Health Program portal (pmhealthprogram.gov.pk). Covers up to PKR 1,000,000/year for inpatient treatment.",
-    "directAnswerUr": "صحت کارڈ کی اہلیت کے لیے 13 ہندسوں کا شناختی کارڈ بغیر ڈیشز کے 8500 پر ایس ایم ایس کریں یا آفیشل پورٹل پر چیک کریں۔ سالانہ 10 لاکھ روپے تک مفت علاج کی سہولت میسر ہے۔",
-    "lastVerified": "September 9, 2026",
-    "officialSource": {
-      "name": "Prime Minister Sehat Sahulat Program",
-      "url": "https://www.pmhealthprogram.gov.pk/"
-    },
-    "author": {
-      "name": "Editorial Team",
-      "role": "Public Health & Social Welfare Desk"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "Standard Public Processing",
-        "serviceUr": "معیاری پروسیسنگ",
-        "normal": "Standard Govt Rates",
-        "urgent": "Fast-Track Available",
-        "executive": "VIP Facilitation",
-        "validity": "Official Validity"
-      },
-      {
-        "serviceEn": "Online Portal Status Verification",
-        "serviceUr": "آن لائن سٹیٹس چیک",
-        "normal": "100% FREE",
-        "urgent": "Instant Digital Check",
-        "executive": "Live System Sync",
-        "validity": "Live"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Prepare Verified Supporting Documents",
-        "titleUr": "ضروری دستاویزات کی تیاری",
-        "detailEn": "Gather your original CNIC/Smart Card, active phone number, and recent verified municipal/utility documents.",
-        "detailUr": "شناختی کارڈ اور ضروری سرکاری دستاویزات تیار کریں۔"
-      },
-      {
-        "stepNumber": 2,
-        "titleEn": "Submit Application Online or at Facilitation Center",
-        "titleUr": "آن لائن پورٹل یا کاؤنٹر پر اندراج",
-        "detailEn": "Access the designated official government portal or obtain a token at the nearest authorized facilitation center.",
-        "detailUr": "ویب سائٹ پر اپلائی کریں یا قریبی خدمت مرکز تشریف لے جائیں۔"
-      },
-      {
-        "stepNumber": 3,
-        "titleEn": "Pay Prescribed Fee & Receive Tracking Confirmation",
-        "titleUr": "فیس ادائیگی اور ٹریکنگ نمبر حاصل کریں",
-        "detailEn": "Pay the statutory government fee via 1Link, mobile banking, or bank counter and track the status via SMS/portal.",
-        "detailUr": "سرکاری فیس جمع کروا کر ایس ایم ایس سے سٹیٹس چیک کریں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "How do I check Sehat Card eligibility by SMS?",
-        "questionUr": "ایس ایم ایس کے ذریعے صحت کارڈ کیسے چیک کریں؟",
-        "answerEn": "Send your 13-digit CNIC to 8500 from any Pakistani mobile network.",
-        "answerUr": "اپنے موبائل سے 13 ہندسوں کا شناختی کارڈ 8500 پر ایس ایم ایس کریں۔"
-      },
-      {
-        "questionEn": "Which official portal or helpline should citizens use for Sehat Card Eligibility Checker 2026?",
-        "questionUr": "اس سروس کے لیے کون سا آفیشل پورٹل یا ہیلپ لائن استعمال کریں؟",
-        "answerEn": "Citizens should exclusively use verified government portals (such as NADRA, DGIP, FBR, or Provincial Government sites) or contact the official toll-free civic helplines cited in this article.",
-        "answerUr": "شہری صرف سرکاری پورٹلز اور منظور شدہ ہیلپ لائنز پر ہی رابطہ کریں۔"
-      },
-      {
-        "questionEn": "What essential documents are mandatory for verification?",
-        "questionUr": "تصدیق کے لیے کون سے ضروری کاغذات درکار ہیں؟",
-        "answerEn": "Mandatory documents typically include an original valid CNIC/Smart Card, proof of residence (utility bills/rent agreement), and biometric verification at the designated government facilitation center.",
-        "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
-      }
-    ],
-    "contentEn": "## Sehat Card Eligibility Checker 2026\nFree 1 Million PKR medical insurance verification for families.",
-    "contentUr": "## صحت سہولت کارڈ اہلیت گائیڈ 2026\nتمام شہریوں کے لیے مفت میڈیکل انشورنس کی جانچ۔",
-    "relatedSlugs": [
-      "/welfare/pser-survey-status-checker-2026",
-      "/welfare/bisp-eligibility-check-by-cnic",
-      "/welfare/sehat-card-eligibility-check"
+      "/loans/kamyab-jawan-program"
     ]
   },
   "pser-survey-status-checker-2026": {
@@ -10357,7 +9925,7 @@ export const ARTICLES: Record<string, Article> = {
     "contentEn": "## PSER Survey Status Checker 2026\nUnified social registry for Punjab welfare initiatives.",
     "contentUr": "## پی ایس ای آر سروے آن لائن چیکر 2026\nپنجاب کے تمام فلاحی پروگرامز کی مرکزی رجسٹریشن۔",
     "relatedSlugs": [
-      "/welfare/sehat-card-eligibility-checker-2026",
+      "/health/sehat-card-eligibility-check-by-cnic",
       "/welfare/bisp-eligibility-check-by-cnic",
       "/welfare/pser-survey-registration"
     ]
@@ -10847,131 +10415,131 @@ export const ARTICLES: Record<string, Article> = {
     ]
   },
   "fbr-filer-status-check-cnic": {
-    "slug": "fbr-filer-status-check-cnic",
-    "fullPath": "/tax/fbr-filer-status-check-cnic",
-    "categoryId": "tax",
-    "titleEn": "FBR Filer Status Check by CNIC 2026: ATL Inquiry & Filer vs Non-Filer Tax Rates",
-    "titleUr": "ایف بی آر فائلر سٹیٹس چیک 2026: اے ٹی ایل لسٹ اور فائلر بنام نان فائلر ٹیکس ریٹس",
-    "metaDescriptionEn": "Check FBR filer vs non-filer status online 2026 via CNIC or SMS 9966. Complete 2026 Withholding Tax (WHT) comparison on property, banking, cash withdrawal, and cars.",
-    "metaDescriptionUr": "شناختی کارڈ یا 9966 ایس ایم ایس سے ایف بی آر فائلر سٹیٹس چیک کریں۔ پراپرٹی، گاڑی، بینک منافع اور کیش نکلوانے پر فائلر اور نان فائلر ودہولڈنگ ٹیکس کا مکمل موازنہ۔",
-    "directAnswerEn": "To check your FBR active filer status in 2026, visit fbr.gov.pk under 'Active Taxpayer List (Income Tax)' or SMS 'ATL [13-digit CNIC]' to 9966. Being an Active Filer grants massive tax savings: 0% tax on cash withdrawals (vs 0.6%-0.9% for non-filers), 15% tax on bank profits (vs 30%-35%), 1.5%-3% advance tax on buying property under Sec 236K (vs 10.5%-18.5% for non-filers), and significantly lower vehicle registration taxes.",
-    "directAnswerUr": "ایف بی آر فائلر سٹیٹس چیک کرنے کے لیے fbr.gov.pk پر ایکٹو ٹیکس پیئر لسٹ (ATL) دیکھیں یا 9966 پر 'ATL <شناختی کارڈ>' ایس ایم ایس کریں۔ فائلر ہونے سے بینک کیش پر 0 فیصد ٹیکس (نان فائلر پر 0.6 تا 0.9 فیصد)، منافع پر 15 فیصد (نان فائلر 35 فیصد)، اور پراپرٹی خریداری پر 1.5 تا 3 فیصد ٹیکس لگتا ہے جبکہ نان فائلر پر 18.5 فیصد تک ٹیکس عائد ہوتا ہے۔",
-    "lastVerified": "September 9, 2026",
-    "officialSource": {
-      "name": "Federal Board of Revenue (FBR) ATL Portal",
-      "url": "https://fbr.gov.pk/"
-    },
-    "author": {
-      "name": "Usman Ali Raza",
-      "role": "Taxation & Financial Regulatory Lead"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "Online FBR ATL Web Check",
-        "serviceUr": "آن لائن فائلر سٹیٹس چیک (ویب)",
-        "normal": "100% FREE",
-        "urgent": "Instant Real-Time",
-        "executive": "Official FBR Gateway",
-        "validity": "Live System"
+      "slug": "fbr-filer-status-check-cnic",
+      "fullPath": "/tax/fbr-filer-status-check-cnic",
+      "categoryId": "tax",
+      "titleEn": "FBR Filer Status Check by CNIC 2026: ATL Inquiry & Filer vs Non-Filer Tax Rates",
+      "titleUr": "ایف بی آر فائلر سٹیٹس چیک 2026: اے ٹی ایل لسٹ اور فائلر بنام نان فائلر ٹیکس ریٹس",
+      "metaDescriptionEn": "Check FBR filer vs non-filer status online 2026 via CNIC or SMS 9966. Complete 2026 Withholding Tax (WHT) comparison on property, banking, cash withdrawal, and cars.",
+      "metaDescriptionUr": "شناختی کارڈ یا 9966 ایس ایم ایس سے ایف بی آر فائلر سٹیٹس چیک کریں۔ پراپرٹی، گاڑی، بینک منافع اور کیش نکلوانے پر فائلر اور نان فائلر ودہولڈنگ ٹیکس کا مکمل موازنہ۔",
+      "directAnswerEn": "Check your FBR Active Taxpayer List (ATL) status by sending ATL [13-digit CNIC] via SMS to 9966 or checking e.fbr.gov.pk. On-time filing is free; late filers face the Section 182A ATL surcharge of Rs. 25,000 (Individuals), Rs. 50,000 (AOP), or Rs. 100,000 (Companies), and non-filers risk SIM blocking under FBR Income Tax General Orders.",
+      "directAnswerUr": "ایف بی آر فائلر سٹیٹس چیک کرنے کے لیے fbr.gov.pk پر ایکٹو ٹیکس پیئر لسٹ (ATL) دیکھیں یا 9966 پر 'ATL <شناختی کارڈ>' ایس ایم ایس کریں۔ فائلر ہونے سے بینک کیش پر 0 فیصد ٹیکس (نان فائلر پر 0.6 تا 0.9 فیصد)، منافع پر 15 فیصد (نان فائلر 35 فیصد)، اور پراپرٹی خریداری پر 1.5 تا 3 فیصد ٹیکس لگتا ہے جبکہ نان فائلر پر 18.5 فیصد تک ٹیکس عائد ہوتا ہے۔",
+      "lastVerified": "December 17, 2026",
+      "officialSource": {
+          "name": "Federal Board of Revenue (FBR) ATL Portal",
+          "url": "https://fbr.gov.pk/"
       },
-      {
-        "serviceEn": "SMS ATL Verification via 9966",
-        "serviceUr": "ایس ایم ایس 9966 سے تصدیق",
-        "normal": "Standard SMS (~PKR 2)",
-        "urgent": "Instant (5-10 Secs)",
-        "executive": "All Mobile Networks",
-        "validity": "Real-Time"
+      "author": {
+          "name": "Usman Ali Raza",
+          "role": "Taxation & Financial Regulatory Lead"
       },
-      {
-        "serviceEn": "Late ATL Surcharge (Individual Taxpayer)",
-        "serviceUr": "تاخیر سے ریٹرن جمع کروانے پر سرچارج (انفرادی)",
-        "normal": "PKR 1,000",
-        "urgent": "Instant 1Bill CPR",
-        "executive": "Immediate ATL Activation",
-        "validity": "Tax Year 2026"
-      },
-      {
-        "serviceEn": "Late ATL Surcharge (AOP / Partnership)",
-        "serviceUr": "تاخیر سے ریٹرن سرچارج (پارٹنرشپ / فرم)",
-        "normal": "PKR 10,000",
-        "urgent": "Instant 1Bill CPR",
-        "executive": "Immediate ATL Activation",
-        "validity": "Tax Year 2026"
-      },
-      {
-        "serviceEn": "Late ATL Surcharge (Private / Public Co.)",
-        "serviceUr": "تاخیر سے ریٹرن سرچارج (کمپنی)",
-        "normal": "PKR 20,000",
-        "urgent": "Instant 1Bill CPR",
-        "executive": "Immediate ATL Activation",
-        "validity": "Tax Year 2026"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Open FBR Active Taxpayer Inquiry Tool",
-        "titleUr": "ایف بی آر اے ٹی ایل پورٹل کھولیں",
-        "detailEn": "Navigate to fbr.gov.pk -> 'Online Services' -> 'Active Taxpayer List (Income Tax)'.",
-        "detailUr": "ویب سائٹ fbr.gov.pk پر جا کر ایکٹو ٹیکس پیئر انکوائری کھولیں۔"
-      },
-      {
-        "stepNumber": 2,
-        "titleEn": "Select CNIC & Type 13 Digits",
-        "titleUr": "شناختی کارڈ نمبر درج کریں",
-        "detailEn": "Select 'CNIC' as the search parameter and enter your 13-digit CNIC without dashes (e.g. 3520112345671).",
-        "detailUr": "بغیر ڈیش کے 13 ہندسوں کا شناختی کارڈ نمبر لکھیں۔"
-      },
-      {
-        "stepNumber": 3,
-        "titleEn": "Check Verification Date & Active Status",
-        "titleUr": "تصدیق کی تاریخ اور سٹیٹس دیکھیں",
-        "detailEn": "Enter captcha security code and click 'Verify'. Confirm that your status shows in green text as 'Active'.",
-        "detailUr": "سیکیورٹی کوڈ لکھ کر تصدیق کریں اور دیکھیں کہ اسٹیٹس 'Active' ظاہر ہو رہا ہے۔"
-      },
-      {
-        "stepNumber": 4,
-        "titleEn": "If Inactive: Pay ATL Surcharge Challan in Iris",
-        "titleUr": "اگر اسٹیٹس ان ایکٹو ہو تو سرچارج چالان جمع کریں",
-        "detailEn": "Generate an ATL Surcharge PSID in Iris (Form 181 / Challan 1000) and pay via online banking to activate instantly.",
-        "detailUr": "آئرس پورٹل سے 1000 روپے کا اے ٹی ایل سرچارج چالان بنا کر آن لائن بینکنگ سے ادا کریں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "What are the biggest financial penalties of being a Non-Filer in Pakistan in 2026?",
-        "questionUr": "پاکستان میں نان فائلر رہنے کے سب سے بڑے مالی نقصانات اور ٹیکس کٹوتیاں کیا ہیں؟",
-        "answerEn": "Non-filers face punitive withholding tax penalties: 1) Up to 18.5% advance tax when purchasing immovable property (vs 1.5%-3% for filers); 2) 35% tax deducted on bank savings profits (vs 15% for filers); 3) 0.6%-0.9% tax on daily cash withdrawals exceeding PKR 50,000; 4) Triple vehicle registration and token tax rates; and 5) Legal restrictions barring non-filers from purchasing high-value residential or commercial plots.",
-        "answerUr": "نان فائلر پر بھاری ٹیکس کٹوتیاں عائد ہوتی ہیں: 1۔ پراپرٹی خریدنے پر 18.5 فیصد تک ٹیکس (فائلر پر صرف 1.5 تا 3 فیصد)، 2۔ بینک بچت منافع پر 35 فیصد ٹیکس (فائلر پر 15 فیصد)، 3۔ 50 ہزار سے زائد کیش نکلوانے پر کٹوتی، 4۔ گاڑی خریدنے اور ٹوکن پر ٹرپل ٹیکس، اور 5۔ مخصوص مالیت سے زائد پراپرٹی خریدنے پر قانونی پابندی۔"
-      },
-      {
-        "questionEn": "Why is my status showing 'Inactive' on ATL even after I submitted my income tax return?",
-        "questionUr": "انکم ٹیکس ریٹرن جمع کروانے کے بعد بھی پورٹل پر اسٹیٹس 'Inactive' کیوں آ رہا ہے؟",
-        "answerEn": "If you filed your annual income tax return after the statutory deadline (usually September 30 or official FBR extension date), the system requires payment of a Late Filing ATL Surcharge under Section 182A of the Income Tax Ordinance. For individual salaried persons and freelancers, the surcharge is PKR 1,000. Once paid via 1Bill in Iris, your status updates to 'Active' within 24 hours.",
-        "answerUr": "اگر آپ نے آخری تاریخ گزرنے کے بعد ریٹرن فائل کیا ہے تو سیکشن 182A کے تحت 1000 روپے اے ٹی ایل سرچارج (CPR Challan) ادا کرنا ہوگا۔ آن لائن ادائیگی کے 24 گھنٹے کے اندر آپ کا نام خودکار طور پر ایکٹو لسٹ میں شامل ہو جائے گا۔"
-      },
-      {
-        "questionEn": "How do I check my FBR filer status via mobile SMS without internet?",
-        "questionUr": "بغیر انٹرنیٹ موبائل سے ایس ایم ایس کے ذریعے فائلر اسٹیٹس کیسے چیک کریں؟",
-        "answerEn": "Open your mobile SMS app, type 'ATL' followed by a space and your 13-digit CNIC (e.g., ATL 3520112345671), and send the message to 9966. You will receive a direct reply within 10 seconds detailing your Name, NTN, and Active/Inactive status.",
-        "answerUr": "موبائل میسج میں 'ATL' لکھیں، اسپیس دے کر 13 ہندسوں کا شناختی کارڈ نمبر لکھیں اور 9966 پر بھیج دیں۔ 10 سیکنڈ میں نام، این ٹی این اور ایکٹو/ان ایکٹو اسٹیٹس کا جوابی میسج آ جائے گا۔"
-      },
-      {
-        "questionEn": "Can an overseas Pakistani check and maintain active filer status?",
-        "questionUr": "کیا اوورسیز پاکستانی بھی فائلر اسٹیٹس چیک اور ایکٹو رکھ سکتے ہیں؟",
-        "answerEn": "Yes. Non-resident Pakistanis (NICOP/POC holders) can file their nil return or declare foreign remittances under Section 114 to maintain Active Filer status, allowing them to buy property and invest in Roshan Digital Accounts (RDA) without facing non-filer punitive advance taxes.",
-        "answerUr": "جی ہاں! سمندر پار پاکستانی اپنا نل (Nil) ریٹرن یا ترسیلات زر ڈکلیئر کر کے اپنا فائلر اسٹیٹس ایکٹو رکھ سکتے ہیں تاکہ پاکستان میں پراپرٹی خریدنے پر اضافی ٹیکس سے بچ سکیں۔"
-      }
-    ],
-    "contentEn": "## FBR Active Taxpayer List (ATL) & Withholding Tax Guide 2026\nThe **Federal Board of Revenue (FBR)** maintains the computerized **Active Taxpayer List (ATL)**. Under the Finance Act 2026, Pakistan operates a dual-tier tax regime where non-filers (individuals who have not filed their annual income tax returns) face punitive advance withholding tax (WHT) rates on almost every formal financial transaction.\n\n---\n\n## 2026 Concrete Tax Rate Comparison: Filer vs Non-Filer\n\n| Financial Transaction | Relevant Tax Section | Active Filer Rate | Non-Filer Rate (Punitive) | Difference / Penalty |\n| :--- | :--- | :--- | :--- | :--- |\n| **Cash Withdrawal (> PKR 50,000/day)** | Section 231AB | **0% (100% Exempt)** | **0.6% – 0.9%** | Non-filers lose cash on every major bank withdrawal |\n| **Bank Profit / Savings Yield / Behbood** | Section 151 | **15%** | **30% – 35%** | More than double tax deducted from savings profits |\n| **Property Purchase (Buyer Advance Tax)** | Section 236K | **1.5% to 3.0%** | **10.5% to 18.5%** | Non-filers pay massive surcharges & face registry bars |\n| **Property Sale (Seller Capital Value Tax)** | Section 236C | **2.75% to 4.5%** | **8.5% to 11.5%** | Substantial deduction on gross land sale value |\n| **New Vehicle Registration / CC Tax** | Section 231B | **Standard Base Rate** | **200% to 300% (Triple)** | Heavy upfront cash penalty at Excise counter |\n| **Prize Bond & Lottery Winnings** | Section 156 | **15%** | **30%** | Double tax deduction on prize money |\n| **Dividend Income (Stock Market)** | Section 150 | **15%** | **30%** | Double tax on company profit payouts |\n\n---\n\n## 3 Fast Methods to Check Your FBR Filer Status\n\n### Method 1: Instant SMS Check (No Internet Needed)\n1. Open your SMS app.\n2. Type: `ATL [13-digit CNIC without dashes]` (e.g., `ATL 4210112345671`).\n3. Send to **9966**.\n4. You will receive an instant official reply: *\"CNIC: 42101-1234567-1, Name: [Your Name], Status: ACTIVE\"*.\n\n### Method 2: FBR Web Portal ATL Inquiry\n1. Visit `fbr.gov.pk` and click on **Active Taxpayer List (Income Tax)**.\n2. Select Parameter: **CNIC**.\n3. Enter your 13-digit National Identity Number and the on-screen CAPTCHA.\n4. Click **Verify** to view your filing record, return year, and ATL certificate.\n\n### Method 3: FBR Iris Mobile App\nLog into the **Asaan Tax / Iris** mobile app to download your updated **Active Taxpayer Certificate** directly in PDF format.\n\n---\n\n## How to Re-Activate 'Inactive' Status (Late Surcharge Guide)\nIf your status displays as 'Inactive' after submitting a late tax return:\n1. Log into your account at `iris.fbr.gov.pk`.\n2. Click on **e-Payments** > **Create Payment** > **Income Tax (ATL Surcharge)**.\n3. Select Tax Year **2026** and enter CPR amount: **PKR 1,000** for individuals.\n4. Generate the 17-digit PSID and pay via your mobile banking app (1Bill > 1Link).\n5. Your ATL status will automatically convert to **ACTIVE** within 24 hours.",
-    "contentUr": "## ایف بی آر فائلر بمقابلہ نان فائلر ٹیکس ریٹس گائیڈ 2026\nایف بی آر ایکٹو ٹیکس پیئر لسٹ (ATL) میں شامل ہونے کے مالی فوائد اور نان فائلر کے نقصانات کا موازنہ۔\n\n### 2026 میں فائلر اور نان فائلر ودہولڈنگ ٹیکس ریٹس\n- **کیش نکلوانا (50 ہزار سے زائد)**: فائلر پر 0 فیصد (مفت) جبکہ نان فائلر پر 0.6 تا 0.9 فیصد ٹیکس۔\n- **بینک منافع و بچت**: فائلر 15 فیصد جبکہ نان فائلر 35 فیصد ٹیکس ادا کرتا ہے۔\n- **پراپرٹی خریداری**: فائلر 1.5 تا 3 فیصد جبکہ نان فائلر 10.5 تا 18.5 فیصد ٹیکس دیتا ہے۔\n- **گاڑی رجسٹریشن**: نان فائلر پر فائلر کی نسبت تین گنا زیادہ ٹیکس عائد ہوتا ہے۔\n\n### ان ایکٹو (Inactive) اسٹیٹس ایکٹو کرنے کا طریقہ\nاگر تاخیر سے ریٹرن جمع کروایا ہو تو آئرس پورٹل سے 1000 روپے کا اے ٹی ایل سرچارج چالان جمع کروا کر اپنا اسٹیٹس فوری ایکٹو کریں۔",
-    "relatedSlugs": [
-      "/tax/how-to-become-tax-filer-pakistan-2026",
-      "/tax/income-tax-calculator-salaried-2026",
-      "/tax/fbr-active-taxpayer-status-helper-2026",
-      "/tax/fbr-property-valuation-tables-explained-2026",
-      "/tax/fbr-pos-invoicing-prize-scheme"
-    ]
+      "feeStructure": [
+          {
+              "serviceEn": "Online FBR ATL Web Check",
+              "serviceUr": "آن لائن فائلر سٹیٹس چیک (ویب)",
+              "normal": "100% FREE",
+              "urgent": "Instant Real-Time",
+              "executive": "Official FBR Gateway",
+              "validity": "Live System"
+          },
+          {
+              "serviceEn": "SMS ATL Verification via 9966",
+              "serviceUr": "ایس ایم ایس 9966 سے تصدیق",
+              "normal": "Standard SMS (~PKR 2)",
+              "urgent": "Instant (5-10 Secs)",
+              "executive": "All Mobile Networks",
+              "validity": "Real-Time"
+          },
+          {
+              "serviceEn": "Late ATL Surcharge (Individual Taxpayer)",
+              "serviceUr": "تاخیر سے ریٹرن جمع کروانے پر سرچارج (انفرادی)",
+              "normal": "PKR 1,000",
+              "urgent": "Instant 1Bill CPR",
+              "executive": "Immediate ATL Activation",
+              "validity": "Tax Year 2026"
+          },
+          {
+              "serviceEn": "Late ATL Surcharge (AOP / Partnership)",
+              "serviceUr": "تاخیر سے ریٹرن سرچارج (پارٹنرشپ / فرم)",
+              "normal": "PKR 10,000",
+              "urgent": "Instant 1Bill CPR",
+              "executive": "Immediate ATL Activation",
+              "validity": "Tax Year 2026"
+          },
+          {
+              "serviceEn": "Late ATL Surcharge (Private / Public Co.)",
+              "serviceUr": "تاخیر سے ریٹرن سرچارج (کمپنی)",
+              "normal": "PKR 20,000",
+              "urgent": "Instant 1Bill CPR",
+              "executive": "Immediate ATL Activation",
+              "validity": "Tax Year 2026"
+          }
+      ],
+      "steps": [
+          {
+              "stepNumber": 1,
+              "titleEn": "Open FBR Active Taxpayer Inquiry Tool",
+              "titleUr": "ایف بی آر اے ٹی ایل پورٹل کھولیں",
+              "detailEn": "Navigate to fbr.gov.pk -> 'Online Services' -> 'Active Taxpayer List (Income Tax)'.",
+              "detailUr": "ویب سائٹ fbr.gov.pk پر جا کر ایکٹو ٹیکس پیئر انکوائری کھولیں۔"
+          },
+          {
+              "stepNumber": 2,
+              "titleEn": "Select CNIC & Type 13 Digits",
+              "titleUr": "شناختی کارڈ نمبر درج کریں",
+              "detailEn": "Select 'CNIC' as the search parameter and enter your 13-digit CNIC without dashes (e.g. 3520112345671).",
+              "detailUr": "بغیر ڈیش کے 13 ہندسوں کا شناختی کارڈ نمبر لکھیں۔"
+          },
+          {
+              "stepNumber": 3,
+              "titleEn": "Check Verification Date & Active Status",
+              "titleUr": "تصدیق کی تاریخ اور سٹیٹس دیکھیں",
+              "detailEn": "Enter captcha security code and click 'Verify'. Confirm that your status shows in green text as 'Active'.",
+              "detailUr": "سیکیورٹی کوڈ لکھ کر تصدیق کریں اور دیکھیں کہ اسٹیٹس 'Active' ظاہر ہو رہا ہے۔"
+          },
+          {
+              "stepNumber": 4,
+              "titleEn": "If Inactive: Pay ATL Surcharge Challan in Iris",
+              "titleUr": "اگر اسٹیٹس ان ایکٹو ہو تو سرچارج چالان جمع کریں",
+              "detailEn": "Generate an ATL Surcharge PSID in Iris (Form 181 / Challan 1000) and pay via online banking to activate instantly.",
+              "detailUr": "آئرس پورٹل سے 1000 روپے کا اے ٹی ایل سرچارج چالان بنا کر آن لائن بینکنگ سے ادا کریں۔"
+          }
+      ],
+      "faqs": [
+          {
+              "questionEn": "What are the biggest financial penalties of being a Non-Filer in Pakistan in 2026?",
+              "questionUr": "پاکستان میں نان فائلر رہنے کے سب سے بڑے مالی نقصانات اور ٹیکس کٹوتیاں کیا ہیں؟",
+              "answerEn": "Non-filers face punitive withholding tax penalties: 1) Up to 18.5% advance tax when purchasing immovable property (vs 1.5%-3% for filers); 2) 35% tax deducted on bank savings profits (vs 15% for filers); 3) 0.6%-0.9% tax on daily cash withdrawals exceeding PKR 50,000; 4) Triple vehicle registration and token tax rates; and 5) Legal restrictions barring non-filers from purchasing high-value residential or commercial plots.",
+              "answerUr": "نان فائلر پر بھاری ٹیکس کٹوتیاں عائد ہوتی ہیں: 1۔ پراپرٹی خریدنے پر 18.5 فیصد تک ٹیکس (فائلر پر صرف 1.5 تا 3 فیصد)، 2۔ بینک بچت منافع پر 35 فیصد ٹیکس (فائلر پر 15 فیصد)، 3۔ 50 ہزار سے زائد کیش نکلوانے پر کٹوتی، 4۔ گاڑی خریدنے اور ٹوکن پر ٹرپل ٹیکس، اور 5۔ مخصوص مالیت سے زائد پراپرٹی خریدنے پر قانونی پابندی۔"
+          },
+          {
+              "questionEn": "Why is my status showing 'Inactive' on ATL even after I submitted my income tax return?",
+              "questionUr": "انکم ٹیکس ریٹرن جمع کروانے کے بعد بھی پورٹل پر اسٹیٹس 'Inactive' کیوں آ رہا ہے؟",
+              "answerEn": "If you filed your annual income tax return after the statutory deadline (usually September 30 or official FBR extension date), the system requires payment of a Late Filing ATL Surcharge under Section 182A of the Income Tax Ordinance. For individual salaried persons and freelancers, the surcharge is PKR 1,000. Once paid via 1Bill in Iris, your status updates to 'Active' within 24 hours.",
+              "answerUr": "اگر آپ نے آخری تاریخ گزرنے کے بعد ریٹرن فائل کیا ہے تو سیکشن 182A کے تحت 1000 روپے اے ٹی ایل سرچارج (CPR Challan) ادا کرنا ہوگا۔ آن لائن ادائیگی کے 24 گھنٹے کے اندر آپ کا نام خودکار طور پر ایکٹو لسٹ میں شامل ہو جائے گا۔"
+          },
+          {
+              "questionEn": "How do I check my FBR filer status via mobile SMS without internet?",
+              "questionUr": "بغیر انٹرنیٹ موبائل سے ایس ایم ایس کے ذریعے فائلر اسٹیٹس کیسے چیک کریں؟",
+              "answerEn": "Open your mobile SMS app, type 'ATL' followed by a space and your 13-digit CNIC (e.g., ATL 3520112345671), and send the message to 9966. You will receive a direct reply within 10 seconds detailing your Name, NTN, and Active/Inactive status.",
+              "answerUr": "موبائل میسج میں 'ATL' لکھیں، اسپیس دے کر 13 ہندسوں کا شناختی کارڈ نمبر لکھیں اور 9966 پر بھیج دیں۔ 10 سیکنڈ میں نام، این ٹی این اور ایکٹو/ان ایکٹو اسٹیٹس کا جوابی میسج آ جائے گا۔"
+          },
+          {
+              "questionEn": "Can an overseas Pakistani check and maintain active filer status?",
+              "questionUr": "کیا اوورسیز پاکستانی بھی فائلر اسٹیٹس چیک اور ایکٹو رکھ سکتے ہیں؟",
+              "answerEn": "Yes. Non-resident Pakistanis (NICOP/POC holders) can file their nil return or declare foreign remittances under Section 114 to maintain Active Filer status, allowing them to buy property and invest in Roshan Digital Accounts (RDA) without facing non-filer punitive advance taxes.",
+              "answerUr": "جی ہاں! سمندر پار پاکستانی اپنا نل (Nil) ریٹرن یا ترسیلات زر ڈکلیئر کر کے اپنا فائلر اسٹیٹس ایکٹو رکھ سکتے ہیں تاکہ پاکستان میں پراپرٹی خریدنے پر اضافی ٹیکس سے بچ سکیں۔"
+          }
+      ],
+      "contentEn": "## FBR Active Taxpayer List (ATL) & Withholding Tax Guide 2026\nThe **Federal Board of Revenue (FBR)** maintains the computerized **Active Taxpayer List (ATL)**. Under the Finance Act 2026, Pakistan operates a dual-tier tax regime where non-filers (individuals who have not filed their annual income tax returns) face punitive advance withholding tax (WHT) rates on almost every formal financial transaction.\n\n---\n\n## 2026 Concrete Tax Rate Comparison: Filer vs Non-Filer\n\n| Financial Transaction | Relevant Tax Section | Active Filer Rate | Non-Filer Rate (Punitive) | Difference / Penalty |\n| :--- | :--- | :--- | :--- | :--- |\n| **Cash Withdrawal (> PKR 50,000/day)** | Section 231AB | **0% (100% Exempt)** | **0.6% – 0.9%** | Non-filers lose cash on every major bank withdrawal |\n| **Bank Profit / Savings Yield / Behbood** | Section 151 | **15%** | **30% – 35%** | More than double tax deducted from savings profits |\n| **Property Purchase (Buyer Advance Tax)** | Section 236K | **1.5% to 3.0%** | **10.5% to 18.5%** | Non-filers pay massive surcharges & face registry bars |\n| **Property Sale (Seller Capital Value Tax)** | Section 236C | **2.75% to 4.5%** | **8.5% to 11.5%** | Substantial deduction on gross land sale value |\n| **New Vehicle Registration / CC Tax** | Section 231B | **Standard Base Rate** | **200% to 300% (Triple)** | Heavy upfront cash penalty at Excise counter |\n| **Prize Bond & Lottery Winnings** | Section 156 | **15%** | **30%** | Double tax deduction on prize money |\n| **Dividend Income (Stock Market)** | Section 150 | **15%** | **30%** | Double tax on company profit payouts |\n\n---\n\n## 3 Fast Methods to Check Your FBR Filer Status\n\n### Method 1: Instant SMS Check (No Internet Needed)\n1. Open your SMS app.\n2. Type: `ATL [13-digit CNIC without dashes]` (e.g., `ATL 4210112345671`).\n3. Send to **9966**.\n4. You will receive an instant official reply: *\"CNIC: 42101-1234567-1, Name: [Your Name], Status: ACTIVE\"*.\n\n### Method 2: FBR Web Portal ATL Inquiry\n1. Visit `fbr.gov.pk` and click on **Active Taxpayer List (Income Tax)**.\n2. Select Parameter: **CNIC**.\n3. Enter your 13-digit National Identity Number and the on-screen CAPTCHA.\n4. Click **Verify** to view your filing record, return year, and ATL certificate.\n\n### Method 3: FBR Iris Mobile App\nLog into the **Asaan Tax / Iris** mobile app to download your updated **Active Taxpayer Certificate** directly in PDF format.\n\n---\n\n## How to Re-Activate 'Inactive' Status (Late Surcharge Guide)\nIf your status displays as 'Inactive' after submitting a late tax return:\n1. Log into your account at `iris.fbr.gov.pk`.\n2. Click on **e-Payments** > **Create Payment** > **Income Tax (ATL Surcharge)**.\n3. Select Tax Year **2026** and enter CPR amount: **Rs. 25,000** for individuals.\n4. Generate the 17-digit PSID and pay via your mobile banking app (1Bill > 1Link).\n5. Your ATL status will automatically convert to **ACTIVE** within 24 hours.\n\n### Updated Section 182A ATL Late-Filing Surcharge & SIM Block Rules (2026)\n\nUnder the updated Finance Act **Section 182A**, the legacy Rs. 1,000 ATL restoration fee has been replaced with **Rs. 25,000 for Individuals**, **Rs. 50,000 for Associations of Persons (AOP)**, and **Rs. 100,000 for Companies**. Filing before the FBR deadline avoids this surcharge completely.\n\nIf your CNIC appears on an FBR **Income Tax General Order (ITGO)** list for non-filing, telecom operators may block your mobile SIMs until you submit your return on [iris.fbr.gov.pk](https://iris.fbr.gov.pk/) and verify active ATL status via **9966**.",
+      "contentUr": "## ایف بی آر فائلر بمقابلہ نان فائلر ٹیکس ریٹس گائیڈ 2026\nایف بی آر ایکٹو ٹیکس پیئر لسٹ (ATL) میں شامل ہونے کے مالی فوائد اور نان فائلر کے نقصانات کا موازنہ۔\n\n### 2026 میں فائلر اور نان فائلر ودہولڈنگ ٹیکس ریٹس\n- **کیش نکلوانا (50 ہزار سے زائد)**: فائلر پر 0 فیصد (مفت) جبکہ نان فائلر پر 0.6 تا 0.9 فیصد ٹیکس۔\n- **بینک منافع و بچت**: فائلر 15 فیصد جبکہ نان فائلر 35 فیصد ٹیکس ادا کرتا ہے۔\n- **پراپرٹی خریداری**: فائلر 1.5 تا 3 فیصد جبکہ نان فائلر 10.5 تا 18.5 فیصد ٹیکس دیتا ہے۔\n- **گاڑی رجسٹریشن**: نان فائلر پر فائلر کی نسبت تین گنا زیادہ ٹیکس عائد ہوتا ہے۔\n\n### ان ایکٹو (Inactive) اسٹیٹس ایکٹو کرنے کا طریقہ\nاگر تاخیر سے ریٹرن جمع کروایا ہو تو آئرس پورٹل سے 1000 روپے کا اے ٹی ایل سرچارج چالان جمع کروا کر اپنا اسٹیٹس فوری ایکٹو کریں۔",
+      "relatedSlugs": [
+          "/tax/how-to-become-tax-filer-pakistan-2026",
+          "/tax/income-tax-on-salary-slabs-calculator-pakistan-2026",
+          "/tax/fbr-filer-status-check-cnic",
+          "/tax/fbr-property-valuation-tables-explained-2026",
+          "/tax/fbr-pos-invoicing-prize-scheme"
+      ]
   },
   "how-to-become-tax-filer-pakistan-2026": {
       "slug": "how-to-become-tax-filer-pakistan-2026",
@@ -11185,7 +10753,7 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/tax/how-to-become-tax-filer-pakistan-2026",
       "/tax/withholding-tax-rates-filers-non-filers",
-      "/tax/fbr-active-taxpayer-atl-check-sim-block-2026",
+      "/tax/fbr-filer-status-check-cnic",
       "/tax/fbr-pos-invoicing-prize-scheme",
       "/tax/fbr-bank-account-tax-deduction"
     ]
@@ -11363,7 +10931,7 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/overseas/overseas-nadra-passport-services-pak-id-online",
       "/overseas/nicop-mandatory-entry-rules-2026",
-      "/overseas/nicop-fee-usa-uk-saudi-uae-2026",
+      "/nadra/nicop-fee-calculator",
       "/overseas/poc-card-pakistan-apply-online",
       "/overseas/pakistan-evisa-foreign-visitors-guide-2026"
     ]
@@ -11456,7 +11024,7 @@ export const ARTICLES: Record<string, Article> = {
       "/overseas/nicop-renewal-from-abroad",
       "/overseas/overseas-pakistani-bank-account-nrp",
       "/overseas/pakistan-evisa-foreign-visitors-guide-2026",
-      "/overseas/power-of-attorney-attestation-overseas"
+      "/legal/power-of-attorney-online-overseas-pakistanis-2026"
     ]
   },
   "intiqal-registration-online-punjab": {
@@ -11652,71 +11220,71 @@ export const ARTICLES: Record<string, Article> = {
     ]
   },
   "patwari-record-online-check": {
-    "slug": "patwari-record-online-check",
-    "fullPath": "/property/patwari-record-online-check",
-    "categoryId": "property",
-    "titleEn": "Patwari Record Online Check – Computerized Fard Malkiat Download",
-    "titleUr": "پٹوار ریکارڈ آن لائن چیک – کمپیوٹرائزڈ فرد ملکیت ڈاؤن لوڈ",
-    "metaDescriptionEn": "Download computerized Fard Malkiat (فرد ملکیت) online in Pakistan for property sale, electricity connection, and court bail via Arazi Record Center (ARC).",
-    "metaDescriptionUr": "پنجاب و سندھ میں کمپیوٹرائزڈ فرد ملکیت آن لائن حاصل کرنے کا طریقہ۔ بجلی میٹر، ضمانت اور بیع کے لیے بااعتماد فرد ڈاؤن لوڈ کریں۔",
-    "directAnswerEn": "Computerized Fard Malkiat (Land Ownership Certificate) can be downloaded directly online through the PLRA digital portal or mobile app (Dastak / PLRA Mobile). For a certified official Fard with QR security code, users can book an appointment at any computerized Arazi Record Center (ARC), pay the standard PKR 300 government fee, and receive the Fard in 10 minutes.",
-    "directAnswerUr": "کمپیوٹرائزڈ فرد ملکیت پی ایل آر اے کی ویب سائٹ یا قریبی اراضی ریکارڈ سنٹر سے حاصل کی جا سکتی ہے۔ سرکاری فیس 300 روپے ادا کر کے 10 منٹ میں تصدیق شدہ فرد برائے بیع، ضمانت یا یوٹیلیٹی کنکشن حاصل کریں۔",
-    "lastVerified": "September 9, 2026",
-    "officialSource": {
-      "name": "PLRA Fard Issuance Service",
-      "url": "https://punjab-zameen.gov.pk/"
-    },
-    "author": {
-      "name": "Usman Ali Raza",
-      "role": "Financial & Loan Scheme Desk Lead"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "Official Computerized Fard",
-        "serviceUr": "کمپیوٹرائزڈ فرد سرکاری فیس",
-        "normal": "PKR 300 / Page",
-        "urgent": "Instant QR Issuance",
-        "executive": "ARC Center / App",
-        "validity": "30 Days"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Select Purpose of Fard",
-        "titleUr": "فرد کا مقصد منتخب کریں",
-        "detailEn": "Choose between 'Baye' (Sale), 'Bail' (Zamanat), or 'Information'.",
-        "detailUr": "فرد کا مقصد برائے بیع یا ضمانت بتائیں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "How long is an official Fard valid for property transfer?",
-        "questionUr": "فرد برائے بیع کتنے دن تک کارآمد ہوتی ہے؟",
-        "answerEn": "A Fard issued for property sale (Baye) is officially valid for 30 calendar days from the date of QR issuance.",
-        "answerUr": "بیع کے لیے جاری کردہ فرد 30 دن تک کارآمد ہوتی ہے۔"
+      "slug": "patwari-record-online-check",
+      "fullPath": "/property/patwari-record-online-check",
+      "categoryId": "property",
+      "titleEn": "PLRA Punjab Land Record (Fard) Check Online 2026 & Arazi Fees",
+      "titleUr": "پٹوار ریکارڈ آن لائن چیک – کمپیوٹرائزڈ فرد ملکیت ڈاؤن لوڈ",
+      "metaDescriptionEn": "Download computerized Fard Malkiat (فرد ملکیت) online in Pakistan for property sale, electricity connection, and court bail via Arazi Record Center (ARC).",
+      "metaDescriptionUr": "پنجاب و سندھ میں کمپیوٹرائزڈ فرد ملکیت آن لائن حاصل کرنے کا طریقہ۔ بجلی میٹر، ضمانت اور بیع کے لیے بااعتماد فرد ڈاؤن لوڈ کریں۔",
+      "directAnswerEn": "Verify computerized land ownership (Fard) and mutation (Intiqal) status in Punjab online via punjab-zameen.gov.pk or the Punjab Zameen App. Official PLRA service charges are PKR 900 for an Ordinary Fard / Land Record Copy and PKR 4,000 for Express Service at Arazi Record Centers (ARCs), excluding applicable stamp/mutation duties.",
+      "directAnswerUr": "کمپیوٹرائزڈ فرد ملکیت پی ایل آر اے کی ویب سائٹ یا قریبی اراضی ریکارڈ سنٹر سے حاصل کی جا سکتی ہے۔ سرکاری فیس 300 روپے ادا کر کے 10 منٹ میں تصدیق شدہ فرد برائے بیع، ضمانت یا یوٹیلیٹی کنکشن حاصل کریں۔",
+      "lastVerified": "December 17, 2026",
+      "officialSource": {
+          "name": "PLRA Fard Issuance Service",
+          "url": "https://punjab-zameen.gov.pk/"
       },
-      {
-        "questionEn": "Which official portal or helpline should citizens use for Patwari Record Online Check?",
-        "questionUr": "اس سروس کے لیے کون سا آفیشل پورٹل یا ہیلپ لائن استعمال کریں؟",
-        "answerEn": "Citizens should exclusively use verified government portals (such as NADRA, DGIP, FBR, or Provincial Government sites) or contact the official toll-free civic helplines cited in this article.",
-        "answerUr": "شہری صرف سرکاری پورٹلز اور منظور شدہ ہیلپ لائنز پر ہی رابطہ کریں۔"
+      "author": {
+          "name": "Usman Ali Raza",
+          "role": "Financial & Loan Scheme Desk Lead"
       },
-      {
-        "questionEn": "What essential documents are mandatory for verification?",
-        "questionUr": "تصدیق کے لیے کون سے ضروری کاغذات درکار ہیں؟",
-        "answerEn": "Mandatory documents typically include an original valid CNIC/Smart Card, proof of residence (utility bills/rent agreement), and biometric verification at the designated government facilitation center.",
-        "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
-      }
-    ],
-    "contentEn": "Guide to checking and obtaining computerized Patwari Fard online.",
-    "contentUr": "کمپیوٹرائزڈ فرد ملکیت حاصل کرنے کی معلومات۔",
-    "relatedSlugs": [
-      "/property/intiqal-registration-online-punjab",
-      "/property/registry-vs-intiqal-difference",
-      "/property/housing-society-noc-verification",
-      "/property/stamp-duty-challan-32a-online-payment"
-    ]
+      "feeStructure": [
+          {
+              "serviceEn": "Official Computerized Fard",
+              "serviceUr": "کمپیوٹرائزڈ فرد سرکاری فیس",
+              "normal": "PKR 300 / Page",
+              "urgent": "Instant QR Issuance",
+              "executive": "ARC Center / App",
+              "validity": "30 Days"
+          }
+      ],
+      "steps": [
+          {
+              "stepNumber": 1,
+              "titleEn": "Select Purpose of Fard",
+              "titleUr": "فرد کا مقصد منتخب کریں",
+              "detailEn": "Choose between 'Baye' (Sale), 'Bail' (Zamanat), or 'Information'.",
+              "detailUr": "فرد کا مقصد برائے بیع یا ضمانت بتائیں۔"
+          }
+      ],
+      "faqs": [
+          {
+              "questionEn": "How long is an official Fard valid for property transfer?",
+              "questionUr": "فرد برائے بیع کتنے دن تک کارآمد ہوتی ہے؟",
+              "answerEn": "A Fard issued for property sale (Baye) is officially valid for 30 calendar days from the date of QR issuance.",
+              "answerUr": "بیع کے لیے جاری کردہ فرد 30 دن تک کارآمد ہوتی ہے۔"
+          },
+          {
+              "questionEn": "Which official portal or helpline should citizens use for Patwari Record Online Check?",
+              "questionUr": "اس سروس کے لیے کون سا آفیشل پورٹل یا ہیلپ لائن استعمال کریں؟",
+              "answerEn": "Citizens should exclusively use verified government portals (such as NADRA, DGIP, FBR, or Provincial Government sites) or contact the official toll-free civic helplines cited in this article.",
+              "answerUr": "شہری صرف سرکاری پورٹلز اور منظور شدہ ہیلپ لائنز پر ہی رابطہ کریں۔"
+          },
+          {
+              "questionEn": "What essential documents are mandatory for verification?",
+              "questionUr": "تصدیق کے لیے کون سے ضروری کاغذات درکار ہیں؟",
+              "answerEn": "Mandatory documents typically include an original valid CNIC/Smart Card, proof of residence (utility bills/rent agreement), and biometric verification at the designated government facilitation center.",
+              "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
+          }
+      ],
+      "contentEn": "## Checking Computerized Land Records (Fard & Intiqal) via PLRA\n\nThe **Punjab Land Records Authority (PLRA)** has digitized land ownership across Punjab's tehsils via **punjab-zameen.gov.pk** and **Arazi Record Centers (ARCs)**, replacing manual patwari registers for computerized mauzas.\n\n### Official PLRA Service Charges (Verified 2026)\n\n| Service | Verified PLRA Fee | Channel |\n|---|---|---|\n| **Ordinary Fard / Land Record Copy** | **PKR 900** | Arazi Record Center / e-Khidmat |\n| **Express Service Copy** | **PKR 4,000** | Arazi Record Center (Priority) |\n| **Online Ownership / Mutation Check** | **Free** | [punjab-zameen.gov.pk](https://www.punjab-zameen.gov.pk/) / Punjab Zameen App |\n\n*Note: Government Board of Revenue (BOR) stamp duties and mutation (*intiqal*) fees apply separately depending on transaction value.*",
+      "contentUr": "کمپیوٹرائزڈ فرد ملکیت حاصل کرنے کی معلومات۔",
+      "relatedSlugs": [
+          "/property/intiqal-registration-online-punjab",
+          "/property/registry-vs-intiqal-difference",
+          "/property/housing-society-noc-verification",
+          "/property/stamp-duty-challan-32a-online-payment"
+      ]
   },
   "property-tax-calculator-pakistan-2026": {
     "slug": "property-tax-calculator-pakistan-2026",
@@ -11788,7 +11356,7 @@ export const ARTICLES: Record<string, Article> = {
     "contentUr": "پراپرٹی ٹیکس کے سلیب اور حساب لگانے کا طریقہ۔",
     "relatedSlugs": [
       "/property/intiqal-registration-online-punjab",
-      "/traffic/token-tax-calculator-2026",
+      "/traffic/token-tax-check",
       "/property/property-mutation-check-by-cnic",
       "/property/stamp-duty-challan-32a-online-payment"
     ]
@@ -12679,7 +12247,7 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/business/company-name-availability-checker-2026",
       "/business/trademark-registration-pakistan-ipo-guide-2026",
-      "/business/pseb-freelancer-registration-tax-benefits-2026",
+      "/business/pseb-freelancer-it-company-registration",
       "/business/pseb-freelancer-it-company-registration"
     ]
   },
@@ -12776,7 +12344,7 @@ export const ARTICLES: Record<string, Article> = {
     "contentUr": "آئی پی او پاکستان کے تحت ٹریڈ مارک رجسٹریشن کی مکمل قانونی رہنمائی۔",
     "relatedSlugs": [
       "/business/secp-company-registration-online-2026",
-      "/business/pseb-freelancer-registration-tax-benefits-2026",
+      "/business/pseb-freelancer-it-company-registration",
       "/business/sole-proprietorship-ntn-registration",
       "/business/pseb-freelancer-it-company-registration",
       "/business/import-export-license-weboc-registration"
@@ -12910,7 +12478,7 @@ export const ARTICLES: Record<string, Article> = {
     "contentEn": "Comprehensive guide to small enterprise registration in Pakistan.",
     "contentUr": "پاکستان میں چھوٹے کاروبار کی قانونی رجسٹریشن کا طریقہ۔",
     "relatedSlugs": [
-      "/loans/pm-youth-loan-scheme",
+      "/loans/kamyab-jawan-program",
       "/business/secp-company-registration-online-2026",
       "/business/import-export-license-weboc-registration"
     ]
@@ -13048,70 +12616,70 @@ export const ARTICLES: Record<string, Article> = {
     ]
   },
   "pseb-freelancer-it-company-registration": {
-    "slug": "pseb-freelancer-it-company-registration",
-    "fullPath": "/business/pseb-freelancer-it-company-registration",
-    "categoryId": "business",
-    "titleEn": "PSEB Freelancer & IT Company Registration for 100% Tax Relief",
-    "titleUr": "پی ایس ای بی (PSEB) فری لانسر اور آئی ٹی کمپنی رجسٹریشن 2026",
-    "metaDescriptionEn": "Register with Pakistan Software Export Board (PSEB) to enjoy 0.25% reduced export tax, subsidized foreign office space, commercial forex accounts, and visa facilitation.",
-    "metaDescriptionUr": "پاکستان سافٹ ویئر ایکسپورٹ بورڈ میں فری لانسرز اور سافٹ ویئر ہاؤسز کی رجسٹریشن کا طریقہ۔ 100% ٹیکس چھوٹ اور فارن کرنسی اکاؤنٹ کی سہولیات۔",
-    "directAnswerEn": "The Pakistan Software Export Board (PSEB) under the Ministry of IT facilitates IT exporters and software freelancers. Registering at pseb.org.pk entitles developers to a concessionary 0.25% export withholding tax under Section 154A of Income Tax Ordinance, special foreign currency accounts holding up to 50% export proceeds, and subsidized tech park spaces.",
-    "directAnswerUr": "پاکستان سافٹ ویئر ایکسپورٹ بورڈ (PSEB) میں رجسٹریشن کے ذریعے آئی ٹی فری لانسرز اور کمپنیوں کو صرف 0.25% فائنل ٹیکس کی قانونی سہولت، بینکوں میں 50% ڈالر رکھنے کی اجازت اور بین الاقوامی ادائیگیوں میں آسانی فراہم کی جاتی ہے۔",
-    "lastVerified": "August 28, 2026",
-    "officialSource": {
-      "name": "Pakistan Software Export Board (PSEB)",
-      "url": "https://pseb.org.pk/"
-    },
-    "author": {
-      "name": "Usman Ali Raza",
-      "role": "Financial & Loan Scheme Desk Lead"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "Individual Freelancer PSEB Registration",
-        "serviceUr": "فری لانسر رجسٹریشن فیس",
-        "normal": "PKR 1,000 / Yr",
-        "urgent": "Digital Certificate",
-        "executive": "PSEB Portal",
-        "validity": "1 Year"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Submit Profile on PSEB Portal",
-        "titleUr": "آن لائن پورٹل پر اپلائی کریں",
-        "detailEn": "Provide CNIC, Upwork/Fiverr proof, and PRC bank certificates on pseb.org.pk.",
-        "detailUr": "شناختی کارڈ اور فری لانسنگ پروف اپلوڈ کریں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "What is the tax rate on IT export remittances for PSEB registered freelancers?",
-        "questionUr": "رجسٹرڈ فری لانسر کا ٹیکس کتنا ہے؟",
-        "answerEn": "PSEB registered IT exporters pay a nominal 0.25% final withholding tax upon receiving inward foreign bank remittances.",
-        "answerUr": "صرف 0.25% برائے نام ٹیکس منہا ہوتا ہے۔"
+      "slug": "pseb-freelancer-it-company-registration",
+      "fullPath": "/business/pseb-freelancer-it-company-registration",
+      "categoryId": "business",
+      "titleEn": "PSEB Freelancer & IT Company Registration 2026 (0.25% Tax Rate)",
+      "titleUr": "پی ایس ای بی (PSEB) فری لانسر اور آئی ٹی کمپنی رجسٹریشن 2026",
+      "metaDescriptionEn": "Register with Pakistan Software Export Board (PSEB) to enjoy 0.25% reduced export tax, subsidized foreign office space, commercial forex accounts, and visa facilitation.",
+      "metaDescriptionUr": "پاکستان سافٹ ویئر ایکسپورٹ بورڈ میں فری لانسرز اور سافٹ ویئر ہاؤسز کی رجسٹریشن کا طریقہ۔ 100% ٹیکس چھوٹ اور فارن کرنسی اکاؤنٹ کی سہولیات۔",
+      "directAnswerEn": "Registering as an IT/ITeS freelancer or software company with the Pakistan Software Export Board (PSEB) at techdestination.com reduces your Section 154A export remittance tax from 1% to 0.25% (extended through Tax Year 2029). Annual freelancer registration is PKR 1,000, and requires an FBR NTN plus PRC-backed bank remittances.",
+      "directAnswerUr": "پاکستان سافٹ ویئر ایکسپورٹ بورڈ (PSEB) میں رجسٹریشن کے ذریعے آئی ٹی فری لانسرز اور کمپنیوں کو صرف 0.25% فائنل ٹیکس کی قانونی سہولت، بینکوں میں 50% ڈالر رکھنے کی اجازت اور بین الاقوامی ادائیگیوں میں آسانی فراہم کی جاتی ہے۔",
+      "lastVerified": "December 17, 2026",
+      "officialSource": {
+          "name": "Pakistan Software Export Board (PSEB)",
+          "url": "https://pseb.org.pk/"
       },
-      {
-        "questionEn": "Which official portal or helpline should citizens use for PSEB Freelancer & IT Company Registration for 100% Tax Relief?",
-        "questionUr": "اس سروس کے لیے کون سا آفیشل پورٹل یا ہیلپ لائن استعمال کریں؟",
-        "answerEn": "Citizens should exclusively use verified government portals (such as NADRA, DGIP, FBR, or Provincial Government sites) or contact the official toll-free civic helplines cited in this article.",
-        "answerUr": "شہری صرف سرکاری پورٹلز اور منظور شدہ ہیلپ لائنز پر ہی رابطہ کریں۔"
+      "author": {
+          "name": "Usman Ali Raza",
+          "role": "Financial & Loan Scheme Desk Lead"
       },
-      {
-        "questionEn": "What essential documents are mandatory for verification?",
-        "questionUr": "تصدیق کے لیے کون سے ضروری کاغذات درکار ہیں؟",
-        "answerEn": "Mandatory documents typically include an original valid CNIC/Smart Card, proof of residence (utility bills/rent agreement), and biometric verification at the designated government facilitation center.",
-        "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
-      }
-    ],
-    "contentEn": "Guide on PSEB registration and tax benefits for freelancers in Pakistan.",
-    "contentUr": "فری لانسرز کے لیے پی ایس ای بی رجسٹریشن کے فوائد۔",
-    "relatedSlugs": [
-      "/tax/income-tax-return-filing-guide",
-      "/business/how-to-register-small-business-pakistan",
-      "/business/trade-license-application-guide"
-    ]
+      "feeStructure": [
+          {
+              "serviceEn": "Individual Freelancer PSEB Registration",
+              "serviceUr": "فری لانسر رجسٹریشن فیس",
+              "normal": "PKR 1,000 / Yr",
+              "urgent": "Digital Certificate",
+              "executive": "PSEB Portal",
+              "validity": "1 Year"
+          }
+      ],
+      "steps": [
+          {
+              "stepNumber": 1,
+              "titleEn": "Submit Profile on PSEB Portal",
+              "titleUr": "آن لائن پورٹل پر اپلائی کریں",
+              "detailEn": "Provide CNIC, Upwork/Fiverr proof, and PRC bank certificates on pseb.org.pk.",
+              "detailUr": "شناختی کارڈ اور فری لانسنگ پروف اپلوڈ کریں۔"
+          }
+      ],
+      "faqs": [
+          {
+              "questionEn": "What is the tax rate on IT export remittances for PSEB registered freelancers?",
+              "questionUr": "رجسٹرڈ فری لانسر کا ٹیکس کتنا ہے؟",
+              "answerEn": "PSEB registered IT exporters pay a nominal 0.25% final withholding tax upon receiving inward foreign bank remittances.",
+              "answerUr": "صرف 0.25% برائے نام ٹیکس منہا ہوتا ہے۔"
+          },
+          {
+              "questionEn": "Which official portal or helpline should citizens use for PSEB Freelancer & IT Company Registration for 100% Tax Relief?",
+              "questionUr": "اس سروس کے لیے کون سا آفیشل پورٹل یا ہیلپ لائن استعمال کریں؟",
+              "answerEn": "Citizens should exclusively use verified government portals (such as NADRA, DGIP, FBR, or Provincial Government sites) or contact the official toll-free civic helplines cited in this article.",
+              "answerUr": "شہری صرف سرکاری پورٹلز اور منظور شدہ ہیلپ لائنز پر ہی رابطہ کریں۔"
+          },
+          {
+              "questionEn": "What essential documents are mandatory for verification?",
+              "questionUr": "تصدیق کے لیے کون سے ضروری کاغذات درکار ہیں؟",
+              "answerEn": "Mandatory documents typically include an original valid CNIC/Smart Card, proof of residence (utility bills/rent agreement), and biometric verification at the designated government facilitation center.",
+              "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
+          }
+      ],
+      "contentEn": "## Why PSEB Registration Cuts Your Export Tax to 0.25% (Section 154A)\n\nUnder **Section 154A of the Income Tax Ordinance**, Pakistani banks withhold **1% final tax** on incoming IT/ITeS export remittances unless you hold an active **PSEB (Pakistan Software Export Board)** registration certificate—which drops the rate to **0.25%** (extended through **Tax Year 2029**).\n\n### PSEB Fees & Tax Comparison (2026)\n\n| Category | Annual Fee | Section 154A Export Tax |\n|---|---|---|\n| **PSEB-Registered Freelancer** | **PKR 1,000** | **0.25%** (Final Tax Regime) |\n| **PSEB-Registered IT Startup / Company** | **PKR 3,000 – 9,000** | **0.25%** (Final Tax Regime) |\n| **Non-PSEB Service Exporter** | — | **1.00%** |\n\n### Key Compliance Rules\n- File your annual FBR income tax return and withholding statements on [iris.fbr.gov.pk](https://iris.fbr.gov.pk/) to retain Final Tax Regime (FTR) status.\n- Ensure your bank tags incoming USD/EUR/GBP wires under **IT/Computer Software Export Purpose Codes (9186/9182)** and issues Proceeds Realization Certificates (PRCs).",
+      "contentUr": "فری لانسرز کے لیے پی ایس ای بی رجسٹریشن کے فوائد۔",
+      "relatedSlugs": [
+          "/tax/income-tax-return-filing-guide",
+          "/business/how-to-register-small-business-pakistan",
+          "/business/trade-license-application-guide"
+      ]
   },
   "domicile-certificate-apply-online": {
     "slug": "domicile-certificate-apply-online",
@@ -13243,7 +12811,7 @@ export const ARTICLES: Record<string, Article> = {
       "/nadra/b-form-kaise-banaye",
       "/certificates/domicile-certificate-apply-online",
       "/certificates/character-certificate-union-council",
-      "/certificates/death-certificate-registration-process-2026"
+      "/certificates/death-certificate-registration-process"
     ]
   },
   "prc-permanent-residence-certificate-pakistan": {
@@ -13310,75 +12878,75 @@ export const ARTICLES: Record<string, Article> = {
       "/certificates/domicile-certificate-apply-online",
       "/certificates/character-certificate-union-council",
       "/certificates/birth-certificate-union-council-online",
-      "/certificates/death-certificate-registration-process-2026"
+      "/certificates/death-certificate-registration-process"
     ]
   },
   "death-certificate-registration-process": {
-    "slug": "death-certificate-registration-process",
-    "fullPath": "/certificates/death-certificate-registration-process",
-    "categoryId": "certificates",
-    "titleEn": "Death Certificate Registration Process – Union Council & NADRA",
-    "titleUr": "نادرا کمپیوٹرائزڈ ڈیتھ سرٹیفکیٹ اور یونین کونسل وفات رجسٹریشن",
-    "metaDescriptionEn": "Step-by-step procedure to report death and obtain a NADRA Computerized Death Certificate for inheritance succession, bank account closure, and pension claims.",
-    "metaDescriptionUr": "یونین کونسل سے کمپیوٹرائزڈ ڈیتھ سرٹیفکیٹ، نادرا میں شناختی کارڈ منسوخی، بینک اکاؤنٹ بند کروانے اور پنشن کلیم کرنے کا طریقہ۔",
-    "directAnswerEn": "To register a death in Pakistan, legal heirs must report the passing to the local Union Council within 60 days with the hospital death summary or graveyard burial slip (Qabristan slip). The Union Council issues an official computerized Death Certificate on NADRA security paper, which is subsequently used at NADRA to cancel the deceased's CNIC and obtain a Succession Certificate.",
-    "directAnswerUr": "وفات کے اندراج کے لیے 60 دن کے اندر قبرستان کی پرچی یا ہسپتال ڈیتھ سلپ کے ساتھ متعلقہ یونین کونسل میں رپورٹ کریں۔ یونین کونسل سے کمپیوٹرائزڈ ڈیتھ سرٹیفکیٹ حاصل کر کے نادرا سے شناختی کارڈ کینسل کروائیں تاکہ وراثت اور پنشن کا عمل شروع ہو سکے۔",
-    "lastVerified": "August 28, 2026",
-    "officialSource": {
-      "name": "Local Government Department",
-      "url": "https://lgcd.punjab.gov.pk/"
-    },
-    "author": {
-      "name": "Muhammad Tariq Khan",
-      "role": "Editor-in-Chief & Senior Civic Policy Researcher"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "Computerized Death Certificate",
-        "serviceUr": "ڈیتھ سرٹیفکیٹ فیس",
-        "normal": "PKR 200 - 500",
-        "urgent": "3 Business Days",
-        "executive": "Union Council",
-        "validity": "Permanent"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Submit Burial Slip & Deceased CNIC",
-        "titleUr": "قبرستان کی پرچی اور شناختی کارڈ دیں",
-        "detailEn": "Provide cemetery receipt and CNICs of deceased and applicant.",
-        "detailUr": "قبرستان کی پرچی اور اصل شناختی کارڈ دیں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "Why is the computerized death certificate necessary for legal heirs?",
-        "questionUr": "ورثاء کے لیے ڈیتھ سرٹیفکیٹ کیوں ضروری ہے؟",
-        "answerEn": "Without a computerized death certificate, banks cannot release inherited funds, property cannot be transferred, and NADRA cannot issue succession certificates.",
-        "answerUr": "اس کے بغیر بینک سے رقم نہیں ملتی اور نہ ہی جائیداد منتقل ہو سکتی ہے۔"
+      "slug": "death-certificate-registration-process",
+      "fullPath": "/certificates/death-certificate-registration-process",
+      "categoryId": "certificates",
+      "titleEn": "Union Council Death Certificate Registration Process Pakistan 2026",
+      "titleUr": "نادرا کمپیوٹرائزڈ ڈیتھ سرٹیفکیٹ اور یونین کونسل وفات رجسٹریشن",
+      "metaDescriptionEn": "Step-by-step procedure to report death and obtain a NADRA Computerized Death Certificate for inheritance succession, bank account closure, and pension claims.",
+      "metaDescriptionUr": "یونین کونسل سے کمپیوٹرائزڈ ڈیتھ سرٹیفکیٹ، نادرا میں شناختی کارڈ منسوخی، بینک اکاؤنٹ بند کروانے اور پنشن کلیم کرنے کا طریقہ۔",
+      "directAnswerEn": "To register a death in Pakistan, apply at your local Union Council, Cantonment Board, or CDA office within 60 days using the hospital death slip, graveyard burial parchi, deceased CNIC, and applicant CNIC. Once issued, use it to get your free (Rs. 0) NADRA Death Cancellation Certificate.",
+      "directAnswerUr": "وفات کے اندراج کے لیے 60 دن کے اندر قبرستان کی پرچی یا ہسپتال ڈیتھ سلپ کے ساتھ متعلقہ یونین کونسل میں رپورٹ کریں۔ یونین کونسل سے کمپیوٹرائزڈ ڈیتھ سرٹیفکیٹ حاصل کر کے نادرا سے شناختی کارڈ کینسل کروائیں تاکہ وراثت اور پنشن کا عمل شروع ہو سکے۔",
+      "lastVerified": "December 17, 2026",
+      "officialSource": {
+          "name": "Local Government Department",
+          "url": "https://lgcd.punjab.gov.pk/"
       },
-      {
-        "questionEn": "Which official portal or helpline should citizens use for Death Certificate Registration Process?",
-        "questionUr": "اس سروس کے لیے کون سا آفیشل پورٹل یا ہیلپ لائن استعمال کریں؟",
-        "answerEn": "Citizens should exclusively use verified government portals (such as NADRA, DGIP, FBR, or Provincial Government sites) or contact the official toll-free civic helplines cited in this article.",
-        "answerUr": "شہری صرف سرکاری پورٹلز اور منظور شدہ ہیلپ لائنز پر ہی رابطہ کریں۔"
+      "author": {
+          "name": "Muhammad Tariq Khan",
+          "role": "Editor-in-Chief & Senior Civic Policy Researcher"
       },
-      {
-        "questionEn": "What essential documents are mandatory for verification?",
-        "questionUr": "تصدیق کے لیے کون سے ضروری کاغذات درکار ہیں؟",
-        "answerEn": "Mandatory documents typically include an original valid CNIC/Smart Card, proof of residence (utility bills/rent agreement), and biometric verification at the designated government facilitation center.",
-        "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
-      }
-    ],
-    "contentEn": "Guide on registering deaths and getting computerized death certificates in Pakistan.",
-    "contentUr": "وفات کے اندراج اور سرٹیفکیٹ کی تفصیل۔",
-    "relatedSlugs": [
-      "/nadra/death-cancellation-certificate",
-      "/certificates/succession-certificate-nadra-legal-heirs",
-      "/certificates/prc-permanent-residence-certificate-pakistan",
-      "/certificates/death-certificate-registration-process-2026"
-    ]
+      "feeStructure": [
+          {
+              "serviceEn": "Computerized Death Certificate",
+              "serviceUr": "ڈیتھ سرٹیفکیٹ فیس",
+              "normal": "PKR 200 - 500",
+              "urgent": "3 Business Days",
+              "executive": "Union Council",
+              "validity": "Permanent"
+          }
+      ],
+      "steps": [
+          {
+              "stepNumber": 1,
+              "titleEn": "Submit Burial Slip & Deceased CNIC",
+              "titleUr": "قبرستان کی پرچی اور شناختی کارڈ دیں",
+              "detailEn": "Provide cemetery receipt and CNICs of deceased and applicant.",
+              "detailUr": "قبرستان کی پرچی اور اصل شناختی کارڈ دیں۔"
+          }
+      ],
+      "faqs": [
+          {
+              "questionEn": "Why is the computerized death certificate necessary for legal heirs?",
+              "questionUr": "ورثاء کے لیے ڈیتھ سرٹیفکیٹ کیوں ضروری ہے؟",
+              "answerEn": "Without a computerized death certificate, banks cannot release inherited funds, property cannot be transferred, and NADRA cannot issue succession certificates.",
+              "answerUr": "اس کے بغیر بینک سے رقم نہیں ملتی اور نہ ہی جائیداد منتقل ہو سکتی ہے۔"
+          },
+          {
+              "questionEn": "Which official portal or helpline should citizens use for Death Certificate Registration Process?",
+              "questionUr": "اس سروس کے لیے کون سا آفیشل پورٹل یا ہیلپ لائن استعمال کریں؟",
+              "answerEn": "Citizens should exclusively use verified government portals (such as NADRA, DGIP, FBR, or Provincial Government sites) or contact the official toll-free civic helplines cited in this article.",
+              "answerUr": "شہری صرف سرکاری پورٹلز اور منظور شدہ ہیلپ لائنز پر ہی رابطہ کریں۔"
+          },
+          {
+              "questionEn": "What essential documents are mandatory for verification?",
+              "questionUr": "تصدیق کے لیے کون سے ضروری کاغذات درکار ہیں؟",
+              "answerEn": "Mandatory documents typically include an original valid CNIC/Smart Card, proof of residence (utility bills/rent agreement), and biometric verification at the designated government facilitation center.",
+              "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
+          }
+      ],
+      "contentEn": "## Step-by-Step Union Council / Cantt CRMS Death Registration\n\nBefore you can apply for a [NADRA Death Cancellation Certificate (Rs. 0)](/nadra/death-cancellation-certificate), local municipal law requires registering the death at your **Union Council (UC), Cantonment Board, or CDA office**:\n1. Collect the **Hospital Death Certificate / Doctor Slip** (or witness affidavit if death occurred at home) and **Graveyard Burial Slip (*Parchi*)**.\n2. Submit both with the deceased's CNIC copy and informant's CNIC at the UC Secretary counter within **60 days** to avoid late-registration Magistrate/ADC permissions.\n3. Pay the nominal municipal UC fee (varies by province/cantonment, typically PKR 100–500) and receive the **computerized CRMS Death Certificate**.",
+      "contentUr": "وفات کے اندراج اور سرٹیفکیٹ کی تفصیل۔",
+      "relatedSlugs": [
+          "/nadra/death-cancellation-certificate",
+          "/nadra/succession-certificate-online",
+          "/certificates/prc-permanent-residence-certificate-pakistan",
+          "/certificates/death-certificate-registration-process"
+      ]
   },
   "character-certificate-union-council": {
     "slug": "character-certificate-union-council",
@@ -13442,94 +13010,6 @@ export const ARTICLES: Record<string, Article> = {
     "contentUr": "یونین کونسل کیریکٹر سرٹیفکیٹ کی معلومات۔",
     "relatedSlugs": [
       "/certificates/police-character-certificate-online-apply-2026",
-      "/certificates/domicile-certificate-apply-online"
-    ]
-  },
-  "succession-certificate-nadra-legal-heirs": {
-    "slug": "succession-certificate-nadra-legal-heirs",
-    "fullPath": "/certificates/succession-certificate-nadra-legal-heirs",
-    "categoryId": "certificates",
-    "titleEn": "Succession Certificate NADRA for Legal Heirs – Law & Fees 2026",
-    "titleUr": "نادرا جانشینی سرٹیفکیٹ (Succession Certificate) فیس اور قانون 2026",
-    "metaDescriptionEn": "Get a Letter of Administration & Succession Certificate from NADRA in 15 days without lengthy civil court cases. Transfer deceased bank funds, shares, and vehicles.",
-    "metaDescriptionUr": "کورٹ کچہری کے بغیر نادرا سے صرف 15 دنوں میں جانشینی سرٹیفکیٹ اور لیٹر آف ایڈمنسٹریشن حاصل کرنے کا طریقہ اور فیس شیڈول 2026۔",
-    "directAnswerEn": "Under the Succession Certificates Act, NADRA issues legal Succession Certificates (for movable assets like bank accounts, prize bonds, shares) and Letters of Administration in just 15 days without civil court trials. Legal heirs provide the death certificate, complete biometric verification at any NADRA center, and verify a mandatory 14-day public newspaper notice.",
-    "directAnswerUr": "نادرا سکسیشن سرٹیفکیٹ ایکٹ کے تحت مرحوم کے بینک اکاؤنٹس، گاڑیوں اور حصص کی منتقلی کے لیے نادرا صرف 15 دنوں میں جانشینی سرٹیفکیٹ جاری کرتا ہے۔ تمام قانونی ورثاء نادرا سنٹر پر بائیومیٹرک تصدیق کرواتے ہیں اور اخبار میں 14 دن کا پبلک نوٹس دیا جاتا ہے۔",
-    "lastVerified": "August 28, 2026",
-    "officialSource": {
-      "name": "NADRA Succession Services",
-      "url": "https://succession.nadra.gov.pk/"
-    },
-    "author": {
-      "name": "Muhammad Tariq Khan",
-      "role": "Editor-in-Chief & Senior Civic Policy Researcher"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "Assets Value Up to PKR 100,000",
-        "serviceUr": "1 لاکھ روپے تک کے اثاثے",
-        "normal": "PKR 10,000",
-        "urgent": "15 Days Timeline",
-        "executive": "NADRA Centers",
-        "validity": "Permanent"
-      },
-      {
-        "serviceEn": "Assets Value Above PKR 100,000",
-        "serviceUr": "1 لاکھ سے زائد مالیت کے اثاثے",
-        "normal": "PKR 20,000",
-        "urgent": "15 Days Timeline",
-        "executive": "NADRA Centers",
-        "validity": "Permanent"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Initiate Online / Counter Application",
-        "titleUr": "آن لائن یا کاؤنٹر پر درخواست دیں",
-        "detailEn": "Provide deceased CNIC, Death Certificate, and FRC.",
-        "detailUr": "ڈیتھ سرٹیفکیٹ اور ایف آر سی جمع کروائیں۔"
-      },
-      {
-        "stepNumber": 2,
-        "titleEn": "Biometric Verification of All Legal Heirs",
-        "titleUr": "تمام ورثاء کی بائیومیٹرک تصدیق",
-        "detailEn": "All surviving heirs record biometrics at NADRA or via mobile app.",
-        "detailUr": "تمام ورثاء نادرا میں انگوٹھا لگائیں۔"
-      },
-      {
-        "stepNumber": 3,
-        "titleEn": "14-Day Public Notice & Digital Issuance",
-        "titleUr": "14 دن کا اخباری نوٹس اور سرٹیفکیٹ",
-        "detailEn": "NADRA publishes newspaper notice; if no dispute arises, certificate is issued.",
-        "detailUr": "اخباری اشتہار کے بعد اصل سرٹیفکیٹ جاری ہوتا ہے۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "What happens if one legal heir is abroad?",
-        "questionUr": "اگر کوئی وارث بیرون ملک ہو تو کیا کریں؟",
-        "answerEn": "Heirs residing overseas can complete biometric consent at their nearest Pakistani Embassy/Consulate or via the Pak-ID mobile app.",
-        "answerUr": "بیرون ملک ورثاء سفارتخانے یا پاک آئی ڈی ایپ سے بائیومیٹرک دے سکتے ہیں۔"
-      },
-      {
-        "questionEn": "Which official portal or helpline should citizens use for Succession Certificate NADRA for Legal Heirs?",
-        "questionUr": "اس سروس کے لیے کون سا آفیشل پورٹل یا ہیلپ لائن استعمال کریں؟",
-        "answerEn": "Citizens should exclusively use verified government portals (such as NADRA, DGIP, FBR, or Provincial Government sites) or contact the official toll-free civic helplines cited in this article.",
-        "answerUr": "شہری صرف سرکاری پورٹلز اور منظور شدہ ہیلپ لائنز پر ہی رابطہ کریں۔"
-      },
-      {
-        "questionEn": "What essential documents are mandatory for verification?",
-        "questionUr": "تصدیق کے لیے کون سے ضروری کاغذات درکار ہیں؟",
-        "answerEn": "Mandatory documents typically include an original valid CNIC/Smart Card, proof of residence (utility bills/rent agreement), and biometric verification at the designated government facilitation center.",
-        "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
-      }
-    ],
-    "contentEn": "Guide on obtaining NADRA succession certificates for legal inheritance in Pakistan.",
-    "contentUr": "نادرا جانشینی سرٹیفکیٹ حاصل کرنے کا مکمل گائیڈ۔",
-    "relatedSlugs": [
-      "/certificates/death-certificate-registration-process",
-      "/nadra/family-registration-certificate",
       "/certificates/domicile-certificate-apply-online"
     ]
   },
@@ -14561,104 +14041,11 @@ export const ARTICLES: Record<string, Article> = {
     "contentEn": "Comprehensive guide to online crime complaints and FIR registration in Punjab.",
     "contentUr": "پنجاب پولیس کے آن لائن شکایات سسٹم کی مکمل معلومات۔",
     "relatedSlugs": [
-      "/legal/police-khidmat-markaz-services-guide-2026",
+      "/legal/punjab-khidmat-markaz-police-services",
       "/certificates/police-character-certificate-online-apply-2026",
       "/legal/how-to-check-fir-status-online",
       "/legal/power-of-attorney-property-registration",
       "/legal/suthra-punjab-anti-littering-squad-fines-explained-2026"
-    ]
-  },
-  "police-khidmat-markaz-services-guide-2026": {
-    "slug": "police-khidmat-markaz-services-guide-2026",
-    "fullPath": "/legal/police-khidmat-markaz-services-guide-2026",
-    "categoryId": "legal",
-    "titleEn": "Police Khidmat Markaz (PKM) Services Hub Guide 2026",
-    "titleUr": "پولیس خدمت مرکز پنجاب – 14 عوامی خدمات و آن لائن ٹریکنگ 2026",
-    "metaDescriptionEn": "Authoritative guide to Punjab Police Khidmat Markaz: 14 public services, any-district access, hospital Medico-Legal Counters, and online tracking on pkm.punjab.gov.pk.",
-    "metaDescriptionUr": "پولیس خدمت مرکز کی 14 سرکاری سہولیات، کسی بھی ضلع سے سروس کے حصول کا طریقہ، ہسپتال کاؤنٹرز اور آن لائن ٹریکنگ پورٹل کی معلومات۔",
-    "directAnswerEn": "Police Khidmat Markaz (PKM) provides 14 core civil services (Police Character Certificates, Tenant Verification, FIR copies, Driving Learner/Renewal, and Loss Reports) across all 36 districts of Punjab. Under the Integrated Khidmat Markaz System, citizens can visit ANY center regardless of their domicile district. Track applications online via pkm.punjab.gov.pk.",
-    "directAnswerUr": "پولیس خدمت مرکز (PKM) پنجاب کے تمام 36 اضلاع میں 14 اہم سہولیات فراہم کرتا ہے۔ انٹیگریٹڈ سسٹم کے تحت آپ کسی بھی ضلع کے خدمت مرکز سے خدمات حاصل کر سکتے ہیں۔ ٹریکنگ pkm.punjab.gov.pk پر ای-رسید سے ممکن ہے۔",
-    "lastVerified": "August 30, 2026",
-    "officialSource": {
-      "name": "Punjab Police Khidmat Markaz Portal",
-      "url": "https://pkm.punjab.gov.pk"
-    },
-    "author": {
-      "name": "Muhammad Tariq Khan",
-      "role": "Editor-in-Chief & Senior Civic Policy Researcher"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "Police Character Certificate",
-        "serviceUr": "پولیس کریکٹر سرٹیفکیٹ",
-        "normal": "PKR 500",
-        "urgent": "3 Working Days",
-        "executive": "Integrated PKM",
-        "validity": "6 Months"
-      },
-      {
-        "serviceEn": "Tenant & Domestic Worker Verification",
-        "serviceUr": "کرایہ دار و ملازم تصدیق",
-        "normal": "100% FREE",
-        "urgent": "Instant Biometric",
-        "executive": "PKM Counter",
-        "validity": "Tenancy Term"
-      },
-      {
-        "serviceEn": "Certified Copy of FIR",
-        "serviceUr": "مصدقہ ایف آئی آر کاپی",
-        "normal": "PKR 100 - 200",
-        "urgent": "Same Day",
-        "executive": "Computerized",
-        "validity": "Legal Copy"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Visit Any PKM Center in Punjab",
-        "titleUr": "کسی بھی خدمت مرکز تشریف لے جائیں",
-        "detailEn": "No appointment needed; obtain an automated token at reception.",
-        "detailUr": "ریسیپشن سے کمپیوٹرائزڈ ٹوکن حاصل کریں۔"
-      },
-      {
-        "stepNumber": 2,
-        "titleEn": "Submit Biometrics & Documents",
-        "titleUr": "بائیومیٹرک اور ضروری کاغذات جمع کروائیں",
-        "detailEn": "Present original CNIC, photographs, and pay the nominal chalan fee.",
-        "detailUr": "شناختی کارڈ اور ضروری کوائف کاؤنٹر پر پیش کریں۔"
-      },
-      {
-        "stepNumber": 3,
-        "titleEn": "Track Online & Collect Certificate",
-        "titleUr": "آن لائن ٹریک کر کے سرٹیفکیٹ وصول کریں",
-        "detailEn": "Use your 10-digit e-Receipt number on pkm.punjab.gov.pk to track clearance status.",
-        "detailUr": "پورٹل پر ٹریکنگ نمبر درج کر کے تصدیقی سرٹیفکیٹ حاصل کریں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "Do I have to visit a PKM in my home district?",
-        "questionUr": "کیا مجھے اپنے آبائی ضلع کے خدمت مرکز جانا لازمی ہے؟",
-        "answerEn": "No. All 36 district centers in Punjab are digitally integrated; you can visit any PKM center regardless of your CNIC permanent address.",
-        "answerUr": "نہیں، آپ پنجاب کے کسی بھی خدمت مرکز سے خدمات حاصل کر سکتے ہیں۔"
-      },
-      {
-        "questionEn": "What are the standard timings of Police Khidmat Markaz?",
-        "questionUr": "خدمت مرکز کے دفتری اوقات کیا ہیں؟",
-        "answerEn": "Standard centers operate Monday to Saturday from 9:00 AM to 5:00 PM. Major metropolitan centers in Lahore and Rawalpindi operate 24/7.",
-        "answerUr": "عام مراکز پیر تا ہفتہ صبح 9 سے شام 5 بجے تک اور بڑے شہروں کے میگا سنٹرز 24 گھنٹے کھلے رہتے ہیں۔"
-      }
-    ],
-    "contentEn": "Hub guide to Punjab Police Khidmat Markaz 14 public services and tracking.",
-    "contentUr": "پنجاب پولیس خدمت مرکز کی 14 عوامی سہولیات کی تفصیلی معلوماتی گائیڈ۔",
-    "relatedSlugs": [
-      "/legal/crime-control-department-ccd-punjab-explained-2026",
-      "/certificates/police-character-certificate-online-apply-2026",
-      "/legal/tenant-police-verification-online-2026",
-      "/legal/how-to-get-fir-copy-online-pakistan-2026",
-      "/legal/suthra-punjab-anti-littering-squad-fines-explained-2026",
-      "/legal/women-protection-domestic-violence-helplines-pakistan-2026"
     ]
   },
   "crime-control-department-ccd-punjab-explained-2026": {
@@ -14738,7 +14125,7 @@ export const ARTICLES: Record<string, Article> = {
     "contentEn": "Comprehensive explainer on Punjab Police Crime Control Department (CCD) mandate and structure.",
     "contentUr": "پنجاب پولیس کے کرائم کنٹرول ڈیپارٹمنٹ کے مقاصد اور طریقہ کار کی مکمل رہنمائی۔",
     "relatedSlugs": [
-      "/legal/police-khidmat-markaz-services-guide-2026",
+      "/legal/punjab-khidmat-markaz-police-services",
       "/legal/how-to-get-fir-copy-online-pakistan-2026",
       "/legal/online-fir-registration-punjab-police",
       "/legal/suthra-punjab-anti-littering-squad-fines-explained-2026",
@@ -14821,71 +14208,71 @@ export const ARTICLES: Record<string, Article> = {
     ]
   },
   "legal-heir-certificate-nadra-court": {
-    "slug": "legal-heir-certificate-nadra-court",
-    "fullPath": "/legal/legal-heir-certificate-nadra-court",
-    "categoryId": "legal",
-    "titleEn": "Legal Heir Certificate (Wirasat Nama) – NADRA vs Civil Court",
-    "titleUr": "وراثت نامہ اور قانونی ورثاء سرٹیفکیٹ – نادرا بمقابلہ سول کورٹ طریقہ",
-    "metaDescriptionEn": "Learn how to obtain a Legal Heir Declaration (Wirasat Nama) in Pakistan. Understand the difference between a NADRA Succession Certificate and a Civil Court Declaration.",
-    "metaDescriptionUr": "مرحوم کی جائیداد کی تقسیم کے لیے قانونی ورثاء کا وراثت نامہ حاصل کرنے کا طریقہ۔ نادرا سکسیشن اور سول کورٹ ڈگری کا تفصیلی موازنہ۔",
-    "directAnswerEn": "A Legal Heir Certificate (Wirasat Nama / وارثت نامہ) establishes the rightful legal heirs of a deceased person under Islamic Shariah inheritance laws. For movable assets (bank balances, cars, shares), legal heirs can obtain a Succession Certificate from NADRA within 15 days. For disputed cases or immovable real estate, a declaration suit is filed in the Civil Court.",
-    "directAnswerUr": "وراثت نامہ مرحوم کے تمام شرعی و قانونی ورثاء کا تعین کرتا ہے۔ منقولہ جائیداد (بینک رقوم، گاڑی) کے لیے نادرا سے 15 دن میں سکسیشن سرٹیفکیٹ مل جاتا ہے، جبکہ غیر منقولہ جائیداد (مکان، زمین) کے لیے سول کورٹ سے ڈگری حاصل کی جاتی ہے۔",
-    "lastVerified": "August 28, 2026",
-    "officialSource": {
-      "name": "Civil Courts & NADRA Succession",
-      "url": "https://succession.nadra.gov.pk/"
-    },
-    "author": {
-      "name": "Muhammad Tariq Khan",
-      "role": "Editor-in-Chief & Senior Civic Policy Researcher"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "NADRA Legal Heir Succession (Movable)",
-        "serviceUr": "نادرا سکسیشن فیس",
-        "normal": "PKR 10,000 - 20,000",
-        "urgent": "15 Days Timeline",
-        "executive": "NADRA Centers",
-        "validity": "Permanent"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Obtain NADRA Family Registration Certificate (FRC)",
-        "titleUr": "نادرا ایف آر سی حاصل کریں",
-        "detailEn": "Generate FRC by lineage to list all biological children and spouse.",
-        "detailUr": "مرحوم کی اولاد اور شریک حیات کا ایف آر سی بنوائیں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "What shares do daughters and widows receive under Pakistani inheritance law?",
-        "questionUr": "بیٹیوں اور بیوہ کا شرعی حصہ کتنا ہوتا ہے؟",
-        "answerEn": "Under Islamic Shariah as applied in Pakistan, a single widow with children receives 1/8th of the estate, while a single daughter receives 1/2 (or 2/3 shared equally among multiple daughters).",
-        "answerUr": "اولاد کی موجودگی میں بیوہ کا آٹھواں حصہ اور بیٹیوں کا شرعی حصہ نافذ ہوتا ہے۔"
+      "slug": "legal-heir-certificate-nadra-court",
+      "fullPath": "/legal/legal-heir-certificate-nadra-court",
+      "categoryId": "legal",
+      "titleEn": "Civil Court Legal Heir & Succession Petition Guide 2026 (Disputed Cases)",
+      "titleUr": "وراثت نامہ اور قانونی ورثاء سرٹیفکیٹ – نادرا بمقابلہ سول کورٹ طریقہ",
+      "metaDescriptionEn": "Learn how to obtain a Legal Heir Declaration (Wirasat Nama) in Pakistan. Understand the difference between a NADRA Succession Certificate and a Civil Court Declaration.",
+      "metaDescriptionUr": "مرحوم کی جائیداد کی تقسیم کے لیے قانونی ورثاء کا وراثت نامہ حاصل کرنے کا طریقہ۔ نادرا سکسیشن اور سول کورٹ ڈگری کا تفصیلی موازنہ۔",
+      "directAnswerEn": "When legal heirs disagree, a minor/missing heir cannot complete biometrics, or NADRA issues a Decline Certificate, families must file for a Succession Certificate or Letter of Administration in Civil Court under the Succession Act 1925—unlike undisputed cases handled by NADRA SFUs.",
+      "directAnswerUr": "وراثت نامہ مرحوم کے تمام شرعی و قانونی ورثاء کا تعین کرتا ہے۔ منقولہ جائیداد (بینک رقوم، گاڑی) کے لیے نادرا سے 15 دن میں سکسیشن سرٹیفکیٹ مل جاتا ہے، جبکہ غیر منقولہ جائیداد (مکان، زمین) کے لیے سول کورٹ سے ڈگری حاصل کی جاتی ہے۔",
+      "lastVerified": "December 17, 2026",
+      "officialSource": {
+          "name": "Civil Courts & NADRA Succession",
+          "url": "https://succession.nadra.gov.pk/"
       },
-      {
-        "questionEn": "Which official portal or helpline should citizens use for Legal Heir Certificate (Wirasat Nama)?",
-        "questionUr": "اس سروس کے لیے کون سا آفیشل پورٹل یا ہیلپ لائن استعمال کریں؟",
-        "answerEn": "Citizens should exclusively use verified government portals (such as NADRA, DGIP, FBR, or Provincial Government sites) or contact the official toll-free civic helplines cited in this article.",
-        "answerUr": "شہری صرف سرکاری پورٹلز اور منظور شدہ ہیلپ لائنز پر ہی رابطہ کریں۔"
+      "author": {
+          "name": "Muhammad Tariq Khan",
+          "role": "Editor-in-Chief & Senior Civic Policy Researcher"
       },
-      {
-        "questionEn": "What essential documents are mandatory for verification?",
-        "questionUr": "تصدیق کے لیے کون سے ضروری کاغذات درکار ہیں؟",
-        "answerEn": "Mandatory documents typically include an original valid CNIC/Smart Card, proof of residence (utility bills/rent agreement), and biometric verification at the designated government facilitation center.",
-        "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
-      }
-    ],
-    "contentEn": "Comprehensive comparison of obtaining Legal Heir Certificates from NADRA vs Civil Courts in Pakistan.",
-    "contentUr": "وراثت نامہ حاصل کرنے کی مکمل قانونی رہنمائی۔",
-    "relatedSlugs": [
-      "/certificates/succession-certificate-nadra-legal-heirs",
-      "/nadra/family-registration-certificate",
-      "/legal/power-of-attorney-property-registration",
-      "/legal/crime-control-department-ccd-punjab-explained-2026"
-    ]
+      "feeStructure": [
+          {
+              "serviceEn": "NADRA Legal Heir Succession (Movable)",
+              "serviceUr": "نادرا سکسیشن فیس",
+              "normal": "PKR 10,000 - 20,000",
+              "urgent": "15 Days Timeline",
+              "executive": "NADRA Centers",
+              "validity": "Permanent"
+          }
+      ],
+      "steps": [
+          {
+              "stepNumber": 1,
+              "titleEn": "Obtain NADRA Family Registration Certificate (FRC)",
+              "titleUr": "نادرا ایف آر سی حاصل کریں",
+              "detailEn": "Generate FRC by lineage to list all biological children and spouse.",
+              "detailUr": "مرحوم کی اولاد اور شریک حیات کا ایف آر سی بنوائیں۔"
+          }
+      ],
+      "faqs": [
+          {
+              "questionEn": "What shares do daughters and widows receive under Pakistani inheritance law?",
+              "questionUr": "بیٹیوں اور بیوہ کا شرعی حصہ کتنا ہوتا ہے؟",
+              "answerEn": "Under Islamic Shariah as applied in Pakistan, a single widow with children receives 1/8th of the estate, while a single daughter receives 1/2 (or 2/3 shared equally among multiple daughters).",
+              "answerUr": "اولاد کی موجودگی میں بیوہ کا آٹھواں حصہ اور بیٹیوں کا شرعی حصہ نافذ ہوتا ہے۔"
+          },
+          {
+              "questionEn": "Which official portal or helpline should citizens use for Legal Heir Certificate (Wirasat Nama)?",
+              "questionUr": "اس سروس کے لیے کون سا آفیشل پورٹل یا ہیلپ لائن استعمال کریں؟",
+              "answerEn": "Citizens should exclusively use verified government portals (such as NADRA, DGIP, FBR, or Provincial Government sites) or contact the official toll-free civic helplines cited in this article.",
+              "answerUr": "شہری صرف سرکاری پورٹلز اور منظور شدہ ہیلپ لائنز پر ہی رابطہ کریں۔"
+          },
+          {
+              "questionEn": "What essential documents are mandatory for verification?",
+              "questionUr": "تصدیق کے لیے کون سے ضروری کاغذات درکار ہیں؟",
+              "answerEn": "Mandatory documents typically include an original valid CNIC/Smart Card, proof of residence (utility bills/rent agreement), and biometric verification at the designated government facilitation center.",
+              "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
+          }
+      ],
+      "contentEn": "## Civil Court Succession vs. NADRA SFU: When You Must Go to Court\n\nUndisputed inheritance cases go through [NADRA Succession Facilitation Units](/nadra/succession-certificate-online) (**Rs. 20,000** for assets >= Rs. 100,000; **Rs. 10,000** under Rs. 100,000). However, you **must file in Civil Court** under the **Succession Act 1925** if:\n1. Any legal heir disputes asset distribution or refuses biometric verification.\n2. NADRA issues a **Decline Certificate** (Rs. 15,000 / Rs. 5,000).\n3. A minor heir or missing heir requires court-appointed guardianship or publication.\n\n### Step-by-Step Civil Court Petition\n1. File a succession petition through an advocate before the Senior Civil Judge / District Judge in the deceased's last place of residence.\n2. Submit the Union Council Death Certificate, NADRA Death Cancellation Certificate, FRC, and asset statements.\n3. Complete newspaper *ishtihar* (public notice), witness statements, and surety bond (equal to asset value) before receiving the Court Succession Certificate.",
+      "contentUr": "وراثت نامہ حاصل کرنے کی مکمل قانونی رہنمائی۔",
+      "relatedSlugs": [
+          "/nadra/succession-certificate-online",
+          "/nadra/family-registration-certificate",
+          "/legal/power-of-attorney-property-registration",
+          "/legal/crime-control-department-ccd-punjab-explained-2026"
+      ]
   },
   "power-of-attorney-property-registration": {
     "slug": "power-of-attorney-property-registration",
@@ -14949,7 +14336,7 @@ export const ARTICLES: Record<string, Article> = {
     "contentUr": "مختار نامہ عام و خاص کے قانونی قواعد کی تفصیل۔",
     "relatedSlugs": [
       "/property/registry-vs-intiqal-difference",
-      "/overseas/power-of-attorney-attestation-overseas",
+      "/legal/power-of-attorney-online-overseas-pakistanis-2026",
       "/legal/how-to-check-fir-status-online",
       "/legal/crime-control-department-ccd-punjab-explained-2026",
       "/legal/legal-heir-certificate-nadra-court"
@@ -15648,7 +15035,7 @@ export const ARTICLES: Record<string, Article> = {
       "/education/hec-degree-attestation-process",
       "/overseas/nicop-renewal-from-abroad",
       "/overseas/pakistan-evisa-foreign-visitors-guide-2026",
-      "/overseas/power-of-attorney-attestation-overseas",
+      "/legal/power-of-attorney-online-overseas-pakistanis-2026",
       "/overseas/overseas-pakistani-bank-account-nrp"
     ]
   },
@@ -15716,82 +15103,7 @@ export const ARTICLES: Record<string, Article> = {
       "/overseas/nicop-renewal-from-abroad",
       "/tax/fbr-filer-status-check-cnic",
       "/overseas/overseas-pakistanis-foundation-opf-schemes",
-      "/overseas/power-of-attorney-attestation-overseas"
-    ]
-  },
-  "nicop-fee-usa-uk-saudi-uae-2026": {
-    "slug": "nicop-fee-usa-uk-saudi-uae-2026",
-    "fullPath": "/overseas/nicop-fee-usa-uk-saudi-uae-2026",
-    "categoryId": "overseas",
-    "titleEn": "NICOP Fee 2026 for USA, UK, Saudi Arabia & UAE (Zone A & B)",
-    "titleUr": "نائیکوپ فیس برائے امریکہ، برطانیہ، سعودی عرب اور دبئی 2026",
-    "metaDescriptionEn": "Official NADRA NICOP fee chart 2026 for Zone A and Zone B countries. Compare normal, urgent, and executive rates in USD, GBP, SAR, AED, and PKR.",
-    "metaDescriptionUr": "نادرا نائیکوپ فیس شیڈول 2026 برائے زون اے و زون بی۔ امریکہ، برطانیہ، یورپ اور خلیجی ممالک کے لیے نارمل، ارجنٹ اور ایگزیکٹو فیس کی تفصیل۔",
-    "directAnswerEn": "NADRA classifies NICOP application fees into two geographical zones. Zone A countries (USA, UK, Canada, Australia, Europe) have official fees of $39 USD (Normal), $57 USD (Urgent), and $75 USD (Executive). Zone B countries (Saudi Arabia, UAE, Qatar, Oman, Bahrain, Kuwait) have fees of $20 USD (Normal), $30 USD (Urgent), and $40 USD (Executive).",
-    "directAnswerUr": "نادرا نائیکوپ فیس چارٹ 2026: زون اے کے لیے 39 ڈالر نارمل، 57 ڈالر ارجنٹ اور 75 ڈالر ایگزیکٹو ہے؛ جبکہ زون بی (خلیجی ممالک) کے لیے 20 ڈالر نارمل، 30 ڈالر ارجنٹ اور 40 ڈالر ایگزیکٹو ہے۔",
-    "lastVerified": "September 6, 2026",
-    "officialSource": {
-      "name": "NADRA Official Fee Chart",
-      "url": "https://id.nadra.gov.pk/fee/"
-    },
-    "author": {
-      "name": "Muhammad Tariq Khan",
-      "role": "Editor-in-Chief & Senior Civic Policy Researcher"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "Zone A (USA, UK, Europe, Canada)",
-        "serviceUr": "زون اے فیس",
-        "normal": "$39 USD (31 Days)",
-        "urgent": "$57 USD (23 Days)",
-        "executive": "$75 USD (9 Days)",
-        "validity": "10 Years"
-      },
-      {
-        "serviceEn": "Zone B (Saudi, UAE, Gulf Countries)",
-        "serviceUr": "زون بی فیس",
-        "normal": "$20 USD (31 Days)",
-        "urgent": "$30 USD (15 Days)",
-        "executive": "$40 USD (7 Days)",
-        "validity": "10 Years"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Identify Country Zone",
-        "titleUr": "اپنا ملکی زون دیکھیں",
-        "detailEn": "Check whether your country of residence is in Zone A or Zone B.",
-        "detailUr": "فیس لسٹ میں اپنا ملک دیکھیں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "Can I pay NICOP fees in local currency at Pakistani embassies?",
-        "questionUr": "کیا سفارتخانے میں مقامی کرنسی میں فیس دی جا سکتی ہے؟",
-        "answerEn": "Yes, embassy NADRA counters accept local currency (e.g. SAR in Saudi Arabia, AED in UAE, GBP in UK) equivalent to the USD schedule.",
-        "answerUr": "جی ہاں! سفارتخانوں میں مقامی کرنسی میں مساوی فیس ادا کی جا سکتی ہے۔"
-      },
-      {
-        "questionEn": "Which official portal or helpline should citizens use for NICOP Fee 2026 for USA, UK, Saudi Arabia & UAE (Zone A & B)?",
-        "questionUr": "اس سروس کے لیے کون سا آفیشل پورٹل یا ہیلپ لائن استعمال کریں؟",
-        "answerEn": "Citizens should exclusively use verified government portals (such as NADRA, DGIP, FBR, or Provincial Government sites) or contact the official toll-free civic helplines cited in this article.",
-        "answerUr": "شہری صرف سرکاری پورٹلز اور منظور شدہ ہیلپ لائنز پر ہی رابطہ کریں۔"
-      },
-      {
-        "questionEn": "What essential documents are mandatory for verification?",
-        "questionUr": "تصدیق کے لیے کون سے ضروری کاغذات درکار ہیں؟",
-        "answerEn": "Mandatory documents typically include an original valid CNIC/Smart Card, proof of residence (utility bills/rent agreement), and biometric verification at the designated government facilitation center.",
-        "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
-      }
-    ],
-    "contentEn": "> **Update (December 17, 2026):** Routine overseas NADRA and passport counter services at Pakistani missions abroad are **planned to move to the Pak ID platform from January 1, 2027** (with offices staying open for emergencies and two unnamed categories). See our [Overseas Pak ID Transition Guide](/overseas/overseas-nadra-passport-services-pak-id-online).\n\nComplete breakdown of NADRA NICOP fees worldwide.",
-    "contentUr": "> **اہم اپڈیٹ (17 دسمبر 2026):** یکم جنوری 2027 سے بیرون ملک سفارتخانوں میں نادرا اور پاسپورٹ کی معمول کی سروسز **پاک آئی ڈی (Pak ID)** پلیٹ فارم پر منتقل کرنے کا منصوبہ ہے۔ مکمل تفصیل کے لیے ہماری [اوورسیز پاک آئی ڈی گائیڈ](/overseas/overseas-nadra-passport-services-pak-id-online) دیکھیں۔\n\nدنیا بھر کے لیے نادرا نائیکوپ فیس چارٹ۔",
-    "relatedSlugs": [
-      "/overseas/overseas-nadra-passport-services-pak-id-online",
-      "/overseas/nicop-renewal-from-abroad",
-      "/overseas/overseas-pakistanis-foundation-opf-schemes",
-      "/overseas/overseas-pakistani-bank-account-nrp"
+      "/legal/power-of-attorney-online-overseas-pakistanis-2026"
     ]
   },
   "overseas-pakistanis-foundation-opf-schemes": {
@@ -15857,74 +15169,8 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/overseas/nicop-renewal-from-abroad",
       "/passport/overseas-pakistani-passport-renewal",
-      "/overseas/nicop-fee-usa-uk-saudi-uae-2026",
+      "/nadra/nicop-fee-calculator",
       "/overseas/overseas-pakistani-bank-account-nrp"
-    ]
-  },
-  "power-of-attorney-attestation-overseas": {
-    "slug": "power-of-attorney-attestation-overseas",
-    "fullPath": "/overseas/power-of-attorney-attestation-overseas",
-    "categoryId": "overseas",
-    "titleEn": "Digital Power of Attorney Attestation for Overseas Pakistanis",
-    "titleUr": "اوورسیز پاکستانیوں کے لیے ڈیجیٹل پاور آف اٹارنی (مختار نامہ) تصدیق",
-    "metaDescriptionEn": "Execute and attest a digital Power of Attorney (PoA) from abroad without visiting an embassy via NADRA's online PoA portal (poa.nadra.gov.pk) with video interview.",
-    "metaDescriptionUr": "نادرا ڈیجیٹل پورٹل کے ذریعے بیرون ملک سے آن لائن پاور آف اٹارنی (مختار نامہ) بنوانے، ویڈیو تصدیق اور پاکستان میں رجسٹری کا طریقہ۔",
-    "directAnswerEn": "NADRA's Digital Power of Attorney portal (poa.nadra.gov.pk) allows overseas Pakistanis to legally execute general or special power of attorney without physically visiting a Pakistani embassy. The process involves uploading the draft, biometric verification through the Pak-ID app, an online video interview with a consular officer, and direct digital dispatch to the Ministry of Foreign Affairs (MOFA) in Pakistan.",
-    "directAnswerUr": "نادرا کے ڈیجیٹل پاور آف اٹارنی پورٹل poa.nadra.gov.pk کے ذریعے بیرون ملک مقیم شہری بغیر ایمبیسی جائے آن لائن مختار نامہ بنوا سکتے ہیں۔ اس میں نادرا ایپ سے فنگر پرنٹ اور قونصلر کے ساتھ ویڈیو انٹرویو کے ذریعے قانونی تصدیق کی جاتی ہے۔",
-    "lastVerified": "August 28, 2026",
-    "officialSource": {
-      "name": "NADRA Digital Power of Attorney Portal",
-      "url": "https://poa.nadra.gov.pk/"
-    },
-    "author": {
-      "name": "Muhammad Tariq Khan",
-      "role": "Editor-in-Chief & Senior Civic Policy Researcher"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "Digital PoA Application & Video Attestation",
-        "serviceUr": "ڈیجیٹل پاور آف اٹارنی فیس",
-        "normal": "$36 USD (Executant)",
-        "urgent": "$72 USD (Multi-Executant)",
-        "executive": "NADRA PoA",
-        "validity": "Permanent"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Upload PoA Draft",
-        "titleUr": "مختار نامہ ڈرافٹ اپلوڈ کریں",
-        "detailEn": "Provide attorney's CNIC in Pakistan and scan of draft.",
-        "detailUr": "پاکستان میں نمائندے کا شناختی کارڈ اور تحریر اپلوڈ کریں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "Is video interview mandatory for overseas PoA?",
-        "questionUr": "کیا ویڈیو انٹرویو لازمی ہے؟",
-        "answerEn": "Yes, a short 3-minute video verification interview with the Pakistani Consular Officer is mandatory to prevent fraud.",
-        "answerUr": "جی ہاں! قونصلر آفیسر کے ساتھ 3 منٹ کا ویڈیو انٹرویو لازمی ہوتا ہے۔"
-      },
-      {
-        "questionEn": "Which official portal or helpline should citizens use for Digital Power of Attorney Attestation for Overseas Pakistanis?",
-        "questionUr": "اس سروس کے لیے کون سا آفیشل پورٹل یا ہیلپ لائن استعمال کریں؟",
-        "answerEn": "Citizens should exclusively use verified government portals (such as NADRA, DGIP, FBR, or Provincial Government sites) or contact the official toll-free civic helplines cited in this article.",
-        "answerUr": "شہری صرف سرکاری پورٹلز اور منظور شدہ ہیلپ لائنز پر ہی رابطہ کریں۔"
-      },
-      {
-        "questionEn": "What essential documents are mandatory for verification?",
-        "questionUr": "تصدیق کے لیے کون سے ضروری کاغذات درکار ہیں؟",
-        "answerEn": "Mandatory documents typically include an original valid CNIC/Smart Card, proof of residence (utility bills/rent agreement), and biometric verification at the designated government facilitation center.",
-        "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
-      }
-    ],
-    "contentEn": "Guide on executing digital Power of Attorney from abroad.",
-    "contentUr": "آن لائن مختار نامہ بنوانے کی مکمل معلومات۔",
-    "relatedSlugs": [
-      "/overseas/pakistan-embassy-attestation-documents",
-      "/property/registry-vs-intiqal-difference",
-      "/overseas/nicop-renewal-from-abroad"
     ]
   },
   "cnic-new-rules-2026": {
@@ -16007,7 +15253,7 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/nadra/b-form-frc-status-check",
       "/nadra/nicop-fee-calculator",
-      "/legal/succession-certificate-legal-heir-nadra-2026"
+      "/nadra/succession-certificate-online"
     ]
   },
   "passport-new-rules-2026-cashless-epassport": {
@@ -16164,7 +15410,7 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/bills/utility-bill-checker-2026",
       "/bills/wapda-complaint-status-tracker-2026",
-      "/tax/fbr-active-taxpayer-status-helper-2026"
+      "/tax/fbr-filer-status-check-cnic"
     ]
   },
   "challan-paid-but-showing-pending-2026": {
@@ -16223,7 +15469,7 @@ export const ARTICLES: Record<string, Article> = {
     "contentUr": "آن لائن ای چالان کی ادائیگی کے بعد پینڈنگ سٹیٹس، بینک ٹرانزیکشن آئی ڈی اور ہیلپ لائن رابطہ کی رہنمائی۔",
     "relatedSlugs": [
       "/traffic/vehicle-verification-online-2026",
-      "/traffic/token-tax-calculator-2026",
+      "/traffic/token-tax-check",
       "/traffic/e-challan-check-online"
     ]
   },
@@ -16431,7 +15677,7 @@ export const ARTICLES: Record<string, Article> = {
     "contentUr": "بے نظیر انکم سپورٹ پروگرام کے پراکسی مینز ٹیسٹ (PMT) سکور، اہلیت کے اشاریوں اور دوبارہ سروے کی تفصیلی معلوماتی گائیڈ۔",
     "relatedSlugs": [
       "/welfare/bisp-payment-check",
-      "/welfare/sehat-card-eligibility-checker-2026",
+      "/health/sehat-card-eligibility-check-by-cnic",
       "/nadra/b-form-frc-status-check"
     ]
   },
@@ -16626,7 +15872,7 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/family-registration/nikah-nama-registration-process-pakistan",
       "/nadra/b-form-frc-status-check",
-      "/legal/succession-certificate-legal-heir-nadra-2026",
+      "/nadra/succession-certificate-online",
       "/family-registration/unmarried-certificate-single-status-pakistan",
       "/family-registration/divorce-registration-pakistan-online"
     ]
@@ -16700,7 +15946,7 @@ export const ARTICLES: Record<string, Article> = {
     "contentEn": "Authoritative guide on the current province-by-province active status, coverage limits, and hospital rules of the Sehat Sahulat Program.",
     "contentUr": "صحت سہولت پروگرام کی صوبہ وار فعال صورتحال، علاج کی حدود اور پینل ہسپتالوں کے قواعد کی مکمل معلوماتی گائیڈ۔",
     "relatedSlugs": [
-      "/welfare/sehat-card-eligibility-checker-2026",
+      "/health/sehat-card-eligibility-check-by-cnic",
       "/welfare/pmt-score-explained-bisp-eligibility-2026",
       "/health/sehat-card-hospital-list-near-me"
     ]
@@ -16765,100 +16011,6 @@ export const ARTICLES: Record<string, Article> = {
       "/alerts/monsoon-warning-pdma-updates",
       "/alerts/smog-air-quality-aqi-advisory-punjab",
       "/alerts/earthquake-emergency-safety-guidelines-pakistan"
-    ]
-  },
-  "fbr-active-taxpayer-status-helper-2026": {
-    "slug": "fbr-active-taxpayer-status-helper-2026",
-    "fullPath": "/tax/fbr-active-taxpayer-status-helper-2026",
-    "categoryId": "tax",
-    "titleEn": "FBR Active Taxpayer Status Helper 2026 – Check ATL Status by CNIC & 9966 SMS",
-    "titleUr": "ایف بی آر ایکٹو ٹیکس پیئر لسٹ سٹیٹس چیکر 2026: شناختی کارڈ اور 9966 ایس ایم ایس",
-    "metaDescriptionEn": "Check your FBR Active Taxpayer List (ATL) status online by 13-digit CNIC or 9966 SMS code. Complete guide to tax filer benefits, reduced withholding tax rates on property and banking, and Iris 2.0 portal access.",
-    "metaDescriptionUr": "ایف بی آر ایکٹو ٹیکس پیئر سٹیٹس شناختی کارڈ یا 9966 ایس ایم ایس سے چیک کریں اور فائلر ٹیکس فوائد جانیے۔",
-    "directAnswerEn": "You can check your FBR Active Taxpayer List (ATL) status by sending 'ATL <space> 13-digit CNIC' to 9966 via SMS or by entering your CNIC directly on the official Iris FBR online portal.",
-    "directAnswerUr": "اپنا فائلر سٹیٹس چیک کرنے کے لیے 9966 پر ATL لکھ کر شناختی کارڈ نمبر بھیجیں یا آن لائن پورٹل پر چیک کریں۔",
-    "lastVerified": "September 9, 2026",
-    "officialSource": {
-      "name": "Federal Board of Revenue (FBR)",
-      "url": "https://fbr.gov.pk/"
-    },
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Send CNIC to 9966",
-        "titleUr": "9966 پر ایس ایم ایس بھیجیں",
-        "detailEn": "Type ATL followed by space and your 13-digit CNIC number and send to 9966.",
-        "detailUr": "موبائل میسج میں ATL لکھ کر اسپیس دیں اور شناختی کارڈ نمبر لکھ کر 9966 پر بھیجیں۔"
-      },
-      {
-        "stepNumber": 2,
-        "titleEn": "Verify Status Response",
-        "titleUr": "موصولہ جواب چیک کریں",
-        "detailEn": "Receive instant SMS confirming Active (Filer) or Inactive (Non-Filer) status.",
-        "detailUr": "فوری ایس ایم ایس میں تصدیق حاصل کریں کہ آپ کا نام ایکٹو لسٹ میں ہے یا نہیں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "How do I check FBR active taxpayer status via SMS?",
-        "questionUr": "ایس ایم ایس سے فائلر سٹیٹس کیسے معلوم کریں؟",
-        "answerEn": "Send ATL followed by your 13-digit CNIC number to 9966.",
-        "answerUr": "اپنے موبائل سے ATL لکھ کر 13 ہندسوں کا شناختی کارڈ نمبر 9966 پر بھیجیں۔"
-      }
-    ],
-    "contentEn": "Interactive tool and guide to verify FBR Active Taxpayer List (ATL) filer status online by CNIC and SMS.",
-    "contentUr": "ایف بی آر ایکٹو ٹیکس پیئر لسٹ آن لائن تصدیق اور 9966 ایس ایم ایس سے چیک کرنے کا طریقہ۔",
-    "relatedSlugs": [
-      "/tax/how-to-become-tax-filer-pakistan-2026",
-      "/tax/withholding-tax-rates-filers-non-filers",
-      "/tax/fbr-filer-status-check-cnic"
-    ]
-  },
-  "punjab-land-record-fard-verifier-2026": {
-    "slug": "punjab-land-record-fard-verifier-2026",
-    "fullPath": "/property/punjab-land-record-fard-verifier-2026",
-    "categoryId": "property",
-    "titleEn": "Punjab Land Record Fard Online Verifier 2026 – PLRA Fard Malkiat Check by CNIC",
-    "titleUr": "پنجاب لینڈ ریکارڈ فرد آن لائن چیکر 2026: شناختی کارڈ سے فرد ملکیت کی تصدیق",
-    "metaDescriptionEn": "Verify Punjab Land Records Authority (PLRA) computerized Fard Malkiat online by 13-digit CNIC. Check land ownership, Khewat, Khatooni, Khasra numbers, and digital e-Fard status.",
-    "metaDescriptionUr": "پنجاب لینڈ ریکارڈ اتھارٹی (PLRA) کے ذریعے فرد ملکیت، کھیوٹ اور خسرہ نمبر آن لائن تصدیق کریں۔",
-    "directAnswerEn": "To verify land ownership in Punjab, enter your 13-digit CNIC and select District, Tehsil, and Mouza on the official PLRA portal or e-Sultani app to view computerized Fard Malkiat.",
-    "directAnswerUr": "پنجاب میں زمین کی ملکیت اور فرد حاصل کرنے کے لیے پی ایل آر اے پورٹل پر شناختی کارڈ اور موزہ منتخب کر کے ریکارڈ چیک کریں۔",
-    "lastVerified": "August 28, 2026",
-    "officialSource": {
-      "name": "Punjab Land Records Authority (PLRA)",
-      "url": "https://punjab-zameen.gov.pk/"
-    },
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Select District & Tehsil",
-        "titleUr": "ضلع اور تحصیل منتخب کریں",
-        "detailEn": "Choose the district, tehsil, and revenue estate (Mouza) where the property is located.",
-        "detailUr": "زمین کا متعلقہ ضلع، تحصیل اور موضع منتخب کریں۔"
-      },
-      {
-        "stepNumber": 2,
-        "titleEn": "Search by CNIC or Name",
-        "titleUr": "شناختی کارڈ یا نام سے تلاش کریں",
-        "detailEn": "Enter owner's 13-digit CNIC to view Khewat, Khatooni, and ownership share.",
-        "detailUr": "مالک کا شناختی کارڈ نمبر درج کر کے فرد ریکارڈ دیکھیں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "Can I check Fard online by CNIC in Punjab?",
-        "questionUr": "کیا پنجاب میں شناختی کارڈ سے فرد آن لائن چیک ہو سکتی ہے؟",
-        "answerEn": "Yes. PLRA allows citizens to search and verify computerized Fard records by CNIC across all Punjab districts.",
-        "answerUr": "جی ہاں، پنجاب اراضی ریکارڈ سنٹر کی ویب سائٹ پر شناختی کارڈ سے فرد تلاش کی جا سکتی ہے۔"
-      }
-    ],
-    "contentEn": "Interactive tool and step-by-step guide for Punjab Land Records Authority (PLRA) online Fard Malkiat verification.",
-    "contentUr": "پنجاب لینڈ ریکارڈ فرد ملکیت، انتقال اراضی اور رجسٹری تصدیق کی مکمل معلوماتی گائیڈ۔",
-    "relatedSlugs": [
-      "/property/intiqal-registration-online-punjab",
-      "/property/property-mutation-check-by-cnic",
-      "/property/patwari-record-online-check"
     ]
   },
   "hajj-application-eligibility-checker-2026": {
@@ -16999,7 +16151,7 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/certificates/police-character-certificate-tracking-status-2026",
       "/certificates/domicile-certificate-apply-online",
-      "/legal/succession-certificate-legal-heir-nadra-2026"
+      "/nadra/succession-certificate-online"
     ]
   },
   "police-character-certificate-tracking-status-2026": {
@@ -17047,54 +16199,6 @@ export const ARTICLES: Record<string, Article> = {
       "/certificates/police-character-certificate-online-apply-2026",
       "/legal/online-fir-registration-punjab-police",
       "/certificates/domicile-certificate-apply-online"
-    ]
-  },
-  "succession-certificate-legal-heir-nadra-2026": {
-    "slug": "succession-certificate-legal-heir-nadra-2026",
-    "fullPath": "/legal/succession-certificate-legal-heir-nadra-2026",
-    "categoryId": "legal",
-    "titleEn": "NADRA Succession Certificate & Letter of Administration 2026 – Legal Heir Guide",
-    "titleUr": "نادرا جانشینی سرٹیفکیٹ اور وراثت نامہ 2026: قانونی وارثان کے لیے 15 دن میں حصول کی گائیڈ",
-    "metaDescriptionEn": "Obtain NADRA Succession Certificate and Letter of Administration within 15 days without lengthy civil court cases. Complete guide to movable/immovable assets, fee slabs, biometric consent, and legal requirements.",
-    "metaDescriptionUr": "نادرا سے 15 دن میں جانشینی سرٹیفکیٹ اور وراثت نامہ حاصل کرنے کا طریقہ، فیس اور بائیو میٹرک تصدیق۔",
-    "directAnswerEn": "NADRA issues Succession Certificates for movable assets (bank accounts, shares, vehicles) and Letters of Administration for immovable properties within 15 days upon submission of FRC, death certificate, and biometric consent of all legal heirs.",
-    "directAnswerUr": "نادرا کے ذریعے بینک اکاؤنٹس اور جائیداد کے لیے جانشینی سرٹیفکیٹ تمام قانونی وارثان کی بائیو میٹرک رضامندی سے 15 دن میں مل جاتا ہے۔",
-    "lastVerified": "September 9, 2026",
-    "officialSource": {
-      "name": "NADRA Succession Certificate Portal",
-      "url": "https://succession.nadra.gov.pk/"
-    },
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Submit Online or In-Person Application",
-        "titleUr": "آن لائن یا نادرا سینٹر میں درخواست دیں",
-        "detailEn": "Provide deceased CNIC, Death Certificate, and family FRC details.",
-        "detailUr": "متوفی کا شناختی کارڈ، ڈیتھ سرٹیفکیٹ اور فیملی رجسٹریشن سرٹیفکیٹ (FRC) جمع کروائیں۔"
-      },
-      {
-        "stepNumber": 2,
-        "titleEn": "Biometric Verification of All Legal Heirs",
-        "titleUr": "تمام وارثان کی بائیو میٹرک تصدیق",
-        "detailEn": "All legal heirs must verify fingerprints at NADRA or via mobile app from abroad.",
-        "detailUr": "تمام قانونی وارثان نادرا سنٹر یا بیرون ملک سے آن لائن بائیو میٹرک تصدیق کریں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "How long does NADRA take to issue a Succession Certificate?",
-        "questionUr": "نادرا جانشینی سرٹیفکیٹ جاری کرنے میں کتنا وقت لیتا ہے؟",
-        "answerEn": "NADRA issues the certificate within 15 working days following public newspaper notice.",
-        "answerUr": "اخبار میں اشتہار کے بعد تمام کارروائی 15 دفتری ایام میں مکمل ہو جاتی ہے۔"
-      }
-    ],
-    "contentEn": "Complete legal guide and fee breakdown for obtaining NADRA Succession Certificates and Letters of Administration in Pakistan.",
-    "contentUr": "نادرا سے جانشینی سرٹیفکیٹ اور قانونی وراثت کے کاغذات حاصل کرنے کا مکمل ضابطہ۔",
-    "relatedSlugs": [
-      "/nadra/b-form-frc-status-check",
-      "/certificates/death-certificate-registration-process",
-      "/property/punjab-land-record-fard-verifier-2026",
-      "/legal/power-of-attorney-property-registration"
     ]
   },
   "bise-result-checker-2026": {
@@ -17239,412 +16343,111 @@ export const ARTICLES: Record<string, Article> = {
     ]
   },
   "driving-license-online-apply-renewal-dlims-2026": {
-    "slug": "driving-license-online-apply-renewal-dlims-2026",
-    "fullPath": "/traffic/driving-license-online-apply-renewal-dlims-2026",
-    "categoryId": "traffic",
-    "titleEn": "Driving License Online Apply & Renewal DLIMS Guide 2026",
-    "titleUr": "ڈرائیونگ لائسنس آن لائن اپلائی اور تجدید ڈی ایل آئی ایم ایس 2026",
-    "metaDescriptionEn": "Complete 2026 guide to Pakistani driving licenses: Online apply and renewal via DLIMS 2.0 Punjab (PITB), Sindh DLS, KP Traffic, Islamabad ITP, Balochistan in-person rules, 42-day learner waiting period, fee schedule, Juvenile Driving Permit (ages 16-18), expired renewal penalties, and courier delivery.",
-    "metaDescriptionUr": "پاکستان میں ڈرائیونگ لائسنس آن لائن اپلائی اور رینیول کا طریقہ۔ پنجاب ڈی ایل آئی ایم ایس 2.0، سندھ، کے پی، اسلام آباد، فیس شیڈول اور 42 دن لرنر پرمٹ کا قانون۔",
-    "directAnswerEn": "In Punjab, the entire learner permit and routine renewal process is 100% online via DLIMS 2.0 (dlims.punjab.gov.pk) or the Dastak App. For fresh licenses, apply online for a learner permit, hold it for 42 days, pass the E-Sign and physical driving track test at any Licensing Center, and receive your Smart Card via courier. Sindh, KP, and Islamabad offer online appointments and digital portals, while Balochistan currently requires in-person visits to District Transport Offices.",
-    "directAnswerUr": "پنجاب میں لرنر پرمٹ اور عام تجدید مکمل طور پر ڈی ایل آئی ایم ایس 2.0 (dlims.punjab.gov.pk) یا دستک ایپ سے آن لائن ہو جاتی ہے۔ نئے لائسنس کے لیے 42 دن بعد ای سائن اور فزیکل ٹیسٹ پاس کرنا لازمی ہے۔ سندھ، کے پی اور اسلام آباد میں آن لائن بکنگ اور لرنر سہولت میسر ہے جبکہ بلوچستان میں ڈسٹرکٹ ٹرانسپورٹ آفس جانا پڑتا ہے۔",
-    "lastVerified": "August 28, 2026",
-    "officialSource": {
-      "name": "Punjab Police DLIMS 2.0",
-      "url": "https://dlims.punjab.gov.pk/"
-    },
-    "author": {
-      "name": "Editorial Team",
-      "role": "Traffic & Transport Desk"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "Learner Driving Permit (Motorcycle / Car)",
-        "serviceUr": "لرنر ڈرائیونگ پرمٹ (موٹر سائیکل / کار)",
-        "normal": "PKR 1,000",
-        "urgent": "Instant PDF Download",
-        "executive": "Valid 6 Months"
+      "slug": "driving-license-online-apply-renewal-dlims-2026",
+      "fullPath": "/traffic/driving-license-online-apply-renewal-dlims-2026",
+      "categoryId": "traffic",
+      "titleEn": "Punjab DLIMS Driving License Online Apply, Learner & Renewal 2026",
+      "titleUr": "ڈرائیونگ لائسنس آن لائن اپلائی اور تجدید ڈی ایل آئی ایم ایس 2026",
+      "metaDescriptionEn": "Complete 2026 guide to Pakistani driving licenses: Online apply and renewal via DLIMS 2.0 Punjab (PITB), Sindh DLS, KP Traffic, Islamabad ITP, Balochistan in-person rules, 42-day learner waiting period, fee schedule, Juvenile Driving Permit (ages 16-18), expired renewal penalties, and courier delivery.",
+      "metaDescriptionUr": "پاکستان میں ڈرائیونگ لائسنس آن لائن اپلائی اور رینیول کا طریقہ۔ پنجاب ڈی ایل آئی ایم ایس 2.0، سندھ، کے پی، اسلام آباد، فیس شیڈول اور 42 دن لرنر پرمٹ کا قانون۔",
+      "directAnswerEn": "In Punjab, the entire learner permit and routine renewal process is 100% online via DLIMS 2.0 (dlims.punjab.gov.pk) or the Dastak App. For fresh licenses, apply online for a learner permit, hold it for 42 days, pass the E-Sign and physical driving track test at any Licensing Center, and receive your Smart Card via courier. Sindh, KP, and Islamabad offer online appointments and digital portals, while Balochistan currently requires in-person visits to District Transport Offices.",
+      "directAnswerUr": "پنجاب میں لرنر پرمٹ اور عام تجدید مکمل طور پر ڈی ایل آئی ایم ایس 2.0 (dlims.punjab.gov.pk) یا دستک ایپ سے آن لائن ہو جاتی ہے۔ نئے لائسنس کے لیے 42 دن بعد ای سائن اور فزیکل ٹیسٹ پاس کرنا لازمی ہے۔ سندھ، کے پی اور اسلام آباد میں آن لائن بکنگ اور لرنر سہولت میسر ہے جبکہ بلوچستان میں ڈسٹرکٹ ٹرانسپورٹ آفس جانا پڑتا ہے۔",
+      "lastVerified": "December 17, 2026",
+      "officialSource": {
+          "name": "Punjab Police DLIMS 2.0",
+          "url": "https://dlims.punjab.gov.pk/"
       },
-      {
-        "serviceEn": "Motorcycle Regular Driving License",
-        "serviceUr": "موٹر سائیکل پکا لائسنس (5 سال)",
-        "normal": "PKR 500 / Year",
-        "urgent": "PKR 2,500 (5 Yrs)",
-        "executive": "Courier: PKR 480"
+      "author": {
+          "name": "Editorial Team",
+          "role": "Traffic & Transport Desk"
       },
-      {
-        "serviceEn": "Motor Car / Jeep Regular License",
-        "serviceUr": "کار / جیپ ڈرائیونگ لائسنس (5 سال)",
-        "normal": "PKR 1,350 / Year",
-        "urgent": "PKR 6,750 (5 Yrs)",
-        "executive": "Test: PKR 150 + Courier"
-      },
-      {
-        "serviceEn": "Juvenile Driving Permit (Ages 16–18)",
-        "serviceUr": "جووینائل ڈرائیونگ پرمٹ (16 تا 18 سال)",
-        "normal": "PKR 500 / Year",
-        "urgent": "Licensing Center Visit",
-        "executive": "Up to 125cc Bikes"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Apply for Computerized Learner Permit",
-        "titleUr": "آن لائن لرنر پرمٹ حاصل کریں",
-        "detailEn": "Register on dlims.punjab.gov.pk or provincial portal with CNIC and photo. Pay PKR 1,000 fee via ePay PSID to download instant PDF permit.",
-        "detailUr": "ڈی ایل آئی ایم ایس پورٹل پر شناختی کارڈ سے لاگ ان کر کے 1000 روپے فیس ادا کریں اور پی ڈی ایف پرمٹ ڈاؤن لوڈ کریں۔"
-      },
-      {
-        "stepNumber": 2,
-        "titleEn": "Complete Mandatory 42-Day Waiting Period",
-        "titleUr": "42 دن کی لازمی تربیتی مدت پوری کریں",
-        "detailEn": "Hold the learner permit for at least 42 consecutive days to become eligible for practical driving and computerized sign testing.",
-        "detailUr": "ٹیسٹ کی بکنگ سے پہلے 42 دن کا انتظار لازمی ہے۔"
-      },
-      {
-        "stepNumber": 3,
-        "titleEn": "Pass E-Sign & Practical Track Driving Test",
-        "titleUr": "ای سائن اور فزیکل ڈرائیونگ ٹیسٹ پاس کریں",
-        "detailEn": "Appear at the Licensing Center for touch-screen traffic sign test and vehicle track test (parking & reversing).",
-        "detailUr": "لائسنسنگ سینٹر جا کر ٹریفک اشاروں اور فزیکل ٹریک پر گاڑی چلانے کا ٹیسٹ دیں۔"
-      },
-      {
-        "stepNumber": 4,
-        "titleEn": "Smart Card Printing & Courier Delivery",
-        "titleUr": "سمارٹ کارڈ پرنٹنگ اور ہوم ڈیلیوری",
-        "detailEn": "After biometric clearance, the permanent smart card license is delivered to your residential address within 5-10 working days.",
-        "detailUr": "بائیو میٹرک کے بعد سمارٹ کارڈ بذریعہ کورئیر آپ کے گھر پہنچا دیا جاتا ہے۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "What if my driving license expired years ago — do I have to re-take the driving test?",
-        "questionUr": "اگر ڈرائیونگ لائسنس سالوں پہلے ایکسپائر ہو چکا ہو تو کیا دوبارہ ٹیسٹ دینا پڑے گا؟",
-        "answerEn": "In Punjab and Islamabad, routine renewals do not require a fresh driving test regardless of expiry length. However, late surcharges apply: 50% for 1-3 months, 100% for up to 1 year, and up to 2.5 times the standard fee beyond 1 year.",
-        "answerUr": "پنجاب میں دوبارہ ٹیسٹ کی ضرورت نہیں ہوتی، البتہ تاخیر پر 50 فیصد سے 2.5 گنا تک اضافی لیٹ فیس لاگو ہوتی ہے۔"
-      },
-      {
-        "questionEn": "Can I drive alone on public roads using only a Learner Driving Permit?",
-        "questionUr": "کیا لرنر پرمٹ پر اکیلے گاڑی چلائی جا سکتی ہے؟",
-        "answerEn": "No. You must be accompanied by a fully licensed driver in the front passenger seat with 'L' plates displayed on the vehicle.",
-        "answerUr": "نہیں! گاڑی پر 'L' پلیٹ لگانا اور ساتھ میں لائسنس یافتہ ڈرائیور کا بیٹھنا قانونی طور پر لازمی ہے۔"
-      },
-      {
-        "questionEn": "How long does the entire driving license process take from learner to smart card?",
-        "questionUr": "لرنر سے لے کر سمارٹ کارڈ ملنے تک کل کتنا وقت لگتا ہے؟",
-        "answerEn": "Instant learner issuance + 42 days holding period + passing the test + 5 to 10 days courier delivery (approx. 50-55 days total).",
-        "answerUr": "فوری لرنر پرمٹ + 42 دن کا انتظار + ٹیسٹ پاس کرنے کے بعد 5 سے 10 دن میں کارڈ مل جاتا ہے۔"
-      }
-    ],
-    "contentEn": "Comprehensive guide to DLIMS 2.0 driving license applications, provincial portals, fee structures, and renewal rules.",
-    "contentUr": "پاکستان میں ڈرائیونگ لائسنس آن لائن بنوانے اور تجدید کی مکمل معلوماتی گائیڈ۔",
-    "relatedSlugs": [
-      "/traffic/token-tax-calculator-2026",
-      "/traffic/vehicle-verification-online-2026",
-      "/traffic/challan-paid-but-showing-pending-2026"
-    ]
-  },
-  "pseb-freelancer-registration-tax-benefits-2026": {
-    "slug": "pseb-freelancer-registration-tax-benefits-2026",
-    "fullPath": "/business/pseb-freelancer-registration-tax-benefits-2026",
-    "categoryId": "business",
-    "titleEn": "PSEB Freelancer Registration & Tax Benefits Guide 2026 (0.25% FTR)",
-    "titleUr": "پی ایس ای بی فری لانسر رجسٹریشن اور ٹیکس چھوٹ گائیڈ 2026",
-    "metaDescriptionEn": "Complete 2026 guide to PSEB freelancer registration in Pakistan: Step-by-step techdestinations portal signup, Rs. 1,000 annual fee, 0.25% concessional Final Tax Regime (FTR) under Section 154A, 80% banking channel rule, Section 65F tax credit status, and ePRC remittance verification.",
-    "metaDescriptionUr": "پاکستان سافٹ ویئر ایکسپورٹ بورڈ (PSEB) فری لانسر رجسٹریشن کا طریقہ۔ 1000 روپے فیس، 0.25 فیصد فائنل ٹیکس اور بینکنگ چینل قواعد۔",
-    "directAnswerEn": "PSEB registration officially recognizes independent digital professionals as IT/ITeS exporters. Registered freelancers on the Active Taxpayers List (ATL) pay a concessional 0.25% Final Tax Regime (FTR) rate under Section 154A on export earnings brought through formal banking channels (versus 1% for unregistered individuals). Registration costs PKR 1,000 per year on techdestinations.com and takes 5 to 10 working days.",
-    "directAnswerUr": "پی ایس ای بی رجسٹریشن فری لانسرز کو سرکاری طور پر آئی ٹی ایکسپورٹر تسلیم کرتی ہے۔ فائلر فری لانسرز کو سیکشن 154A کے تحت صرف 0.25 فیصد فائنل ٹیکس دینا ہوتا ہے (غیر رجسٹرڈ افراد پر 1 فیصد لاگو ہے)۔ رجسٹریشن فیس 1000 روپے سالانہ ہے اور یہ عمل 5 سے 10 دنوں میں مکمل ہوتا ہے۔",
-    "lastVerified": "August 28, 2026",
-    "officialSource": {
-      "name": "Pakistan Software Export Board (PSEB)",
-      "url": "https://pseb.org.pk/"
-    },
-    "author": {
-      "name": "Editorial Team",
-      "role": "Corporate & Tax Compliance Desk"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "PSEB Freelancer Registration (1 Year)",
-        "serviceUr": "فری لانسر رجسٹریشن (1 سال)",
-        "normal": "PKR 1,000",
-        "urgent": "5–10 Working Days",
-        "executive": "Online Certificate"
-      },
-      {
-        "serviceEn": "IT/ITeS Export Concessional Tax Rate",
-        "serviceUr": "آئی ٹی ایکسپورٹ رعایتی ٹیکس شرح",
-        "normal": "0.25% FTR (Section 154A)",
-        "urgent": "With ePRC & ATL",
-        "executive": "Deducted at Bank"
-      },
-      {
-        "serviceEn": "Unregistered Freelancer Export Tax Rate",
-        "serviceUr": "غیر رجسٹرڈ فری لانسر ٹیکس شرح",
-        "normal": "1.00% Tax",
-        "urgent": "Without PSEB / ATL",
-        "executive": "Standard Export"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Obtain Personal NTN from FBR Iris",
-        "titleUr": "ایف بی آر سے ذاتی این ٹی این حاصل کریں",
-        "detailEn": "Register for a free individual NTN on iris.fbr.gov.pk under IT & Business Services.",
-        "detailUr": "ایف بی آر پورٹل پر آئی ٹی سروسز کیٹیگری کے تحت ذاتی این ٹی این بنوائیں۔"
-      },
-      {
-        "stepNumber": 2,
-        "titleEn": "Register on PSEB TechDestinations Portal",
-        "titleUr": "پی ایس ای بی پورٹل پر اکاؤنٹ بنائیں",
-        "detailEn": "Sign up at techdestinations.com and submit CNIC, photo, and freelance profile link (Upwork, Fiverr, or contracts).",
-        "detailUr": "ٹیک ڈیسٹینیشنز پورٹل پر شناختی کارڈ اور فری لانس پروفائل لنک اپلوڈ کریں۔"
-      },
-      {
-        "stepNumber": 3,
-        "titleEn": "Pay PKR 1,000 Fee & Download Certificate",
-        "titleUr": "1000 روپے فیس ادا کر کے سرٹیفکیٹ ڈاؤن لوڈ کریں",
-        "detailEn": "Pay the annual fee via 1Link or debit card. Scrutiny completes within 5-10 working days to issue a digital certificate.",
-        "detailUr": "آن لائن فیس ادا کریں اور جانچ کے بعد ڈیجیٹل سرٹیفکیٹ حاصل کریں۔"
-      },
-      {
-        "stepNumber": 4,
-        "titleEn": "Route Inward Remittances & Generate ePRC",
-        "titleUr": "بینکنگ چینل سے رقوم منگوائیں اور ePRC لیں",
-        "detailEn": "Receive export earnings with SBP Purpose Code 9186 and download ePRC to secure 0.25% final tax deduction.",
-        "detailUr": "آئی ٹی کوڈ 9186 کے تحت پیمنٹ منگوا کر بینک سے ePRC سرٹیفکیٹ حاصل کریں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "Do I still need PSEB registration if my annual freelance earnings are below Rs. 600,000?",
-        "questionUr": "اگر سالانہ آمدن 6 لاکھ سے کم ہو تو کیا رجسٹریشن ضروری ہے؟",
-        "answerEn": "Yes. Registering ensures your foreign remittances are officially protected under the 0.25% FTR IT export framework rather than being flagged as unexplained local receipts.",
-        "answerUr": "جی ہاں! یہ آپ کے غیر ملکی فنڈز کو قانونی تحفظ فراہم کرتا ہے اور غیر واضح آمدن کا نوٹس نہیں آتا۔"
-      },
-      {
-        "questionEn": "What counts as an approved banking channel and what is an ePRC?",
-        "questionUr": "منظور شدہ بینکنگ چینل اور ePRC کیا ہے؟",
-        "answerEn": "Direct SWIFT wire transfers or Payoneer/Wise withdrawals into Pakistani bank accounts that generate an Electronic Proceeds Realization Certificate (ePRC).",
-        "answerUr": "بینک وائر ٹرانسفر یا پائیونیر/وائز سے پاکستانی بینک میں رقم کی منتقلی جس پر بینک ePRC سرٹیفکیٹ جاری کرے۔"
-      },
-      {
-        "questionEn": "Do I still need to file an annual income tax return with FBR?",
-        "questionUr": "کیا 0.25 فیصد ٹیکس کٹنے کے بعد بھی ریٹرن فائل کرنا لازمی ہے؟",
-        "answerEn": "Yes. Filing annual returns on FBR Iris is mandatory to maintain Active Taxpayer List (ATL) status.",
-        "answerUr": "جی ہاں! ایکٹو ٹیکس پیئر لسٹ میں رہنے کے لیے سالانہ گوشوارے جمع کروانا لازمی ہے۔"
-      }
-    ],
-    "contentEn": "Step-by-step guide to PSEB freelancer registration, 0.25% FTR export tax compliance, and SBP remittance regulations.",
-    "contentUr": "فری لانسرز کے لیے پی ایس ای بی رجسٹریشن، 0.25 فیصد رعایتی انکم ٹیکس اور بینکنگ چینل کی مکمل رہنمائی۔",
-    "relatedSlugs": [
-      "/tax/fbr-active-taxpayer-status-helper-2026",
-      "/tax/ntn-registration-online-pakistan",
-      "/business/company-name-availability-checker-2026"
-    ]
-  },
-  "e-stamping-challan-32a-online-guide-2026": {
-    "slug": "e-stamping-challan-32a-online-guide-2026",
-    "fullPath": "/property/e-stamping-challan-32a-online-guide-2026",
-    "categoryId": "property",
-    "titleEn": "eStamping Citizen Portal & Challan 32-A Online Guide 2026 – Pakistan Property Stamp Papers",
-    "titleUr": "ای اسٹامپنگ سٹیزن پورٹل چالان 32-A آن لائن گائیڈ 2026",
-    "metaDescriptionEn": "Complete guide to Pakistan’s official eStamping Citizen Portal (Punjab es.punjab-zameen.gov.pk / es.punjab.gov.pk, Sindh estamps.gos.pk & Islamabad): Generate Challan Form 32-A online, automated DC rate valuation, 2026 Board of Revenue digital white paper updates, bank payments (NBP, BOP), and instant QR code verification.",
-    "metaDescriptionUr": "پاکستان میں ای اسٹامپنگ سٹیزن پورٹل سے چالان 32-A بنانے کا طریقہ۔ پنجاب، سندھ اور اسلام آباد کے ریونیو پورٹلز، ڈی سی ریٹ اور بینک ادائیگی۔",
-    "directAnswerEn": "The official eStamping Citizen Portal (managed by provincial Boards of Revenue and PITB at es.punjab-zameen.gov.pk and estamps.gos.pk) allows citizens to generate Challan Form 32-A online without middleman fees. The portal auto-calculates stamp duty and provincial taxes via official DC valuation tables. Pay via 1Link PSID or at designated banks (BOP, NBP, Sindh Bank) to receive an authentic, QR-coded e-stamp certificate.",
-    "directAnswerUr": "صوبائی بورڈ آف ریونیو اور پی آئی ٹی بی کا آفیشل 'ای اسٹامپنگ سٹیزن پورٹل' شہریوں کو بغیر کسی ایجنٹ کے مفت چالان 32-A بنانے کی سہولت دیتا ہے۔ پورٹل پر ڈی سی ریٹ کے مطابق اسٹامپ ڈیوٹی خودکار حساب سے نکلتی ہے۔ ون لنک (PSID) یا نامزد بینکوں (BOP/NBP) میں ادائیگی کے بعد کیو آر کوڈ والا اصل ای اسٹامپ حاصل کیا جا سکتا ہے۔",
-    "lastVerified": "August 29, 2026",
-    "officialSource": {
-      "name": "Punjab e-Stamping Portal (PITB / BOR)",
-      "url": "https://es.punjab.gov.pk/"
-    },
-    "author": {
-      "name": "Editorial Team",
-      "role": "Property & Revenue Law Desk"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "Non-Judicial e-Stamp (Sale Deed / Gift / Mortgage)",
-        "serviceUr": "نان جوڈیشل ای اسٹامپ (بیع نامہ / ہبہ)",
-        "normal": "Auto DC Rate Calculated",
-        "urgent": "Instant Challan 32-A",
-        "executive": "Same Day Bank Issue"
-      },
-      {
-        "serviceEn": "Affidavit / General Agreement e-Stamp",
-        "serviceUr": "بیان حلفی / اقرار نامہ ای اسٹامپ",
-        "normal": "PKR 100 – 1,200",
-        "urgent": "Instant Print",
-        "executive": "Valid for All Legal Use"
-      },
-      {
-        "serviceEn": "Judicial e-Stamp (Court Fee)",
-        "serviceUr": "عدالتی ای اسٹامپ (کورٹ فیس)",
-        "normal": "Per Court Schedule",
-        "urgent": "Instant Generation",
-        "executive": "Online Verification"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Select Deed Type & Location",
-        "titleUr": "دستاویز کی قسم اور علاقہ منتخب کریں",
-        "detailEn": "Visit provincial e-stamping portal (es.punjab.gov.pk, estamps.gos.pk, or e-stamping.kp.gov.pk). Choose Non-Judicial deed type, District, Tehsil, and Mouza.",
-        "detailUr": "صوبائی ای اسٹامپنگ پورٹل پر جا کر نان جوڈیشل قسم، ضلع، تحصیل اور موضع منتخب کریں۔"
-      },
-      {
-        "stepNumber": 2,
-        "titleEn": "Enter Buyer/Seller CNICs & Property Details",
-        "titleUr": "خریدار و فروخت کنندہ کے شناختی کارڈ اور رقبہ درج کریں",
-        "detailEn": "Enter CNIC numbers, names, land area in Marlas/Sq Ft, and Khasra/Khewat numbers.",
-        "detailUr": "فریقین کے شناختی کارڈ اور زمین کا رقبہ درج کریں۔"
-      },
-      {
-        "stepNumber": 3,
-        "titleEn": "Auto DC Valuation & Print Challan 32-A",
-        "titleUr": "ڈی سی ریٹ کے مطابق چالان 32-A پرنٹ کریں",
-        "detailEn": "The portal automatically calculates Stamp Duty, CVT, and Registration fee. Download and print the barcoded Challan 32-A.",
-        "detailUr": "سسٹم خود بخود تمام ڈیوٹی اور فیس نکال کر چالان 32-A بنا دیتا ہے، اسے پرنٹ کریں۔"
-      },
-      {
-        "stepNumber": 4,
-        "titleEn": "Pay at Bank & Collect e-Stamp Certificate",
-        "titleUr": "بینک میں فیس جمع کروا کر ای اسٹامپ حاصل کریں",
-        "detailEn": "Deposit payment at designated bank (BOP, NBP, Sindh Bank, BOK) or via 1Link PSID. The teller prints the official QR-coded e-Stamp certificate.",
-        "detailUr": "مقررہ بینک برانچ میں چالان جمع کروائیں اور کیو آر کوڈ والا اصل ای اسٹامپ پیپر وصول کریں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "Do I need to register a user account to generate a Challan Form 32-A online?",
-        "questionUr": "کیا چالان 32-A بنانے کے لیے اکاؤنٹ بنانا لازمی ہے؟",
-        "answerEn": "No. Provincial e-stamping portals allow public citizen access to generate 32-A Challans without mandatory login.",
-        "answerUr": "نہیں! بغیر کسی اکاؤنٹ یا لاگ ان کے کوئی بھی شہری آن لائن چالان 32-A بنا سکتا ہے۔"
-      },
-      {
-        "questionEn": "How do I verify that an e-Stamp paper is authentic?",
-        "questionUr": "ای اسٹامپ پیپر کی اصلیت کیسے چیک کریں؟",
-        "answerEn": "Enter the 16-character e-Stamp ID on the official verification portal or scan the QR code with your phone camera.",
-        "answerUr": "پورٹل پر 16 ہندسوں کا کوڈ درج کر کے یا کیو آر کوڈ سکین کر کے فوری آن لائن تصدیق کریں۔"
-      },
-      {
-        "questionEn": "Can a single Challan 32-A cover Stamp Duty, CVT, and Registration Fees together?",
-        "questionUr": "کیا ایک ہی چالان میں اسٹامپ ڈیوٹی، سی وی ٹی اور رجسٹری فیس شامل ہوتی ہے؟",
-        "answerEn": "Yes. Challan 32-A combines Stamp Duty, Capital Value Tax (CVT), Registration Fees, and Mutation charges into a single invoice.",
-        "answerUr": "جی ہاں! ایک ہی چالان 32-A میں تمام سرکاری ٹیکس اور رجسٹری فیس اکٹھی جمع ہو جاتی ہے۔"
-      }
-    ],
-    "contentEn": "Complete manual for generating e-Stamping Challan 32-A, DC valuation calculations, and official bank payment in Pakistan.",
-    "contentUr": "پاکستان میں ای اسٹامپنگ چالان 32-A، ڈی سی ریٹ کے مطابق فیس کا حساب اور تصدیق کی مکمل معلوماتی گائیڈ۔",
-    "relatedSlugs": [
-      "/property/punjab-land-record-fard-verifier-2026",
-      "/property/intiqal-registration-online-punjab",
-      "/property/property-tax-calculator-pakistan-2026"
-    ]
-  },
-  "pakistan-emergency-helpline-numbers-directory-2026": {
-    "slug": "pakistan-emergency-helpline-numbers-directory-2026",
-    "fullPath": "/alerts/pakistan-emergency-helpline-numbers-directory-2026",
-    "categoryId": "alerts",
-    "titleEn": "Pakistan Emergency Helpline Numbers Directory 2026 (1122, 15, 115, 130)",
-    "titleUr": "پاکستان ہنگامی ہیلپ لائن نمبرز ڈائریکٹری 2026",
-    "metaDescriptionEn": "Complete, verified directory of all 24/7 emergency helpline numbers in Pakistan: Rescue 1122 (Punjab, KP, Sindh SERS, AJK, GB), Police 15, Edhi Ambulance 115, Chhipa 1020, Fire Brigade 16, Motorway Police 130, and major hospital emergency contact numbers.",
-    "metaDescriptionUr": "پاکستان کے تمام 24 گھنٹے ہنگامی ہیلپ لائن نمبرز کی مکمل ڈائریکٹری: ریسکیو 1122، پولیس 15، ایدھی ایمبولینس 115، چھیپا 1020، فائر 16، موٹروے پولیس 130 اور ہسپتال۔",
-    "directAnswerEn": "The primary emergency number in Pakistan is 1122 (Rescue 1122 in Punjab, KP, AJK, GB, Islamabad, and SERS 1122 in Sindh), covering medical ambulances, fire emergencies, building collapse, and disaster rescue. For crime and police dial 15; for nationwide free charitable ambulance dial Edhi 115; on motorways dial 130. All are 100% free and work with zero mobile balance.",
-    "directAnswerUr": "پاکستان میں سب سے اہم ہنگامی نمبر 1122 ہے جو پنجاب، کے پی، سندھ (SERS)، آزاد کشمیر، گلگت اور اسلام آباد میں مفت ایمبولینس، فائر بریگیڈ اور ریسکیو فراہم کرتا ہے۔ جرائم پر پولیس 15، ایدھی ایمبولینس 115 اور موٹروے پر 130 ملائیں۔ یہ تمام نمبرز بغیر بیلنس کے کام کرتے ہیں۔",
-    "lastVerified": "August 28, 2026",
-    "officialSource": {
-      "name": "Punjab Emergency Service (Rescue 1122)",
-      "url": "https://rescue.gov.pk/"
-    },
-    "author": {
-      "name": "Editorial Team",
-      "role": "Public Safety & Emergency Desk"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "Rescue 1122 Emergency Ambulance & Fire",
-        "serviceUr": "ریسکیو 1122 ایمرجنسی سروس",
-        "normal": "100% FREE",
-        "urgent": "Immediate 24/7 Dispatch",
-        "executive": "Dial 1122"
-      },
-      {
-        "serviceEn": "Police Emergency Helpline",
-        "serviceUr": "پولیس ایمرجنسی ہیلپ لائن",
-        "normal": "100% FREE",
-        "urgent": "Nationwide Dispatch",
-        "executive": "Dial 15"
-      },
-      {
-        "serviceEn": "Edhi Foundation Ambulance",
-        "serviceUr": "ایدھی ایمبولینس سروس",
-        "normal": "100% FREE / Subsidized",
-        "urgent": "Nationwide 24/7",
-        "executive": "Dial 115"
-      },
-      {
-        "serviceEn": "Motorway Police Emergency",
-        "serviceUr": "موٹروے پولیس ہیلپ لائن",
-        "normal": "100% FREE",
-        "urgent": "Immediate Highway Patrol",
-        "executive": "Dial 130"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "State Exact Location First",
-        "titleUr": "سب سے پہلے درست پتہ بتائیں",
-        "detailEn": "Immediately provide city, street/road name, and a prominent nearby landmark before describing the issue.",
-        "detailUr": "سب سے پہلے اپنا شہر، روڈ کا نام اور قریبی مشہور جگہ بتائیں۔"
-      },
-      {
-        "stepNumber": 2,
-        "titleEn": "Describe Emergency Nature & Victims",
-        "titleUr": "حادثے کی نوعیت اور زخمیوں کی تعداد بتائیں",
-        "detailEn": "State whether it is a road crash, cardiac emergency, fire, or crime, and the number of injured persons.",
-        "detailUr": "بتائیں کہ آگ لگی ہے، روڈ ایکسیڈنٹ ہے یا میڈیکل ایمرجنسی، اور کتنے افراد متاثر ہیں۔"
-      },
-      {
-        "stepNumber": 3,
-        "titleEn": "Keep Phone Line Free",
-        "titleUr": "موبائل لائن فری رکھیں",
-        "detailEn": "Keep your phone accessible so the approaching ambulance or police crew can call for exact navigation.",
-        "detailUr": "کال کے بعد فون کھلا رکھیں تاکہ ریسکیو ٹیم راستہ معلوم کرنے کے لیے رابطہ کر سکے۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "Does dialing 1122 work in all provinces of Pakistan?",
-        "questionUr": "کیا 1122 پورے پاکستان میں کام کرتا ہے؟",
-        "answerEn": "Yes. Dialing 1122 connects to government emergency rescue in Punjab, KP, AJK, GB, Islamabad, and in Sindh via SERS 1122.",
-        "answerUr": "جی ہاں! پنجاب، کے پی، اسلام آباد، آزاد کشمیر، گلگت اور سندھ (SERS) میں 1122 مکمل فعال ہے۔"
-      },
-      {
-        "questionEn": "Do emergency helpline numbers work without mobile balance or a SIM card?",
-        "questionUr": "کیا یہ نمبرز بغیر بیلنس کے کام کرتے ہیں؟",
-        "answerEn": "Yes. 1122, 15, 16, 115, and 130 are 100% toll-free across all cellular networks with zero balance.",
-        "answerUr": "جی ہاں! تمام ایمرجنسی نمبرز زیرو بیلنس کے ساتھ تمام موبائل نیٹ ورکس پر مفت ملتے ہیں۔"
-      },
-      {
-        "questionEn": "What is the difference between Rescue 1122 and Edhi 115?",
-        "questionUr": "ریسکیو 1122 اور ایدھی 115 میں کیا فرق ہے؟",
-        "answerEn": "Rescue 1122 is a government paramedic, fire, and disaster rescue service. Edhi 115 is a nationwide non-profit ambulance and relief network.",
-        "answerUr": "ریسکیو 1122 سرکاری ریسکیو و فائر سروس ہے جبکہ ایدھی 115 فلاحی ایمبولینس نیٹ ورک ہے۔"
-      }
-    ],
-    "contentEn": "Verified directory of all 24/7 emergency rescue, police, hospital, and ambulance helpline numbers across Pakistan.",
-    "contentUr": "پاکستان میں 24 گھنٹے ہنگامی ریسکیو، پولیس، فائر بریگیڈ اور ہسپتالوں کے ایمرجنسی نمبرز کی مکمل رہنمائی۔",
-    "relatedSlugs": [
-      "/alerts/ndma-flood-earthquake-sms-alert-setup-2026",
-      "/alerts/flood-alert-pakistan-ndma-pdma",
-      "/certificates/police-character-certificate-online-apply-2026",
-      "/alerts/earthquake-emergency-safety-guidelines-pakistan"
-    ]
+      "feeStructure": [
+          {
+              "serviceEn": "Learner Driving Permit (Motorcycle / Car)",
+              "serviceUr": "لرنر ڈرائیونگ پرمٹ (موٹر سائیکل / کار)",
+              "normal": "PKR 1,000",
+              "urgent": "Instant PDF Download",
+              "executive": "Valid 6 Months"
+          },
+          {
+              "serviceEn": "Motorcycle Regular Driving License",
+              "serviceUr": "موٹر سائیکل پکا لائسنس (5 سال)",
+              "normal": "PKR 500 / Year",
+              "urgent": "PKR 2,500 (5 Yrs)",
+              "executive": "Courier: PKR 480"
+          },
+          {
+              "serviceEn": "Motor Car / Jeep Regular License",
+              "serviceUr": "کار / جیپ ڈرائیونگ لائسنس (5 سال)",
+              "normal": "PKR 1,350 / Year",
+              "urgent": "PKR 6,750 (5 Yrs)",
+              "executive": "Test: PKR 150 + Courier"
+          },
+          {
+              "serviceEn": "Juvenile Driving Permit (Ages 16–18)",
+              "serviceUr": "جووینائل ڈرائیونگ پرمٹ (16 تا 18 سال)",
+              "normal": "PKR 500 / Year",
+              "urgent": "Licensing Center Visit",
+              "executive": "Up to 125cc Bikes"
+          }
+      ],
+      "steps": [
+          {
+              "stepNumber": 1,
+              "titleEn": "Apply for Computerized Learner Permit",
+              "titleUr": "آن لائن لرنر پرمٹ حاصل کریں",
+              "detailEn": "Register on dlims.punjab.gov.pk or provincial portal with CNIC and photo. Pay PKR 1,000 fee via ePay PSID to download instant PDF permit.",
+              "detailUr": "ڈی ایل آئی ایم ایس پورٹل پر شناختی کارڈ سے لاگ ان کر کے 1000 روپے فیس ادا کریں اور پی ڈی ایف پرمٹ ڈاؤن لوڈ کریں۔"
+          },
+          {
+              "stepNumber": 2,
+              "titleEn": "Complete Mandatory 42-Day Waiting Period",
+              "titleUr": "42 دن کی لازمی تربیتی مدت پوری کریں",
+              "detailEn": "Hold the learner permit for at least 42 consecutive days to become eligible for practical driving and computerized sign testing.",
+              "detailUr": "ٹیسٹ کی بکنگ سے پہلے 42 دن کا انتظار لازمی ہے۔"
+          },
+          {
+              "stepNumber": 3,
+              "titleEn": "Pass E-Sign & Practical Track Driving Test",
+              "titleUr": "ای سائن اور فزیکل ڈرائیونگ ٹیسٹ پاس کریں",
+              "detailEn": "Appear at the Licensing Center for touch-screen traffic sign test and vehicle track test (parking & reversing).",
+              "detailUr": "لائسنسنگ سینٹر جا کر ٹریفک اشاروں اور فزیکل ٹریک پر گاڑی چلانے کا ٹیسٹ دیں۔"
+          },
+          {
+              "stepNumber": 4,
+              "titleEn": "Smart Card Printing & Courier Delivery",
+              "titleUr": "سمارٹ کارڈ پرنٹنگ اور ہوم ڈیلیوری",
+              "detailEn": "After biometric clearance, the permanent smart card license is delivered to your residential address within 5-10 working days.",
+              "detailUr": "بائیو میٹرک کے بعد سمارٹ کارڈ بذریعہ کورئیر آپ کے گھر پہنچا دیا جاتا ہے۔"
+          }
+      ],
+      "faqs": [
+          {
+              "questionEn": "What if my driving license expired years ago — do I have to re-take the driving test?",
+              "questionUr": "اگر ڈرائیونگ لائسنس سالوں پہلے ایکسپائر ہو چکا ہو تو کیا دوبارہ ٹیسٹ دینا پڑے گا؟",
+              "answerEn": "In Punjab and Islamabad, routine renewals do not require a fresh driving test regardless of expiry length. However, late surcharges apply: 50% for 1-3 months, 100% for up to 1 year, and up to 2.5 times the standard fee beyond 1 year.",
+              "answerUr": "پنجاب میں دوبارہ ٹیسٹ کی ضرورت نہیں ہوتی، البتہ تاخیر پر 50 فیصد سے 2.5 گنا تک اضافی لیٹ فیس لاگو ہوتی ہے۔"
+          },
+          {
+              "questionEn": "Can I drive alone on public roads using only a Learner Driving Permit?",
+              "questionUr": "کیا لرنر پرمٹ پر اکیلے گاڑی چلائی جا سکتی ہے؟",
+              "answerEn": "No. You must be accompanied by a fully licensed driver in the front passenger seat with 'L' plates displayed on the vehicle.",
+              "answerUr": "نہیں! گاڑی پر 'L' پلیٹ لگانا اور ساتھ میں لائسنس یافتہ ڈرائیور کا بیٹھنا قانونی طور پر لازمی ہے۔"
+          },
+          {
+              "questionEn": "How long does the entire driving license process take from learner to smart card?",
+              "questionUr": "لرنر سے لے کر سمارٹ کارڈ ملنے تک کل کتنا وقت لگتا ہے؟",
+              "answerEn": "Instant learner issuance + 42 days holding period + passing the test + 5 to 10 days courier delivery (approx. 50-55 days total).",
+              "answerUr": "فوری لرنر پرمٹ + 42 دن کا انتظار + ٹیسٹ پاس کرنے کے بعد 5 سے 10 دن میں کارڈ مل جاتا ہے۔"
+          }
+      ],
+      "contentEn": "## Punjab DLIMS 2.0 Online Portal (dlims.punjab.gov.pk)\n\nThis guide specifically covers **Punjab Traffic Police DLIMS** (for Sindh residents, see our [Sindh Driving License Guide](/traffic/sindh-driving-license-online-apply); for national rules, see [Pakistan Driving License Guide](/traffic/driving-license-guide)).\n\nOn `dlims.punjab.gov.pk`, Punjab residents can apply online for a **Learner Permit**, **Regular License Renewal**, **Duplicate Card**, and **International Driving Permit (IDP)** using ePay Punjab PSIDs without visiting a Traffic Police Khidmat Markaz for learner paperwork.",
+      "contentUr": "پاکستان میں ڈرائیونگ لائسنس آن لائن بنوانے اور تجدید کی مکمل معلوماتی گائیڈ۔",
+      "relatedSlugs": [
+          "/traffic/token-tax-check",
+          "/traffic/vehicle-verification-online-2026",
+          "/traffic/challan-paid-but-showing-pending-2026"
+      ]
   },
   "beoe-protector-registration-overseas-employment-2026": {
     "slug": "beoe-protector-registration-overseas-employment-2026",
@@ -17844,206 +16647,6 @@ export const ARTICLES: Record<string, Article> = {
       "/nadra/cnic-new-rules-2026",
       "/nadra/b-form-frc-status-check",
       "/nadra/pak-id-biometric-verification-fix"
-    ]
-  },
-  "kamyab-jawan-pm-youth-loan-current-status-2026": {
-    "slug": "kamyab-jawan-pm-youth-loan-current-status-2026",
-    "fullPath": "/loans/kamyab-jawan-pm-youth-loan-current-status-2026",
-    "categoryId": "loans",
-    "titleEn": "Kamyab Jawan & PM Youth Loan Scheme 2026 – Current Status, Tiers & Apply",
-    "titleUr": "کامیاب جوان اور پی ایم یوتھ بزنس لون سکیم 2026",
-    "metaDescriptionEn": "Is Kamyab Jawan still active? Complete 2026 status of the Prime Minister’s Youth Business & Agriculture Loan Scheme (PMYB&ALS). Learn current loan tiers (Tier 1 interest-free up to Rs. 0.5M, Tier 2 at 5% up to Rs. 1.5M, Tier 3 at 7% up to Rs. 7.5M), eligibility (21-45 years), participating banks, and online apply at pmyp.gov.pk.",
-    "metaDescriptionUr": "کامیاب جوان اور وزیر اعظم یوتھ بزنس اینڈ ایگریکلچر لون سکیم کی موجودہ صورتحال، بلاسود قرضے، مارک اپ کی شرح اور آن لائن اپلائی کا طریقہ۔",
-    "directAnswerEn": "Yes, the program is fully active under its official revised name: Prime Minister's Youth Business & Agriculture Loan Scheme (PMYB&ALS). 'Kamyab Jawan' branding has been retired. The scheme offers three tiers: Tier 1 up to Rs. 500,000 (0% interest-free), Tier 2 up to Rs. 1.5 million (5% markup), and Tier 3 up to Rs. 7.5 million (7% markup). Apply 100% online at pmyp.gov.pk.",
-    "directAnswerUr": "جی ہاں! یہ پروگرام اب 'پرائم منسٹر یوتھ بزنس اینڈ ایگریکلچر لون سکیم' (PMYB&ALS) کے نام سے مکمل فعال ہے جبکہ 'کامیاب جوان' کا نام ختم ہو چکا ہے۔ اس میں 5 لاکھ تک بلاسود (0%) قرض، 15 لاکھ تک 5% اور 75 لاکھ تک 7% مارک اپ پر قرض دیا جا رہا ہے۔ آن لائن درخواست pmyp.gov.pk پر جمع ہوتی ہے۔",
-    "lastVerified": "August 28, 2026",
-    "officialSource": {
-      "name": "Prime Minister’s Youth Programme (PMYP)",
-      "url": "https://pmyp.gov.pk/"
-    },
-    "author": {
-      "name": "Editorial Team",
-      "role": "Govt Schemes & Financial Literacy Desk"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "Tier 1 (T1) Micro-Loan (Up to Rs. 500,000)",
-        "serviceUr": "ٹیئر 1 مائیکرو لون (5 لاکھ تک)",
-        "normal": "0% (Interest-Free)",
-        "urgent": "Clean / Personal Guarantee",
-        "executive": "Up to 3 Years Tenor"
-      },
-      {
-        "serviceEn": "Tier 2 (T2) Small Business (Rs. 500K – 1.5M)",
-        "serviceUr": "ٹیئر 2 سمال بزنس (15 لاکھ تک)",
-        "normal": "5% Fixed per annum",
-        "urgent": "Hypothecation of Stock",
-        "executive": "Up to 8 Years (1 yr grace)"
-      },
-      {
-        "serviceEn": "Tier 3 (T3) Medium Enterprise (Rs. 1.5M – 7.5M)",
-        "serviceUr": "ٹیئر 3 میڈیم انٹرپرائز (75 لاکھ تک)",
-        "normal": "7% Fixed per annum",
-        "urgent": "Tangible Bank Collateral",
-        "executive": "Up to 8 Years (1 yr grace)"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Visit Official Portal pmyp.gov.pk",
-        "titleUr": "آفیشل پورٹل pmyp.gov.pk کھولیں",
-        "detailEn": "Navigate to pmyp.gov.pk, click 'Apply for Loan', and enter your CNIC and CNIC issue date.",
-        "detailUr": "سرکاری پورٹل پر جا کر اپنا شناختی کارڈ اور تاریخ اجراء درج کریں۔"
-      },
-      {
-        "stepNumber": 2,
-        "titleEn": "Select Financing Tier & Partner Bank",
-        "titleUr": "قرض کی قسم اور بینک منتخب کریں",
-        "detailEn": "Select required loan tier (T1 0%, T2 5%, or T3 7%) and choose your preferred executing bank (NBP, BOP, BOK, HBL, etc.).",
-        "detailUr": "اپنی ضرورت کے مطابق ٹیئر 1، 2 یا 3 اور قریبی پارٹنر بینک منتخب کریں۔"
-      },
-      {
-        "stepNumber": 3,
-        "titleEn": "Submit Online Feasibility & Revenue Plan",
-        "titleUr": "کاروباری پلان اور آمدن کی تفصیلات درج کریں",
-        "detailEn": "Provide business revenue estimates, operational expenses, capital requirements, and personal credentials online.",
-        "detailUr": "اپنے نئے یا موجودہ کاروبار کی متوقع آمدن اور اخراجات کا پلان جمع کروائیں۔"
-      },
-      {
-        "stepNumber": 4,
-        "titleEn": "Track Application & Bank Verification",
-        "titleUr": "درخواست ٹریک کریں اور بینک تصدیق مکمل کروائیں",
-        "detailEn": "Receive your registration number via SMS and track progress on the portal while the bank performs credit checks.",
-        "detailUr": "ایس ایم ایس پر ٹریکنگ نمبر حاصل کریں اور بینک کی فزیکل و کریڈٹ ویریفکیشن مکمل کریں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "Is Kamyab Jawan still the active official name of the program?",
-        "questionUr": "کیا کامیاب جوان اب بھی اس پروگرام کا سرکاری نام ہے؟",
-        "answerEn": "No. The program is officially named Prime Minister's Youth Business & Agriculture Loan Scheme (PMYB&ALS).",
-        "answerUr": "نہیں! یہ اب پرائم منسٹر یوتھ بزنس اینڈ ایگریکلچر لون سکیم کے نام سے فعال ہے۔"
-      },
-      {
-        "questionEn": "What are the age limits to apply for PM Youth Loans?",
-        "questionUr": "قرض کے لیے عمر کی حد کیا ہے؟",
-        "answerEn": "Standard age is 21 to 45 years. For IT and E-commerce startups, the minimum age is 18 years.",
-        "answerUr": "عام کاروبار کے لیے 21 سے 45 سال، جبکہ آئی ٹی اور ای کامرس کے لیے کم از کم 18 سال ہے۔"
-      },
-      {
-        "questionEn": "Is Tier 1 up to Rs. 500,000 completely interest-free?",
-        "questionUr": "کیا 5 لاکھ تک کا قرضہ واقعی بلاسود ہے؟",
-        "answerEn": "Yes. Tier 1 micro-loans up to Rs. 500,000 are 100% interest-free (0% mark-up) subsidized by the federal government.",
-        "answerUr": "جی ہاں! ٹیئر 1 کے تحت 5 لاکھ روپے تک کا قرضہ مکمل 0 فیصد بلاسود ہے۔"
-      }
-    ],
-    "contentEn": "Comprehensive guide to PM Youth Business & Agriculture Loan Scheme (formerly Kamyab Jawan), loan tiers, markup rates, and online apply at pmyp.gov.pk.",
-    "contentUr": "وزیر اعظم یوتھ بزنس و ایگریکلچر لون سکیم کی مکمل رہنمائی، بلاسود قرضے، شرائط اور آن لائن اپلائی کا طریقہ۔",
-    "relatedSlugs": [
-      "/loans/emi-calculator-2026",
-      "/loans/how-to-spot-fake-loan-scheme-scams-2026",
-      "/business/secp-company-registration-online-2026"
-    ]
-  },
-  "death-certificate-registration-process-2026": {
-    "slug": "death-certificate-registration-process-2026",
-    "fullPath": "/certificates/death-certificate-registration-process-2026",
-    "categoryId": "certificates",
-    "titleEn": "Death Certificate Registration Process 2026 – Union Council & NADRA Cancellation",
-    "titleUr": "ڈیتھ سرٹیفکیٹ اور نادرا شناختی کارڈ تنسیخ کا طریقہ 2026",
-    "metaDescriptionEn": "Step-by-step guide to registering a death in Pakistan: Union Council, Cantonment Board & CDA procedures, required documents (hospital slip vs home death witness attestation), free 1-year registration rules, and mandatory NADRA CNIC cancellation certificate for inheritance.",
-    "metaDescriptionUr": "پاکستان میں یونین کونسل کمپیوٹرائزڈ ڈیتھ سرٹیفکیٹ بنوانے کا طریقہ، ہسپتال یا گھر میں وفات کی صورت میں گواہان کے اصول اور نادرا شناختی کارڈ منسوخی۔",
-    "directAnswerEn": "A death must be reported to the local Union Council (or Cantonment Board / CDA Directorate of Municipal Administration) where the death occurred, NOT directly to NADRA. The local authority registers the event in the Civil Registration Management System (CRMS) and prints the official certificate. Afterward, take this certificate to NADRA to cancel the deceased's CNIC.",
-    "directAnswerUr": "وفات کا اندراج نادرا میں نہیں بلکہ متعلقہ یونین کونسل، کنٹونمنٹ بورڈ یا سی ڈی اے میں کروایا جاتا ہے۔ یونین کونسل سی آر ایم ایس (CRMS) سسٹم میں اندراج کر کے کمپیوٹرائزڈ سرٹیفکیٹ جاری کرتی ہے۔ اس کے بعد نادرا جا کر شناختی کارڈ منسوخ کروایا جاتا ہے۔",
-    "lastVerified": "August 28, 2026",
-    "officialSource": {
-      "name": "Local Government Civil Registration Management System (CRMS)",
-      "url": "https://lgcd.punjab.gov.pk/"
-    },
-    "author": {
-      "name": "Editorial Team",
-      "role": "Civil Registration & Legal Affairs Desk"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "Standard Registration (Within 60 Days – 1 Year)",
-        "serviceUr": "بروقت وفات رجسٹریشن (1 سال کے اندر)",
-        "normal": "FREE (Rs. 100 – 200 print charge)",
-        "urgent": "3 to 7 Working Days",
-        "executive": "Standard UC Secretary Approval"
-      },
-      {
-        "serviceEn": "Late Registration (1 to 5 Years)",
-        "serviceUr": "لیٹ رجسٹریشن (1 سے 5 سال بعد)",
-        "normal": "PKR 500 – 1,000",
-        "urgent": "7 to 15 Working Days",
-        "executive": "Requires AC / Magistrate Order"
-      },
-      {
-        "serviceEn": "NADRA CNIC Cancellation Certificate",
-        "serviceUr": "نادرا شناختی کارڈ تنسیخ سرٹیفکیٹ",
-        "normal": "Standard NADRA Verification",
-        "urgent": "Same Day / NRC Express",
-        "executive": "Mandatory for Succession / Heirs"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Visit Relevant Local Union Council",
-        "titleUr": "متعلقہ یونین کونسل یا کنٹونمنٹ بورڈ تشریف لے جائیں",
-        "detailEn": "Go to the Union Council, Cantonment Board, or CDA DMA office in the jurisdiction where the death or burial took place.",
-        "detailUr": "جس علاقے میں وفات یا تدفین ہوئی ہو، وہاں کی یونین کونسل میں جائیں۔"
-      },
-      {
-        "stepNumber": 2,
-        "titleEn": "Submit Proof Documents (Hospital Slip or 2 Witnesses)",
-        "titleUr": "ہسپتال سرٹیفکیٹ یا 2 گواہان کے بیانات جمع کروائیں",
-        "detailEn": "Submit hospital death slip (or 2 witness CNIC attestations for home death), graveyard slip, deceased CNIC, and applicant CNIC.",
-        "detailUr": "ہسپتال کی پرچی (یا گھر پر وفات کی صورت میں 2 گواہوں کے دستخط)، قبرستان کی پرچی اور شناختی کارڈ جمع کروائیں۔"
-      },
-      {
-        "stepNumber": 3,
-        "titleEn": "CRMS Data Entry & Collect Computerized Certificate",
-        "titleUr": "کمپیوٹرائزڈ ڈیتھ سرٹیفکیٹ حاصل کریں",
-        "detailEn": "UC Secretary registers the record in CRMS and issues the official barcoded Computerized Death Certificate.",
-        "detailUr": "سیکرٹری سی آر ایم ایس سسٹم میں اندراج کر کے بار کوڈ والا اصل کمپیوٹرائزڈ سرٹیفکیٹ جاری کرتا ہے۔"
-      },
-      {
-        "stepNumber": 4,
-        "titleEn": "Surrender CNIC at NADRA for Cancellation Certificate",
-        "titleUr": "نادرا جا کر شناختی کارڈ منسوخ کروائیں",
-        "detailEn": "Visit NADRA with the UC death certificate to cancel the deceased CNIC and receive the official NADRA Cancellation Certificate.",
-        "detailUr": "یونین کونسل کا سرٹیفکیٹ نادرا لے جا کر کارڈ منسوخ کروائیں تاکہ جائیداد کی وراثت کا عمل مکمل ہو سکے۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "Where do I report a death in Pakistan?",
-        "questionUr": "وفات کا اندراج کہاں کروایا جاتا ہے؟",
-        "answerEn": "Report to the local Union Council, Cantonment Board, or CDA office where death occurred, not directly to NADRA.",
-        "answerUr": "وفات کا اندراج متعلقہ یونین کونسل یا کنٹونمنٹ بورڈ میں ہوتا ہے، نادرا میں نہیں۔"
-      },
-      {
-        "questionEn": "How do I register a death that occurred at home without a hospital report?",
-        "questionUr": "گھر پر وفات کی صورت میں بغیر ہسپتال سرٹیفکیٹ کیسے اندراج کروائیں؟",
-        "answerEn": "Provide graveyard burial receipt and CNIC attestations from two adult witnesses who personally knew the deceased.",
-        "answerUr": "قبرستان کی پرچی اور محلے کے 2 بالغ افراد کے شناختی کارڈ کی تصدیق کے ساتھ اندراج ہو جاتا ہے۔"
-      },
-      {
-        "questionEn": "Why is cancelling the deceased's CNIC at NADRA mandatory?",
-        "questionUr": "نادرا سے شناختی کارڈ منسوخ کروانا کیوں لازمی ہے؟",
-        "answerEn": "It prevents identity/bank fraud and is legally required to obtain a Succession Certificate for inheritance distribution.",
-        "answerUr": "یہ جعل سازی روکتا ہے اور جائیداد کی وراثت کے لیے جانشینی سرٹیفکیٹ حاصل کرنے کے لیے لازمی ہے۔"
-      }
-    ],
-    "contentEn": "Complete guide to Union Council computerized death certificate registration, home death witness rules, and NADRA CNIC cancellation certificate in Pakistan.",
-    "contentUr": "یونین کونسل کمپیوٹرائزڈ ڈیتھ سرٹیفکیٹ کے اندراج، گواہان کے اصول اور نادرا شناختی کارڈ تنسیخ کی مکمل گائیڈ۔",
-    "relatedSlugs": [
-      "/certificates/succession-certificate-nadra-legal-heirs",
-      "/certificates/police-character-certificate-online-apply-2026",
-      "/nadra/lost-stolen-cnic-replacement-2026"
     ]
   },
   "lost-passport-abroad-reissuance-process-2026": {
@@ -18322,7 +16925,7 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/welfare/bisp-payment-check",
       "/welfare/pmt-score-explained-bisp-eligibility-2026",
-      "/welfare/sehat-card-eligibility-checker-2026"
+      "/health/sehat-card-eligibility-check-by-cnic"
     ]
   },
   "opf-scholarship-children-spouses-overseas-pakistanis-2026": {
@@ -18806,7 +17409,7 @@ export const ARTICLES: Record<string, Article> = {
     "contentEn": "Complete guide to digital Power of Attorney for overseas Pakistanis on poa.nadra.gov.pk, video interview, fees, and Sub-Registrar registration.",
     "contentUr": "اوورسیز پاکستانیوں کے لیے آن لائن پاور آف اٹارنی، نادرا پورٹل، ویڈیو انٹرویو، فیس اور پاکستان میں رجسٹری کی مکمل گائیڈ۔",
     "relatedSlugs": [
-      "/certificates/succession-certificate-nadra-legal-heirs",
+      "/nadra/succession-certificate-online",
       "/overseas/nicop-mandatory-entry-rules-2026",
       "/overseas/poc-card-pakistan-apply-online"
     ]
@@ -19362,7 +17965,7 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/hajj-umrah/nusuk-app-guide-pakistani-pilgrims-2026",
       "/hajj-umrah/hajj-registration-portal-pakistan-2026",
-      "/tax/income-tax-calculator-salaried-2026"
+      "/tax/income-tax-on-salary-slabs-calculator-pakistan-2026"
     ]
   },
   "smart-meter-pakistan-price-how-it-works-2026": {
@@ -19870,64 +18473,64 @@ export const ARTICLES: Record<string, Article> = {
     ]
   },
   "nadra-nicop-fee-calculator-tool": {
-    "slug": "nicop-fee-calculator",
-    "fullPath": "/nadra/nicop-fee-calculator",
-    "categoryId": "nadra",
-    "titleEn": "NADRA NICOP Fee Calculator 2026 (Zone A & Zone B)",
-    "titleUr": "نادرا نائیکوپ فیس کیلکولیٹر 2026",
-    "metaDescriptionEn": "Calculate official NADRA NICOP smart card fees for overseas Pakistanis across Zone A and Zone B countries.",
-    "metaDescriptionUr": "اوورسیز پاکستانیوں کے لیے نادرا نائیکوپ فیس کیلکولیٹر۔",
-    "directAnswerEn": "Official NADRA Smart NICOP fees for overseas Pakistanis: Zone A (USA, UK, Europe, Canada, Australia) is $39 Normal / $57 Urgent / $75 Executive. Zone B (Saudi Arabia, UAE, GCC & other countries) is $20 Normal / $30 Urgent / $40 Executive. Online delivery via Pak-ID portal.",
-    "directAnswerUr": "بیرون ملک مقیم پاکستانیوں کے لیے نادرا اسمارٹ نائیکوپ فیس: زون اے (امریکہ، برطانیہ، یورپ، کینیڈا، آسٹریلیا) نارمل 39 ڈالر، ارجنٹ 57 ڈالر اور ایگزیکٹو 75 ڈالر ہے۔ زون بی (سعودی عرب، امارات، گلف) نارمل 20 ڈالر، ارجنٹ 30 ڈالر اور ایگزیکٹو 40 ڈالر ہے۔",
-    "lastVerified": "September 6, 2026",
-    "officialSource": {
-      "name": "NADRA Official",
-      "url": "https://www.nadra.gov.pk/"
-    },
-    "author": {
-      "name": "Editorial Team",
-      "role": "NADRA Identity Desk"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "NICOP Zone A (USA, UK, Europe, Canada)",
-        "serviceUr": "نائیکوپ زون A (امریکہ، برطانیہ، یورپ)",
-        "normal": "$39 USD",
-        "urgent": "$57 USD",
-        "executive": "$75 USD"
+      "slug": "nicop-fee-calculator",
+      "fullPath": "/nadra/nicop-fee-calculator",
+      "categoryId": "nadra",
+      "titleEn": "NADRA NICOP Fee Calculator & Zone A vs Zone B Schedule (2026)",
+      "titleUr": "نادرا نائیکوپ فیس کیلکولیٹر 2026",
+      "metaDescriptionEn": "Calculate official NADRA NICOP smart card fees for overseas Pakistanis across Zone A and Zone B countries.",
+      "metaDescriptionUr": "اوورسیز پاکستانیوں کے لیے نادرا نائیکوپ فیس کیلکولیٹر۔",
+      "directAnswerEn": "Official NADRA Smart NICOP fees for overseas Pakistanis: Zone A (USA, UK, Europe, Canada, Australia) is $39 Normal / $57 Urgent / $75 Executive. Zone B (Saudi Arabia, UAE, GCC & other countries) is $20 Normal / $30 Urgent / $40 Executive. Online delivery via Pak-ID portal.",
+      "directAnswerUr": "بیرون ملک مقیم پاکستانیوں کے لیے نادرا اسمارٹ نائیکوپ فیس: زون اے (امریکہ، برطانیہ، یورپ، کینیڈا، آسٹریلیا) نارمل 39 ڈالر، ارجنٹ 57 ڈالر اور ایگزیکٹو 75 ڈالر ہے۔ زون بی (سعودی عرب، امارات، گلف) نارمل 20 ڈالر، ارجنٹ 30 ڈالر اور ایگزیکٹو 40 ڈالر ہے۔",
+      "lastVerified": "December 17, 2026",
+      "officialSource": {
+          "name": "NADRA Official",
+          "url": "https://www.nadra.gov.pk/"
       },
-      {
-        "serviceEn": "NICOP Zone B (Saudi Arabia, UAE, GCC)",
-        "serviceUr": "نائیکوپ زون B (سعودی عرب، امارات، گلف)",
-        "normal": "$20 USD",
-        "urgent": "$30 USD",
-        "executive": "$40 USD"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Select Zone",
-        "titleUr": "زون منتخب کریں",
-        "detailEn": "Choose Zone A or Zone B.",
-        "detailUr": "اپنا زون منتخب کریں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "What is Zone A NICOP fee?",
-        "questionUr": "زون اے نائیکوپ فیس کتنی ہے؟",
-        "answerEn": "$39 Normal, $57 Urgent, $75 Executive.",
-        "answerUr": "39 ڈالر نارمل، 57 ڈالر ارجنٹ۔"
-      }
-    ],
-    "contentEn": "NICOP fee calculator for overseas Pakistanis in GCC, Europe, North America and worldwide.",
-    "contentUr": "بیرون ملک مقیم پاکستانیوں کے لیے نائیکوپ فیس معلوم کرنے کا ٹول۔",
-    "relatedSlugs": [
-      "/nadra/nadra-registration-center-locator-guide-2026",
-      "/nadra/nadra-card-fee",
-      "/overseas/nicop-mandatory-entry-rules-2026"
-    ]
+      "author": {
+          "name": "Editorial Team",
+          "role": "NADRA Identity Desk"
+      },
+      "feeStructure": [
+          {
+              "serviceEn": "NICOP Zone A (USA, UK, Europe, Canada)",
+              "serviceUr": "نائیکوپ زون A (امریکہ، برطانیہ، یورپ)",
+              "normal": "$39 USD",
+              "urgent": "$57 USD",
+              "executive": "$75 USD"
+          },
+          {
+              "serviceEn": "NICOP Zone B (Saudi Arabia, UAE, GCC)",
+              "serviceUr": "نائیکوپ زون B (سعودی عرب، امارات، گلف)",
+              "normal": "$20 USD",
+              "urgent": "$30 USD",
+              "executive": "$40 USD"
+          }
+      ],
+      "steps": [
+          {
+              "stepNumber": 1,
+              "titleEn": "Select Zone",
+              "titleUr": "زون منتخب کریں",
+              "detailEn": "Choose Zone A or Zone B.",
+              "detailUr": "اپنا زون منتخب کریں۔"
+          }
+      ],
+      "faqs": [
+          {
+              "questionEn": "What is Zone A NICOP fee?",
+              "questionUr": "زون اے نائیکوپ فیس کتنی ہے؟",
+              "answerEn": "$39 Normal, $57 Urgent, $75 Executive.",
+              "answerUr": "39 ڈالر نارمل، 57 ڈالر ارجنٹ۔"
+          }
+      ],
+      "contentEn": "## Official NADRA NICOP Zone A vs. Zone B Fee Schedule (2026)\n\nNADRA charges NICOP fees based on your country of residence (**Zone A** vs. **Zone B**). For step-by-step new applications, see [NICOP Apply Online](/nadra/nicop-apply-online); for overseas renewals and the Jan 1, 2027 Pak-ID shift, see [NICOP Renewal from Abroad](/overseas/nicop-renewal-from-abroad).\n\n| Zone / Countries | Normal | Urgent | Executive |\n|---|---|---|---|\n| **Zone A (USA, UK, Europe, Canada, Australia)** | **$39** | **$57** | **$75** |\n| **Zone B (Saudi Arabia, UAE, Gulf, Asia)** | **$20** | **$30** | **$40** |\n\n*(Pak-ID online applications are payable by international credit/debit card; confirm exact mission currency equivalents on id.nadra.gov.pk.)*",
+      "contentUr": "بیرون ملک مقیم پاکستانیوں کے لیے نائیکوپ فیس معلوم کرنے کا ٹول۔",
+      "relatedSlugs": [
+          "/nadra/nadra-registration-center-locator-guide-2026",
+          "/nadra/nadra-card-fee",
+          "/overseas/nicop-mandatory-entry-rules-2026"
+      ]
   },
   "nadra-registration-center-locator-guide-2026": {
     "slug": "nadra-registration-center-locator-guide-2026",
@@ -20072,58 +18675,6 @@ export const ARTICLES: Record<string, Article> = {
       "/passport/urgent-passport-fee-and-time-in-pakistan-2026"
     ]
   },
-  "tax-income-tax-calculator-salaried-2026-tool": {
-    "slug": "income-tax-calculator-salaried-2026",
-    "fullPath": "/tax/income-tax-calculator-salaried-2026",
-    "categoryId": "tax",
-    "titleEn": "FBR Income Tax Calculator 2026 (Salaried Slabs)",
-    "titleUr": "تنخواہ دار انکم ٹیکس کیلکولیٹر 2026",
-    "metaDescriptionEn": "Calculate salaried income tax deductions and annual liability under FBR Finance Act 2025-2026.",
-    "metaDescriptionUr": "تنخواہ دار طبقے کے لیے انکم ٹیکس سلیبز اور ماہانہ کٹوتی معلوم کرنے کا ٹول۔",
-    "directAnswerEn": "Salaried individuals earning up to Rs. 600,000 annually pay 0% tax. Progressive tax slabs range from 1% (Rs. 600k–1.2M), 11% (Rs. 1.2M–2.2M), 20% (Rs. 2.2M–3.2M), 25% (Rs. 3.2M–4.1M), 29% (Rs. 4.1M–5.6M), 32% (Rs. 5.6M–7M), up to 35% for taxable income above Rs. 7.0 Million under the Finance Act.",
-    "directAnswerUr": "تنخواہ دار افراد کے لیے سالانہ 6 لاکھ روپے تک کی آمدن پر 0 فیصد ٹیکس ہے۔ فنانس ایکٹ کے تحت ٹیکس سلیب 1 فیصد (6 تا 12 لاکھ) سے بتدریج بڑھتے ہوئے 70 لاکھ روپے سے زائد سالانہ تنخواہ پر 35 فیصد تک لاگو ہوتے ہیں۔",
-    "lastVerified": "September 9, 2026",
-    "officialSource": {
-      "name": "FBR",
-      "url": "https://www.fbr.gov.pk/"
-    },
-    "author": {
-      "name": "Editorial Team",
-      "role": "Tax Desk"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "Tax Calculation",
-        "serviceUr": "ٹیکس کیلکولیشن",
-        "normal": "100% Free",
-        "urgent": "Instant",
-        "executive": "FBR 2026 Slabs"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Enter Salary",
-        "titleUr": "تنخواہ درج کریں",
-        "detailEn": "Type monthly or annual income.",
-        "detailUr": "ماہانہ یا سالانہ تنخواہ درج کریں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "What is the tax on 100k salary?",
-        "questionUr": "1 لاکھ تنخواہ پر کتنا ٹیکس ہے؟",
-        "answerEn": "PKR 2,500 per month (5% of amount exceeding 50,000).",
-        "answerUr": "ماہانہ 2,500 روپے۔"
-      }
-    ],
-    "contentEn": "Real-time income tax calculator for salaried individuals in Pakistan according to FBR rules.",
-    "contentUr": "پاکستان میں تنخواہ دار طبقے کے لیے ایف بی آر کے تحت انکم ٹیکس کا فوری حساب۔",
-    "relatedSlugs": [
-      "/tax/how-to-become-tax-filer-pakistan-2026",
-      "/tax/withholding-tax-rates-filers-non-filers"
-    ]
-  },
   "finance-how-to-open-bank-account-online-pakistan-2026": {
     "slug": "how-to-open-bank-account-online-pakistan-2026",
     "fullPath": "/finance/how-to-open-bank-account-online-pakistan-2026",
@@ -20187,7 +18738,7 @@ export const ARTICLES: Record<string, Article> = {
     "contentUr": "پاکستان میں ڈیجیٹل بینک اکاؤنٹ اور آسان اکاؤنٹ کھولنے کا مکمل طریقہ کار۔",
     "relatedSlugs": [
       "/finance/pakistan-iban-number-check-validator-2026",
-      "/tax/income-tax-calculator-salaried-2026",
+      "/tax/income-tax-on-salary-slabs-calculator-pakistan-2026",
       "/finance/raast-instant-payment-system-pakistan-2026",
       "/finance/currency-exchange-rate-pakistan-open-market-interbank-2026"
     ]
@@ -20248,7 +18799,7 @@ export const ARTICLES: Record<string, Article> = {
     "contentUr": "پاکستانی بینکوں کے 24 ہندسوں کے آئی بی اے این کی آن لائن جانچ اور تصدیق کا ٹول۔",
     "relatedSlugs": [
       "/finance/how-to-open-bank-account-online-pakistan-2026",
-      "/tax/income-tax-calculator-salaried-2026",
+      "/tax/income-tax-on-salary-slabs-calculator-pakistan-2026",
       "/finance/raast-instant-payment-system-pakistan-2026",
       "/finance/currency-exchange-rate-pakistan-open-market-interbank-2026"
     ]
@@ -20324,7 +18875,7 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/jobs/verified-govt-jobs-sources-avoid-scams-2026",
       "/jobs/fpsc-ppsc-age-relaxation-quota-rules-2026",
-      "/tax/fbr-active-taxpayer-status-helper-2026"
+      "/tax/fbr-filer-status-check-cnic"
     ]
   },
   "fbr-property-valuation-tables-explained-2026": {
@@ -20396,7 +18947,7 @@ export const ARTICLES: Record<string, Article> = {
     "contentEn": "Authoritative guide explaining FBR property valuation tables, the dual valuation system, and withholding tax rules in Pakistan.",
     "contentUr": "ایف بی آر پراپرٹی ویلیوایشن ٹیبلز، ڈی سی ریٹ کے فرق اور پراپرٹی ودہولڈنگ ٹیکس کی مکمل رہنمائی۔",
     "relatedSlugs": [
-      "/property/e-stamping-challan-32a-online-guide-2026",
+      "/property/stamp-duty-challan-32a-online-payment",
       "/property/property-tax-online-check-pay-2026",
       "/tax/withholding-tax-rates-filers-non-filers"
     ]
@@ -20572,7 +19123,7 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/nadra/nadra-tracking-id-check-online-2026",
       "/nadra/nadra-registration-center-locator-guide-2026",
-      "/alerts/pakistan-emergency-helpline-numbers-directory-2026"
+      "/alerts/emergency-helpline-numbers-pakistan"
     ]
   },
   "nims-vaccination-certificate-nadra-2026": {
@@ -21060,138 +19611,64 @@ export const ARTICLES: Record<string, Article> = {
   }
 ,
   "income-tax-on-salary-slabs-calculator-pakistan-2026": {
-    "slug": "income-tax-on-salary-slabs-calculator-pakistan-2026",
-    "fullPath": "/tax/income-tax-on-salary-slabs-calculator-pakistan-2026",
-    "categoryId": "tax",
-    "titleEn": "Income Tax on Salary Slabs & Calculator Pakistan 2026-27",
-    "titleUr": "تنخواہ دار انکم ٹیکس سلیبز اور کیلکولیٹر پاکستان 2026-27",
-    "metaDescriptionEn": "Complete guide to income tax on salary in Pakistan for FY2026-27: Finance Act 2026 salaried slabs, 0% threshold up to Rs. 600,000, interactive calculator, and monthly deductions.",
-    "metaDescriptionUr": "مالی سال 2026-27 کے لیے تنخواہ پر انکم ٹیکس سلیبز، 6 لاکھ روپے تک چھوٹ اور ایف بی آر ماہانہ کٹوتی کی مصدقہ گائیڈ۔",
-    "directAnswerEn": "Under the Finance Act 2026-27 for salaried individuals in Pakistan, annual salary up to PKR 600,000 (PKR 50,000/month) pays 0% tax. Progressive tax slabs range from 1% (PKR 600k–1.2M), 11% (PKR 1.2M–2.2M), 20% (PKR 2.2M–3.2M), 25% (PKR 3.2M–4.1M), 29% (PKR 4.1M–5.6M), 32% (PKR 5.6M–7M), up to 35% above PKR 7.0 Million.",
-    "directAnswerUr": "تنخواہ دار افراد کے لیے سالانہ 6 لاکھ روپے تک انکم ٹیکس 0 فیصد (مستثنیٰ) ہے۔ اس سے زائد آمدن پر سلیب 1 فیصد سے لے کر 35 فیصد تک بتدریج لاگو ہوتے ہیں۔",
-    "lastVerified": "September 9, 2026",
-    "officialSource": {
-      "name": "Federal Board of Revenue (FBR)",
-      "url": "https://www.fbr.gov.pk/"
-    },
-    "author": {
-      "name": "Editorial Team",
-      "role": "Tax & Finance Desk"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "Tax Slabs FY2026-27 (Tax Year 2027)",
-        "serviceUr": "انکم ٹیکس سلیبز 2026-27",
-        "normal": "0% Up to Rs. 600k",
-        "urgent": "1% to 35% Progressive",
-        "executive": "Finance Act Rates"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Determine Gross Annual Salary",
-        "titleUr": "کل سالانہ تنخواہ کا تعین کریں",
-        "detailEn": "Sum 12 months basic pay plus taxable allowances.",
-        "detailUr": "12 ماہ کی بنیادی تنخواہ اور قابل ٹیکس الاؤنسز کو جمع کریں۔"
+      "slug": "income-tax-on-salary-slabs-calculator-pakistan-2026",
+      "fullPath": "/tax/income-tax-on-salary-slabs-calculator-pakistan-2026",
+      "categoryId": "tax",
+      "titleEn": "Income Tax on Salary Slabs & Calculator Pakistan 2026-27",
+      "titleUr": "تنخواہ دار انکم ٹیکس سلیبز اور کیلکولیٹر پاکستان 2026-27",
+      "metaDescriptionEn": "Complete guide to income tax on salary in Pakistan for FY2026-27: Finance Act 2026 salaried slabs, 0% threshold up to Rs. 600,000, interactive calculator, and monthly deductions.",
+      "metaDescriptionUr": "مالی سال 2026-27 کے لیے تنخواہ پر انکم ٹیکس سلیبز، 6 لاکھ روپے تک چھوٹ اور ایف بی آر ماہانہ کٹوتی کی مصدقہ گائیڈ۔",
+      "directAnswerEn": "For FY 2026–27 (Tax Year 2027), Pakistan salaried income up to Rs. 600,000/year is 0% tax-free across eight progressive FBR brackets—from 1% (Rs. 600,001–1.2M) up to 35% above Rs. 7.0M, with the high-earner surcharge abolished.",
+      "directAnswerUr": "تنخواہ دار افراد کے لیے سالانہ 6 لاکھ روپے تک انکم ٹیکس 0 فیصد (مستثنیٰ) ہے۔ اس سے زائد آمدن پر سلیب 1 فیصد سے لے کر 35 فیصد تک بتدریج لاگو ہوتے ہیں۔",
+      "lastVerified": "December 17, 2026",
+      "officialSource": {
+          "name": "Federal Board of Revenue (FBR)",
+          "url": "https://www.fbr.gov.pk/"
       },
-      {
-        "stepNumber": 2,
-        "titleEn": "Calculate Tax Bracket & Monthly Withholding",
-        "titleUr": "سلیب کے مطابق ماہانہ کٹوتی معلوم کریں",
-        "detailEn": "Apply the progressive slab formula and divide annual tax by 12.",
-        "detailUr": "مقررہ سلیب کے تحت سالانہ ٹیکس نکال کر 12 پر تقسیم کریں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "What is the tax-free salary limit for 2026-27?",
-        "questionUr": "تنخواہ پر ٹیکس چھوٹ کی حد کیا ہے؟",
-        "answerEn": "Annual taxable salary up to PKR 600,000 (PKR 50,000 per month) is completely exempt from income tax.",
-        "answerUr": "سالانہ 6 لاکھ روپے (50 ہزار روپے ماہانہ) تک کی تنخواہ مکمل طور پر ٹیکس فری ہے۔"
-      }
-    ],
-    "contentEn": "Authoritative guide and interactive calculator for salaried income tax in Pakistan under Finance Act 2026-27.",
-    "contentUr": "پاکستان میں تنخواہ دار طبقے کے لیے فنانس ایکٹ کے تحت انکم ٹیکس سلیبز اور کیلکولیشن کی مکمل گائیڈ۔",
-    "relatedSlugs": [
-      "/tax/income-tax-calculator-salaried-2026",
-      "/tax/how-to-become-tax-filer-pakistan-2026",
-      "/tax/fbr-active-taxpayer-atl-check-sim-block-2026"
-    ]
-  },
-  "fbr-active-taxpayer-atl-check-sim-block-2026": {
-    "slug": "fbr-active-taxpayer-atl-check-sim-block-2026",
-    "fullPath": "/tax/fbr-active-taxpayer-atl-check-sim-block-2026",
-    "categoryId": "tax",
-    "titleEn": "FBR Active Taxpayer (ATL) Check & SIM Block Recovery Guide 2026",
-    "titleUr": "ایف بی آر ایکٹو ٹیکس پیئر (ATL) چیک اور سم بلاک بحالی گائیڈ 2026",
-    "metaDescriptionEn": "Complete guide to check FBR Active Taxpayer List (ATL) status via SMS 9966 or portal, Section 114B PTA SIM block mechanism, September 30 deadline, and step-by-step SIM unblocking.",
-    "metaDescriptionUr": "ایس ایم ایس 9966 یا آئرس پورٹل سے ایکٹو ٹیکس پیئر لسٹ چیک، سیکشن 114 بی کے تحت سم بلاک سے بچاؤ اور فائلنگ کے بعد سم بحالی کی مصدقہ رہنمائی۔",
-    "directAnswerEn": "To check your FBR Active Taxpayer status, send 'ATL [13-digit CNIC]' to 9966 via SMS or search the online ATL on iris.fbr.gov.pk. Non-filers face mobile SIM blocking under Section 114B of the Income Tax Ordinance and doubled withholding taxes on banking and property. Filing your return and paying the Section 182A surcharge unblocks SIMs within 24–48 hours.",
-    "directAnswerUr": "اپنا فائلر سٹیٹس چیک کرنے کے لیے 9966 پر 'ATL [شناختی کارڈ]' ایس ایم ایس کریں۔ نان فائلرز کی سمیں سیکشن 114 بی کے تحت بلاک کی جاتی ہیں۔ ریٹرن فائل کرنے پر 24 سے 48 گھنٹوں میں سم بحال ہو جاتی ہے۔",
-    "lastVerified": "September 9, 2026",
-    "officialSource": {
-      "name": "Federal Board of Revenue (FBR)",
-      "url": "https://www.fbr.gov.pk/"
-    },
-    "author": {
-      "name": "Editorial Team",
-      "role": "Tax & Compliance Desk"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "ATL Status Check via SMS 9966",
-        "serviceUr": "ایس ایم ایس 9966 سے سٹیٹس چیک",
-        "normal": "Standard SMS Charges",
-        "urgent": "Instant Reply",
-        "executive": "Format: ATL [CNIC]"
+      "author": {
+          "name": "Editorial Team",
+          "role": "Tax & Finance Desk"
       },
-      {
-        "serviceEn": "Late Filer ATL Surcharge (Individuals)",
-        "serviceUr": "تاخیر سے فائلنگ سرچارج (افراد)",
-        "normal": "PKR 1,000",
-        "urgent": "Section 182A",
-        "executive": "Instant ATL Activation"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Verify Status via 9966 SMS",
-        "titleUr": "9966 پر ایس ایم ایس کر کے تصدیق کریں",
-        "detailEn": "Send ATL [13-digit CNIC] to 9966 to check active filer standing.",
-        "detailUr": "9966 پر شناختی کارڈ نمبر بھیج کر اپنا فائلر سٹیٹس معلوم کریں۔"
-      },
-      {
-        "stepNumber": 2,
-        "titleEn": "File Pending Return on IRIS",
-        "titleUr": "آئرس پورٹل پر ریٹرن جمع کروائیں",
-        "detailEn": "Submit your Form 114 on iris.fbr.gov.pk to clear non-filer standing.",
-        "detailUr": "ایف بی آر آئرس پر لاگ ان ہو کر اپنا انکم ٹیکس گوشوارہ جمع کروائیں۔"
-      },
-      {
-        "stepNumber": 3,
-        "titleEn": "Pay 182A Surcharge for Immediate Unblocking",
-        "titleUr": "سیکشن 182 اے سرچارج ادا کریں",
-        "detailEn": "Generate PSID for PKR 1,000 surcharge. SIM is unblocked within 24-48 hours.",
-        "detailUr": "ایک ہزار روپے سرچارج ادا کرنے کے بعد پی ٹی اے 24 سے 48 گھنٹوں میں سم بحال کر دیتا ہے۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "How soon is my SIM unblocked after filing return?",
-        "questionUr": "ریٹرن فائل کرنے کے بعد سم کتنی دیر میں کھلے گی؟",
-        "answerEn": "Once your return is submitted and the Section 182A surcharge is paid, FBR transmits your active status to PTA within 24 to 48 hours for complete cellular restoration.",
-        "answerUr": "ریٹرن اور سرچارج جمع ہوتے ہی ایف بی آر 24 تا 48 گھنٹوں میں پی ٹی اے کو ڈیٹا بھیجتا ہے جس کے بعد سم بحال ہو جاتی ہے۔"
-      }
-    ],
-    "contentEn": "Step-by-step procedure for verifying FBR Active Taxpayer List (ATL) status and unblocking PTA-restricted cellular SIMs under Section 114B.",
-    "contentUr": "ایف بی آر ایکٹو ٹیکس پیئر لسٹ چیک کرنے اور سیکشن 114 بی کے تحت بلاک شدہ سمیں بحال کروانے کی مصدقہ رہنمائی۔",
-    "relatedSlugs": [
-      "/tax/how-to-become-tax-filer-pakistan-2026",
-      "/tax/income-tax-on-salary-slabs-calculator-pakistan-2026",
-      "/tax/income-tax-return-filing-guide"
-    ]
+      "feeStructure": [
+          {
+              "serviceEn": "Tax Slabs FY2026-27 (Tax Year 2027)",
+              "serviceUr": "انکم ٹیکس سلیبز 2026-27",
+              "normal": "0% Up to Rs. 600k",
+              "urgent": "1% to 35% Progressive",
+              "executive": "Finance Act Rates"
+          }
+      ],
+      "steps": [
+          {
+              "stepNumber": 1,
+              "titleEn": "Determine Gross Annual Salary",
+              "titleUr": "کل سالانہ تنخواہ کا تعین کریں",
+              "detailEn": "Sum 12 months basic pay plus taxable allowances.",
+              "detailUr": "12 ماہ کی بنیادی تنخواہ اور قابل ٹیکس الاؤنسز کو جمع کریں۔"
+          },
+          {
+              "stepNumber": 2,
+              "titleEn": "Calculate Tax Bracket & Monthly Withholding",
+              "titleUr": "سلیب کے مطابق ماہانہ کٹوتی معلوم کریں",
+              "detailEn": "Apply the progressive slab formula and divide annual tax by 12.",
+              "detailUr": "مقررہ سلیب کے تحت سالانہ ٹیکس نکال کر 12 پر تقسیم کریں۔"
+          }
+      ],
+      "faqs": [
+          {
+              "questionEn": "What is the tax-free salary limit for 2026-27?",
+              "questionUr": "تنخواہ پر ٹیکس چھوٹ کی حد کیا ہے؟",
+              "answerEn": "Annual taxable salary up to PKR 600,000 (PKR 50,000 per month) is completely exempt from income tax.",
+              "answerUr": "سالانہ 6 لاکھ روپے (50 ہزار روپے ماہانہ) تک کی تنخواہ مکمل طور پر ٹیکس فری ہے۔"
+          }
+      ],
+      "contentEn": "## Official FBR Salaried Income Tax Slabs (FY 2026–27 / Tax Year 2027)\n\n| Annual Taxable Salary | Tax Rate & Fixed Amount |\n|---|---|\n| **Up to Rs. 600,000** | **0%** (Exempt) |\n| **Rs. 600,001 – Rs. 1,200,000** | **1%** of amount exceeding Rs. 600,000 |\n| **Rs. 1,200,001 – Rs. 2,200,000** | **Rs. 6,000 + 11%** exceeding Rs. 1,200,000 |\n| **Rs. 2,200,001 – Rs. 3,200,000** | **Rs. 116,000 + 20%** exceeding Rs. 2,200,000 |\n| **Rs. 3,200,001 – Rs. 4,100,000** | **Rs. 316,000 + 25%** exceeding Rs. 3,200,000 |\n| **Rs. 4,100,001 – Rs. 5,600,000** | **Rs. 541,000 + 29%** exceeding Rs. 4,100,000 |\n| **Rs. 5,600,001 – Rs. 7,000,000** | **Rs. 976,000 + 32%** exceeding Rs. 5,600,000 |\n| **Above Rs. 7,000,000** | **Rs. 1,424,000 + 35%** exceeding Rs. 7,000,000 |\n\n*Note: The high-earner surcharge has been abolished for Tax Year 2027. File on [iris.fbr.gov.pk](https://iris.fbr.gov.pk/) using your employer's Section 149 tax certificate.*",
+      "contentUr": "پاکستان میں تنخواہ دار طبقے کے لیے فنانس ایکٹ کے تحت انکم ٹیکس سلیبز اور کیلکولیشن کی مکمل گائیڈ۔",
+      "relatedSlugs": [
+          "/tax/income-tax-on-salary-slabs-calculator-pakistan-2026",
+          "/tax/how-to-become-tax-filer-pakistan-2026",
+          "/tax/fbr-filer-status-check-cnic"
+      ]
   },
   "petrol-relief-scheme-100-rupees-registration-2026": {
     "slug": "petrol-relief-scheme-100-rupees-registration-2026",
@@ -21282,284 +19759,93 @@ export const ARTICLES: Record<string, Article> = {
     ]
   },
   "asaan-karobar-card-punjab-apply-2026": {
-    "slug": "asaan-karobar-card-punjab-apply-2026",
-    "fullPath": "/business/asaan-karobar-card-punjab-apply-2026",
-    "categoryId": "business",
-    "titleEn": "Asaan Karobar Card Punjab 2026: Apply Online at akc.punjab.gov.pk, Eligibility & 10 Lakh Limit",
-    "titleUr": "آسان کاروبار کارڈ پنجاب 2026: آن لائن اپلائی، اہلیت اور 10 لاکھ بلا سود کریڈٹ",
-    "metaDescriptionEn": "Complete official guide to Chief Minister Punjab Asaan Karobar Card 2026: Online apply at akc.punjab.gov.pk, up to PKR 10 Lakh (1 Million) interest-free revolving credit, Bank of Punjab (BOP) review, mandatory FBR tax filer rule, PKR 500 PSID fee & PITB scam warning.",
-    "metaDescriptionUr": "وزیراعلیٰ پنجاب آسان کاروبار کارڈ 2026: پورٹل akc.punjab.gov.pk پر آن لائن اپلائی، 10 لاکھ روپے بلا سود ریوالونگ فنانسنگ، ٹیکس فائلر کی لازمی شرط اور 500 روپے فیس کی مصدقہ گائیڈ۔",
-    "directAnswerEn": "The Asaan Karobar Card is a digital SME revolving credit card by the Government of Punjab and Bank of Punjab (BOP), providing up to PKR 1,000,000 (10 Lakh) in interest-free business financing over a 3-year tenure with a 3-month initial grace period. Applications are submitted online exclusively at akc.punjab.gov.pk with a PKR 500 fee paid via official 17-digit PSID. Applicants must be Punjab residents aged 21–57, operate a business in Punjab, and be active tax filers on FBR’s ATL (or commit to FBR registration). Up to 25% cash withdrawal is permitted after 6 months; 75% is restricted to digital/POS business payments.",
-    "directAnswerUr": "آسان کاروبار کارڈ حکومت پنجاب اور بینک آف پنجاب (BOP) کا مشترکہ منصوبہ ہے جس کے تحت چھوٹے دکانداروں اور تاجروں کو 3 سال کی مدت کے لیے 10 لاکھ روپے تک بلا سود ریوالونگ کریڈٹ فراہم کیا جاتا ہے۔ آن لائن درخواستیں صرف آفیشل پورٹل akc.punjab.gov.pk پر جمع ہوتی ہیں اور 500 روپے فیس صرف 17 ہندسی PSID کے ذریعے ادا کی جاتی ہے۔ عمر کی حد 21 تا 57 سال، پنجاب کا شناختی کارڈ اور ایف بی آر میں فائلر ہونا لازمی ہے۔ 6 ماہ بعد 25 فیصد تک کیش نکلوانے کی اجازت ہے جبکہ 75 فیصد رقم صرف ڈیجیٹل خریداری اور بلوں کے لیے مخصوص ہے۔",
-    "lastVerified": "September 16, 2026",
-    "officialSource": {
-      "name": "Punjab Asaan Karobar Portal (PITB / BOP)",
-      "url": "https://akc.punjab.gov.pk/"
-    },
-    "author": {
-      "name": "Editorial Team",
-      "role": "Public SME & Corporate Desk"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "Application Processing Fee",
-        "serviceUr": "درخواست پروسیسنگ فیس",
-        "normal": "PKR 500 (Non-refundable)",
-        "urgent": "Payable via 17-digit PSID",
-        "executive": "No Agent Cash / ePay Punjab"
+      "slug": "asaan-karobar-card-punjab-apply-2026",
+      "fullPath": "/business/asaan-karobar-card-punjab-apply-2026",
+      "categoryId": "business",
+      "titleEn": "CM Punjab Asaan Karobar Card 2026: Up to PKR 1M Interest-Free Credit",
+      "titleUr": "آسان کاروبار کارڈ پنجاب 2026: آن لائن اپلائی، اہلیت اور 10 لاکھ بلا سود کریڈٹ",
+      "metaDescriptionEn": "Complete official guide to Chief Minister Punjab Asaan Karobar Card 2026: Online apply at akc.punjab.gov.pk, up to PKR 10 Lakh (1 Million) interest-free revolving credit, Bank of Punjab (BOP) review, mandatory FBR tax filer rule, PKR 500 PSID fee & PITB scam warning.",
+      "metaDescriptionUr": "وزیراعلیٰ پنجاب آسان کاروبار کارڈ 2026: پورٹل akc.punjab.gov.pk پر آن لائن اپلائی، 10 لاکھ روپے بلا سود ریوالونگ فنانسنگ، ٹیکس فائلر کی لازمی شرط اور 500 روپے فیس کی مصدقہ گائیڈ۔",
+      "directAnswerEn": "CM Punjab Asaan Karobar Card (akc.punjab.gov.pk) provides revolving digital business credit up to PKR 1 Million at 0% markup for micro and home-based entrepreneurs in Punjab. For larger SME loans from PKR 1 Million to PKR 30 Million, apply under the separate Asaan Karobar Finance scheme (akf.punjab.gov.pk).",
+      "directAnswerUr": "آسان کاروبار کارڈ حکومت پنجاب اور بینک آف پنجاب (BOP) کا مشترکہ منصوبہ ہے جس کے تحت چھوٹے دکانداروں اور تاجروں کو 3 سال کی مدت کے لیے 10 لاکھ روپے تک بلا سود ریوالونگ کریڈٹ فراہم کیا جاتا ہے۔ آن لائن درخواستیں صرف آفیشل پورٹل akc.punjab.gov.pk پر جمع ہوتی ہیں اور 500 روپے فیس صرف 17 ہندسی PSID کے ذریعے ادا کی جاتی ہے۔ عمر کی حد 21 تا 57 سال، پنجاب کا شناختی کارڈ اور ایف بی آر میں فائلر ہونا لازمی ہے۔ 6 ماہ بعد 25 فیصد تک کیش نکلوانے کی اجازت ہے جبکہ 75 فیصد رقم صرف ڈیجیٹل خریداری اور بلوں کے لیے مخصوص ہے۔",
+      "lastVerified": "December 17, 2026",
+      "officialSource": {
+          "name": "Punjab Asaan Karobar Portal (PITB / BOP)",
+          "url": "https://akc.punjab.gov.pk/"
       },
-      {
-        "serviceEn": "Revolving Credit Limit",
-        "serviceUr": "ریوالونگ کریڈٹ لمٹ",
-        "normal": "Up to PKR 1,000,000 (10 Lakh)",
-        "urgent": "0% Markup (Interest-Free)",
-        "executive": "3-Year Revolving Tenure"
+      "author": {
+          "name": "Editorial Team",
+          "role": "Public SME & Corporate Desk"
       },
-      {
-        "serviceEn": "Cash Withdrawal Limit",
-        "serviceUr": "کیش نکلوانے کی حد",
-        "normal": "Up to 25% of Limit",
-        "urgent": "Unlocked After 6 Months",
-        "executive": "75% POS/Digital Purchases"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "FBR Filer & Business Check",
-        "titleUr": "ٹیکس فائلر اور اہلیت کی تصدیق",
-        "detailEn": "Ensure active NTN on FBR ATL, age 21–57, and valid business setup in Punjab.",
-        "detailUr": "ایف بی آر میں ایکٹو فائلر ہونے اور پنجاب میں دکان یا کاروبار کی تصدیق کریں۔"
-      },
-      {
-        "stepNumber": 2,
-        "titleEn": "Register on akc.punjab.gov.pk",
-        "titleUr": "آفیشل پورٹل پر رجسٹریشن",
-        "detailEn": "Submit profile and upload CNIC, utility bill, and business proof.",
-        "detailUr": "پورٹل پر اکاؤنٹ بنا کر دستاویزات اور دکان کی تصاویر اپلوڈ کریں۔"
-      },
-      {
-        "stepNumber": 3,
-        "titleEn": "Pay PKR 500 via PSID & Collect Card",
-        "titleUr": "پی ایس آئی ڈی سے فیس اور کارڈ کی وصولی",
-        "detailEn": "Pay PKR 500 fee via generated PSID. After BOP review, sign agreement at branch to collect card.",
-        "detailUr": "17 ہندسی PSID کے ذریعے 500 روپے فیس ادا کریں۔ بینک تصدیق کے بعد برانچ سے کارڈ وصول کریں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "Is being an FBR tax filer mandatory for Asaan Karobar Card?",
-        "questionUr": "کیا آسان کاروبار کارڈ کے لیے ٹیکس فائلر ہونا لازمی ہے؟",
-        "answerEn": "Yes. Applicants must be active tax filers on FBR's ATL or commit to complete tax registration within 6 months of card issuance.",
-        "answerUr": "جی ہاں! ایف بی آر کی ایکٹو ٹیکس پیئر لسٹ میں نام ہونا یا 6 ماہ کے اندر رجسٹریشن مکمل کرنا لازمی ہے۔"
-      },
-      {
-        "questionEn": "What is the official application portal for Asaan Karobar Card?",
-        "questionUr": "آسان کاروبار کارڈ کا آفیشل پورٹل کون سا ہے؟",
-        "answerEn": "The only genuine government portal is akc.punjab.gov.pk. Beware of compromised third-party sites ending in .com or .pk with casino spam.",
-        "answerUr": "واحد مستند سرکاری پورٹل akc.punjab.gov.pk ہے۔ غیر مصدقہ یا ہیک شدہ ڈاٹ کام ویب سائٹس سے ہوشیار رہیں۔"
-      }
-    ],
-    "contentEn": "Authoritative guide to CM Punjab Asaan Karobar Card 2026: Up to PKR 10 Lakh interest-free revolving credit for SMEs on akc.punjab.gov.pk with mandatory FBR tax filer compliance.",
-    "contentUr": "وزیراعلیٰ پنجاب آسان کاروبار کارڈ 2026: چھوٹے دکانداروں اور تاجروں کے لیے 10 لاکھ روپے تک بلا سود ریوالونگ فنانسنگ، ٹیکس فائلر شرائط اور پورٹل akc.punjab.gov.pk کی مصدقہ رہنمائی۔",
-    "relatedSlugs": [
-      "/tax/fbr-filer-status-check-cnic",
-      "/tax/how-to-become-tax-filer-pakistan-2026",
-      "/business/secp-company-registration-online-2026",
-      "/loans/cm-punjab-kisan-card-apply-2026",
-      "/loans/how-to-spot-fake-loan-scheme-scams-2026"
-    ]
-  },
-  "cm-punjab-kisan-card-apply-2026": {
-    "slug": "cm-punjab-kisan-card-apply-2026",
-    "fullPath": "/loans/cm-punjab-kisan-card-apply-2026",
-    "categoryId": "loans",
-    "titleEn": "CM Punjab Kisan Card 2026: 8070 SMS Apply, Eligibility & Rs. 150,000 Loan",
-    "titleUr": "وزیراعلیٰ پنجاب کسان کارڈ 2026: 8070 ایس ایم ایس، اہلیت اور 150,000 روپے بلا سود قرضہ",
-    "metaDescriptionEn": "Complete official guide to Chief Minister Punjab Kisan Card 2026: Apply via 8070 SMS (PKC format), official portal agripunjab.gov.pk, Rs. 150,000 interest-free loan for fertilizer and seeds, 1 to 12.5 acres eligibility, BOP biometric collection & PITB scam alert.",
-    "metaDescriptionUr": "وزیراعلیٰ پنجاب کسان کارڈ 2026: 8070 ایس ایم ایس پر رجسٹریشن، کھاد اور بیج کے لیے 150,000 روپے بلا سود قرضہ، 1 تا ساڑھے 12 ایکڑ اراضی کی اہلیت اور بائیو میٹرک وصولی کی مصدقہ گائیڈ۔",
-    "directAnswerEn": "The CM Punjab Kisan Card provides small and medium farmers owning 1 to 12.5 acres of agricultural land with interest-free production loans of Rs. 30,000 per acre (up to Rs. 150,000 per crop season for up to 5 acres). Managed jointly with the Bank of Punjab (BOP), the card enables digital subsidized purchases of DAP, Urea, certified seeds, and pesticides. To apply, text PKC [Space] [CNIC without dashes] to 8070 from a SIM registered in your own name. After automated PLRA land verification, collect your card with biometric verification at designated BOP branches.",
-    "directAnswerUr": "وزیراعلیٰ پنجاب کسان کارڈ 1 سے ساڑھے 12 ایکڑ اراضی کے مالک کسانوں کو فی ایکڑ 30,000 روپے (زیادہ سے زیادہ 150,000 روپے فی فصل) بلا سود زرعی قرضہ فراہم کرتا ہے۔ یہ منصوبہ بینک آف پنجاب کے تعاون سے ڈی اے پی، یوریا، بیج اور زرعی ادویات کی خریداری کے لیے ہے۔ اپلائی کرنے کے لیے اپنی سم سے 8070 پر میسج بھیجیں: PKC [سپیس] [شناختی کارڈ بغیر ڈیش]۔ پی ایل آر اے لینڈ ریکارڈ کی تصدیق کے بعد بینک آف پنجاب سے بائیو میٹرک کے ذریعے کارڈ جاری ہوتا ہے۔",
-    "lastVerified": "September 16, 2026",
-    "officialSource": {
-      "name": "Agriculture Department Punjab (8070 SMS / BOP)",
-      "url": "https://agripunjab.gov.pk/"
-    },
-    "author": {
-      "name": "Editorial Team",
-      "role": "Public Agriculture & Rural Finance Desk"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "Application Fee via SMS 8070",
-        "serviceUr": "8070 ایس ایم ایس رجسٹریشن فیس",
-        "normal": "PKR 0 (Free of Charge)",
-        "urgent": "Standard Telco SMS Rate Only",
-        "executive": "No Agent Commission"
-      },
-      {
-        "serviceEn": "Agricultural Financing per Acre",
-        "serviceUr": "فی ایکڑ زرعی قرض",
-        "normal": "Rs. 30,000 per Acre",
-        "urgent": "0% Markup (Interest-Free)",
-        "executive": "For Fertilizer & Seeds"
-      },
-      {
-        "serviceEn": "Maximum Loan per Crop Season",
-        "serviceUr": "زیادہ سے زیادہ قرض فی فصل",
-        "normal": "Up to Rs. 150,000 (5 Acres)",
-        "urgent": "6-Month Crop Tenure",
-        "executive": "Post-Harvest Repayment"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Confirm PLRA Land Records",
-        "titleUr": "اراضی ریکارڈ کی تصدیق",
-        "detailEn": "Ensure 1 to 12.5 acres of agricultural land is computerised under your CNIC in PLRA records.",
-        "detailUr": "پنجاب لینڈ ریکارڈ اتھارٹی میں 1 تا ساڑھے 12 ایکڑ زمین اپنے شناختی کارڈ پر ہونے کی تصدیق کریں۔"
-      },
-      {
-        "stepNumber": 2,
-        "titleEn": "Text 8070: PKC [CNIC]",
-        "titleUr": "8070 پر میسج بھیجیں",
-        "detailEn": "From your own SIM, text PKC [Space] [CNIC without dashes] to 8070.",
-        "detailUr": "اپنی سم سے 8070 پر PKC لکھ کر شناختی کارڈ نمبر ارسال کریں۔"
-      },
-      {
-        "stepNumber": 3,
-        "titleEn": "Biometric Collection at BOP",
-        "titleUr": "بینک آف پنجاب سے کارڈ کی وصولی",
-        "detailEn": "Upon receiving approval SMS, visit assigned BOP branch with original CNIC for biometric card pickup.",
-        "detailUr": "منظوری کا میسج ملنے پر اصل شناختی کارڈ کے ساتھ نامزد بینک آف پنجاب سے کارڈ وصول کریں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "What is the SMS code to apply for Kisan Card?",
-        "questionUr": "کسان کارڈ کے لیے ایس ایم ایس کوڈ کیا ہے؟",
-        "answerEn": "Send PKC [Space] [13-digit CNIC without dashes] to 8070 from a SIM registered in your own name.",
-        "answerUr": "اپنے نام کی رجسٹرڈ سم سے 8070 پر PKC لکھ کر شناختی کارڈ نمبر بھیجیں۔"
-      },
-      {
-        "questionEn": "Is Kisan Card different from Asaan Karobar Card?",
-        "questionUr": "کیا کسان کارڈ اور آسان کاروبار کارڈ مختلف ہیں؟",
-        "answerEn": "Yes! Kisan Card is strictly for farmers owning 1 to 12.5 acres for crop inputs (Rs. 1.5 Lakh), whereas Asaan Karobar Card is for urban/rural retail shopkeepers and SMEs (up to Rs. 10 Lakh).",
-        "answerUr": "جی ہاں! کسان کارڈ کاشتکاروں کے لیے کھاد و بیج کے لیے ہے، جبکہ آسان کاروبار کارڈ دکانداروں اور تاجروں کے لیے 10 لاکھ روپے تک کا کمرشل کارڈ ہے۔"
-      }
-    ],
-    "contentEn": "Comprehensive guide to CM Punjab Kisan Card 2026: Rs. 150,000 interest-free agriculture loans via 8070 SMS, 1 to 12.5 acres PLRA land eligibility, and Bank of Punjab collection.",
-    "contentUr": "وزیراعلیٰ پنجاب کسان کارڈ 2026: 8070 ایس ایم ایس کے ذریعے درخواست، ساڑھے 12 ایکڑ تک اراضی کی اہلیت اور 150,000 روپے بلا سود کھاد و بیج قرضے کی مکمل مصدقہ رہنمائی۔",
-    "relatedSlugs": [
-      "/business/asaan-karobar-card-punjab-apply-2026",
-      "/agriculture/cm-punjab-kissan-card-registration-eligibility-2026",
-      "/loans/punjab-green-tractor-scheme-2026",
-      "/property/punjab-land-record-fard-verifier-2026",
-      "/loans/how-to-spot-fake-loan-scheme-scams-2026"
-    ]
-  },
-  "himmat-card-punjab-disabled-persons-apply-2026": {
-    "slug": "himmat-card-punjab-disabled-persons-apply-2026",
-    "fullPath": "/health/himmat-card-punjab-disabled-persons-apply-2026",
-    "categoryId": "health",
-    "titleEn": "CM Punjab Himmat Card 2026: Rs. 10,500 Quarterly Stipend, Eligibility & BOP ATM Apply",
-    "titleUr": "وزیراعلیٰ پنجاب ہمت کارڈ 2026: 10,500 روپے سہ ماہی وظیفہ، اہلیت اور بینک آف پنجاب کارڈ",
-    "metaDescriptionEn": "Official 2026 guide for CM Punjab Himmat Card for persons with disabilities (PWDs). Verified Rs. 10,500 quarterly stipend (Rs. 3,500/mo equivalent), PMT score <= 45, DPMIS check, and BOP ATM pickup.",
-    "metaDescriptionUr": "وزیراعلیٰ پنجاب ہمت کارڈ 2026: 10,500 روپے سہ ماہی وظیفہ، غربت اسکور PMT 45 یا کم، ڈی پی ایم آئی ایس اندراج اور بینک آف پنجاب اے ٹی ایم کارڈ کی مکمل تفصیلات۔",
-    "directAnswerEn": "The Punjab Himmat Card provides an official government stipend of Rs. 10,500 disbursed QUARTERLY (every three months — equal to Rs. 3,500/month) via a customized Bank of Punjab (BOP) ATM card to eligible persons with disabilities (PWDs) certified as 'not fit to work' with a BISP PMT score of 45 or below. Registration is 100% free.",
-    "directAnswerUr": "وزیراعلیٰ پنجاب ہمت کارڈ کے تحت معذور افراد کو بینک آف پنجاب کے ذریعے ہر تین ماہ بعد 10,500 روپے سہ ماہی وظیفہ (ماہانہ 3,500 روپے) دیا جاتا ہے۔ اس کے لیے پنجاب ڈومیسائل، میڈیکل بورڈ سرٹیفکیٹ اور PMT اسکور 45 یا اس سے کم ہونا لازمی ہے۔",
-    "lastVerified": "2026-09-17",
-    "officialSource": {
-      "name": "Punjab Council for the Rights of Persons with Disabilities (CRPD)",
-      "url": "https://crpd.punjab.gov.pk"
-    },
-    "author": {
-      "name": "Social Welfare & Citizen Rights Desk",
-      "role": "Provincial Welfare Research Specialist"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "Quarterly Cash Stipend",
-        "serviceUr": "سہ ماہی نقد وظیفہ",
-        "normal": "Rs. 10,500 / Quarter",
-        "urgent": "Every 3 Months",
-        "executive": "Equal to Rs. 3,500/Month"
-      },
-      {
-        "serviceEn": "Bank of Punjab ATM Card Issuance",
-        "serviceUr": "بینک آف پنجاب کارڈ فیس",
-        "normal": "PKR 0 (100% Free)",
-        "urgent": "No Hidden Deductions",
-        "executive": "Zero ATM Charges at BOP"
-      },
-      {
-        "serviceEn": "Registration & DPMIS Scrutiny",
-        "serviceUr": "رجسٹریشن و جانچ فیس",
-        "normal": "PKR 0 (Free of Cost)",
-        "urgent": "Beware of Fake Agents",
-        "executive": "Report Fraud to 1312"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Obtain DHQ Medical Board Certificate",
-        "titleUr": "ڈی ایچ کیو میڈیکل بورڈ سرٹیفکیٹ",
-        "detailEn": "Appear before the District Assessment Board at DHQ Hospital to obtain a certified disability document categorized as 'not fit to work'.",
-        "detailUr": "ڈی ایچ کیو ہسپتال میں ڈسٹرکٹ اسیسمنٹ بورڈ سے معذوری سرٹیفکیٹ حاصل کریں جس میں روزگار کے لیے نااہل درج ہو۔"
-      },
-      {
-        "stepNumber": 2,
-        "titleEn": "DPMIS System Enrollment",
-        "titleUr": "ڈی پی ایم آئی ایس سسٹم میں اندراج",
-        "detailEn": "Verify your active profile in the Disabled Persons Management Information System at your local Social Welfare Office.",
-        "detailUr": "سوشل ویلفیئر دفتر سے DPMIS ڈیٹا بیس میں اپنے شناختی کارڈ کے فعال اندراج کی تصدیق کروائیں۔"
-      },
-      {
-        "stepNumber": 3,
-        "titleEn": "Submit Application on CRPD Portal",
-        "titleUr": "سی آر پی ڈی پورٹل پر درخواست",
-        "detailEn": "Lodge your application online at crpd.punjab.gov.pk or at your Tehsil Social Welfare Officer (TSWO) office.",
-        "detailUr": "پورٹل crpd.punjab.gov.pk پر یا تحصیل سوشل ویلفیئر آفیسر کے دفتر میں درخواست جمع کروائیں۔"
-      },
-      {
-        "stepNumber": 4,
-        "titleEn": "NSER PMT Score Scrutiny (<= 45)",
-        "titleUr": "پی ایم ٹی اسکور جانچ (45 یا کم)",
-        "detailEn": "The department verifies that your household BISP PMT score is 45 or below with no duplicate pensions.",
-        "detailUr": "محکمہ بی آئی ایس پی این ایس ای آر ریکارڈ سے تصدیق کرتا ہے کہ غربت کا اسکور 45 یا اس سے کم ہے۔"
-      },
-      {
-        "stepNumber": 5,
-        "titleEn": "Biometric ATM Pickup at Bank of Punjab",
-        "titleUr": "بینک آف پنجاب سے بائیومیٹرک وصولی",
-        "detailEn": "Upon receiving approval SMS, visit designated BOP branch with original Special CNIC for biometric card collection.",
-        "detailUr": "منظوری کا ایس ایم ایس ملنے پر اصل خصوصی شناختی کارڈ کے ساتھ نامزد بینک آف پنجاب سے کارڈ وصول کریں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "Is the Himmat Card stipend Rs. 10,500 monthly or quarterly?",
-        "questionUr": "کیا ہمت کارڈ وظیفہ ماہانہ ہے یا سہ ماہی؟",
-        "answerEn": "Official Punjab Government regulations confirm the stipend is strictly QUARTERLY (Rs. 10,500 every 3 months), equal to Rs. 3,500 per month.",
-        "answerUr": "حکومت پنجاب کے سرکاری قوانین کے مطابق وظیفہ مکمل طور پر سہ ماہی ہے یعنی ہر تین ماہ بعد 10,500 روپے ملتے ہیں (جو ماہانہ 3,500 روپے کے حساب سے بنتے ہیں)۔"
-      },
-      {
-        "questionEn": "Can I receive both Himmat Card and BISP Kafaalat?",
-        "questionUr": "کیا ہمت کارڈ اور بی آئی ایس پی کفالت دونوں مل سکتے ہیں؟",
-        "answerEn": "No. Anti-duplication rules prohibit receiving simultaneous cash aid from BISP Kafaalat, Zakat, Bait-ul-Maal, or PSPA alongside the Himmat Card.",
-        "answerUr": "نہیں، حکومت کے اینٹی ڈپلیکیشن قوانین کے تحت بی آئی ایس پی، زکوٰۃ یا بیت المال کے ساتھ ہمت کارڈ کا نقد وظیفہ نہیں مل سکتا۔"
-      }
-    ],
-    "contentEn": "Comprehensive guide to CM Punjab Himmat Card 2026: Rs. 10,500 quarterly financial assistance, PMT score <= 45 rule, DPMIS registration, and free Bank of Punjab ATM card collection.",
-    "contentUr": "وزیراعلیٰ پنجاب ہمت کارڈ 2026: 10,500 روپے سہ ماہی وظیفہ، پی ایم ٹی اسکور 45 کی حد، ڈی پی ایم آئی ایس میں اندراج اور بینک آف پنجاب اے ٹی ایم کارڈ کی مکمل سرکاری گائیڈ۔",
-    "relatedSlugs": [
-      "/health/disability-certificate-special-cnic-apply-2026",
-      "/welfare/pmt-score-explained-bisp-eligibility-2026",
-      "/welfare/bisp-kafaalat-vs-nashonuma-vs-taleemi-wazaif-explained-2026",
-      "/health/sehat-card-treatment-limit-2026"
-    ]
+      "feeStructure": [
+          {
+              "serviceEn": "Application Processing Fee",
+              "serviceUr": "درخواست پروسیسنگ فیس",
+              "normal": "PKR 500 (Non-refundable)",
+              "urgent": "Payable via 17-digit PSID",
+              "executive": "No Agent Cash / ePay Punjab"
+          },
+          {
+              "serviceEn": "Revolving Credit Limit",
+              "serviceUr": "ریوالونگ کریڈٹ لمٹ",
+              "normal": "Up to PKR 1,000,000 (10 Lakh)",
+              "urgent": "0% Markup (Interest-Free)",
+              "executive": "3-Year Revolving Tenure"
+          },
+          {
+              "serviceEn": "Cash Withdrawal Limit",
+              "serviceUr": "کیش نکلوانے کی حد",
+              "normal": "Up to 25% of Limit",
+              "urgent": "Unlocked After 6 Months",
+              "executive": "75% POS/Digital Purchases"
+          }
+      ],
+      "steps": [
+          {
+              "stepNumber": 1,
+              "titleEn": "FBR Filer & Business Check",
+              "titleUr": "ٹیکس فائلر اور اہلیت کی تصدیق",
+              "detailEn": "Ensure active NTN on FBR ATL, age 21–57, and valid business setup in Punjab.",
+              "detailUr": "ایف بی آر میں ایکٹو فائلر ہونے اور پنجاب میں دکان یا کاروبار کی تصدیق کریں۔"
+          },
+          {
+              "stepNumber": 2,
+              "titleEn": "Register on akc.punjab.gov.pk",
+              "titleUr": "آفیشل پورٹل پر رجسٹریشن",
+              "detailEn": "Submit profile and upload CNIC, utility bill, and business proof.",
+              "detailUr": "پورٹل پر اکاؤنٹ بنا کر دستاویزات اور دکان کی تصاویر اپلوڈ کریں۔"
+          },
+          {
+              "stepNumber": 3,
+              "titleEn": "Pay PKR 500 via PSID & Collect Card",
+              "titleUr": "پی ایس آئی ڈی سے فیس اور کارڈ کی وصولی",
+              "detailEn": "Pay PKR 500 fee via generated PSID. After BOP review, sign agreement at branch to collect card.",
+              "detailUr": "17 ہندسی PSID کے ذریعے 500 روپے فیس ادا کریں۔ بینک تصدیق کے بعد برانچ سے کارڈ وصول کریں۔"
+          }
+      ],
+      "faqs": [
+          {
+              "questionEn": "Is being an FBR tax filer mandatory for Asaan Karobar Card?",
+              "questionUr": "کیا آسان کاروبار کارڈ کے لیے ٹیکس فائلر ہونا لازمی ہے؟",
+              "answerEn": "Yes. Applicants must be active tax filers on FBR's ATL or commit to complete tax registration within 6 months of card issuance.",
+              "answerUr": "جی ہاں! ایف بی آر کی ایکٹو ٹیکس پیئر لسٹ میں نام ہونا یا 6 ماہ کے اندر رجسٹریشن مکمل کرنا لازمی ہے۔"
+          },
+          {
+              "questionEn": "What is the official application portal for Asaan Karobar Card?",
+              "questionUr": "آسان کاروبار کارڈ کا آفیشل پورٹل کون سا ہے؟",
+              "answerEn": "The only genuine government portal is akc.punjab.gov.pk. Beware of compromised third-party sites ending in .com or .pk with casino spam.",
+              "answerUr": "واحد مستند سرکاری پورٹل akc.punjab.gov.pk ہے۔ غیر مصدقہ یا ہیک شدہ ڈاٹ کام ویب سائٹس سے ہوشیار رہیں۔"
+          }
+      ],
+      "contentEn": "Authoritative guide to CM Punjab Asaan Karobar Card 2026: Up to PKR 10 Lakh interest-free revolving credit for SMEs on akc.punjab.gov.pk with mandatory FBR tax filer compliance.",
+      "contentUr": "وزیراعلیٰ پنجاب آسان کاروبار کارڈ 2026: چھوٹے دکانداروں اور تاجروں کے لیے 10 لاکھ روپے تک بلا سود ریوالونگ فنانسنگ، ٹیکس فائلر شرائط اور پورٹل akc.punjab.gov.pk کی مصدقہ رہنمائی۔",
+      "relatedSlugs": [
+          "/tax/fbr-filer-status-check-cnic",
+          "/tax/how-to-become-tax-filer-pakistan-2026",
+          "/business/secp-company-registration-online-2026",
+          "/agriculture/cm-punjab-kissan-card-registration-eligibility-2026",
+          "/loans/how-to-spot-fake-loan-scheme-scams-2026"
+      ]
   },
   "roshan-gharana-solar-panel-scheme-punjab-2026": {
     "slug": "roshan-gharana-solar-panel-scheme-punjab-2026",
@@ -21768,8 +20054,8 @@ export const ARTICLES: Record<string, Article> = {
       "/loans/apni-chhat-apna-ghar",
       "/welfare/pmt-score-explained-bisp-eligibility-2026",
       "/property/government-employee-housing-schemes-pakistan-2026",
-      "/property/punjab-land-record-fard-verifier-2026",
-      "/property/e-stamping-challan-32a-online-guide-2026"
+      "/property/patwari-record-online-check",
+      "/property/stamp-duty-challan-32a-online-payment"
     ]
   },
   "cm-punjab-e-taxi-scheme-eligibility-apply-2026": {
@@ -22176,7 +20462,7 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/finance/pakistan-iban-number-check-validator-2026",
       "/tax/foreign-remittance-tax-pakistan-overseas-2026",
-      "/welfare/benazir-taleemi-wazaif-check-online-registration-2026",
+      "/welfare/taleemi-wazaif",
       "/finance/how-to-open-bank-account-online-pakistan-2026",
       "/finance/currency-exchange-rate-pakistan-open-market-interbank-2026"
     ]
@@ -22310,7 +20596,7 @@ export const ARTICLES: Record<string, Article> = {
     "contentEn": "Interactive calculator and detailed guide for calculating federal and provincial civil servant monthly salaries under Revised Basic Pay Scales 2026 (RBPS-2026).",
     "contentUr": "وفاقی و صوبائی سرکاری ملازمین کی تنخواہ کا آن لائن کیلکولیٹر اور پے اسکیل 2026 کی مکمل رہنمائی۔",
     "relatedSlugs": [
-      "/tax/income-tax-calculator-salaried-2026",
+      "/tax/income-tax-on-salary-slabs-calculator-pakistan-2026",
       "/jobs/verified-govt-jobs-sources-avoid-scams-2026",
       "/welfare/eobi-pension-check-cnic-2026"
     ]
@@ -22452,7 +20738,7 @@ export const ARTICLES: Record<string, Article> = {
     "contentUr": "پاکستان کے تمام شہروں میں نیا بجلی میٹر آن لائن اپلائی کرنے کا مکمل اور آسان طریقہ۔",
     "relatedSlugs": [
       "/bills/new-gas-connection-application-guide-2026",
-      "/bills/fesco-bill-check-online-duplicate-2026",
+      "/bills/fesco-bill-check-online",
       "/bills/wapda-complaint-status-tracker-2026"
     ]
   },
@@ -22526,7 +20812,7 @@ export const ARTICLES: Record<string, Article> = {
     "contentUr": "سوئی ناردرن اور سوئی سدرن گیس کے نئے کنکشنز کی موجودہ حکومتی پالیسی اور تعطل کی مکمل گائیڈ۔",
     "relatedSlugs": [
       "/bills/new-electricity-connection-application-guide-2026",
-      "/bills/fesco-bill-check-online-duplicate-2026",
+      "/bills/fesco-bill-check-online",
       "/bills/sui-gas-bill-check-online"
     ]
   },

@@ -513,7 +513,7 @@ export default function SmartMeterPakistanGuidePage() {
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
             <Link
-              href="/bills/fesco-bill-check-online-duplicate-2026"
+              href="/bills/fesco-bill-check-online"
               className="p-4 rounded-xl border border-doc-brass/40 bg-white dark:bg-slate-900 hover:border-doc-brass transition group"
             >
               <span className="text-xs font-mono text-doc-brass font-bold uppercase block">Faisalabad DISCO</span>

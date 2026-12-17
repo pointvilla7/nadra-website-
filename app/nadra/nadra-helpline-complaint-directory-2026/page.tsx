@@ -462,7 +462,7 @@ export default function NadraHelplineComplaintDirectoryPage() {
               <ArrowRight className="w-4 h-4 text-slate-400 group-hover:text-doc-seal" />
             </Link>
             <Link
-              href="/alerts/pakistan-emergency-helpline-numbers-directory-2026"
+              href="/alerts/emergency-helpline-numbers-pakistan"
               className="p-3.5 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-doc-brass transition flex items-center justify-between group"
             >
               <span className="font-bold text-doc-ink dark:text-white group-hover:text-doc-seal">Emergency Directory</span>

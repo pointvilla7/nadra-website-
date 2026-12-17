@@ -482,7 +482,7 @@ export default function GovernmentHousingSchemesPage() {
           </h3>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
             <Link
-              href="/property/e-stamping-challan-32a-online-guide-2026"
+              href="/property/stamp-duty-challan-32a-online-payment"
               className="p-3.5 rounded-xl border border-doc-brass/30 hover:border-doc-seal bg-slate-50 dark:bg-slate-800 transition flex items-center justify-between group"
             >
               <div className="space-y-0.5">
@@ -494,7 +494,7 @@ export default function GovernmentHousingSchemesPage() {
             </Link>
 
             <Link
-              href="/property/punjab-land-record-fard-verifier-2026"
+              href="/property/patwari-record-online-check"
               className="p-3.5 rounded-xl border border-doc-brass/30 hover:border-doc-seal bg-slate-50 dark:bg-slate-800 transition flex items-center justify-between group"
             >
               <div className="space-y-0.5">

@@ -463,7 +463,7 @@ export default function VehicleOwnershipTransferPage() {
             </Link>
 
             <Link
-              href="/traffic/token-tax-calculator-2026"
+              href="/traffic/token-tax-check"
               className="p-3.5 rounded-xl border border-doc-brass/30 hover:border-doc-seal bg-slate-50 dark:bg-slate-800 transition flex items-center justify-between group"
             >
               <div className="space-y-0.5">

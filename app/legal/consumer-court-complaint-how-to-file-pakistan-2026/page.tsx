@@ -487,7 +487,7 @@ export default function ConsumerCourtComplaintPage() {
             </Link>
 
             <Link
-              href="/legal/succession-certificate-legal-heir-nadra-2026"
+              href="/nadra/succession-certificate-online"
               className="p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-doc-brass transition group"
             >
               <span className="text-xs font-mono text-emerald-600 font-bold uppercase block">NADRA Succession</span>

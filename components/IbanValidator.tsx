@@ -409,7 +409,7 @@ export function IbanValidator() {
           <span>← How to Open Bank Account Online 2026</span>
         </Link>
         <Link
-          href="/tax/income-tax-calculator-salaried-2026"
+          href="/tax/income-tax-on-salary-slabs-calculator-pakistan-2026"
           className="text-doc-brass hover:underline transition"
         >
           <span>FBR Income Tax Calculator 2026 →</span>

@@ -129,7 +129,7 @@ const nextConfig = {
       },
       {
         source: '/health/sehat-card-eligibility-checker-2026',
-        destination: '/welfare/sehat-card-eligibility-checker-2026',
+        destination: '/health/sehat-card-eligibility-check-by-cnic',
         permanent: true,
       },
       {
@@ -288,6 +288,127 @@ const nextConfig = {
       {
         source: '/mobile-pta/how-to-register-phone-pta-dvs-online',
         destination: '/mobile-pta/pta-mobile-registration-guide-2026',
+        permanent: true,
+      },
+      // 7. Task 6 Duplicate-Cluster Consolidation Merges
+      {
+        source: '/loans/cm-punjab-kisan-card-apply-2026',
+        destination: '/agriculture/cm-punjab-kissan-card-registration-eligibility-2026',
+        permanent: true,
+      },
+      {
+        source: '/welfare/kisan-card-punjab-apply-online',
+        destination: '/agriculture/cm-punjab-kissan-card-registration-eligibility-2026',
+        permanent: true,
+      },
+      {
+        source: '/health/himmat-card-punjab-disabled-persons-apply-2026',
+        destination: '/welfare/punjab-himmat-card-registration',
+        permanent: true,
+      },
+      {
+        source: '/welfare/sehat-card-eligibility-check',
+        destination: '/health/sehat-card-eligibility-check-by-cnic',
+        permanent: true,
+      },
+      {
+        source: '/welfare/sehat-card-eligibility-checker-2026',
+        destination: '/health/sehat-card-eligibility-check-by-cnic',
+        permanent: true,
+      },
+      {
+        source: '/certificates/succession-certificate-nadra-legal-heirs',
+        destination: '/nadra/succession-certificate-online',
+        permanent: true,
+      },
+      {
+        source: '/legal/succession-certificate-legal-heir-nadra-2026',
+        destination: '/nadra/succession-certificate-online',
+        permanent: true,
+      },
+      {
+        source: '/traffic/token-tax-calculator-2026',
+        destination: '/traffic/token-tax-check',
+        permanent: true,
+      },
+      {
+        source: '/loans/pm-youth-loan-scheme',
+        destination: '/loans/kamyab-jawan-program',
+        permanent: true,
+      },
+      {
+        source: '/loans/kamyab-jawan-pm-youth-loan-current-status-2026',
+        destination: '/loans/kamyab-jawan-program',
+        permanent: true,
+      },
+      {
+        source: '/certificates/death-certificate-registration-process-2026',
+        destination: '/certificates/death-certificate-registration-process',
+        permanent: true,
+      },
+      {
+        source: '/tax/fbr-active-taxpayer-status-helper-2026',
+        destination: '/tax/fbr-filer-status-check-cnic',
+        permanent: true,
+      },
+      {
+        source: '/tax/fbr-active-taxpayer-atl-check-sim-block-2026',
+        destination: '/tax/fbr-filer-status-check-cnic',
+        permanent: true,
+      },
+      {
+        source: '/tax/income-tax-calculator-salaried-2026',
+        destination: '/tax/income-tax-on-salary-slabs-calculator-pakistan-2026',
+        permanent: true,
+      },
+      {
+        source: '/bills/fesco-bill-check-online-duplicate-2026',
+        destination: '/bills/fesco-bill-check-online',
+        permanent: true,
+      },
+      {
+        source: '/tax/fbr-pos-invoice-verification-prize-scheme-2026',
+        destination: '/tax/fbr-pos-invoicing-prize-scheme',
+        permanent: true,
+      },
+      {
+        source: '/property/e-stamping-challan-32a-online-guide-2026',
+        destination: '/property/stamp-duty-challan-32a-online-payment',
+        permanent: true,
+      },
+      {
+        source: '/business/pseb-freelancer-registration-tax-benefits-2026',
+        destination: '/business/pseb-freelancer-it-company-registration',
+        permanent: true,
+      },
+      {
+        source: '/alerts/pakistan-emergency-helpline-numbers-directory-2026',
+        destination: '/alerts/emergency-helpline-numbers-pakistan',
+        permanent: true,
+      },
+      {
+        source: '/legal/police-khidmat-markaz-services-guide-2026',
+        destination: '/legal/punjab-khidmat-markaz-police-services',
+        permanent: true,
+      },
+      {
+        source: '/welfare/benazir-taleemi-wazaif-check-online-registration-2026',
+        destination: '/welfare/taleemi-wazaif',
+        permanent: true,
+      },
+      {
+        source: '/property/punjab-land-record-fard-verifier-2026',
+        destination: '/property/patwari-record-online-check',
+        permanent: true,
+      },
+      {
+        source: '/overseas/power-of-attorney-attestation-overseas',
+        destination: '/legal/power-of-attorney-online-overseas-pakistanis-2026',
+        permanent: true,
+      },
+      {
+        source: '/overseas/nicop-fee-usa-uk-saudi-uae-2026',
+        destination: '/nadra/nicop-fee-calculator',
         permanent: true,
       },
     ];

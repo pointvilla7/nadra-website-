@@ -218,7 +218,7 @@ export default function UtilityBillCheckerPage() {
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
             <Link
-              href="/bills/fesco-bill-check-online-duplicate-2026"
+              href="/bills/fesco-bill-check-online"
               className="p-4 rounded-xl border border-doc-brass/40 bg-white dark:bg-slate-900 hover:border-doc-brass transition shadow-sm space-y-2 group"
             >
               <div className="flex items-center justify-between">

@@ -349,7 +349,7 @@ export default function PmtScoreExplainedPage() {
             </Link>
 
             <Link
-              href="/health/himmat-card-punjab-disabled-persons-apply-2026"
+              href="/welfare/punjab-himmat-card-registration"
               className="p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-doc-brass transition group"
             >
               <span className="text-xs font-mono text-doc-brass font-bold uppercase block">PMT &le; 45 Program</span>
@@ -360,7 +360,7 @@ export default function PmtScoreExplainedPage() {
             </Link>
 
             <Link
-              href="/welfare/sehat-card-eligibility-checker-2026"
+              href="/health/sehat-card-eligibility-check-by-cnic"
               className="p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-doc-brass transition group"
             >
               <span className="text-xs font-mono text-doc-brass font-bold uppercase block">Health Coverage</span>
@@ -436,7 +436,7 @@ export default function PmtScoreExplainedPage() {
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
             <Link
-              href="/welfare/benazir-taleemi-wazaif-check-online-registration-2026"
+              href="/welfare/taleemi-wazaif"
               className="p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-doc-brass transition group"
             >
               <span className="text-xs font-mono text-doc-brass font-bold uppercase block">Education Stipends</span>

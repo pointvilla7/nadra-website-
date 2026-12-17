@@ -464,7 +464,7 @@ export default function PunjabExciseVehicleVerificationPage() {
         {/* Section 5: High-Discovery Related Articles */}
         <RelatedArticles
           explicitSlugs={[
-            '/traffic/token-tax-calculator-2026',
+            '/traffic/token-tax-check',
             '/traffic/vehicle-verification-online-2026',
             '/traffic/driving-license-online-apply-renewal-dlims-2026',
           ]}

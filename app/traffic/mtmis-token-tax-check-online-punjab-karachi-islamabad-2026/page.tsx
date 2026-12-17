@@ -581,7 +581,7 @@ export default function MtmisTokenTaxPage() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             <Link
-              href="/traffic/token-tax-calculator-2026"
+              href="/traffic/token-tax-check"
               className="p-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-doc-brass transition group flex flex-col justify-between"
             >
               <div>

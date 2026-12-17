@@ -340,7 +340,7 @@ export const CATEGORIES: Category[] = [
       {
         "en": "FESCO Bill Online Check 2026",
         "ur": "فیسکو بل آن لائن چیک 2026",
-        "slug": "/bills/fesco-bill-check-online-duplicate-2026"
+        "slug": "/bills/fesco-bill-check-online"
       },
       {
         "en": "Winter Gas Schedule 2026–27 (SNGPL/SSGC)",
@@ -517,7 +517,7 @@ export const CATEGORIES: Category[] = [
       {
         "en": "CM Punjab Kisan Card 2026",
         "ur": "وزیراعلیٰ پنجاب کسان کارڈ 2026",
-        "slug": "/loans/cm-punjab-kisan-card-apply-2026"
+        "slug": "/agriculture/cm-punjab-kissan-card-registration-eligibility-2026"
       },
       {
         "en": "Asaan Karobar Card (10 Lakh)",
@@ -527,7 +527,7 @@ export const CATEGORIES: Category[] = [
       {
         "en": "PM Youth Loan Status 2026",
         "ur": "پی ایم یوتھ لون تازہ ترین سٹیٹس",
-        "slug": "/loans/kamyab-jawan-pm-youth-loan-current-status-2026"
+        "slug": "/loans/kamyab-jawan-program"
       },
       {
         "en": "Spot Fake Loan Scams",
@@ -552,7 +552,7 @@ export const CATEGORIES: Category[] = [
       {
         "en": "PM Youth Loan 2026",
         "ur": "پی ایم یوتھ لون سکیم",
-        "slug": "/loans/pm-youth-loan-scheme"
+        "slug": "/loans/kamyab-jawan-program"
       }
     ]
   },
@@ -573,7 +573,7 @@ export const CATEGORIES: Category[] = [
       {
         "en": "Benazir Taleemi Wazaif 2026",
         "ur": "بے نظیر تعلیمی وظائف چیک و رجسٹریشن 2026",
-        "slug": "/welfare/benazir-taleemi-wazaif-check-online-registration-2026"
+        "slug": "/welfare/taleemi-wazaif"
       },
       {
         "en": "Ehsaas Rashan Riayat 8123",
@@ -598,7 +598,7 @@ export const CATEGORIES: Category[] = [
       {
         "en": "Sehat Card Eligibility Check",
         "ur": "صحت کارڈ اہلیت چیکر 2026",
-        "slug": "/welfare/sehat-card-eligibility-checker-2026"
+        "slug": "/health/sehat-card-eligibility-check-by-cnic"
       },
       {
         "en": "PSER Survey Status 2026",
@@ -618,7 +618,7 @@ export const CATEGORIES: Category[] = [
       {
         "en": "Kisan Card Punjab",
         "ur": "کسان کارڈ آن لائن اپلائی",
-        "slug": "/welfare/kisan-card-punjab-apply-online"
+        "slug": "/agriculture/cm-punjab-kissan-card-registration-eligibility-2026"
       }
     ]
   },
@@ -674,7 +674,7 @@ export const CATEGORIES: Category[] = [
       {
         "en": "Token Tax Calculator 2026",
         "ur": "ٹوکن ٹیکس کیلکولیٹر 2026",
-        "slug": "/traffic/token-tax-calculator-2026"
+        "slug": "/traffic/token-tax-check"
       },
       {
         "en": "Vehicle Verification MTMIS",
@@ -730,12 +730,12 @@ export const CATEGORIES: Category[] = [
       {
         "en": "FBR POS Invoice Verification 2026",
         "ur": "ایف بی آر رسید تصدیق و انعامی اسکیم 2026",
-        "slug": "/tax/fbr-pos-invoice-verification-prize-scheme-2026"
+        "slug": "/tax/fbr-pos-invoicing-prize-scheme"
       },
       {
         "en": "FBR ATL Check & SIM Block 2026",
         "ur": "ایف بی آر اے ٹی ایل چیک اور سم بلاک 2026",
-        "slug": "/tax/fbr-active-taxpayer-atl-check-sim-block-2026"
+        "slug": "/tax/fbr-filer-status-check-cnic"
       },
       {
         "en": "Income Tax on Salary Slabs 2026-27",
@@ -755,7 +755,7 @@ export const CATEGORIES: Category[] = [
       {
         "en": "Salaried Tax Calculator 2026",
         "ur": "تنخواہ ٹیکس کیلکولیٹر 2026",
-        "slug": "/tax/income-tax-calculator-salaried-2026"
+        "slug": "/tax/income-tax-on-salary-slabs-calculator-pakistan-2026"
       },
       {
         "en": "File Salaried Tax Return (Iris)",
@@ -765,7 +765,7 @@ export const CATEGORIES: Category[] = [
       {
         "en": "FBR Active Taxpayer Status 2026",
         "ur": "ایکٹو ٹیکس پیئر سٹیٹس 2026",
-        "slug": "/tax/fbr-active-taxpayer-status-helper-2026"
+        "slug": "/tax/fbr-filer-status-check-cnic"
       },
       {
         "en": "NTN Registration Online",
@@ -846,7 +846,7 @@ export const CATEGORIES: Category[] = [
       {
         "en": "NICOP Fee 2026 (USA/UK/Gulf)",
         "ur": "نائیکوپ فیس برائے زون اے و بی",
-        "slug": "/overseas/nicop-fee-usa-uk-saudi-uae-2026"
+        "slug": "/nadra/nicop-fee-calculator"
       },
       {
         "en": "Overseas Voting Rights Status 2026",
@@ -882,7 +882,7 @@ export const CATEGORIES: Category[] = [
       {
         "en": "eStamping Citizen Portal (Challan 32-A)",
         "ur": "ای اسٹامپنگ سٹیزن پورٹل (چالان 32-A)",
-        "slug": "/property/e-stamping-challan-32a-online-guide-2026"
+        "slug": "/property/stamp-duty-challan-32a-online-payment"
       },
       {
         "en": "Govt Employee Housing Schemes 2026",
@@ -892,7 +892,7 @@ export const CATEGORIES: Category[] = [
       {
         "en": "Punjab Fard Online Verifier 2026",
         "ur": "پنجاب فرد آن لائن چیکر 2026",
-        "slug": "/property/punjab-land-record-fard-verifier-2026"
+        "slug": "/property/patwari-record-online-check"
       },
       {
         "en": "Intiqal Online Punjab PLRA",
@@ -994,7 +994,7 @@ export const CATEGORIES: Category[] = [
       {
         "en": "PSEB Freelancer Registration 2026",
         "ur": "پی ایس ای بی فری لانسر رجسٹریشن",
-        "slug": "/business/pseb-freelancer-registration-tax-benefits-2026"
+        "slug": "/business/pseb-freelancer-it-company-registration"
       },
       {
         "en": "SECP Company Name Checker 2026",
@@ -1055,7 +1055,7 @@ export const CATEGORIES: Category[] = [
       {
         "en": "Death Certificate Process 2026",
         "ur": "وفات سرٹیفکیٹ نادرا طریقہ 2026",
-        "slug": "/certificates/death-certificate-registration-process-2026"
+        "slug": "/certificates/death-certificate-registration-process"
       },
       {
         "en": "Domicile Certificate Online",
@@ -1080,7 +1080,7 @@ export const CATEGORIES: Category[] = [
       {
         "en": "Succession Certificate Guide",
         "ur": "جانشینی سرٹیفکیٹ نادرا",
-        "slug": "/certificates/succession-certificate-nadra-legal-heirs"
+        "slug": "/nadra/succession-certificate-online"
       }
     ]
   },
@@ -1172,7 +1172,7 @@ export const CATEGORIES: Category[] = [
       {
         "en": "Himmat Card Punjab 2026",
         "ur": "ہمت کارڈ پنجاب 2026",
-        "slug": "/health/himmat-card-punjab-disabled-persons-apply-2026"
+        "slug": "/welfare/punjab-himmat-card-registration"
       },
       {
         "en": "Sehat Card Province Status 2026",
@@ -1258,7 +1258,7 @@ export const CATEGORIES: Category[] = [
       {
         "en": "Succession Certificate NADRA 2026",
         "ur": "جانشینی سرٹیفکیٹ نادرا 2026",
-        "slug": "/legal/succession-certificate-legal-heir-nadra-2026"
+        "slug": "/nadra/succession-certificate-online"
       },
       {
         "en": "Power of Attorney Online 2026",
@@ -1283,7 +1283,7 @@ export const CATEGORIES: Category[] = [
       {
         "en": "Police Khidmat Markaz 2026",
         "ur": "پولیس خدمت مرکز 14 سہولیات 2026",
-        "slug": "/legal/police-khidmat-markaz-services-guide-2026"
+        "slug": "/legal/punjab-khidmat-markaz-police-services"
       },
       {
         "en": "CCD Punjab Police 2026",
@@ -1314,7 +1314,7 @@ export const CATEGORIES: Category[] = [
       {
         "en": "Emergency Helpline Directory 2026",
         "ur": "ہنگامی ہیلپ لائنز ڈائریکٹری 2026",
-        "slug": "/alerts/pakistan-emergency-helpline-numbers-directory-2026"
+        "slug": "/alerts/emergency-helpline-numbers-pakistan"
       },
       {
         "en": "NDMA Disaster Alert Setup 2026",

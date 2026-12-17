@@ -324,7 +324,7 @@ export default function BpsSalaryPage() {
 
               <div className="flex flex-col sm:flex-row gap-3 shrink-0">
                 <Link
-                  href="/tax/income-tax-calculator-salaried-2026"
+                  href="/tax/income-tax-on-salary-slabs-calculator-pakistan-2026"
                   className="px-5 py-2.5 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-sm rounded-xl transition shadow-lg shadow-emerald-500/20 flex items-center justify-center gap-2"
                 >
                   <span>Salary Tax Tool</span>

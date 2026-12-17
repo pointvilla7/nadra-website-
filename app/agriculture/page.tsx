@@ -145,7 +145,7 @@ export default function AgricultureCategoryPage() {
 
             {/* Related Farmer Land Record Verification Card */}
             <Link
-              href="/property/punjab-land-record-fard-verifier-2026"
+              href="/property/patwari-record-online-check"
               className="doc-card rounded-2xl p-6 border border-doc-brass/30 hover:border-doc-seal hover:shadow-md transition flex flex-col justify-between group bg-white dark:bg-doc-dark-card"
             >
               <div className="space-y-3">

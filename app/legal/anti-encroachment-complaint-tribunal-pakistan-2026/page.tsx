@@ -539,7 +539,7 @@ export default function AntiEncroachmentGuidePage() {
             </Link>
 
             <Link
-              href="/property/punjab-land-record-fard-verifier-2026"
+              href="/property/patwari-record-online-check"
               className="p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-doc-brass transition group"
             >
               <span className="text-xs font-mono text-doc-seal font-bold uppercase block">Land Records</span>

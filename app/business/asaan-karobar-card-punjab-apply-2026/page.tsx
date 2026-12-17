@@ -707,7 +707,7 @@ export default function AsaanKarobarCardPage() {
               </p>
             </div>
             <Link
-              href="/loans/cm-punjab-kisan-card-apply-2026"
+              href="/agriculture/cm-punjab-kissan-card-registration-eligibility-2026"
               className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-white text-amber-950 font-bold text-xs hover:bg-amber-50 transition shadow shrink-0"
             >
               <span>View Kisan Card Guide →</span>

@@ -432,7 +432,7 @@ export default function DisabilityCertificateSpecialCnicPage() {
             </p>
           </div>
           <Link
-            href="/health/himmat-card-punjab-disabled-persons-apply-2026"
+            href="/welfare/punjab-himmat-card-registration"
             className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-doc-ink text-white dark:bg-amber-400 dark:text-slate-900 text-xs sm:text-sm font-bold shadow hover:opacity-90 shrink-0 transition"
           >
             <span>Himmat Card Guide</span>

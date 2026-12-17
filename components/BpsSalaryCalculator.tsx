@@ -604,7 +604,7 @@ export function BpsSalaryCalculator() {
         </div>
 
         <Link
-          href="/tax/income-tax-calculator-salaried-2026"
+          href="/tax/income-tax-on-salary-slabs-calculator-pakistan-2026"
           className="px-4 py-2 bg-emerald-500/20 hover:bg-emerald-500/30 text-emerald-300 rounded-xl border border-emerald-500/30 text-xs font-bold transition shrink-0 flex items-center gap-1.5"
         >
           <span>FBR Income Tax Tool</span>

@@ -593,7 +593,7 @@ export default function WomenProtectionHelplinesPage() {
             </Link>
 
             <Link
-              href="/legal/police-khidmat-markaz-services-guide-2026"
+              href="/legal/punjab-khidmat-markaz-police-services"
               className="p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-doc-brass transition group"
             >
               <span className="text-xs font-mono text-doc-brass font-bold uppercase block">PKM Facilitation</span>

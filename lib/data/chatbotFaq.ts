@@ -104,7 +104,7 @@ export const CHATBOT_FAQ_DATABASE: ChatbotFaqItem[] = [
     answerUr: 'فنانس ایکٹ 2026 کے مطابق: 6 لاکھ روپے سالانہ (50 ہزار ماہانہ) تک تنخواہ مکمل ٹیکس فری ہے۔ 6 سے 12 لاکھ تک 5 فیصد ٹیکس ہے۔ 1 لاکھ ماہانہ تنخواہ پر ماہانہ ٹیکس صرف 2,500 روپے ہے۔',
     sourceTitleEn: 'Salaried Income Tax Calculator 2026',
     sourceTitleUr: 'انکم ٹیکس کیلکولیٹر برائے ملازمین',
-    sourceUrl: '/tax/income-tax-calculator-salaried-2026',
+    sourceUrl: '/tax/income-tax-on-salary-slabs-calculator-pakistan-2026',
   },
 
   // 4. Social Welfare & BISP 8171

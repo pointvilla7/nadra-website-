@@ -323,7 +323,7 @@ export default function NdmaDisasterAlertSetupPage() {
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
             <Link
-              href="/alerts/pakistan-emergency-helpline-numbers-directory-2026"
+              href="/alerts/emergency-helpline-numbers-pakistan"
               className="p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-doc-brass transition group"
             >
               <span className="text-xs font-mono text-doc-brass font-bold uppercase block">Helpline Directory</span>

@@ -409,7 +409,7 @@ export default function FBRPropertyValuationTablesExplainedPage() {
               </ul>
               <div className="pt-2">
                 <Link
-                  href="/property/e-stamping-challan-32a-online-guide-2026"
+                  href="/property/stamp-duty-challan-32a-online-payment"
                   className="text-xs font-bold text-emerald-700 dark:text-emerald-400 hover:underline flex items-center gap-1"
                 >
                   <span>Read full e-Stamping &amp; Challan 32-A Guide</span>
@@ -580,7 +580,7 @@ export default function FBRPropertyValuationTablesExplainedPage() {
                 Filers enjoy baseline statutory advance tax rates on both sale (Section 236C) and purchase (Section 236K), and the amount paid is fully adjustable against annual income tax liabilities.
               </p>
               <Link
-                href="/tax/fbr-active-taxpayer-status-helper-2026"
+                href="/tax/fbr-filer-status-check-cnic"
                 className="inline-flex items-center gap-1.5 text-doc-brass font-bold hover:underline pt-1"
               >
                 <span>Verify Your CNIC on Active Taxpayer List</span>
@@ -628,7 +628,7 @@ export default function FBRPropertyValuationTablesExplainedPage() {
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 pt-2">
             <Link
-              href="/property/e-stamping-challan-32a-online-guide-2026"
+              href="/property/stamp-duty-challan-32a-online-payment"
               className="p-4 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-doc-brass transition group shadow-sm"
             >
               <span className="text-xs font-mono font-bold text-doc-seal dark:text-red-400">e-STAMPING PORTAL</span>

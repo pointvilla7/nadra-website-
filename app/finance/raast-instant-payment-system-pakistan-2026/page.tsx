@@ -405,7 +405,7 @@ export default function RaastInstantPaymentPage() {
               </ul>
               <div className="pt-2 border-t border-emerald-200 dark:border-emerald-900">
                 <Link
-                  href="/welfare/benazir-taleemi-wazaif-check-online-registration-2026"
+                  href="/welfare/taleemi-wazaif"
                   className="text-xs font-mono font-bold text-emerald-800 dark:text-emerald-300 hover:underline flex items-center gap-1"
                 >
                   <span>BISP 8171 Kafaalat Guide</span>

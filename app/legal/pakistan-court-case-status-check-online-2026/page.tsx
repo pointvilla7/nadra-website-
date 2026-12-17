@@ -767,7 +767,7 @@ export default function PakistanCourtCaseStatusPage() {
             </h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
               <Link
-                href="/legal/succession-certificate-legal-heir-nadra-2026"
+                href="/nadra/succession-certificate-online"
                 className="p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-doc-seal/50 transition group space-y-1 shadow-xs"
               >
                 <span className="text-[11px] font-mono text-doc-brass font-bold uppercase block">Succession</span>
