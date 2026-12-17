@@ -60,96 +60,115 @@ export interface Article {
 
 export const ARTICLES: Record<string, Article> = {
   "death-cancellation-certificate": {
-    "slug": "death-cancellation-certificate",
-    "fullPath": "/nadra/death-cancellation-certificate",
-    "categoryId": "nadra",
-    "titleEn": "NADRA CNIC Death & Cancellation Certificate Guide 2026",
-    "titleUr": "نادرا فوتیدگی کینسلیشن سرٹیفکیٹ آن لائن گائیڈ 2026",
-    "metaDescriptionEn": "How to apply for NADRA CNIC Cancellation Certificate after death. Document checklist, Union Council death certificate, NRC fee, and family tree update.",
-    "metaDescriptionUr": "نادرا شناختی کارڈ منسوخی و فوتیدگی سرٹیفکیٹ کا طریقہ۔ یونین کونسل ڈیتھ سرٹیفکیٹ، فیس اور نادرا سینٹر کے قواعد۔",
-    "directAnswerEn": "To cancel a deceased family member's CNIC and obtain a NADRA Cancellation Certificate, visit any NADRA Registration Center (NRC) with the original Union Council Death Certificate, original CNIC of the deceased (to be surrendered), and CNIC of the legal heir. The fee is PKR 500.",
-    "directAnswerUr": "فوت شدہ فرد کا شناختی کارڈ منسوخ کروانے کے لیے اصل یونین کونسل ڈیتھ سرٹیفکیٹ، متوفی کا اصل شناختی کارڈ اور وارث کا شناختی کارڈ لے کر نادرا سینٹر جائیں۔ فیس 500 روپے ہے۔",
-    "lastVerified": "September 6, 2026",
-    "officialSource": {
-      "name": "NADRA Pak-ID Portal",
-      "url": "https://id.nadra.gov.pk/"
-    },
-    "author": {
-      "name": "Editorial Team",
-      "role": "NADRA Legal Desk"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "Death Cancellation Certificate",
-        "serviceUr": "فوتیدگی منسوخی سرٹیفکیٹ",
-        "normal": "PKR 500",
-        "urgent": "NRC Counter",
-        "executive": "Same Day Issue"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Obtain Union Council Death Certificate",
-        "titleUr": "یونین کونسل ڈیتھ سرٹیفکیٹ لیں",
-        "detailEn": "Register death at local UC office within 60 days to get computerized Death Certificate.",
-        "detailUr": "مقامی یونین کونسل سے کمپیوٹرائزڈ ڈیتھ سرٹیفکیٹ حاصل کریں۔"
+      "slug": "death-cancellation-certificate",
+      "fullPath": "/nadra/death-cancellation-certificate",
+      "categoryId": "nadra",
+      "titleEn": "NADRA CNIC Death & Cancellation Certificate Guide 2026 (Free)",
+      "titleUr": "نادرا فوتیدگی کینسلیشن سرٹیفکیٹ آن لائن گائیڈ 2026",
+      "metaDescriptionEn": "How to cancel a deceased relative's CNIC at NADRA in 2026. Fee is now Rs. 0 (Free). Union Council death certificate steps, documents & inheritance rules.",
+      "metaDescriptionUr": "نادرا شناختی کارڈ منسوخی و فوتیدگی سرٹیفکیٹ کا طریقہ۔ یونین کونسل ڈیتھ سرٹیفکیٹ، فیس اور نادرا سینٹر کے قواعد۔",
+      "directAnswerEn": "To cancel a deceased relative's CNIC and get a NADRA Death Cancellation Certificate, first obtain a computerized Death Certificate from your Union Council. Then visit any NADRA Registration Center (NRC) with the UC certificate, deceased's original CNIC, burial slip, and your CNIC. NADRA's fee is Rs. 0 (Free).",
+      "directAnswerUr": "فوت شدہ فرد کا شناختی کارڈ منسوخ کروانے کے لیے اصل یونین کونسل ڈیتھ سرٹیفکیٹ، متوفی کا اصل شناختی کارڈ اور وارث کا شناختی کارڈ لے کر نادرا سینٹر جائیں۔ فیس 500 روپے ہے۔",
+      "lastVerified": "December 17, 2026",
+      "officialSource": {
+          "name": "NADRA Official Cancellation Policy",
+          "url": "https://www.nadra.gov.pk/"
       },
-      {
-        "stepNumber": 2,
-        "titleEn": "Visit NADRA Center with Original CNIC",
-        "titleUr": "اصل شناختی کارڈ کے ساتھ نادرا سینٹر جائیں",
-        "detailEn": "Surrender deceased CNIC and show blood relative original CNIC.",
-        "detailUr": "متوفی کا اصل کارڈ نادرا کاؤنٹر پر جمع کروائیں۔"
+      "author": {
+          "name": "Editorial Team",
+          "role": "NADRA Legal Desk"
       },
-      {
-        "stepNumber": 3,
-        "titleEn": "Biometric Verification & Collect Certificate",
-        "titleUr": "بائیو میٹرک تصدیق اور سرٹیفکیٹ وصولی",
-        "detailEn": "Complete thumb biometric scan and receive NADRA CNIC Cancellation Certificate.",
-        "detailUr": "بائیو میٹرک تصدیق کے بعد فوری منسوخی سرٹیفکیٹ حاصل کریں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "Is CNIC cancellation mandatory after death?",
-        "questionUr": "کیا فوتیدگی کے بعد شناختی کارڈ منسوخ کروانا لازمی ہے؟",
-        "answerEn": "Yes, cancelling CNIC prevents identity theft, illegal pension withdrawal, and is required for succession certificate.",
-        "answerUr": "جی ہاں! وراثت، پنشن اور ڈپلیکیٹ اکاؤنٹ کے مسائل سے بچنے کے لیے ضروری ہے۔"
+      "feeStructure": [
+          {
+              "serviceEn": "NADRA CNIC Cancellation (Death)",
+              "serviceUr": "فوتیدگی شناختی کارڈ منسوخی",
+              "normal": "Rs. 0 (Free)",
+              "urgent": "Same Day / 1 Day",
+              "executive": "Fee Abolished by NADRA"
+          },
+          {
+              "serviceEn": "Union Council Death Certificate",
+              "serviceUr": "یونین کونسل ڈیتھ سرٹیفکیٹ",
+              "normal": "Varies by UC / Cantt",
+              "urgent": "Prerequisite Step",
+              "executive": "CRMS Computerized Slip"
+          }
+      ],
+      "steps": [
+          {
+              "stepNumber": 1,
+              "titleEn": "Obtain Union Council Death Certificate",
+              "titleUr": "یونین کونسل ڈیتھ سرٹیفکیٹ حاصل کریں",
+              "detailEn": "Register the death at your local Union Council, Cantonment Board, or CDA office using the hospital slip and graveyard burial parchi to get the computerized CRMS Death Certificate.",
+              "detailUr": "ہسپتال اور قبرستان کی پرچی کے ساتھ مقامی یونین کونسل سے کمپیوٹرائزڈ ڈیتھ سرٹیفکیٹ حاصل کریں۔"
+          },
+          {
+              "stepNumber": 2,
+              "titleEn": "Gather Original CNICs & Relationship Proof",
+              "titleUr": "اصل شناختی کارڈ اور رشتے کا ثبوت ساتھ رکھیں",
+              "detailEn": "Bring the deceased's original CNIC/NICOP (if available), the UC Death Certificate, burial slip, and your own original CNIC as an immediate blood relative (spouse, child, parent, or sibling).",
+              "detailUr": "متوفی کا اصل کارڈ، ڈیتھ سرٹیفکیٹ، قبرستان کی پرچی اور اپنا اصل شناختی کارڈ ساتھ لیں۔"
+          },
+          {
+              "stepNumber": 3,
+              "titleEn": "Visit Any NADRA Center (Rs. 0 Fee)",
+              "titleUr": "کسی بھی نادرا سینٹر جائیں (فیس صفر)",
+              "detailEn": "Visit any NRC (or apply via Pak-ID where CRMS-linked), complete thumb biometric verification, surrender the deceased's CNIC for punching, and collect the free Cancellation Certificate.",
+              "detailUr": "کسی بھی نادرا سینٹر پر بائیومیٹرک تصدیق کروائیں اور مفت منسوخی سرٹیفکیٹ حاصل کریں۔"
+          }
+      ],
+      "faqs": [
+          {
+              "questionEn": "What is the NADRA fee for a CNIC Death Cancellation Certificate in 2026?",
+              "questionUr": "2026 میں نادرا ڈیتھ کینسلیشن سرٹیفکیٹ کی فیس کتنی ہے؟",
+              "answerEn": "Rs. 0 (Free). NADRA abolished the fee for cancelling CNIC, NICOP, and CRC cards due to death to facilitate grieving families, and certificates are typically issued the same day.",
+              "answerUr": "فیس صفر (بالکل مفت) ہے۔ نادرا نے وفات کی صورت میں شناختی کارڈ منسوخی کی فیس ختم کر دی ہے۔"
+          },
+          {
+              "questionEn": "Who is eligible to apply for NADRA CNIC cancellation after death?",
+              "questionUr": "وفات کے بعد شناختی کارڈ منسوخ کروانے کی درخواست کون دے سکتا ہے؟",
+              "answerEn": "Only immediate blood relatives or spouse—specifically the husband, wife, parents, children, or siblings of the deceased—can apply after biometric verification.",
+              "answerUr": "صرف قریبی خونی رشتہ دار یا شریک حیات (شوہر، بیوی، والدین، بچے یا بہن بھائی) درخواست دے سکتے ہیں۔"
+          },
+          {
+              "questionEn": "Do I have to visit the NADRA office in the same city where the death occurred?",
+              "questionUr": "کیا وفات والے شہر کے ہی نادرا آفس جانا ضروری ہے؟",
+              "answerEn": "No. Once you have the computerized Union Council Death Certificate, you can visit any NADRA Registration Center (NRC) nationwide—or use the Pak-ID app where CRMS-integrated.",
+              "answerUr": "نہیں، یونین کونسل کا کمپیوٹرائزڈ ڈیتھ سرٹیفکیٹ بننے کے بعد آپ ملک بھر کے کسی بھی نادرا سینٹر سے کارڈ منسوخ کروا سکتے ہیں۔"
+          },
+          {
+              "questionEn": "What if the deceased's original CNIC is lost?",
+              "questionUr": "اگر متوفی کا اصل شناختی کارڈ گم ہو گیا ہو تو کیا کریں؟",
+              "answerEn": "If the physical card is lost, inform the NADRA counter staff; they can process cancellation using the Union Council Death Certificate, burial slip, and an affidavit/undertaking.",
+              "answerUr": "اگر اصل کارڈ گم ہو گیا ہو تو یونین کونسل ڈیتھ سرٹیفکیٹ، قبرستان کی پرچی اور بیانِ حلفی کے ساتھ کاؤنٹر پر عمل مکمل کیا جا سکتا ہے۔"
+          },
+          {
+              "questionEn": "Why is the NADRA Death Cancellation Certificate legally required?",
+              "questionUr": "نادرا ڈیتھ کینسلیشن سرٹیفکیٹ قانونی طور پر کیوں ضروری ہے؟",
+              "answerEn": "Without it, legal heirs cannot obtain a NADRA Succession Certificate / Letter of Administration, transfer property (intiqal/mutation), settle bank accounts, or claim family pensions—and leaving a CNIC active risks identity fraud.",
+              "answerUr": "اس کے بغیر جانشینی سرٹیفکیٹ، جائیداد کا انتقال، بینک اکاؤنٹس کی منتقلی اور فیملی پنشن کا عمل مکمل نہیں ہو سکتا۔"
+          }
+      ],
+      "videoGuide": {
+          "titleEn": "How to Cancel CNIC After Death & Get NADRA Certificate (2026 Walkthrough)",
+          "titleUr": "وفات کے بعد نادرا شناختی کارڈ کینسل کروانے اور سرٹیفکیٹ کا طریقہ (ویڈیو گائیڈ)",
+          "descriptionEn": "Official step-by-step video guide explaining Union Council death certificate submission, biometric attestation, and fee payment at NADRA Mega Centers.",
+          "descriptionUr": "نادرا سینٹر سے شناختی کارڈ منسوخی سرٹیفکیٹ حاصل کرنے کا مکمل ویڈیو طریقہ کار۔",
+          "youtubeIdUr": "ScMzIvxBSi4",
+          "youtubeIdEn": "ScMzIvxBSi4",
+          "uploadDate": "2026-08-01",
+          "duration": "PT4M15S",
+          "transcriptEn": "Welcome to the Pakistan Info Hub video guide. In this walkthrough, we explain the 3 mandatory steps to cancel a deceased family member's CNIC: 1. Visit your local Union Council within 60 days with hospital death summary to obtain a computerized death certificate. 2. Visit any NADRA Registration Center (NRC) with the original CNIC of the deceased and your own CNIC as legal heir. 3. Complete biometric verification at the counter and pay the PKR 500 gazette fee to receive the official cancellation certificate.",
+          "transcriptUr": "پاکستان انفو ہب کی ویڈیو گائیڈ میں خوش آمدید۔ اس ویڈیو میں ہم متوفی کا شناختی کارڈ کینسل کروانے کے 3 اہم مراحل بیان کر رہے ہیں: 1. ہسپتال کی ڈیتھ سلپ کے ساتھ یونین کونسل سے کمپیوٹرائزڈ سرٹیفکیٹ لیں، 2. نادرا سینٹر جا کر متوفی کا اصل شناختی کارڈ سرنڈر کریں، 3. بائیومیٹرک تصدیق کروائیں اور 500 روپے فیس ادا کر کے سرٹیفکیٹ حاصل کریں۔"
       },
-      {
-        "questionEn": "Which official portal or helpline should citizens use for NADRA CNIC Death & Cancellation Certificate Guide 2026?",
-        "questionUr": "اس سروس کے لیے کون سا آفیشل پورٹل یا ہیلپ لائن استعمال کریں؟",
-        "answerEn": "Citizens should exclusively use verified government portals (such as NADRA, DGIP, FBR, or Provincial Government sites) or contact the official toll-free civic helplines cited in this article.",
-        "answerUr": "شہری صرف سرکاری پورٹلز اور منظور شدہ ہیلپ لائنز پر ہی رابطہ کریں۔"
-      },
-      {
-        "questionEn": "What essential documents are mandatory for verification?",
-        "questionUr": "تصدیق کے لیے کون سے ضروری کاغذات درکار ہیں؟",
-        "answerEn": "Mandatory documents typically include an original valid CNIC/Smart Card, proof of residence (utility bills/rent agreement), and biometric verification at the designated government facilitation center.",
-        "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
-      }
-    ],
-    "videoGuide": {
-      "titleEn": "How to Cancel CNIC After Death & Get NADRA Certificate (2026 Walkthrough)",
-      "titleUr": "وفات کے بعد نادرا شناختی کارڈ کینسل کروانے اور سرٹیفکیٹ کا طریقہ (ویڈیو گائیڈ)",
-      "descriptionEn": "Official step-by-step video guide explaining Union Council death certificate submission, biometric attestation, and fee payment at NADRA Mega Centers.",
-      "descriptionUr": "نادرا سینٹر سے شناختی کارڈ منسوخی سرٹیفکیٹ حاصل کرنے کا مکمل ویڈیو طریقہ کار۔",
-      "youtubeIdUr": "ScMzIvxBSi4",
-      "youtubeIdEn": "ScMzIvxBSi4",
-      "uploadDate": "2026-08-01",
-      "duration": "PT4M15S",
-      "transcriptEn": "Welcome to the Pakistan Info Hub video guide. In this walkthrough, we explain the 3 mandatory steps to cancel a deceased family member's CNIC: 1. Visit your local Union Council within 60 days with hospital death summary to obtain a computerized death certificate. 2. Visit any NADRA Registration Center (NRC) with the original CNIC of the deceased and your own CNIC as legal heir. 3. Complete biometric verification at the counter and pay the PKR 500 gazette fee to receive the official cancellation certificate.",
-      "transcriptUr": "پاکستان انفو ہب کی ویڈیو گائیڈ میں خوش آمدید۔ اس ویڈیو میں ہم متوفی کا شناختی کارڈ کینسل کروانے کے 3 اہم مراحل بیان کر رہے ہیں: 1. ہسپتال کی ڈیتھ سلپ کے ساتھ یونین کونسل سے کمپیوٹرائزڈ سرٹیفکیٹ لیں، 2. نادرا سینٹر جا کر متوفی کا اصل شناختی کارڈ سرنڈر کریں، 3. بائیومیٹرک تصدیق کروائیں اور 500 روپے فیس ادا کر کے سرٹیفکیٹ حاصل کریں۔"
-    },
-    "contentEn": "Comprehensive guide to NADRA death cancellation certificate rules and inheritance requirements.",
-    "contentUr": "نادرا شناختی کارڈ منسوخی اور ڈیتھ سرٹیفکیٹ کا مکمل قانون۔",
-    "relatedSlugs": [
-      "/nadra/family-registration-certificate",
-      "/nadra/succession-certificate-online",
-      "/nadra/pak-id-biometric-verification-fix",
-      "/nadra/executive-center-timings-fees"
-    ]
+      "contentEn": "## Why Cancelling a Deceased Relative's CNIC Matters Legally\n\nDuring bereavement, paperwork is the last thing any family wants to deal with—yet delaying **NADRA CNIC Death Cancellation** blocks almost every legal and financial step that follows. Pakistani banks, revenue (patwari) offices for property *intiqal* (mutation), pension departments, and **NADRA Succession Certificate** counters all require the **NADRA CNIC Cancellation Certificate** before releasing funds or transferring assets to legal heirs. It also permanently prevents anyone from misusing the deceased person's SIMs or CNIC number.\n\n### Fee & Document Checklist (Verified 2026)\n\n| Requirement | Verified Details |\n|---|---|\n| **NADRA Cancellation Fee** | **Rs. 0 (Free)** — fee abolished by NADRA |\n| **Processing Time** | Same day / 1 working day at any NRC |\n| **Prerequisite** | Computerized **Union Council / Cantt / CDA Death Certificate** |\n| **Who Can Apply** | Spouse, children, parents, or siblings (with original CNIC) |\n| **Deceased's Card** | Original CNIC / NICOP / POC / Form-B (punched at counter) |\n| **Supporting Proof** | Hospital death slip & graveyard burial *parchi* |\n\n### Step 1: Get the Union Council Death Certificate First\n\nYou cannot walk straight into NADRA with only a hospital slip. First, register the death at the **Union Council (UC), Cantonment Board, Town Committee, or CDA office** covering the area where the death happened (ideally within 60 days to avoid late-registration hurdles). Bring the hospital cause-of-death certificate, graveyard burial slip (*parchi*), the deceased's CNIC, and your CNIC. The UC will issue a **computerized CRMS Death Certificate**.\n\n### Step 2: Visit Any NADRA Registration Center (or Pak-ID)\n\nWith the computerized UC Death Certificate in hand, you can visit **any NADRA Registration Center (NRC)** in Pakistan—you do not need to travel back to the city of death.\n1. Take a token at the NRC (mention **Death Cancellation / CRC**).\n2. Hand over the UC Death Certificate, burial slip, your original CNIC, and the deceased's physical CNIC (the operator will punch and cancel the card).\n3. Complete your thumb biometric scan as an immediate blood relative.\n4. Receive your **NADRA CNIC Cancellation Certificate** free of charge (**Rs. 0**). If your district's UC is integrated with CRMS, you can also submit this via the **Pak-ID mobile app**.\n\n### Next Step for Heirs: Updating the Family Tree (FRC) & Succession\n\nOnce the CNIC is marked deceased in NADRA's database, the family tree (FRC) updates automatically. Legal heirs can then apply for a **NADRA Succession Certificate** (for bank accounts and shares) or **Letter of Administration** (for property) without facing database mismatches.",
+      "contentUr": "نادرا شناختی کارڈ منسوخی اور ڈیتھ سرٹیفکیٹ کا مکمل قانون۔",
+      "relatedSlugs": [
+          "/nadra/family-registration-certificate",
+          "/nadra/succession-certificate-online",
+          "/nadra/pak-id-biometric-verification-fix",
+          "/nadra/executive-center-timings-fees"
+      ]
   },
   "succession-certificate-online": {
     "slug": "succession-certificate-online",
@@ -756,71 +775,111 @@ export const ARTICLES: Record<string, Article> = {
     ]
   },
   "passport-delay-complaint-helpline": {
-    "slug": "passport-delay-complaint-helpline",
-    "fullPath": "/passport/passport-delay-complaint-helpline",
-    "categoryId": "passport",
-    "titleEn": "Urgent Passport Delay Complaint & DGIP Helpline Guide 2026",
-    "titleUr": "پاسپورٹ تاخیر کی شکایت اور ڈی جی آئی پی ہیلپ لائن 2026",
-    "metaDescriptionEn": "What to do if your urgent or normal Pakistani passport is delayed. DGIP Citizen Portal complaint, UAN helpline (051-111-344-777), and passport status check.",
-    "metaDescriptionUr": "ارجنٹ پاسپورٹ میں تاخیر کی صورت میں آن لائن شکایت درج کروانے کا طریقہ اور ہیلپ لائن نمبر۔",
-    "directAnswerEn": "If your passport printing is delayed beyond the official timeline (Urgent > 5 days, Normal > 21 days), register an official complaint on the Prime Minister Performance Delivery Unit (PMDU) Citizen Portal app or call the DGIP UAN Helpline at 051-111-344-777.",
-    "directAnswerUr": "پاسپورٹ ڈلیوری میں تاخیر پر ڈی جی آئی پی ہیلپ لائن 051-111-344-777 پر کال کریں یا سٹیزن پورٹل ایپ پر شکایت درج کروائیں۔",
-    "lastVerified": "August 28, 2026",
-    "officialSource": {
-      "name": "DGIP Complaint Redressal Cell",
-      "url": "https://dgip.gov.pk/"
-    },
-    "author": {
-      "name": "Editorial Team",
-      "role": "Public Grievances Desk"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "Grievance Complaint Portal",
-        "serviceUr": "شکایت درج کروانا",
-        "normal": "100% FREE",
-        "urgent": "Instant Tracking",
-        "executive": "PMDU Citizen Portal"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Check Live Status on Tracking Portal",
-        "titleUr": "آن لائن پورٹل پر سٹیٹس دیکھیں",
-        "detailEn": "Verify status on tracking.dgip.gov.pk using 11-digit token number.",
-        "detailUr": "پاسپورٹ پورٹل پر ٹوکن نمبر درج کر کے پرنٹ سٹیٹس دیکھیں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "What is the official helpline number for DGIP Islamabad?",
-        "questionUr": "ڈی جی آئی پی اسلام آباد کا ہیلپ لائن نمبر کیا ہے؟",
-        "answerEn": "Call 051-111-344-777 or email support@dgip.gov.pk.",
-        "answerUr": "ہیلپ لائن نمبر 051-111-344-777 پر کال کریں۔"
+      "slug": "passport-delay-complaint-helpline",
+      "fullPath": "/passport/passport-delay-complaint-helpline",
+      "categoryId": "passport",
+      "titleEn": "Pakistani Passport Delay Complaint & DGIP Helpline Guide 2026",
+      "titleUr": "پاسپورٹ تاخیر کی شکایت اور ڈی جی آئی پی ہیلپ لائن 2026",
+      "metaDescriptionEn": "Urgent or normal Pakistani passport delayed? Call DGIP helpline 051-111-344-777, SMS 9988, file a Pakistan Citizen Portal complaint & check real timelines.",
+      "metaDescriptionUr": "ارجنٹ پاسپورٹ میں تاخیر کی صورت میں آن لائن شکایت درج کروانے کا طریقہ اور ہیلپ لائن نمبر۔",
+      "directAnswerEn": "If your Pakistani passport is delayed past standard timelines (14–21 working days Normal, 5 days Urgent, 2 days Fast Track), text your token number to 9988 first, then call DGIP helpline 051-111-344-777 (Mon–Fri, 8:00 AM–4:00 PM) or file a formal grievance on the Pakistan Citizen Portal app.",
+      "directAnswerUr": "پاسپورٹ ڈلیوری میں تاخیر پر ڈی جی آئی پی ہیلپ لائن 051-111-344-777 پر کال کریں یا سٹیزن پورٹل ایپ پر شکایت درج کروائیں۔",
+      "lastVerified": "December 17, 2026",
+      "officialSource": {
+          "name": "DGIP Official Contact & Tracking",
+          "url": "https://www.dgip.gov.pk/"
       },
-      {
-        "questionEn": "Which official portal or helpline should citizens use for Urgent Passport Delay Complaint & DGIP Helpline Guide 2026?",
-        "questionUr": "اس سروس کے لیے کون سا آفیشل پورٹل یا ہیلپ لائن استعمال کریں؟",
-        "answerEn": "Citizens should exclusively use verified government portals (such as NADRA, DGIP, FBR, or Provincial Government sites) or contact the official toll-free civic helplines cited in this article.",
-        "answerUr": "شہری صرف سرکاری پورٹلز اور منظور شدہ ہیلپ لائنز پر ہی رابطہ کریں۔"
+      "author": {
+          "name": "Editorial Team",
+          "role": "Public Grievances Desk"
       },
-      {
-        "questionEn": "What essential documents are mandatory for verification?",
-        "questionUr": "تصدیق کے لیے کون سے ضروری کاغذات درکار ہیں؟",
-        "answerEn": "Mandatory documents typically include an original valid CNIC/Smart Card, proof of residence (utility bills/rent agreement), and biometric verification at the designated government facilitation center.",
-        "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
-      }
-    ],
-    "contentEn": "Official procedure to escalate delayed passport printing with DGIP authorities.",
-    "contentUr": "پاسپورٹ تاخیر کے ازالے کے لیے سرکاری طریقہ کار۔",
-    "relatedSlugs": [
-      "/passport/tracking-status",
-      "/passport/office-contact-directory",
-      "/passport/child-minor-passport-guide",
-      "/passport/executive-fast-track-passport",
-      "/passport/lost-passport-application-fee"
-    ]
+      "feeStructure": [
+          {
+              "serviceEn": "Normal Processing",
+              "serviceUr": "نارمل پاسپورٹ",
+              "normal": "14–21 Working Days",
+              "urgent": "SMS 9988 Track",
+              "executive": "After Biometrics"
+          },
+          {
+              "serviceEn": "Urgent Processing",
+              "serviceUr": "ارجنٹ پاسپورٹ",
+              "normal": "5 Working Days",
+              "urgent": "Priority Print",
+              "executive": "RPO Dispatch Extra"
+          },
+          {
+              "serviceEn": "Fast Track Processing",
+              "serviceUr": "فاسٹ ٹریک پاسپورٹ",
+              "normal": "2 Working Days",
+              "urgent": "Major Cities Only",
+              "executive": "Fastest Tier"
+          }
+      ],
+      "steps": [
+          {
+              "stepNumber": 1,
+              "titleEn": "Check Live Status via SMS 9988",
+              "titleUr": "9988 پر SMS سے سٹیٹس چیک کریں",
+              "detailEn": "Send your 11-digit DGIP token number from your receipt to 9988 to see whether your passport is in printing, lamination, or dispatched to your RPO.",
+              "detailUr": "اپنی رسید پر موجود ٹوکن نمبر 9988 پر SMS کر کے موجودہ مرحلہ معلوم کریں۔"
+          },
+          {
+              "stepNumber": 2,
+              "titleEn": "Call DGIP UAN or Email Overseas Desk",
+              "titleUr": "DGIP ہیلپ لائن پر کال یا ای میل کریں",
+              "detailEn": "Dial 051-111-344-777 (or +92-51-111-344-777 abroad) Mon–Fri 8:00 AM–4:00 PM, or email info@dgip.gov.pk / complaints.passport@interior.gov.pk.",
+              "detailUr": "051-111-344-777 پر کال کریں یا info@dgip.gov.pk پر ٹوکن نمبر بھیجیں۔"
+          },
+          {
+              "stepNumber": 3,
+              "titleEn": "Escalate on Pakistan Citizen Portal",
+              "titleUr": "پاکستان سٹیزن پورٹل پر شکایت درج کریں",
+              "detailEn": "Open the Pakistan Citizen Portal app, select Federal Government -> Interior -> DGIP, attach your fee receipt photo, and submit for tracked escalation.",
+              "detailUr": "سٹیزن پورٹل ایپ میں DGIP کے خلاف شکایت اور رسید کی تصویر منسلک کریں۔"
+          }
+      ],
+      "faqs": [
+          {
+              "questionEn": "What is the official DGIP helpline number for passport delays?",
+              "questionUr": "پاسپورٹ تاخیر کی شکایت کے لیے DGIP کا آفیشل ہیلپ لائن نمبر کیا ہے؟",
+              "answerEn": "Call DGIP at 051-111-344-777 within Pakistan (or +92-51-111-344-777 from abroad) Monday to Friday between 8:00 AM and 4:00 PM.",
+              "answerUr": "پاکستان کے اندر 051-111-344-777 اور بیرون ملک سے +92-51-111-344-777 پر پیر تا جمعہ صبح 8 سے شام 4 بجے تک کال کریں۔"
+          },
+          {
+              "questionEn": "How many days does DGIP actually take for Normal, Urgent, and Fast Track passports?",
+              "questionUr": "نارمل، ارجنٹ اور فاسٹ ٹریک پاسپورٹ بننے میں کتنے دن لگتے ہیں؟",
+              "answerEn": "Official DGIP timelines after biometrics are 14–21 working days for Normal, 5 working days for Urgent, and 2 working days for Fast Track (excluding courier/RPO transit).",
+              "answerUr": "بائیو میٹرک کے بعد نارمل 14 سے 21 ورکنگ ڈیز، ارجنٹ 5 ورکنگ ڈیز اور فاسٹ ٹریک 2 ورکنگ ڈیز میں تیار ہوتا ہے۔"
+          },
+          {
+              "questionEn": "Why do Pakistani passports get stuck even under Urgent or Fast Track?",
+              "questionUr": "ارجنٹ یا فاسٹ ٹریک پاسپورٹ میں تاخیر کی عام وجوہات کیا ہیں؟",
+              "answerEn": "The top causes are pending Special Branch / police verification (especially for first-time or address-changed applicants), biometric mismatch with NADRA, or lamination/e-passport printing backlogs.",
+              "answerUr": "پولیس ویریفیکیشن میں تاخیر، نادرا بائیومیٹرک میچ نہ ہونا، یا پرنٹنگ/لیمینیشن بیک لاگ عام وجوہات ہیں۔"
+          },
+          {
+              "questionEn": "How do overseas Pakistanis complain about passport delays?",
+              "questionUr": "اوورسیز پاکستانی پاسپورٹ تاخیر کی شکایت کیسے کر سکتے ہیں؟",
+              "answerEn": "Overseas applicants can email complaints.passport@interior.gov.pk with their token number, mission name, and receipt scan, or call +92-51-111-344-777.",
+              "answerUr": "بیرون ملک پاکستانی complaints.passport@interior.gov.pk پر ٹوکن نمبر اور رسید بھیجیں یا +92-51-111-344-777 پر کال کریں۔"
+          },
+          {
+              "questionEn": "Can I escalate a stalled passport to Wafaqi Mohtasib?",
+              "questionUr": "کیا پاسپورٹ کی غیر معمولی تاخیر پر وفاقی محتسب کو شکایت کی جا سکتی ہے؟",
+              "answerEn": "Yes. If DGIP helpline and Pakistan Citizen Portal do not resolve an abnormal delay (e.g., 30+ days on Urgent), you can file a free complaint with Wafaqi Mohtasib (Ombudsman).",
+              "answerUr": "جی ہاں، اگر سٹیزن پورٹل کے باوجود غیر معمولی تاخیر ہو تو وفاقی محتسب (Wafaqi Mohtasib) کے پورٹل پر مفت شکایت درج کی جا سکتی ہے۔"
+          }
+      ],
+      "contentEn": "## When Your Pakistani Passport Is Overdue: Exact Escalation Steps\n\nNothing creates more stress than having a visa appointment or flight coming up while your passport status sits frozen for weeks. Before visiting your Regional Passport Office (RPO) in person and waiting in line for hours, use the official **DGIP (Directorate General of Immigration & Passports)** tracking and escalation ladder below.\n\n### DGIP Processing Timelines & Complaint Channels (2026)\n\n| Channel / Tier | Official Detail | What to Keep Ready |\n|---|---|---|\n| **SMS Status Check** | Send Token No. to **9988** | 11-digit token number from RPO receipt |\n| **DGIP National Helpline** | **051-111-344-777** (Mon–Fri, 8 AM–4 PM) | Token number, CNIC, application date |\n| **Overseas Helpline & Email** | **+92-51-111-344-777** / `complaints.passport@interior.gov.pk` | Mission name, token number, receipt photo |\n| **General DGIP Email** | `info@dgip.gov.pk` | Scanned fee challan + token slip |\n| **Formal Escalation** | **Pakistan Citizen Portal (PCP)** & **Wafaqi Mohtasib** | Receipt scan + proof of travel urgency |\n\n### Working Days vs. Calendar Days (Common Confusion)\n\nRemember that DGIP counts **working days only** (Monday to Friday, excluding public holidays and Eid breaks) starting **after** your biometrics and fee clearance are completed:\n- **Normal:** 14 to 21 working days (roughly 3–4 calendar weeks).\n- **Urgent:** 5 working days (about 1 calendar week, plus 2–3 days dispatch to smaller cities).\n- **Fast Track:** 2 working days (available at designated Fast Track centers in major cities).\n\n### Four Real Reasons Passports Get Stuck\n\n1. **Pending Police / Special Branch Verification:** Very common for first-time applicants or anyone whose permanent and present CNIC addresses are in different districts.\n2. **Biometric or NADRA Data Mismatch:** A minor spelling difference between your old passport, CNIC, and B-Form puts the file on **Deferral**.\n3. **Printing & Lamination Backlog:** During peak Umrah, Hajj, or student-visa seasons, e-passport booklet printing at Islamabad HQ slows down RPO deliveries.\n4. **Missing Old Passport Cancellation:** Renewal applications sometimes stall if the counter clerk forgets to scan the cancelled previous booklet.\n\n### How to File a Strong Pakistan Citizen Portal Complaint\n\nOpen the **Pakistan Citizen Portal** app → **New Complaint** → **Federal Government** → **Ministry of Interior** → **Directorate General of Immigration & Passports (DGIP)**. Write your **Token Number**, **RPO city**, **category (Normal/Urgent/Fast Track)**, and **application date** in the first two lines, and attach a clear photo of your token receipt. DGIP headquarters monitors PCP tickets directly and usually pushes stalled files to printing or tells you the exact objection within days.",
+      "contentUr": "پاسپورٹ تاخیر کے ازالے کے لیے سرکاری طریقہ کار۔",
+      "relatedSlugs": [
+          "/passport/tracking-status",
+          "/passport/office-contact-directory",
+          "/passport/child-minor-passport-guide",
+          "/passport/executive-fast-track-passport",
+          "/passport/lost-passport-application-fee"
+      ]
   },
   "iesco-bill-check-online": {
     "slug": "iesco-bill-check-online",
@@ -7977,235 +8036,219 @@ export const ARTICLES: Record<string, Article> = {
     ]
   },
   "gepco-bill-check-online": {
-    "slug": "gepco-bill-check-online",
-    "fullPath": "/bills/gepco-bill-check-online",
-    "categoryId": "bills",
-    "titleEn": "GEPCO Bill Online Check 2026 – Gujranwala Division Duplicate Bill | Pakistan Info Hub",
-    "titleUr": "گیپکو آن لائن بجلی بل چیک 2026 – گوجرانوالہ و سیالکوٹ ڈپلیکیٹ بل",
-    "metaDescriptionEn": "GEPCO bill online check 2026. Check duplicate electricity bill for Gujranwala, Sialkot, Gujrat, Hafizabad, Narowal, Mandi Bahauddin by 14-digit reference number.",
-    "metaDescriptionUr": "گیپکو آن لائن بجلی بل چیک 2026۔ گوجرانوالہ، سیالکوٹ، گجرات، حافظ آباد اور نارووال کا ڈپلیکیٹ بجلی بل 14 ہندسوں کے ریفرنس نمبر سے حاصل کریں۔",
-    "directAnswerEn": "To check your GEPCO electricity bill online in 2026, visit http://bill.pitc.com.pk/gepcobill/. Input your 14-digit Reference Number from any previous bill to view duplicate bill copies for Gujranwala, Sialkot, Gujrat, Hafizabad, Narowal, and Mandi Bahauddin.",
-    "directAnswerUr": "گیپکو بجلی بل آن لائن چیک کرنے کے لیے bill.pitc.com.pk/gepcobill پر اپنا 14 ہندسوں کا ریفرنس نمبر درج کریں۔ گوجرانوالہ، سیالکوٹ، گجرات اور نارووال کے صارفین کا تصدیق شدہ ڈپلیکیٹ بل فوری لوڈ ہو جائے گا۔",
-    "lastVerified": "August 28, 2026",
-    "officialSource": {
-      "name": "PITC GEPCO Duplicate Bill Gateway",
-      "url": "http://bill.pitc.com.pk/gepcobill/"
-    },
-    "author": {
-      "name": "Editorial Team",
-      "role": "Utility & Energy Desk"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "Protected Consumer (1–100 Units)",
-        "serviceUr": "پروٹیکٹڈ صارف (1 تا 100 یونٹ)",
-        "normal": "Rs. 7.74 / unit",
-        "urgent": "Exempt from fixed charges",
-        "executive": "NEPRA Lifeline"
+      "slug": "gepco-bill-check-online",
+      "fullPath": "/bills/gepco-bill-check-online",
+      "categoryId": "bills",
+      "titleEn": "GEPCO Bill Check Online 2026: Download Duplicate Bill & Helpline",
+      "titleUr": "گیپکو آن لائن بجلی بل چیک 2026 – گوجرانوالہ و سیالکوٹ ڈپلیکیٹ بل",
+      "metaDescriptionEn": "Check and download your GEPCO duplicate electricity bill online via bill.pitc.com.pk/gepcobill. 14-digit Reference Number guide, 118 helpline & JazzCash pay.",
+      "metaDescriptionUr": "گیپکو آن لائن بجلی بل چیک 2026۔ گوجرانوالہ، سیالکوٹ، گجرات، حافظ آباد اور نارووال کا ڈپلیکیٹ بجلی بل 14 ہندسوں کے ریفرنس نمبر سے حاصل کریں۔",
+      "directAnswerEn": "To check your GEPCO duplicate electricity bill online, open bill.pitc.com.pk/gepcobill and enter your 14-digit Reference Number (printed on the top-left of any old GEPCO bill, digits only). Pay via JazzCash, Easypaisa, or RAAST banking apps, and call 118 for Gujranwala region power complaints.",
+      "directAnswerUr": "گیپکو بجلی بل آن لائن چیک کرنے کے لیے bill.pitc.com.pk/gepcobill پر اپنا 14 ہندسوں کا ریفرنس نمبر درج کریں۔ گوجرانوالہ، سیالکوٹ، گجرات اور نارووال کے صارفین کا تصدیق شدہ ڈپلیکیٹ بل فوری لوڈ ہو جائے گا۔",
+      "lastVerified": "December 17, 2026",
+      "officialSource": {
+          "name": "PITC GEPCO Web Bill Portal",
+          "url": "https://bill.pitc.com.pk/gepcobill"
       },
-      {
-        "serviceEn": "Non-Protected (101–200 Units)",
-        "serviceUr": "نان پروٹیکٹڈ (101 تا 200 یونٹ)",
-        "normal": "Rs. 22.95 / unit",
-        "urgent": "Fuel Adjustment applies",
-        "executive": "Single Phase"
+      "author": {
+          "name": "Editorial Team",
+          "role": "Utility & Energy Desk"
       },
-      {
-        "serviceEn": "Unprotected (201–300 Units)",
-        "serviceUr": "201 تا 300 یونٹ سلیب",
-        "normal": "Rs. 27.14 / unit",
-        "urgent": "FPA + GST + TV Fee",
-        "executive": "Standard"
-      },
-      {
-        "serviceEn": "301–700 Units Slab",
-        "serviceUr": "301 تا 700 یونٹ سلیب",
-        "normal": "Rs. 35.24 – 42.10 / unit",
-        "urgent": "Standard Domestic",
-        "executive": "Peak Hours Extra"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Find 14-Digit GEPCO Reference Number",
-        "titleUr": "14 ہندسوں کا گیپکو ریفرنس نمبر تلاش کریں",
-        "detailEn": "Locate the 14-digit reference number printed in the top-left box of your GEPCO bill (e.g., 12 12345 6789012).",
-        "detailUr": "اپنے گیپکو کے پرانے بل کے اوپر بائیں خانے میں لکھا 14 ہندسوں کا ریفرنس نمبر دیکھیں۔"
-      },
-      {
-        "stepNumber": 2,
-        "titleEn": "Validate and Copy Number",
-        "titleUr": "نمبر کی تصدیق اور کاپی کریں",
-        "detailEn": "Type the digits into our format checker above and click 'Copy Number' to store it on your clipboard.",
-        "detailUr": "ہمارے ٹول میں نمبر درج کر کے فارمیٹ چیک کریں اور کاپی کا بٹن دبائیں۔"
-      },
-      {
-        "stepNumber": 3,
-        "titleEn": "Open Official PITC GEPCO Gateway",
-        "titleUr": "آفیشل گیپکو پورٹل کھولیں",
-        "detailEn": "Click the gold 'OPEN GEPCO OFFICIAL BILL PORTAL' button to open the official PITC page in a new tab.",
-        "detailUr": "آفیشل پورٹل بٹن پر کلک کریں تاکہ سرکاری ویب سائٹ کھل جائے۔"
-      },
-      {
-        "stepNumber": 4,
-        "titleEn": "Paste Number & Print PDF",
-        "titleUr": "نمبر پیسٹ کر کے بل پرنٹ کریں",
-        "detailEn": "Paste your reference number into the official search field and press Search to view your complete bill with due date and barcode.",
-        "detailUr": "سرکاری پورٹل پر نمبر پیسٹ کریں اور بل دیکھ کر پی ڈی ایف ڈاؤن لوڈ کریں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "How to check GEPCO bill online in Gujranwala and Sialkot?",
-        "questionUr": "گوجرانوالہ اور سیالکوٹ میں گیپکو بل آن لائن کیسے چیک کریں؟",
-        "answerEn": "Consumers in Gujranwala, Sialkot, Gujrat, and surrounding industrial zones can access their duplicate electricity bill by submitting their 14-digit reference number on the official PITC GEPCO portal. The duplicate bill displays current meter readings, fuel price adjustments (FPA), and payable due dates.",
-        "answerUr": "گوجرانوالہ، سیالکوٹ اور گجرات کے صنعتی و گھریلو صارفین PITC پورٹل پر 14 ہندسوں کا ریفرنس نمبر درج کر کے اپنے میٹر کی ریڈنگ، فیول ایڈجسٹمنٹ اور واجب الادا رقم چیک کر سکتے ہیں۔"
-      },
-      {
-        "questionEn": "Which cities are covered under GEPCO?",
-        "questionUr": "گیپکو کن شہروں کو بجلی فراہم کرتی ہے؟",
-        "answerEn": "GEPCO provides electricity distribution to Gujranwala, Gujrat, Sialkot, Hafizabad, Narowal, and Mandi Bahauddin districts in Punjab.",
-        "answerUr": "گیپکو گوجرانوالہ، گجرات، سیالکوٹ، حافظ آباد، نارووال اور منڈی بہاؤالدین کے اضلاع کو بجلی فراہم کرتی ہے۔"
-      },
-      {
-        "questionEn": "What is the official GEPCO complaint helpline?",
-        "questionUr": "گیپکو کا آفیشل ہیلپ لائن نمبر کیا ہے؟",
-        "answerEn": "GEPCO consumers can dial the nationwide 24/7 toll-free helpline 118 or GEPCO Head Office at 055-9200516.",
-        "answerUr": "گیپکو صارفین 24 گھنٹے 118 پر مفت کال کر سکتے ہیں یا ہیڈ آفس 055-9200516 پر رابطہ کر سکتے ہیں۔"
-      },
-      {
-        "questionEn": "How do I pay my GEPCO bill online?",
-        "questionUr": "گیپکو بل آن لائن کیسے ادا کریں؟",
-        "answerEn": "You can pay via 1Bill on mobile banking apps (JazzCash, Easypaisa, HBL, Meezan, Nayapay) using your 14-digit reference number.",
-        "answerUr": "آپ ایزی پیسہ، جاز کیش یا کسی بھی بینک ایپ پر 1Bill کے ذریعے اپنا 14 ہندسوں کا ریفرنس نمبر درج کر کے بل جمع کرا سکتے ہیں۔"
-      }
-    ],
-    "contentEn": "## GEPCO (Gujranwala Electric Power Company) Online Billing Guide 2026\nGEPCO supplies electric power to over 4 million consumers across the industrial heartland of Punjab, including Gujranwala, Sialkot, and Gujrat.\n\n### How to Retrieve Your GEPCO Duplicate Bill Online\n1. Locate your **14-Digit Reference Number** on any previous paper bill.\n2. Ensure it begins with the correct subdivision code (typically `11` or `12`).\n3. Copy the clean numeric string using our one-click validator above.\n4. Access the official PITC duplicate portal (`http://bill.pitc.com.pk/gepcobill/`) and download your print-ready PDF duplicate bill.",
-    "contentUr": "## گیپکو (گوجرانوالہ الیکٹرک پاور کمپنی) آن لائن بلنگ گائیڈ 2026\nگیپکو پنجاب کے بڑے صنعتی اضلاع گوجرانوالہ، سیالکوٹ، گجرات، نارووال اور حافظ آباد کو بجلی فراہم کرتی ہے۔\n\nآن لائن ڈپلیکیٹ بلنگ سسٹم کی مدد سے صارفین گھر بیٹھے اپنا بجلی کا بل دیکھ سکتے ہیں اور بروقت ادائیگی کر کے لیٹ فیس سرچارج سے بچ سکتے ہیں۔",
-    "relatedSlugs": [
-      "/bills/lesco-bill-check-online",
-      "/bills/fesco-bill-check-online",
-      "/bills/pesco-bill-check-online",
-      "/bills/tesco-bill-check-online",
-      "/bills/hesco-bill-check-online",
-      "/bills/wasa-rawalpindi-bill-check-online"
-    ]
+      "feeStructure": [
+          {
+              "serviceEn": "GEPCO Duplicate Bill",
+              "serviceUr": "گیپکو ڈپلیکیٹ بل",
+              "normal": "bill.pitc.com.pk/gepcobill",
+              "urgent": "14-Digit Reference No.",
+              "executive": "Free PDF Print"
+          },
+          {
+              "serviceEn": "GEPCO Complaint Helpline",
+              "serviceUr": "گیپکو ہیلپ لائن",
+              "normal": "118 / CCMS Portal",
+              "urgent": "gepco.com.pk",
+              "executive": "24/7 Outage Desk"
+          },
+          {
+              "serviceEn": "Digital Bill Payment",
+              "serviceUr": "آن لائن بل ادائیگی",
+              "normal": "JazzCash / Easypaisa / Banks",
+              "urgent": "RAAST / 1Link",
+              "executive": "Instant Update"
+          }
+      ],
+      "steps": [
+          {
+              "stepNumber": 1,
+              "titleEn": "Locate Your 14-Digit Reference Number",
+              "titleUr": "14 ہندسوں کا ریفرنس نمبر دیکھیں",
+              "detailEn": "Look at the top-left corner of a previous GEPCO bill for the 14-digit Reference Number. Ignore any trailing letter such as U (Urban) or R (Rural).",
+              "detailUr": "پرانے گیپکو بل کے اوپری بائیں کونے پر 14 ہندسوں کا ریفرنس نمبر تلاش کریں۔"
+          },
+          {
+              "stepNumber": 2,
+              "titleEn": "Enter Reference No. on PITC GEPCO Portal",
+              "titleUr": "PITC گیپکو پورٹل پر نمبر درج کریں",
+              "detailEn": "Visit bill.pitc.com.pk/gepcobill, type the 14 digits without spaces, complete the captcha if prompted, and click Search.",
+              "detailUr": "bill.pitc.com.pk/gepcobill پر جا کر بغیر سپیس کے 14 ہندسے درج کریں۔"
+          },
+          {
+              "stepNumber": 3,
+              "titleEn": "Print PDF or Pay via Mobile Wallet",
+              "titleUr": "PDF پرنٹ کریں یا موبائل ایپ سے ادائیگی کریں",
+              "detailEn": "Click Print Bill to save a PDF for bank counters, or pay instantly in JazzCash, Easypaisa, or your bank app under GEPCO.",
+              "detailUr": "بل کی کاپی ڈاؤن لوڈ کریں یا جیز کیش/ایزی پیسہ سے ادا کریں۔"
+          }
+      ],
+      "faqs": [
+          {
+              "questionEn": "Which cities and districts fall under GEPCO?",
+              "questionUr": "گیپکو (GEPCO) کن اضلاع کو بجلی فراہم کرتا ہے؟",
+              "answerEn": "Gujranwala Electric Power Company (GEPCO) serves six districts in central Punjab: Gujranwala, Sialkot, Gujrat, Narowal, Mandi Bahauddin, and Hafizabad.",
+              "answerUr": "گیپکو گوجرانوالہ، سیالکوٹ، گجرات، نارووال، منڈی بہاؤالدین اور حافظ آباد کے اضلاع کو بجلی فراہم کرتا ہے۔"
+          },
+          {
+              "questionEn": "Where is the 14-digit Reference Number on a GEPCO bill?",
+              "questionUr": "گیپکو بل پر 14 ہندسوں کا ریفرنس نمبر کہاں لکھا ہوتا ہے؟",
+              "answerEn": "It is printed in the top-left header box right beside your Consumer ID. Do not type the trailing letter (U or R) when checking online at bill.pitc.com.pk/gepcobill.",
+              "answerUr": "یہ بل کے اوپری بائیں کونے میں کنزیومر آئی ڈی کے ساتھ لکھا ہوتا ہے۔ آن لائن چیک کرتے وقت آخری حرف (U یا R) نہ لکھیں۔"
+          },
+          {
+              "questionEn": "Can I check my GEPCO bill using my 10-digit Consumer ID?",
+              "questionUr": "کیا 10 ہندسوں کے کنزیومر آئی ڈی سے گیپکو بل چیک ہو سکتا ہے؟",
+              "answerEn": "The PITC web portal (bill.pitc.com.pk/gepcobill) uses the 14-digit Reference Number, whereas some mobile banking apps accept the 10-digit Consumer ID or 14-digit Reference Number.",
+              "answerUr": "ویب پورٹل پر 14 ہندسوں کا ریفرنس نمبر درکار ہوتا ہے، جبکہ کچھ بینک ایپس کنزیومر آئی ڈی سے بھی بل نکال لیتی ہیں۔"
+          },
+          {
+              "questionEn": "What is the late payment surcharge on a GEPCO bill?",
+              "questionUr": "گیپکو بل مقررہ تاریخ کے بعد جمع کروانے پر کتنا جرمانہ لگتا ہے؟",
+              "answerEn": "Paying after the due date triggers an automatic Late Payment Surcharge (LPS) of roughly 10% on the current energy charges in the next billing cycle.",
+              "answerUr": "مقررہ تاریخ گزرنے پر موجودہ بجلی کے بل پر تقریباً 10 فیصد لیٹ پیمنٹ سرچارج لگتا ہے۔"
+          },
+          {
+              "questionEn": "How do I report a GEPCO meter fault or wrong reading?",
+              "questionUr": "گیپکو میٹر کی خرابی یا غلط ریڈنگ کی شکایت کیسے کریں؟",
+              "answerEn": "Call 118, log a ticket on ccms.pitc.com.pk with your 14-digit Reference Number, or visit your local GEPCO SDO office with a current photo of your meter.",
+              "answerUr": "118 پر کال کریں یا ccms.pitc.com.pk پر اپنا ریفرنس نمبر درج کر کے شکایت جمع کروائیں۔"
+          }
+      ],
+      "contentEn": "## Download Your GEPCO Duplicate Bill Across Gujranwala Region\n\nIf your paper bill from the **Gujranwala Electric Power Company (GEPCO)** has not arrived—or you are a tenant in **Gujranwala, Sialkot, Gujrat, Narowal, Mandi Bahauddin, or Hafizabad** trying to split monthly electricity costs—you can pull up the exact official duplicate bill at **bill.pitc.com.pk/gepcobill**.\n\n### GEPCO Quick Facts & Coverage (2026)\n\n| Feature | Verified GEPCO Information |\n|---|---|\n| **Official Duplicate Portal** | [bill.pitc.com.pk/gepcobill](https://bill.pitc.com.pk/gepcobill) |\n| **Company Website** | [gepco.com.pk](https://www.gepco.com.pk/) |\n| **Covered Districts** | Gujranwala, Sialkot, Gujrat, Narowal, Mandi Bahauddin, Hafizabad |\n| **Required Code** | **14-Digit Reference Number** (top-left of paper bill) |\n| **Helpline & Complaints** | **118** / [ccms.pitc.com.pk](https://ccms.pitc.com.pk/) |\n| **Payment Options** | JazzCash, Easypaisa, HBL/Meezan/UBL/Alfalah (RAAST & 1Link) |\n\n### Reference Number vs. Consumer ID: Which One Do You Enter?\n\nLook at the **top-left table** of any older GEPCO bill:\n- **14-Digit Reference Number** (e.g., `08123456789012`): Encodes your GEPCO circle, division, sub-division, and batch. Always **omit the final letter** (`U` for Urban or `R` for Rural) and enter only the 14 digits on `bill.pitc.com.pk/gepcobill`.\n- **10-Digit Consumer ID:** Printed right next to the Reference Number. Keep it handy if your banking app asks for Consumer ID instead of Reference Number.\n\n### Worked Example: Avoiding the 10% Late Payment Surcharge\n\nSuppose your GEPCO bill shows **Payable Within Due Date: Rs. 12,400** and **Payable After Due Date: Rs. 13,520**. That extra **~10% surcharge** on current energy charges hits automatically the moment the bank cutoff passes. Paying through **JazzCash, Easypaisa, or a RAAST-enabled bank app** before midnight on the due date clears your bill immediately and avoids standing outside crowded bank branches in Sialkot or Gujranwala.\n\n### Reporting Overbilling or Meter Faults\n\nIf your GEPCO bill jumps unexpectedly due to an estimated or wrong reading, take a clear photo of your meter showing the serial number and kWh reading, then register a complaint on **ccms.pitc.com.pk** or call **118** before paying.",
+      "contentUr": "## گیپکو (گوجرانوالہ الیکٹرک پاور کمپنی) آن لائن بلنگ گائیڈ 2026\nگیپکو پنجاب کے بڑے صنعتی اضلاع گوجرانوالہ، سیالکوٹ، گجرات، نارووال اور حافظ آباد کو بجلی فراہم کرتی ہے۔\n\nآن لائن ڈپلیکیٹ بلنگ سسٹم کی مدد سے صارفین گھر بیٹھے اپنا بجلی کا بل دیکھ سکتے ہیں اور بروقت ادائیگی کر کے لیٹ فیس سرچارج سے بچ سکتے ہیں۔",
+      "relatedSlugs": [
+          "/bills/lesco-bill-check-online",
+          "/bills/fesco-bill-check-online",
+          "/bills/pesco-bill-check-online",
+          "/bills/tesco-bill-check-online",
+          "/bills/hesco-bill-check-online",
+          "/bills/wasa-rawalpindi-bill-check-online"
+      ]
   },
   "hesco-bill-check-online": {
-    "slug": "hesco-bill-check-online",
-    "fullPath": "/bills/hesco-bill-check-online",
-    "categoryId": "bills",
-    "titleEn": "HESCO Bill Online Check 2026 – Hyderabad & Lower Sindh Duplicate Bill | Pakistan Info Hub",
-    "titleUr": "حیسکو آن لائن بجلی بل چیک 2026 – حیدرآباد و زیریں سندھ ڈپلیکیٹ بل",
-    "metaDescriptionEn": "Check HESCO bill online 2026. Download duplicate electricity bill for Hyderabad, Jamshoro, Thatta, Badin, Mirpurkhas, Nawabshah by 14-digit reference number.",
-    "metaDescriptionUr": "حیسکو آن لائن بجلی بل چیک 2026۔ حیدرآباد، جامشورو، ٹھٹھہ، بدین اور میرپورخاص کا ڈپلیکیٹ بجلی بل 14 ہندسوں کے ریفرنس نمبر سے ڈاؤن لوڈ کریں۔",
-    "directAnswerEn": "To perform a HESCO online bill check in 2026, visit http://bill.pitc.com.pk/hescobill/. Input your 14-digit Reference Number to generate your official duplicate electricity bill for Hyderabad, Jamshoro, Thatta, Badin, Mirpurkhas, and Shaheed Benazirabad.",
-    "directAnswerUr": "حیسکو کا بجلی بل آن لائن چیک کرنے کے لیے bill.pitc.com.pk/hescobill پر 14 ہندسوں کا ریفرنس نمبر درج کریں۔ حیدرآباد، جامشورو، ٹھٹھہ اور بدین کے صارفین اپنا ڈپلیکیٹ بل فوری دیکھ سکتے ہیں۔",
-    "lastVerified": "August 28, 2026",
-    "officialSource": {
-      "name": "PITC HESCO Duplicate Bill Portal",
-      "url": "http://bill.pitc.com.pk/hescobill/"
-    },
-    "author": {
-      "name": "Editorial Team",
-      "role": "Utility & Energy Desk"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "Lifeline (1–50 Units)",
-        "serviceUr": "لائف لائن (1 تا 50 یونٹ)",
-        "normal": "Rs. 3.95 / unit",
-        "urgent": "No fixed charges",
-        "executive": "Protected"
+      "slug": "hesco-bill-check-online",
+      "fullPath": "/bills/hesco-bill-check-online",
+      "categoryId": "bills",
+      "titleEn": "HESCO Bill Check Online 2026: Hyderabad & Lower Sindh Duplicate Bill",
+      "titleUr": "حیسکو آن لائن بجلی بل چیک 2026 – حیدرآباد و زیریں سندھ ڈپلیکیٹ بل",
+      "metaDescriptionEn": "Check and download your HESCO duplicate electricity bill online at bill.pitc.com.pk/hescobill. 14-digit Reference No guide, 118 helpline & covered districts.",
+      "metaDescriptionUr": "حیسکو آن لائن بجلی بل چیک 2026۔ حیدرآباد، جامشورو، ٹھٹھہ، بدین اور میرپورخاص کا ڈپلیکیٹ بجلی بل 14 ہندسوں کے ریفرنس نمبر سے ڈاؤن لوڈ کریں۔",
+      "directAnswerEn": "To check your HESCO duplicate electricity bill online, open bill.pitc.com.pk/hescobill and enter your 14-digit Reference Number from the top-left of any old bill (digits only). You can pay via JazzCash, Easypaisa, or RAAST banking apps, and call 118 for Hyderabad and lower Sindh complaints.",
+      "directAnswerUr": "حیسکو کا بجلی بل آن لائن چیک کرنے کے لیے bill.pitc.com.pk/hescobill پر 14 ہندسوں کا ریفرنس نمبر درج کریں۔ حیدرآباد، جامشورو، ٹھٹھہ اور بدین کے صارفین اپنا ڈپلیکیٹ بل فوری دیکھ سکتے ہیں۔",
+      "lastVerified": "December 17, 2026",
+      "officialSource": {
+          "name": "PITC HESCO Web Bill Portal",
+          "url": "https://bill.pitc.com.pk/hescobill"
       },
-      {
-        "serviceEn": "Protected (51–100 Units)",
-        "serviceUr": "پروٹیکٹڈ (51 تا 100 یونٹ)",
-        "normal": "Rs. 7.74 / unit",
-        "urgent": "FPA applies",
-        "executive": "Domestic"
+      "author": {
+          "name": "Editorial Team",
+          "role": "Utility & Energy Desk"
       },
-      {
-        "serviceEn": "Non-Protected (101–200 Units)",
-        "serviceUr": "101 تا 200 یونٹ سلیب",
-        "normal": "Rs. 22.95 / unit",
-        "urgent": "Standard charges",
-        "executive": "Single Phase"
-      },
-      {
-        "serviceEn": "201–300 Units Slab",
-        "serviceUr": "201 تا 300 یونٹ سلیب",
-        "normal": "Rs. 27.14 / unit",
-        "urgent": "Taxes & TV Fee",
-        "executive": "Standard"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Find 14-Digit HESCO Reference Number",
-        "titleUr": "14 ہندسوں کا حیسکو ریفرنس نمبر تلاش کریں",
-        "detailEn": "Locate the 14-digit reference number printed in the top-left box of your previous HESCO electricity bill.",
-        "detailUr": "اپنے پرانے حیسکو بل کے اوپر بائیں کونے میں درج 14 ہندسوں کا ریفرنس نمبر تلاش کریں۔"
-      },
-      {
-        "stepNumber": 2,
-        "titleEn": "Validate and Copy Number",
-        "titleUr": "نمبر چیک اور کاپی کریں",
-        "detailEn": "Enter your reference number into our format tool and click 'Copy Number' for one-click pasting.",
-        "detailUr": "ہمارے ٹول میں نمبر درج کریں اور کاپی کا بٹن دبائیں۔"
-      },
-      {
-        "stepNumber": 3,
-        "titleEn": "Open Official HESCO Portal",
-        "titleUr": "آفیشل حیسکو پورٹل کھولیں",
-        "detailEn": "Click 'OPEN HESCO OFFICIAL BILL PORTAL' to navigate directly to http://bill.pitc.com.pk/hescobill/.",
-        "detailUr": "سرکاری پورٹل کے بٹن پر کلک کر کے PITC کی آفیشل ویب سائٹ پر جائیں۔"
-      },
-      {
-        "stepNumber": 4,
-        "titleEn": "View and Save Bill PDF",
-        "titleUr": "بل دیکھیں اور پی ڈی ایف محفوظ کریں",
-        "detailEn": "Paste your reference number and click Search to display your current month bill, due date, and payable amount.",
-        "detailUr": "نمبر پیسٹ کر کے سرچ دبائیں اور اپنا مکمل بل ڈاؤن لوڈ کریں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "How can I check my HESCO electricity bill online for Hyderabad and Badin?",
-        "questionUr": "حیدرآباد اور بدین کے لیے حیسکو کا بجلی بل آن لائن کیسے چیک کریں؟",
-        "answerEn": "Visit the official PITC HESCO portal and type your 14-digit reference number found on any previous HESCO paper bill. You will get immediate access to your current payable amount, due date, and billing history across Hyderabad and lower Sindh districts.",
-        "answerUr": "پرانے بل سے 14 ہندسوں کا ریفرنس نمبر لے کر آفیشل PITC حیسکو پورٹل پر درج کریں۔ حیدرآباد اور زیریں سندھ کے تمام اضلاع کا بل فوری اسکرین پر ظاہر ہو جائے گا۔"
-      },
-      {
-        "questionEn": "What areas does HESCO cover in Sindh?",
-        "questionUr": "حیسکو سندھ کے کن اضلاع کو کور کرتی ہے؟",
-        "answerEn": "HESCO covers 12 districts in southern and central Sindh including Hyderabad, Jamshoro, Matiari, Tando Allahyar, Tando Muhammad Khan, Mirpurkhas, Thatta, Badin, Sajawal, and Nawabshah.",
-        "answerUr": "حیسکو حیدرآباد، جامشورو، مٹیاری، ٹنڈو الہ یار، ٹنڈو محمد خان، میرپورخاص، ٹھٹہ، بدین اور نوابشاہ کے اضلاع کو بجلی فراہم کرتی ہے۔"
-      },
-      {
-        "questionEn": "What is the HESCO customer emergency helpline?",
-        "questionUr": "حیسکو کا ایمرجنسی ہیلپ لائن نمبر کیا ہے؟",
-        "answerEn": "You can report outages or billing disputes 24/7 by calling 118 or the HESCO helpline at 022-9260161.",
-        "answerUr": "بجلی کی بندش یا بل کے مسائل کے لیے 118 پر کال کریں یا حیسکو ہیلپ لائن 022-9260161 پر رابطہ کریں۔"
-      },
-      {
-        "questionEn": "What essential documents are mandatory for verification?",
-        "questionUr": "تصدیق کے لیے کون سے ضروری کاغذات درکار ہیں؟",
-        "answerEn": "Mandatory documents typically include an original valid CNIC/Smart Card, proof of residence (utility bills/rent agreement), and biometric verification at the designated government facilitation center.",
-        "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
-      }
-    ],
-    "contentEn": "## HESCO (Hyderabad Electric Supply Company) Duplicate Bill Guide 2026\nHESCO distributes electricity across southern Sindh districts. Consumers can easily download and print duplicate bills through official PITC servers without visiting customer care centers.",
-    "contentUr": "## حیسکو (حیدرآباد الیکٹرک سپلائی کمپنی) آن لائن بلنگ رہنمائی 2026\nحیسکو سندھ کے 12 اضلاع کو بجلی فراہم کرتی ہے۔ صارفین پی آئی ٹی سی کے آفیشل پورٹل سے اپنا بل آن لائن حاصل کر سکتے ہیں۔",
-    "relatedSlugs": [
-      "/bills/sepco-bill-check-online",
-      "/bills/k-electric-duplicate-bill",
-      "/bills/wapda-bill-complaint-number",
-      "/bills/wasa-rawalpindi-bill-check-online",
-      "/bills/ajk-electric-bill-check-online"
-    ]
+      "feeStructure": [
+          {
+              "serviceEn": "HESCO Duplicate Bill",
+              "serviceUr": "حیسکو ڈپلیکیٹ بل",
+              "normal": "bill.pitc.com.pk/hescobill",
+              "urgent": "14-Digit Reference No.",
+              "executive": "Free PDF Print"
+          },
+          {
+              "serviceEn": "HESCO Complaint Helpline",
+              "serviceUr": "حیسکو ہیلپ لائن",
+              "normal": "118 / CCMS Portal",
+              "urgent": "hesco.gov.pk",
+              "executive": "24/7 Outage Desk"
+          },
+          {
+              "serviceEn": "Digital Bill Payment",
+              "serviceUr": "آن لائن بل ادائیگی",
+              "normal": "JazzCash / Easypaisa / Banks",
+              "urgent": "RAAST / 1Link",
+              "executive": "Instant Update"
+          }
+      ],
+      "steps": [
+          {
+              "stepNumber": 1,
+              "titleEn": "Find Your 14-Digit Reference Number",
+              "titleUr": "14 ہندسوں کا ریفرنس نمبر تلاش کریں",
+              "detailEn": "Check the top-left header of a previous HESCO bill for your 14-digit Reference Number. Omit spaces and any trailing U or R letter.",
+              "detailUr": "پرانے حیسکو بل کے اوپری بائیں کونے پر 14 ہندسوں کا ریفرنس نمبر دیکھیں۔"
+          },
+          {
+              "stepNumber": 2,
+              "titleEn": "Open PITC HESCO Web Portal",
+              "titleUr": "PITC حیسکو پورٹل کھولیں",
+              "detailEn": "Visit bill.pitc.com.pk/hescobill, enter the 14 digits, solve captcha if prompted, and submit to view your current bill.",
+              "detailUr": "bill.pitc.com.pk/hescobill پر جا کر 14 ہندسے درج کریں۔"
+          },
+          {
+              "stepNumber": 3,
+              "titleEn": "Save PDF or Pay Online",
+              "titleUr": "PDF محفوظ کریں یا آن لائن ادا کریں",
+              "detailEn": "Click Print Bill to download a PDF copy, or pay straight from JazzCash, Easypaisa, or your bank app under HESCO.",
+              "detailUr": "بل کی کاپی ڈاؤن لوڈ کریں یا جیز کیش/ایزی پیسہ سے ادا کریں۔"
+          }
+      ],
+      "faqs": [
+          {
+              "questionEn": "Which Sindh districts are served by HESCO?",
+              "questionUr": "حیسکو (HESCO) سندھ کے کن اضلاع کو بجلی فراہم کرتا ہے؟",
+              "answerEn": "Hyderabad Electric Supply Company (HESCO) covers 13 districts of lower and central Sindh: Hyderabad, Jamshoro, Matiari, Tando Allahyar, Tando Muhammad Khan, Badin, Thatta, Sujawal, Mirpurkhas, Umerkot, Tharparkar, Sanghar, and Shaheed Benazirabad (Nawabshah).",
+              "answerUr": "حیسکو حیدرآباد، جامشورو، مٹیاری، ٹنڈو الہیار، ٹنڈو محمد خان، بدین، ٹھٹہ، سجاول، میرپورخاص، عمرکوٹ، تھرپارکر، سانگھڑ اور نوابشاہ کو بجلی فراہم کرتا ہے۔"
+          },
+          {
+              "questionEn": "Where is the 14-digit Reference Number printed on a HESCO bill?",
+              "questionUr": "حیسکو بل پر 14 ہندسوں کا ریفرنس نمبر کہاں لکھا ہوتا ہے؟",
+              "answerEn": "It sits in the top-left corner right beside your 10-digit Consumer ID. Leave out any trailing U or R letter when entering it on bill.pitc.com.pk/hescobill.",
+              "answerUr": "یہ بل کے اوپری بائیں کونے میں کنزیومر آئی ڈی کے ساتھ ہوتا ہے؛ آن لائن چیک کرتے وقت آخر میں U یا R نہ لکھیں۔"
+          },
+          {
+              "questionEn": "How do I pay my HESCO bill online without visiting a bank?",
+              "questionUr": "بینک جائے بغیر حیسکو کا بل آن لائن کیسے ادا کریں؟",
+              "answerEn": "Open JazzCash, Easypaisa, or any Pakistani banking app, go to Electricity Bills → HESCO, type your 14-digit Reference Number, verify the amount, and pay via MPIN.",
+              "answerUr": "جیز کیش، ایزی پیسہ یا بینک ایپ میں HESCO منتخب کر کے 14 ہندسوں کا ریفرنس نمبر درج کریں اور ادائیگی کریں۔"
+          },
+          {
+              "questionEn": "What is the late payment surcharge on HESCO bills?",
+              "questionUr": "حیسکو بل مقررہ تاریخ کے بعد جمع کروانے پر کتنا سرچارج لگتا ہے؟",
+              "answerEn": "Any HESCO bill paid after the due date incurs a ~10% Late Payment Surcharge on current electricity charges, either at checkout or on the next month's bill.",
+              "answerUr": "مقررہ تاریخ کے بعد ادائیگی پر موجودہ بل پر تقریباً 10 فیصد لیٹ پیمنٹ سرچارج لگتا ہے۔"
+          },
+          {
+              "questionEn": "How can I report a HESCO billing error or transformer fault?",
+              "questionUr": "حیسکو بلنگ کی غلطی یا ٹرانسفارمر فالٹ کی شکایت کیسے کریں؟",
+              "answerEn": "Call 118, file a complaint with your 14-digit Reference Number on ccms.pitc.com.pk, or visit your local HESCO SDO office in Hyderabad or your district.",
+              "answerUr": "118 پر کال کریں یا ccms.pitc.com.pk پر اپنا ریفرنس نمبر درج کر کے شکایت جمع کروائیں۔"
+          }
+      ],
+      "contentEn": "## Check & Print Your HESCO Duplicate Bill Across Lower Sindh\n\nWhether you live in **Hyderabad, Latifabad, Qasimabad, Jamshoro, Badin, Mirpurkhas, Sanghar, or Nawabshah**, losing a paper electricity bill no longer means standing outside a **HESCO** revenue office. You can fetch your exact duplicate bill online at **bill.pitc.com.pk/hescobill** in under a minute.\n\n### HESCO Portal & District Overview (2026)\n\n| Detail | Verified HESCO Information |\n|---|---|\n| **Official Duplicate Portal** | [bill.pitc.com.pk/hescobill](https://bill.pitc.com.pk/hescobill) |\n| **Company Website** | [hesco.gov.pk](https://www.hesco.gov.pk/) |\n| **Covered Districts (13)** | Hyderabad, Jamshoro, Matiari, Tando Allahyar, TMK, Badin, Thatta, Sujawal, Mirpurkhas, Umerkot, Tharparkar, Sanghar, Shaheed Benazirabad |\n| **Lookup Code** | **14-Digit Reference Number** (top-left of paper bill) |\n| **Helpline & Complaints** | **118** / [ccms.pitc.com.pk](https://ccms.pitc.com.pk/) |\n| **Digital Payment** | JazzCash, Easypaisa, RAAST / 1Link Bank Apps |\n\n### 14-Digit Reference Number vs. 10-Digit Consumer ID\n\nCheck the **top-left box** on any previous HESCO slip:\n- **14-Digit Reference Number:** Required by `bill.pitc.com.pk/hescobill`. Type only the 14 digits—skip spaces and any trailing `U` (Urban) or `R` (Rural) letter.\n- **10-Digit Consumer ID:** Useful if a specific banking app searches by Consumer ID instead of Reference Number.\n\n### Saving the 10% Late Payment Surcharge\n\nIn warm interior Sindh months when air-conditioner bills run high, a **~10% Late Payment Surcharge** can easily add Rs. 1,500 to Rs. 3,000+ if you miss the due date by a single day. Save your HESCO 14-digit Reference Number in **JazzCash, Easypaisa, or your bank's RAAST/1Link app** so you can view the bill on the 15th–20th and pay right away without waiting for the meter distributor.\n\n### What to Do If Units Look Inflated\n\nCompare the **Present Reading** printed on your online HESCO PDF against the actual kWh number on your digital meter outside. If the bill shows an estimated jump, photograph the meter display and submit a ticket on **ccms.pitc.com.pk** or call **118** before the due date.",
+      "contentUr": "## حیسکو (حیدرآباد الیکٹرک سپلائی کمپنی) آن لائن بلنگ رہنمائی 2026\nحیسکو سندھ کے 12 اضلاع کو بجلی فراہم کرتی ہے۔ صارفین پی آئی ٹی سی کے آفیشل پورٹل سے اپنا بل آن لائن حاصل کر سکتے ہیں۔",
+      "relatedSlugs": [
+          "/bills/sepco-bill-check-online",
+          "/bills/k-electric-duplicate-bill",
+          "/bills/wapda-bill-complaint-number",
+          "/bills/wasa-rawalpindi-bill-check-online",
+          "/bills/ajk-electric-bill-check-online"
+      ]
   },
   "sepco-bill-check-online": {
     "slug": "sepco-bill-check-online",
@@ -8431,112 +8474,111 @@ export const ARTICLES: Record<string, Article> = {
     ]
   },
   "qesco-bill-check-online": {
-    "slug": "qesco-bill-check-online",
-    "fullPath": "/bills/qesco-bill-check-online",
-    "categoryId": "bills",
-    "titleEn": "QESCO Bill Online Check 2026 – Quetta & Balochistan Electricity Bill Guide | Pakistan Info Hub",
-    "titleUr": "کیسکو آن لائن بجلی بل چیک 2026 – کوئٹہ و بلوچستان ڈپلیکیٹ بل و زرعی ٹیرف",
-    "metaDescriptionEn": "Perform QESCO bill online check 2026 for Balochistan: Check duplicate bill for Quetta, Gwadar, Khuzdar, Turbat, tube-well agricultural rates & FPA breakdown.",
-    "metaDescriptionUr": "کیسکو آن لائن بجلی بل چیک 2026 بلوچستان۔ کوئٹہ، گوادر، خضدار اور تربت کا ڈپلیکیٹ بجلی بل 14 ہندسوں کے ریفرنس نمبر سے ڈاؤن لوڈ کریں اور زرعی ٹیرف دیکھیں۔",
-    "directAnswerEn": "To check your QESCO electricity bill online in 2026 across Balochistan, visit http://bill.pitc.com.pk/qescobill/. Enter your 14-digit Reference Number to retrieve duplicate bills for Quetta, Gwadar, Khuzdar, Turbat, Sibi, Loralai, and Zhob.",
-    "directAnswerUr": "بلوچستان میں کیسکو کا بجلی بل آن لائن چیک کرنے کے لیے bill.pitc.com.pk/qescobill پر 14 ہندسوں کا ریفرنس نمبر درج کریں۔ کوئٹہ، گوادر اور خضدار کے صارفین کا ڈپلیکیٹ بل فوری دستیاب ہوگا۔",
-    "lastVerified": "August 28, 2026",
-    "officialSource": {
-      "name": "PITC QESCO Duplicate Bill Gateway",
-      "url": "http://bill.pitc.com.pk/qescobill/"
-    },
-    "author": {
-      "name": "Editorial Team",
-      "role": "Utility & Energy Desk"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "Protected (1–100 Units)",
-        "serviceUr": "پروٹیکٹڈ (1 تا 100 یونٹ)",
-        "normal": "Rs. 7.74 / unit",
-        "urgent": "Lifeline Subsidy",
-        "executive": "Domestic"
+      "slug": "qesco-bill-check-online",
+      "fullPath": "/bills/qesco-bill-check-online",
+      "categoryId": "bills",
+      "titleEn": "QESCO Bill Check Online 2026: Quetta & Balochistan Duplicate Bill",
+      "titleUr": "کیسکو آن لائن بجلی بل چیک 2026 – کوئٹہ و بلوچستان ڈپلیکیٹ بل و زرعی ٹیرف",
+      "metaDescriptionEn": "Check and download your QESCO duplicate electricity bill online at bill.pitc.com.pk/qescobill. 14-digit Reference No guide, 118 helpline & Balochistan districts.",
+      "metaDescriptionUr": "کیسکو آن لائن بجلی بل چیک 2026 بلوچستان۔ کوئٹہ، گوادر، خضدار اور تربت کا ڈپلیکیٹ بجلی بل 14 ہندسوں کے ریفرنس نمبر سے ڈاؤن لوڈ کریں اور زرعی ٹیرف دیکھیں۔",
+      "directAnswerEn": "To check your QESCO duplicate electricity bill online, visit bill.pitc.com.pk/qescobill and enter your 14-digit Reference Number from the top-left of an old bill (digits only). You can pay via JazzCash, Easypaisa, or RAAST banking apps, and call 118 for Quetta and Balochistan power complaints.",
+      "directAnswerUr": "بلوچستان میں کیسکو کا بجلی بل آن لائن چیک کرنے کے لیے bill.pitc.com.pk/qescobill پر 14 ہندسوں کا ریفرنس نمبر درج کریں۔ کوئٹہ، گوادر اور خضدار کے صارفین کا ڈپلیکیٹ بل فوری دستیاب ہوگا۔",
+      "lastVerified": "December 17, 2026",
+      "officialSource": {
+          "name": "PITC QESCO Web Bill Portal",
+          "url": "https://bill.pitc.com.pk/qescobill"
       },
-      {
-        "serviceEn": "Non-Protected (101–200 Units)",
-        "serviceUr": "نان پروٹیکٹڈ (101 تا 200 یونٹ)",
-        "normal": "Rs. 22.95 / unit",
-        "urgent": "Fuel Adjustment",
-        "executive": "Standard"
+      "author": {
+          "name": "Editorial Team",
+          "role": "Utility & Energy Desk"
       },
-      {
-        "serviceEn": "Agriculture Tube-well Tariff",
-        "serviceUr": "زرعی ٹیوب ویل ٹیرف",
-        "normal": "Subsidized Flat Rate",
-        "urgent": "Govt of Balochistan Relief",
-        "executive": "D-Tariff"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Find 14-Digit QESCO Reference Number",
-        "titleUr": "14 ہندسوں کا کیسکو ریفرنس نمبر تلاش کریں",
-        "detailEn": "Check the top-left corner of your QESCO paper bill for your 14-digit reference number.",
-        "detailUr": "اپنے پرانے کیسکو بل کے اوپر بائیں خانے میں درج 14 ہندسوں کا ریفرنس نمبر دیکھیں۔"
-      },
-      {
-        "stepNumber": 2,
-        "titleEn": "Validate and Copy Number",
-        "titleUr": "نمبر چیک اور کاپی کریں",
-        "detailEn": "Validate the format in our browser tool and click 'Copy Number'.",
-        "detailUr": "ہمارے ٹول میں تصدیق کر کے کاپی بٹن دبائیں۔"
-      },
-      {
-        "stepNumber": 3,
-        "titleEn": "Open Official PITC QESCO Portal",
-        "titleUr": "آفیشل کیسکو پورٹل پر جائیں",
-        "detailEn": "Click 'OPEN QESCO OFFICIAL BILL PORTAL' to reach http://bill.pitc.com.pk/qescobill/.",
-        "detailUr": "آفیشل پورٹل کے بٹن پر کلک کر کے سرکاری ویب سائٹ پر جائیں۔"
-      },
-      {
-        "stepNumber": 4,
-        "titleEn": "View and Print Duplicate Bill",
-        "titleUr": "بل دیکھیں اور پرنٹ کریں",
-        "detailEn": "Paste your reference number into the official search field and click Search to retrieve your bill.",
-        "detailUr": "نمبر پیسٹ کر کے سرچ کریں اور ڈپلیکیٹ بل ڈاؤن لوڈ کریں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "How to perform QESCO bill check online for Quetta and Gwadar?",
-        "questionUr": "کوئٹہ اور گوادر کے لیے کیسکو کا بجلی بل آن لائن کیسے چیک کریں؟",
-        "answerEn": "Consumers across Quetta and coastal Balochistan can enter their 14-digit consumer reference number on the PITC QESCO portal. The system generates the latest duplicate bill including commercial, tube-well, and domestic tariffs.",
-        "answerUr": "کوئٹہ، گوادر اور دیگر اضلاع کے گھریلو و زرعی صارفین پورٹل پر 14 ہندسوں کا ریفرنس نمبر درج کر کے اپنا مکمل بل اور ریڈنگ کی تفصیلات حاصل کر سکتے ہیں۔"
-      },
-      {
-        "questionEn": "What areas are covered by QESCO?",
-        "questionUr": "کیسکو کن علاقوں کو کور کرتی ہے؟",
-        "answerEn": "QESCO covers the entire province of Balochistan (except Lasbela/Hub which are supplied by K-Electric), covering Quetta, Gwadar, Turbat, Khuzdar, Chaman, Sibi, Zhob, Loralai, Pishin, and Mastung.",
-        "answerUr": "کیسکو پورے صوبہ بلوچستان (سوائے لسبیلہ و حب جو کے الیکٹرک کے پاس ہیں) بشمول کوئٹہ، گوادر، تربت، خضدار، چمن اور ژوب کو بجلی فراہم کرتی ہے۔"
-      },
-      {
-        "questionEn": "What is the QESCO 24/7 complaint contact?",
-        "questionUr": "کیسکو کا شکایات نمبر کیا ہے؟",
-        "answerEn": "Consumers can dial 118 or contact QESCO central control room at 081-9202211 / 081-9201445.",
-        "answerUr": "شکایات کے لیے 118 یا کیسکو کنٹرول روم 081-9202211 پر رابطہ کریں۔"
-      },
-      {
-        "questionEn": "How are agricultural tube-well connections billed in QESCO Balochistan?",
-        "questionUr": "کیسکو بلوچستان میں زرعی ٹیوب ویل کنکشنز پر بل کیسے بنتا ہے؟",
-        "answerEn": "Under the Federal and Balochistan Government agricultural relief package, registered tube-well connections receive subsidized flat-rate tariffs, with ongoing solarization projects converting agricultural feeders to off-grid solar.",
-        "answerUr": "وفاقی و صوبائی حکومت کے ریلیف پیکج کے تحت زرعی ٹیوب ویلز کو سبسڈی ٹیرف ملتا ہے اور زرعی فیڈرز کو سولر پر منتقل کرنے کی اسکیمیں جاری ہیں۔"
-      }
-    ],
-    "contentEn": "## QESCO (Quetta Electric Supply Company) Duplicate Bill Guide 2026\nQESCO manages power distribution across the largest geographic territory in Pakistan, serving all regions of Balochistan.\n\nVerify your reference number and use official government portals to print duplicate bills quickly.",
-    "contentUr": "## کیسکو (کوئٹہ الیکٹرک سپلائی کمپنی) آن لائن بلنگ گائیڈ 2026\nکیسکو پورے بلوچستان کو بجلی فراہم کرنے والا ادارہ ہے۔ سرکاری پورٹل سے باآسانی ڈپلیکیٹ بل دیکھا جا سکتا ہے۔",
-    "relatedSlugs": [
-      "/bills/mepco-bill-check-online",
-      "/bills/hesco-bill-check-online",
-      "/bills/k-electric-duplicate-bill",
-      "/bills/sepco-bill-check-online",
-      "/bills/hazeco-bill-check-online"
-    ]
+      "feeStructure": [
+          {
+              "serviceEn": "QESCO Duplicate Bill",
+              "serviceUr": "کیسکو ڈپلیکیٹ بل",
+              "normal": "bill.pitc.com.pk/qescobill",
+              "urgent": "14-Digit Reference No.",
+              "executive": "Free PDF Print"
+          },
+          {
+              "serviceEn": "QESCO Complaint Helpline",
+              "serviceUr": "کیسکو ہیلپ لائن",
+              "normal": "118 / CCMS Portal",
+              "urgent": "qesco.gov.pk",
+              "executive": "24/7 Support"
+          },
+          {
+              "serviceEn": "Digital Bill Payment",
+              "serviceUr": "آن لائن بل ادائیگی",
+              "normal": "JazzCash / Easypaisa / Banks",
+              "urgent": "1Link / RAAST",
+              "executive": "Instant Clearance"
+          }
+      ],
+      "steps": [
+          {
+              "stepNumber": 1,
+              "titleEn": "Locate Your 14-Digit Reference Number",
+              "titleUr": "14 ہندسوں کا ریفرنس نمبر تلاش کریں",
+              "detailEn": "Check the top-left corner of any previous QESCO bill for the 14-digit Reference Number. Do not include any trailing letter (U or R) or spaces.",
+              "detailUr": "پرانے کیسکو بل کے اوپری بائیں کونے پر 14 ہندسوں کا ریفرنس نمبر دیکھیں۔"
+          },
+          {
+              "stepNumber": 2,
+              "titleEn": "Open PITC QESCO Portal",
+              "titleUr": "PITC کیسکو پورٹل کھولیں",
+              "detailEn": "Go to bill.pitc.com.pk/qescobill, enter the 14 digits cleanly, complete captcha if shown, and click Search.",
+              "detailUr": "bill.pitc.com.pk/qescobill پر جا کر 14 ہندسے درج کریں۔"
+          },
+          {
+              "stepNumber": 3,
+              "titleEn": "Download PDF or Pay via Wallet",
+              "titleUr": "PDF ڈاؤن لوڈ کریں یا آن لائن ادا کریں",
+              "detailEn": "Print or save the duplicate bill PDF, or pay via JazzCash, Easypaisa, or a Pakistani bank app under QESCO Electricity.",
+              "detailUr": "بل کی کاپی محفوظ کریں یا جیز کیش/ایزی پیسہ سے ادا کریں۔"
+          }
+      ],
+      "faqs": [
+          {
+              "questionEn": "Which areas of Balochistan are covered by QESCO?",
+              "questionUr": "کیسکو (QESCO) بلوچستان کے کن علاقوں کو بجلی فراہم کرتا ہے؟",
+              "answerEn": "Quetta Electric Supply Company (QESCO) covers almost all of Balochistan—including Quetta, Pishin, Chaman, Mastung, Kalat, Khuzdar, Loralai, Zhob, Sibi, Nasirabad, and Turbat—except Lasbela/Hub industrial belt which falls under K-Electric.",
+              "answerUr": "کیسکو کوئٹہ، پشین، چمن، مستونگ، قلات، خضدار، لورالائی، ژوب، سبی، نصیرآباد اور تربت سمیت تقریباً پورے بلوچستان (سوائے لسبیلہ/حب) کو بجلی فراہم کرتا ہے۔"
+          },
+          {
+              "questionEn": "Why does QESCO portal say Record Not Found when I enter my number?",
+              "questionUr": "ریفرنس نمبر درج کرنے پر کیسکو پورٹل ریکارڈ نہ ملنے کا ایرر کیوں دیتا ہے؟",
+              "answerEn": "Users often enter the 10-digit Consumer ID instead of the 14-digit Reference Number, or include the trailing U/R letter. Enter strictly the 14 numeric digits.",
+              "answerUr": "زیادہ تر صارفین 10 ہندسوں کا کنزیومر آئی ڈی یا آخر میں U/R لکھ دیتے ہیں؛ صرف 14 ہندسوں کا ریفرنس نمبر درج کریں۔"
+          },
+          {
+              "questionEn": "Can I pay my QESCO bill from anywhere in Pakistan via mobile app?",
+              "questionUr": "کیا کیسکو کا بل موبائل ایپ سے کسی بھی شہر سے ادا ہو سکتا ہے؟",
+              "answerEn": "Yes. Select QESCO in JazzCash, Easypaisa, or any 1Link/RAAST banking app, enter your 14-digit Reference Number, verify the bill amount, and pay instantly.",
+              "answerUr": "جی ہاں، جیز کیش، ایزی پیسہ یا کسی بھی بینک ایپ میں QESCO منتخب کر کے فوری ادائیگی کی جا سکتی ہے۔"
+          },
+          {
+              "questionEn": "What is the late payment surcharge on QESCO bills?",
+              "questionUr": "کیسکو بل تاخیر سے جمع کروانے پر کتنا جرمانہ ہوتا ہے؟",
+              "answerEn": "Paying after the due date adds an automatic Late Payment Surcharge (around 10% on current electricity charges), reflected at checkout or in the following month's bill.",
+              "answerUr": "مقررہ تاریخ کے بعد ادائیگی پر موجودہ بل پر تقریباً 10 فیصد لیٹ پیمنٹ سرچارج عائد ہوتا ہے۔"
+          },
+          {
+              "questionEn": "How do I complain about QESCO feeder faults or wrong billing?",
+              "questionUr": "کیسکو فیڈر کی خرابی یا غلط بلنگ کی شکایت کیسے درج کروائیں؟",
+              "answerEn": "Call 118, submit a complaint with your 14-digit Reference Number on ccms.pitc.com.pk, or visit your QESCO Sub-Division office in Quetta or your district.",
+              "answerUr": "118 پر کال کریں یا ccms.pitc.com.pk پر اپنا ریفرنس نمبر درج کر کے شکایت جمع کروائیں۔"
+          }
+      ],
+      "contentEn": "## Checking QESCO Electricity Bills Online Across Balochistan\n\nBecause distances between towns in Balochistan are vast and paper bill delivery can be delayed in districts like **Khuzdar, Turbat, Loralai, Zhob, and Sibi**, checking your **Quetta Electric Supply Company (QESCO)** bill online saves a long trip to a bank or revenue office. Every QESCO consumer—domestic, commercial, or agricultural tube-well—can download a duplicate bill at **bill.pitc.com.pk/qescobill**.\n\n### QESCO Service & Portal Summary (2026)\n\n| Item | Verified QESCO Details |\n|---|---|\n| **Official Duplicate Portal** | [bill.pitc.com.pk/qescobill](https://bill.pitc.com.pk/qescobill) |\n| **Company Website** | [qesco.gov.pk](https://www.qesco.gov.pk/) |\n| **Coverage Area** | Quetta, Pishin, Chaman, Mastung, Kalat, Khuzdar, Loralai, Zhob, Sibi, Turbat (excl. Hub/Lasbela) |\n| **Required Code** | **14-Digit Reference Number** (top-left of old paper bill) |\n| **Complaint Helpline** | **118** / [ccms.pitc.com.pk](https://ccms.pitc.com.pk/) |\n| **Online Payment** | JazzCash, Easypaisa, RAAST / 1Link Bank Apps |\n\n### Finding the Right Number on Your QESCO Slip\n\nOn the **top-left corner** of any previous QESCO bill, you will see two codes side by side:\n1. **Reference No. (14 digits):** This is the code `bill.pitc.com.pk/qescobill` needs. Strip away spaces and any letter (`U` or `R`) at the end.\n2. **Consumer ID (10 digits):** Used mainly on older bank counter receipts or certain banking apps.\n\n### Why Paying Digitally Before the Due Date Matters\n\nMiss the QESCO due date by even one day and an automatic **~10% Late Payment Surcharge** is tacked onto current electricity charges. Instead of waiting for a paper slip in remote tehsils, save your 14-digit Reference Number in **JazzCash, Easypaisa, or your bank app** as a favorite biller—every month you can check the exact rupee figure with one tap and pay without extra travel.\n\n### Lost Reference Number or Meter Complaint\n\nIf you moved into a rented home in Quetta and have no old bill at all, read the **meter serial number** off the front of your electricity meter and visit the nearest QESCO Sub-Division office or use **ccms.pitc.com.pk** with your CNIC to retrieve your 14-digit Reference Number.",
+      "contentUr": "## کیسکو (کوئٹہ الیکٹرک سپلائی کمپنی) آن لائن بلنگ گائیڈ 2026\nکیسکو پورے بلوچستان کو بجلی فراہم کرنے والا ادارہ ہے۔ سرکاری پورٹل سے باآسانی ڈپلیکیٹ بل دیکھا جا سکتا ہے۔",
+      "relatedSlugs": [
+          "/bills/mepco-bill-check-online",
+          "/bills/hesco-bill-check-online",
+          "/bills/k-electric-duplicate-bill",
+          "/bills/sepco-bill-check-online",
+          "/bills/hazeco-bill-check-online"
+      ]
   },
   "tesco-bill-check-online": {
     "slug": "tesco-bill-check-online",
@@ -8732,110 +8774,109 @@ export const ARTICLES: Record<string, Article> = {
     ]
   },
   "ajk-electric-bill-check-online": {
-    "slug": "ajk-electric-bill-check-online",
-    "fullPath": "/bills/ajk-electric-bill-check-online",
-    "categoryId": "bills",
-    "titleEn": "AJK Electricity Bill Check Online 2026 – Azad Kashmir Duplicate Bill & Tariff | Pakistan Info Hub",
-    "titleUr": "آزاد کشمیر آن لائن بجلی بل چیک 2026 – اے جے کے ڈپلیکیٹ بل و ٹیرف",
-    "metaDescriptionEn": "AJK electricity bill check online 2026: Download duplicate electricity bill for Muzaffarabad, Mirpur, Rawalakot, Kotli using consumer account number and view hydel tariffs.",
-    "metaDescriptionUr": "آزاد کشمیر آن لائن بجلی بل چیک 2026۔ مظفرآباد، میرپور، راولاکوٹ اور کوٹلی کا ڈپلیکیٹ بجلی بل آن لائن حاصل کریں اور ہائیڈل ٹیرف چیک کریں۔",
-    "directAnswerEn": "To check your Azad Jammu & Kashmir (AJK) electricity bill online in 2026, visit the official AJK Electricity Department portal at https://ajked.gok.pk/. Enter your Consumer Account Number to download duplicate bills for Muzaffarabad, Mirpur, Rawalakot, and Kotli.",
-    "directAnswerUr": "آزاد کشمیر (AJK) کا بجلی بل آن لائن چیک کرنے کے لیے محکمہ برقیات آزاد کشمیر پورٹل ajked.gok.pk پر جائیں اور اپنا اکاؤنٹ نمبر درج کریں۔ مظفرآباد، میرپور اور راولاکوٹ کا ڈپلیکیٹ بل فوری حاصل کریں۔",
-    "lastVerified": "August 28, 2026",
-    "officialSource": {
-      "name": "AJK Electricity Department Official Portal",
-      "url": "https://www.ajkelectricity.gov.pk/"
-    },
-    "author": {
-      "name": "Editorial Team",
-      "role": "Utility & Energy Desk"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "Domestic Protected (1–100 Units)",
-        "serviceUr": "گھریلو پروٹیکٹڈ (1 تا 100 یونٹ)",
-        "normal": "Subsidized AJK Rate",
-        "urgent": "AJK Govt Relief",
-        "executive": "Domestic"
+      "slug": "ajk-electric-bill-check-online",
+      "fullPath": "/bills/ajk-electric-bill-check-online",
+      "categoryId": "bills",
+      "titleEn": "AJK Electricity Bill Check Online 2026: Download Duplicate AJKED Bill",
+      "titleUr": "آزاد کشمیر آن لائن بجلی بل چیک 2026 – اے جے کے ڈپلیکیٹ بل و ٹیرف",
+      "metaDescriptionEn": "Check and download your AJK Electricity (AJKED) duplicate bill online at bill.pitc.com.pk/ajkbill. Reference number guide, 118 helpline & JazzCash payment.",
+      "metaDescriptionUr": "آزاد کشمیر آن لائن بجلی بل چیک 2026۔ مظفرآباد، میرپور، راولاکوٹ اور کوٹلی کا ڈپلیکیٹ بجلی بل آن لائن حاصل کریں اور ہائیڈل ٹیرف چیک کریں۔",
+      "directAnswerEn": "To check your AJK Electricity (AJKED) duplicate bill online, visit bill.pitc.com.pk/ajkbill and enter your 14-digit (or 18-digit) Reference Number from an old bill. You can pay via JazzCash, Easypaisa, or RAAST banking apps, and call 118 for power outages or billing complaints across Azad Kashmir.",
+      "directAnswerUr": "آزاد کشمیر (AJK) کا بجلی بل آن لائن چیک کرنے کے لیے محکمہ برقیات آزاد کشمیر پورٹل ajked.gok.pk پر جائیں اور اپنا اکاؤنٹ نمبر درج کریں۔ مظفرآباد، میرپور اور راولاکوٹ کا ڈپلیکیٹ بل فوری حاصل کریں۔",
+      "lastVerified": "December 17, 2026",
+      "officialSource": {
+          "name": "PITC AJK Web Bill Portal",
+          "url": "https://bill.pitc.com.pk/ajkbill"
       },
-      {
-        "serviceEn": "Domestic (101–300 Units)",
-        "serviceUr": "گھریلو (101 تا 300 یونٹ)",
-        "normal": "Subsidized Slab",
-        "urgent": "Hydel Power Relief",
-        "executive": "Standard"
+      "author": {
+          "name": "Editorial Team",
+          "role": "Utility & Energy Desk"
       },
-      {
-        "serviceEn": "Commercial & Industrial",
-        "serviceUr": "کمرشل و صنعتی",
-        "normal": "Special AJK Commercial",
-        "urgent": "Peak Hours",
-        "executive": "Commercial"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Find 14-Digit AJK Account Number",
-        "titleUr": "14 ہندسوں کا اے جے کے اکاؤنٹ نمبر تلاش کریں",
-        "detailEn": "Check the top section of your previous paper bill for the 14-digit Account / Consumer ID.",
-        "detailUr": "اپنے پرانے کاغذی بل کے اوپر 'Account No' میں درج 14 ہندسوں کا نمبر دیکھیں۔"
-      },
-      {
-        "stepNumber": 2,
-        "titleEn": "Validate and Copy Number",
-        "titleUr": "نمبر چیک اور کاپی کریں",
-        "detailEn": "Use our format tool to ensure clean digits and copy to clipboard.",
-        "detailUr": "ہمارے ٹول میں تصدیق کر کے کاپی کریں۔"
-      },
-      {
-        "stepNumber": 3,
-        "titleEn": "Access Official AJK Electricity Portal",
-        "titleUr": "آفیشل اے جے کے پورٹل پر جائیں",
-        "detailEn": "Click 'OPEN AJK-ELECTRIC OFFICIAL BILL PORTAL' to visit https://www.ajkelectricity.gov.pk/.",
-        "detailUr": "آفیشل پورٹل بٹن پر کلک کر کے سرکاری ویب سائٹ پر جائیں۔"
-      },
-      {
-        "stepNumber": 4,
-        "titleEn": "Pay Bill Online or at Bank",
-        "titleUr": "آن لائن یا بینک میں ادائیگی کریں",
-        "detailEn": "Pay through Bank of Azad Jammu & Kashmir, 1Link mobile banking, or post office counters.",
-        "detailUr": "بینک آف آزاد کشمیر، موبائل بینکنگ یا ڈاکخانے میں بل ادا کریں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "How to check AJK electricity bill online in Muzaffarabad and Mirpur?",
-        "questionUr": "مظفرآباد اور میرپور میں آزاد کشمیر کا بجلی بل آن لائن کیسے چیک کریں؟",
-        "answerEn": "Enter your consumer account number on the official AJK Electricity Department portal to view your latest billing units, arrears, and download a printable duplicate bill.",
-        "answerUr": "محکمہ برقیات آزاد کشمیر پورٹل پر اپنا اکاؤنٹ نمبر درج کر کے موجودہ یونٹس، بقایا جات اور پرنٹ ایبل ڈپلیکیٹ بل حاصل کریں۔"
-      },
-      {
-        "questionEn": "Which districts are covered by AJK Electricity Department?",
-        "questionUr": "محکمہ برقیات آزاد کشمیر کن اضلاع کو کور کرتا ہے؟",
-        "answerEn": "AJK Electricity Department covers all 10 districts of Azad Kashmir: Muzaffarabad, Mirpur, Kotli, Bhimber, Bagh, Rawalakot (Poonch), Haveli, Sudhnoti, Neelum, and Jhelum Valley (Hattian Bala).",
-        "answerUr": "محکمہ برقیات آزاد کشمیر کے تمام 10 اضلاع بشمول مظفرآباد، میرپور، کوٹلی، بھمبر، باغ، راولاکوٹ، حویلی، سدھنوتی، نیلم اور جہلم ویلی کو کور کرتا ہے۔"
-      },
-      {
-        "questionEn": "What is the AJK Electricity Department helpline?",
-        "questionUr": "محکمہ برقیات آزاد کشمیر کا ہیلپ لائن نمبر کیا ہے؟",
-        "answerEn": "Contact the AJK Electricity central office at 05822-921004 / 05822-921005 or dial 118.",
-        "answerUr": "محکمہ برقیات کے مرکزی دفتر 05822-921004 یا 118 پر رابطہ کریں۔"
-      },
-      {
-        "questionEn": "What special hydel tariff concessions apply to AJK electricity consumers?",
-        "questionUr": "آزاد کشمیر کے صارفین کے لیے ہائیڈل بجلی کے کیا خصوصی ریلیف ریٹس ہیں؟",
-        "answerEn": "Under the AJK Government hydel generation agreements with the Federal Ministry of Energy, residential consumers in Azad Kashmir receive subsidized base tariffs for domestic use up to 300 units.",
-        "answerUr": "ہائیڈل بجلی معاہدوں کے تحت آزاد کشمیر کے صارفین کو 300 یونٹ تک گھریلو استعمال کے لیے رعایتی ٹیرف فراہم کیا جاتا ہے۔"
-      }
-    ],
-    "contentEn": "## Azad Jammu & Kashmir Electricity Department (AJKED) Billing Guide 2026\nThe **Azad Jammu & Kashmir Electricity Department (AJKED)** administers electrical power distribution, grid station operations, and consumer billing across all 10 administrative districts of Azad Kashmir.\n\n---\n\n### Mangla Dam & Neelum-Jhelum Hydel Tariff Accord\nDue to significant hydroelectric power generated within the state territory (including the **Mangla Dam Hydroelectric Power Station** with 1,000 MW+ capacity and the **Neelum-Jhelum Hydropower Plant** in Muzaffarabad), the Government of Azad Jammu & Kashmir maintains a special concessional tariff framework with the Federal Ministry of Energy (Power Division):\n- **Domestic Subsidized Slabs**: Residential consumers benefit from subsidized base rates on consumption up to 300 units.\n- **Exemption from Heavy Surcharges**: Certain mainland transmission surcharges are adjusted to reflect indigenous hydro generation parity.\n\n---\n\n### District Coverage Directory\nAJKED manages electric distribution operations across 3 major administrative circles:\n1. **Muzaffarabad Circle**: Covering Muzaffarabad Capital City, Neelum Valley, and Jhelum Valley (Hattian Bala).\n2. **Mirpur Circle**: Covering Mirpur City, Islamgarh, Dadyal, and Bhimber district (Barnala, Samahni).\n3. **Poonch Circle**: Covering Rawalakot, Bagh, Haveli (Kahuta), and Sudhnoti (Pallandri).\n\n---\n\n### How to Check Your Duplicate AJK Electricity Bill Online\n1. Visit the verified AJKED consumer portal or official divisional revenue desk.\n2. Locate your 10-digit or 12-digit **Consumer Account Number** from the top header of any past printed bill.\n3. Enter your account number into the query box and click **Search / Generate Bill**.\n4. Verify current meter readings, previous reading, net units consumed, and payment due date.\n5. Download the printable duplicate voucher PDF for your records.\n\n---\n\n### Payment Channels & Bank of AJK Online Integration\n- **Bank of Azad Jammu & Kashmir (BAJK)**: All online banking portals and branch counters process AJKED bills directly without fee.\n- **Commercial Banks & 1Link**: Settle via Meezan, HBL, UBL, or National Bank of Pakistan (NBP) using 1Link bill payment.\n- **Mobile Wallets**: Easypaisa and JazzCash support selected municipal utility bill payments in urban hubs like Mirpur and Muzaffarabad.\n- **Dispute Redressal**: Contact the Executive Engineer (XEN) Office Muzaffarabad at 05822-921004 or Mirpur Circle at 05827-920045 for billing discrepancies.",
-    "contentUr": "## محکمہ برقیات آزاد جموں و کشمیر (AJKED) بلنگ معلومات و ٹیرف گائیڈ 2026\nمحکمہ برقیات آزاد کشمیر کے تمام 10 اضلاع میں بجلی کی ترسیل، گرڈ اسٹیشنز اور بلنگ کا نظام سنبھالتا ہے۔\n\nمنگلا ڈیم اور نیلم جہلم ہائیڈرو پاور پراجیکٹس کی بدولت آزاد کشمیر کے صارفین کو 300 یونٹ تک خصوصی رعایتی ٹیرف فراہم کیا جاتا ہے۔ شہری اپنے اکاؤنٹ نمبر سے ڈپلیکیٹ بل دیکھ سکتے ہیں اور بینک آف آزاد کشمیر (BAJK) یا 1Link سے باآسانی ادا کر سکتے ہیں۔ شکایات کے لیے 05822-921004 پر رابطہ کریں۔",
-    "relatedSlugs": [
-      "/bills/iesco-bill-check-online",
-      "/bills/lesco-vs-fesco-bill-comparison",
-      "/bills/wasa-rawalpindi-bill-check-online"
-    ]
+      "feeStructure": [
+          {
+              "serviceEn": "Duplicate Bill Portal",
+              "serviceUr": "ڈپلیکیٹ بل پورٹل",
+              "normal": "bill.pitc.com.pk/ajkbill",
+              "urgent": "14-Digit Reference No.",
+              "executive": "Free PDF Print"
+          },
+          {
+              "serviceEn": "Outage & Billing Helpline",
+              "serviceUr": "بجلی شکایات ہیلپ لائن",
+              "normal": "118 (Toll-Free)",
+              "urgent": "ajked.gov.pk Circles",
+              "executive": "24/7 Support"
+          },
+          {
+              "serviceEn": "Online Payment",
+              "serviceUr": "آن لائن بل ادائیگی",
+              "normal": "JazzCash / Easypaisa / Banks",
+              "urgent": "1Bill / AJKED Utility",
+              "executive": "Instant Clearance"
+          }
+      ],
+      "steps": [
+          {
+              "stepNumber": 1,
+              "titleEn": "Find Your Reference Number",
+              "titleUr": "اپنا ریفرنس نمبر تلاش کریں",
+              "detailEn": "Look at the top-left section of an older AJK Electricity Department (AJKED) bill for the 14-digit Reference Number (or 18-digit code on newer slips).",
+              "detailUr": "پرانے بل کے اوپری بائیں کونے پر 14 یا 18 ہندسوں کا ریفرنس نمبر دیکھیں۔"
+          },
+          {
+              "stepNumber": 2,
+              "titleEn": "Open PITC AJK Bill Portal",
+              "titleUr": "PITC آزاد کشمیر بل پورٹل کھولیں",
+              "detailEn": "Go to bill.pitc.com.pk/ajkbill, type the digits without spaces or trailing letters (like U or R), and click Search.",
+              "detailUr": "bill.pitc.com.pk/ajkbill پر جا کر بغیر سپیس کے نمبر درج کریں۔"
+          },
+          {
+              "stepNumber": 3,
+              "titleEn": "Save PDF or Pay Digitally",
+              "titleUr": "PDF محفوظ کریں یا آن لائن ادا کریں",
+              "detailEn": "Click Print Bill to save a PDF copy, or pay directly in JazzCash, Easypaisa, or your bank app under AJKED / Electricity.",
+              "detailUr": "بل کی کاپی PDF میں محفوظ کریں یا موبائل ایپ سے ادائیگی کریں۔"
+          }
+      ],
+      "faqs": [
+          {
+              "questionEn": "What is the official website to check AJK Electricity duplicate bill online?",
+              "questionUr": "آزاد کشمیر بجلی کا ڈپلیکیٹ بل چیک کرنے کی آفیشل ویب سائٹ کون سی ہے؟",
+              "answerEn": "The official Power Information Technology Company (PITC) portal for Azad Jammu & Kashmir is bill.pitc.com.pk/ajkbill, managed in coordination with AJKED (ajked.gov.pk).",
+              "answerUr": "آفیشل پورٹل bill.pitc.com.pk/ajkbill ہے جو PITC اور محکمہ برقیات آزاد کشمیر کے زیر انتظام ہے۔"
+          },
+          {
+              "questionEn": "Which districts are covered by AJK Electricity Department (AJKED)?",
+              "questionUr": "محکمہ برقیات آزاد کشمیر (AJKED) کن اضلاع کو بجلی فراہم کرتا ہے؟",
+              "answerEn": "AJKED supplies electricity across all ten districts of Azad Kashmir: Muzaffarabad, Mirpur, Kotli, Rawalakot (Poonch), Bagh, Bhimber, Sudhnoti, Hattian Bala, Haveli, and Neelum.",
+              "answerUr": "مظفرآباد، میرپور، کوٹلی، راولاکوٹ، باغ، بھمبر، سدھنوتی، ہٹیاں بالا، حویلی اور نیلم کے تمام اضلاع شامل ہیں۔"
+          },
+          {
+              "questionEn": "Why does the PITC portal reject my AJKED Reference Number?",
+              "questionUr": "PITC پورٹل میرا ریفرنس نمبر قبول کیوں نہیں کر رہا؟",
+              "answerEn": "Most errors happen when users include spaces, dashes, or the trailing letter (such as U for Urban or R for Rural) at the end of the Reference Number. Enter only the numeric digits.",
+              "answerUr": "ریفرنس نمبر کے آخر میں موجود حرف (جیسے U یا R) یا سپیس نہ لکھیں، صرف ہندسے درج کریں۔"
+          },
+          {
+              "questionEn": "Can I pay my AJKED bill using JazzCash or Easypaisa?",
+              "questionUr": "کیا آزاد کشمیر بجلی کا بل جیز کیش یا ایزی پیسہ سے ادا ہو سکتا ہے؟",
+              "answerEn": "Yes. Open Electricity Bills in JazzCash, Easypaisa, or any Pakistani banking app, select AJKED / AJK Electricity, and enter your Reference Number.",
+              "answerUr": "جی ہاں، جیز کیش، ایزی پیسہ اور بینک ایپس میں AJKED منتخب کر کے بل ادا کیا جا سکتا ہے۔"
+          },
+          {
+              "questionEn": "What is the late payment surcharge if I miss the AJKED due date?",
+              "questionUr": "مقررہ تاریخ گزرنے پر آزاد کشمیر بجلی بل پر کتنا جرمانہ لگتا ہے؟",
+              "answerEn": "Bills paid after the due date incur a standard Late Payment Surcharge (LPS) of roughly 10% on the current electricity cost, reflected in the next month or added at bank/app checkout.",
+              "answerUr": "مقررہ تاریخ کے بعد ادائیگی پر موجودہ بل پر تقریباً 10 فیصد لیٹ پیمنٹ سرچارج عائد ہوتا ہے۔"
+          }
+      ],
+      "contentEn": "## Checking Your AJK Electricity (AJKED) Bill Online in Minutes\n\nIn hilly districts like **Neelum, Haveli, Bagh, and Rawalakot**, paper electricity bills often arrive late—or get soaked in rain before you even see the due date. Fortunately, the **Azad Jammu & Kashmir Electricity Department (AJKED)** runs on the national **PITC (Power Information Technology Company)** billing system, meaning you can pull up an exact duplicate copy online anytime at **bill.pitc.com.pk/ajkbill**.\n\n### AJKED Billing & Helpline Overview\n\n| Item | Verified 2026 Details |\n|---|---|\n| **Official Duplicate Portal** | [bill.pitc.com.pk/ajkbill](https://bill.pitc.com.pk/ajkbill) |\n| **Department Website** | [ajked.gov.pk](https://ajked.gov.pk/) |\n| **Lookup Number** | 14-Digit (or 18-Digit) Reference Number — **digits only** |\n| **Covered Districts** | Muzaffarabad, Mirpur, Kotli, Bagh, Rawalakot, Bhimber, Sudhnoti, Neelum, Hattian, Haveli |\n| **Emergency / Outage Helpline** | **118** |\n| **Digital Payment** | JazzCash, Easypaisa, RAAST / 1Link Banking Apps |\n\n### Reference Number vs. Consumer ID on an AJKED Bill\n\nLook at the **top-left box** of any old AJKED bill:\n1. **Reference Number (14 digits):** Organized by Circle, Division, Sub-Division, and Batch code. On some newer AJKED slips, you may see an 18-digit string or a letter like `U` (Urban) or `R` (Rural) at the end—**leave out the letter and spaces** when typing it into the PITC portal.\n2. **Consumer ID (10 digits):** Printed right next to the Reference Number. Bank apps sometimes ask for the Reference Number while teller counters may look up either code.\n\n### Avoiding the 10% Late Payment Surcharge\n\nIf your AJKED bill crosses the due date, a **Late Payment Surcharge (around 10% of current energy charges)** is added automatically. Because Mirpur and Muzaffarabad bank branches get crowded on the 15th and 25th of the month, paying through **JazzCash, Easypaisa, or a RAAST-enabled banking app** takes 30 seconds and saves both the surcharge and the commute. Always save a screenshot of the Transaction ID (TID) until the next month's bill reflects the zero balance.\n\n### What to Do If Your Bill Shows Wrong Units\n\nIf a faulty meter or wrong reading inflates your AJKED bill, do not ignore it—call **118** or visit your local AJKED Sub-Divisional Officer (SDO Revenue) in Muzaffarabad, Mirpur, Kotli, or your district headquarters with a photo of the current meter reading before the due date expires.",
+      "contentUr": "## محکمہ برقیات آزاد جموں و کشمیر (AJKED) بلنگ معلومات و ٹیرف گائیڈ 2026\nمحکمہ برقیات آزاد کشمیر کے تمام 10 اضلاع میں بجلی کی ترسیل، گرڈ اسٹیشنز اور بلنگ کا نظام سنبھالتا ہے۔\n\nمنگلا ڈیم اور نیلم جہلم ہائیڈرو پاور پراجیکٹس کی بدولت آزاد کشمیر کے صارفین کو 300 یونٹ تک خصوصی رعایتی ٹیرف فراہم کیا جاتا ہے۔ شہری اپنے اکاؤنٹ نمبر سے ڈپلیکیٹ بل دیکھ سکتے ہیں اور بینک آف آزاد کشمیر (BAJK) یا 1Link سے باآسانی ادا کر سکتے ہیں۔ شکایات کے لیے 05822-921004 پر رابطہ کریں۔",
+      "relatedSlugs": [
+          "/bills/iesco-bill-check-online",
+          "/bills/lesco-vs-fesco-bill-comparison",
+          "/bills/wasa-rawalpindi-bill-check-online"
+      ]
   },
   "gb-electric-bill-guide": {
     "slug": "gb-electric-bill-guide",
@@ -9478,121 +9519,109 @@ export const ARTICLES: Record<string, Article> = {
     ]
   },
   "wasa-sahiwal-bill-check-online": {
-    "slug": "wasa-sahiwal-bill-check-online",
-    "fullPath": "/bills/wasa-sahiwal-bill-check-online",
-    "categoryId": "bills",
-    "titleEn": "WASA Sahiwal Bill Check Online 2026: Download Duplicate Water Bill",
-    "titleUr": "واسا ساہیوال آن لائن بل چیک 2026: ڈپلیکیٹ پانی کا بل حاصل کریں",
-    "metaDescriptionEn": "Check and download your WASA Sahiwal duplicate water bill online using 8-digit Account Number. Official portal links and 1334 helpline.",
-    "metaDescriptionUr": "واسا ساہیوال کا پانی کا بل 8 ہندسوں والے اکاؤنٹ نمبر سے آن لائن چیک کریں اور پرنٹ کریں۔",
-    "directAnswerEn": "To check your WASA Sahiwal water bill online: (1) Find the 8-digit Account Number on your paper bill, (2) Validate the number in our tool and click 'Copy Number', and (3) Click 'Open WASA Sahiwal Official Portal' to visit https://wasasahiwal.gop.pk/ and download your duplicate bill.",
-    "directAnswerUr": "واسا ساہیوال کا بل دیکھنے کے لیے اپنے بل سے 8 ہندسوں کا اکاؤنٹ نمبر لیں، کاپی کریں اور آفیشل پورٹل (wasasahiwal.gop.pk) پر جا کر بل حاصل کریں۔",
-    "lastVerified": "August 28, 2026",
-    "officialSource": {
-      "name": "WASA Sahiwal Official Portal",
-      "url": "https://wasasahiwal.gop.pk/"
-    },
-    "author": {
-      "name": "Editorial Team",
-      "role": "Water & Municipal Services Desk"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "Residential Water (Up to 5 Marla)",
-        "serviceUr": "گھریلو پانی (5 مرلہ تک)",
-        "normal": "PKR 280 – 450 / mo",
-        "urgent": "Unmetered Domestic",
-        "executive": "Water + Sanitation",
-        "validity": "Monthly Bill"
+      "slug": "wasa-sahiwal-bill-check-online",
+      "fullPath": "/bills/wasa-sahiwal-bill-check-online",
+      "categoryId": "bills",
+      "titleEn": "WASA Sahiwal Bill Check Online 2026: Duplicate Water & Sewerage Bill",
+      "titleUr": "واسا ساہیوال آن لائن بل چیک 2026: ڈپلیکیٹ پانی کا بل حاصل کریں",
+      "metaDescriptionEn": "Check and pay your Sahiwal water & sewerage bill online. Use the Punjab WASA App, 1Bill ID, JazzCash/Easypaisa, and 1334 helpline for Sahiwal.",
+      "metaDescriptionUr": "واسا ساہیوال کا پانی کا بل 8 ہندسوں والے اکاؤنٹ نمبر سے آن لائن چیک کریں اور پرنٹ کریں۔",
+      "directAnswerEn": "To check your Sahiwal water and sewerage bill online, open the Punjab WASA App or Municipal Corporation Sahiwal billing counter with your 8-digit Consumer/Account ID. Pay via 1Bill in JazzCash, Easypaisa, or any RAAST banking app, and call 1334 for missing bills or leakage complaints.",
+      "directAnswerUr": "واسا ساہیوال کا بل دیکھنے کے لیے اپنے بل سے 8 ہندسوں کا اکاؤنٹ نمبر لیں، کاپی کریں اور آفیشل پورٹل (wasasahiwal.gop.pk) پر جا کر بل حاصل کریں۔",
+      "lastVerified": "December 17, 2026",
+      "officialSource": {
+          "name": "Punjab WASA / Local Govt Portal",
+          "url": "https://lgcd.punjab.gov.pk/"
       },
-      {
-        "serviceEn": "Residential Water (7 to 10 Marla)",
-        "serviceUr": "گھریلو پانی (7 تا 10 مرلہ)",
-        "normal": "PKR 600 – 900 / mo",
-        "urgent": "Plot Size Slab",
-        "executive": "Water + Sewerage",
-        "validity": "Monthly Bill"
+      "author": {
+          "name": "Editorial Team",
+          "role": "Water & Municipal Services Desk"
       },
-      {
-        "serviceEn": "Residential Water (1 Kanal & Above)",
-        "serviceUr": "گھریلو پانی (1 کنال یا زائد)",
-        "normal": "PKR 1,100 – 1,700 / mo",
-        "urgent": "Covered Area Slab",
-        "executive": "Water + Drainage",
-        "validity": "Monthly Bill"
-      },
-      {
-        "serviceEn": "Commercial Connection (Markets & Clinics)",
-        "serviceUr": "کمرشل کنکشن (دکانیں و کلینک)",
-        "normal": "PKR 2,200 – 5,500 / mo",
-        "urgent": "Commercial Tariff",
-        "executive": "Assessed Connection",
-        "validity": "Monthly Bill"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Find 8-Digit Account Number",
-        "titleUr": "8 ہندسوں کا اکاؤنٹ نمبر تلاش کریں",
-        "detailEn": "Check the upper section of your Sahiwal water bill for your 8-digit Account Number.",
-        "detailUr": "اپنے ساہیوال واسا بل پر درج 8 ہندسوں کا اکاؤنٹ نمبر دیکھیں۔"
-      },
-      {
-        "stepNumber": 2,
-        "titleEn": "Validate and Copy Number",
-        "titleUr": "نمبر چیک اور کاپی کریں",
-        "detailEn": "Confirm 8 digits in our tool and click 'Copy Number'.",
-        "detailUr": "ہمارے ٹول میں تصدیق کر کے کاپی کریں۔"
-      },
-      {
-        "stepNumber": 3,
-        "titleEn": "Open WASA Sahiwal Portal",
-        "titleUr": "واسا ساہیوال پورٹل کھولیں",
-        "detailEn": "Click 'OPEN WASA Sahiwal OFFICIAL BILL PORTAL' to reach https://wasasahiwal.gop.pk/.",
-        "detailUr": "آفیشل پورٹل بٹن پر کلک کر کے سرکاری ویب سائٹ پر جائیں۔"
-      },
-      {
-        "stepNumber": 4,
-        "titleEn": "Print Duplicate Bill",
-        "titleUr": "ڈپلیکیٹ بل پرنٹ کریں",
-        "detailEn": "Enter your Account Number to view and print your bill.",
-        "detailUr": "اکاؤنٹ نمبر درج کر کے بل حاصل کریں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "How can I check and print my WASA Sahiwal water bill online?",
-        "questionUr": "واسا ساہیوال کا پانی کا بل آن لائن کیسے چیک اور پرنٹ کریں؟",
-        "answerEn": "Visit the official WASA Sahiwal portal at wasasahiwal.gop.pk or the Punjab WASA duplicate bill portal (wasa.punjab.gov.pk). Input your 8-digit Consumer Account Number to view your current charges, previous payments, and download a duplicate billing voucher.",
-        "answerUr": "واسا ساہیوال کی ویب سائٹ (wasasahiwal.gop.pk) پر جا کر اپنا 8 ہندسوں کا اکاؤنٹ نمبر درج کریں اور ڈپلیکیٹ بل ڈاؤن لوڈ کریں۔"
-      },
-      {
-        "questionEn": "Can I pay WASA Sahiwal bills using ePay Punjab or Easypaisa?",
-        "questionUr": "کیا واسا ساہیوال کا بل ای پے پنجاب یا ایزی پیسہ سے ادا ہو سکتا ہے؟",
-        "answerEn": "Yes. Each duplicate bill contains a 17-digit 1Link PSID. Open ePay Punjab or your bank application (Meezan, HBL, Bank Alfalah, Easypaisa, JazzCash), enter the PSID under 1Bill Government payments, and complete instant cashless payment.",
-        "answerUr": "جی ہاں، ڈپلیکیٹ بل پر موجود 17 ہندسوں کے پی ایس آئی ڈی کو ای پے پنجاب، ایزی پیسہ یا موبائل بینکنگ ایپ میں درج کر کے فوری آن لائن بل ادا کیا جا سکتا ہے۔"
-      },
-      {
-        "questionEn": "What is the WASA Sahiwal complaint helpline for sewage blockages?",
-        "questionUr": "سیوریج یا پائپ لائن لیکج کی صورت میں واسا ساہیوال کا رابطہ نمبر کیا ہے؟",
-        "answerEn": "Call the universal provincial helpline 1334 (toll-free) or contact the WASA Sahiwal Complaint Center directly at 040-9200142. Emergency sewer unblocking and suction bowsers are dispatched to Farid Town, Fateh Sher Colony, and city markets.",
-        "answerUr": "کسی بھی ہنگامی شکایت کے لیے 1334 یا واسا ساہیوال کمپلینٹ سیل 040-9200142 پر کال کریں۔ فرید ٹاؤن، فتح شیر کالونی اور مرکزی علاقوں کے لیے فوری ٹیم روانہ کی جاتی ہے۔"
-      },
-      {
-        "questionEn": "Where is the WASA Sahiwal customer facilitation office?",
-        "questionUr": "واسا ساہیوال کا دفتر کہاں واقع ہے؟",
-        "answerEn": "The WASA Sahiwal head office is situated opposite the District Courts / Session Courts complex on Jail Road, Sahiwal. Counter timings are Monday through Thursday from 9:00 AM to 5:00 PM and Friday until 1:00 PM.",
-        "answerUr": "واسا ساہیوال کا مرکزی دفتر ڈسٹرکٹ کورٹس کے سامنے، جیل روڈ ساہیوال پر واقع ہے۔"
-      }
-    ],
-    "contentEn": "## WASA Sahiwal Municipal Water & Sewerage Guide 2026\nWater and Sanitation Agency (WASA) Sahiwal is responsible for supplying treated drinking water, maintaining underground sewerage trunks, and managing urban stormwater disposal across Sahiwal city and adjacent planned housing colonies.\n\n---\n\n### Urban Service Sectors in Sahiwal\nWASA Sahiwal maintains infrastructure across key residential and commercial areas:\n1. **Farid Town & Scheme No. 2**: Planned residential sectors receiving regulated morning and evening water supply schedules.\n2. **Fateh Sher Colony & Bilal Colony**: Subdivided municipal zones served by deep tubewells and chlorination units.\n3. **High Street, Grain Market & Commercial Saddar**: High-demand commercial connections with dedicated drainage maintenance.\n4. **Arifwala Road & Old City Peripheries**: Ongoing pipeline replacement initiatives to eradicate low water pressure.\n\n---\n\n### Water Extraction & Safe Quality Measures\nSahiwal relies on municipal tubewells tapping clean groundwater aquifers at depths between 350 and 500 feet. The water is tested regularly by WASA quality assurance teams for bacteriological and mineral standards before entering overhead distribution reservoirs.\n\n---\n\n### How to Retrieve Your WASA Sahiwal Duplicate Bill Online\n1. Visit `https://wasasahiwal.gop.pk/` or the Punjab WASA centralized portal (`wasa.punjab.gov.pk`).\n2. Locate the 8-digit **Account Number** printed at the top-center of your paper bill.\n3. Enter the account number into the bill inquiry tool and click **View Duplicate Bill**.\n4. Verify your consumer name, address, current meter status, and payment due date.\n5. Download the PDF copy for digital records or print out the deposit voucher.\n\n---\n\n### Cashless Online Bill Settlement via ePay Punjab\n1. Launch your mobile banking application (such as Meezan Bank, HBL, Bank of Punjab, UBL, or Easypaisa).\n2. Navigate to **Bill Payments** > **1Bill / ePay Punjab**.\n3. Input the 17-digit PSID displayed on your duplicate bill.\n4. Confirm the exact billing amount and submit payment. You will receive an instant payment confirmation SMS.",
-    "contentUr": "## واسا ساہیوال آن لائن بلنگ، واٹر ٹیرف و معلومات 2026\nواسا ساہیوال شہر بھر میں پینے کے صاف پانی کی فراہمی، ٹیوب ویلز کے انتظام اور زیر زمین سیوریج لائنوں کی دیکھ بھال کا ذمہ دار ہے۔\n\nشہری اپنے 8 ہندسوں کے اکاؤنٹ نمبر سے آن لائن ڈپلیکیٹ بل ڈاؤن لوڈ کر سکتے ہیں اور ای پے پنجاب سے بل جمع کروا سکتے ہیں۔ شکایات کے لیے ہیلپ لائن 1334 یا 040-9200142 پر رابطہ کریں۔",
-    "relatedSlugs": [
-      "/bills/mepco-bill-check-online",
-      "/bills/lahore-water-sewerage-bill-guide-2026",
-      "/bills/karachi-water-board-bill-guide-2026"
-    ]
+      "feeStructure": [
+          {
+              "serviceEn": "Duplicate Bill Lookup",
+              "serviceUr": "ڈپلیکیٹ بل چیک",
+              "normal": "Free (Punjab WASA App / Counter)",
+              "urgent": "8-Digit Consumer ID",
+              "executive": "Instant"
+          },
+          {
+              "serviceEn": "Helpline & Complaints",
+              "serviceUr": "ہیلپ لائن اور شکایات",
+              "normal": "1334 (Punjab WASA/LGCD)",
+              "urgent": "Punjab Citizen Portal App",
+              "executive": "24/7 Logging"
+          },
+          {
+              "serviceEn": "Digital Payment (1Bill)",
+              "serviceUr": "آن لائن ادائیگی",
+              "normal": "JazzCash / Easypaisa / RAAST",
+              "urgent": "Bank Counter",
+              "executive": "No Extra Fee via RAAST"
+          }
+      ],
+      "steps": [
+          {
+              "stepNumber": 1,
+              "titleEn": "Locate Your 8-Digit Consumer ID",
+              "titleUr": "اپنا 8 ہندسوں کا کنزیومر آئی ڈی تلاش کریں",
+              "detailEn": "Check the top-left corner of any previous Sahiwal water and sanitation bill for your 8-digit Account/Consumer Number and 1Bill Invoice ID.",
+              "detailUr": "پرانے پانی کے بل کے اوپری بائیں کونے پر 8 ہندسوں کا اکاؤنٹ نمبر دیکھیں۔"
+          },
+          {
+              "stepNumber": 2,
+              "titleEn": "Open Punjab WASA App or Municipal Desk",
+              "titleUr": "پنجاب واسا ایپ یا میونسپل آفس استعمال کریں",
+              "detailEn": "Enter your Consumer ID in the Punjab WASA App (Google Play) or visit the Municipal Corporation Sahiwal revenue window if your locality is under MC billing.",
+              "detailUr": "پنجاب واسا ایپ میں اکاؤنٹ نمبر درج کریں یا میونسپل کارپوریشن ساہیوال آفس سے رابطہ کریں۔"
+          },
+          {
+              "stepNumber": 3,
+              "titleEn": "Pay via 1Bill, JazzCash, or Easypaisa",
+              "titleUr": "1Bill، جیز کیش یا ایزی پیسہ سے ادائیگی کریں",
+              "detailEn": "Select Water/Sanitation or 1Bill Utility in your mobile wallet, enter your Consumer ID, verify the rupee amount, and save the transaction receipt.",
+              "detailUr": "موبائل والٹ میں 1Bill منتخب کر کے بل ادا کریں اور رسید محفوظ کریں۔"
+          }
+      ],
+      "faqs": [
+          {
+              "questionEn": "How do I check my WASA Sahiwal water bill if I lost the paper copy?",
+              "questionUr": "اگر کاغذی بل گم ہو جائے تو ساہیwal پانی کا بل کیسے چیک کریں؟",
+              "answerEn": "Use your 8-digit Consumer ID inside the Punjab WASA mobile app or enter the 1Bill ID in JazzCash/Easypaisa under Utility Bills to fetch the exact payable amount before paying.",
+              "answerUr": "اپنا 8 ہندسوں کا کنزیومر نمبر پنجاب واسا ایپ یا جیز کیش/ایزی پیسہ میں درج کر کے بل کی رقم دیکھیں۔"
+          },
+          {
+              "questionEn": "Which areas of Sahiwal are billed for water and sewerage?",
+              "questionUr": "ساہیوال کے کن علاقوں میں پانی اور سیوریج کا بل آتا ہے؟",
+              "answerEn": "Residential and commercial connections across Sahiwal city—including Farid Town, Shadman Town, Tariq Bin Ziyad Colony, Civil Lines, and surrounding municipal wards—fall under Sahiwal water & sanitation billing.",
+              "answerUr": "فرید ٹاؤن، شادمان ٹاؤن، طارق بن زیاد کالونی، سول لائنز اور شہری وارڈز میں بلنگ ہوتی ہے۔"
+          },
+          {
+              "questionEn": "What is the helpline number for Sahiwal water and sewerage complaints?",
+              "questionUr": "ساہیوال پانی اور سیوریج کی شکایات کے لیے ہیلپ لائن نمبر کیا ہے؟",
+              "answerEn": "Call the Punjab Local Government & WASA helpline at 1334 or lodge a geotagged complaint on the Punjab Citizen Portal app.",
+              "answerUr": "پنجاب لوکل گورنمنٹ ہیلپ لائن 1334 پر کال کریں یا سٹیزن پورٹل ایپ پر شکایت درج کروائیں۔"
+          },
+          {
+              "questionEn": "Can I pay my Sahiwal water bill through RAAST or banking apps?",
+              "questionUr": "کیا ساہیوال واٹر بل RAAST یا بینکنگ ایپ سے ادا ہو سکتا ہے؟",
+              "answerEn": "Yes. Most Pakistani banking apps (HBL, Meezan, UBL, Alfalah) support 1Bill / Municipal water payments using your Consumer ID or 1Bill voucher code.",
+              "answerUr": "جی ہاں، تمام بڑے بینکوں کی ایپس میں 1Bill کے ذریعے ادائیگی کی جا سکتی ہے۔"
+          },
+          {
+              "questionEn": "What happens if I pay my Sahiwal water bill after the due date?",
+              "questionUr": "مقررہ تاریخ کے بعد بل جمع کروانے پر کیا جرمانہ ہوتا ہے؟",
+              "answerEn": "Late payments incur a late-payment surcharge (typically around 10% on current water/sewerage charges) added to the next billing cycle, and prolonged arrears can lead to disconnection.",
+              "answerUr": "تاخیر سے ادائیگی پر اگلے بل میں سرچارج شامل ہو جاتا ہے اور مسلسل عدم ادائیگی پر کنکشن منقطع ہو سکتا ہے۔"
+          }
+      ],
+      "contentEn": "## How Sahiwal Water & Sewerage Billing Works in 2026\n\nMany residents in Sahiwal search for a standalone WASA Sahiwal website and end up confused when they cannot find a separate city portal like Lahore or Multan. In Sahiwal, urban water supply and sewerage billing is managed through the Municipal Corporation / Punjab Local Government framework and integrated into the **Punjab WASA App** and **1Bill** digital payment network.\n\nWhether you live in **Farid Town, Shadman Town, Civil Lines, Tariq Bin Ziyad Colony, or Scheme No. 2**, you do not need to stand in a bank queue just to find out what you owe this month.\n\n### WASA Sahiwal Quick Reference Table\n\n| Detail | Verified Information (2026) |\n|---|---|\n| **Primary Identifier** | 8-Digit Consumer / Account ID (top-left of paper bill) |\n| **Digital Lookup** | Punjab WASA App (Play Store) / 1Bill Inquiry in Bank Apps |\n| **Covered Localities** | Farid Town, Shadman Town, Civil Lines, Tariq Bin Ziyad, Sahiwal City Wards |\n| **Complaint Helpline** | **1334** (Punjab Local Govt / WASA) & Punjab Citizen Portal |\n| **Payment Channels** | JazzCash, Easypaisa, HBL/Meezan/UBL Apps (1Bill), Designated Banks |\n| **Late Surcharge** | ~10% late payment surcharge added on overdue current charges |\n\n### Where to Find Your Consumer ID on a Paper Bill\n\nGrab any old Sahiwal water and sanitation slip and look at the **top-left header box**:\n- **Account / Consumer No.:** An 8-digit numeric code (for example, `41028391`) tied to your plot and water connection.\n- **Plot / Marla Category:** Shows whether your house is billed on a residential 5-marla, 10-marla, 1-kanal, or commercial tariff.\n- **1Bill ID:** If printed on newer slips, you can paste this directly into any Pakistani banking app under *1Bill Invoice/Utility*.\n\n### Step-by-Step: Paying Online Without a Paper Slip\n\n1. Open **JazzCash**, **Easypaisa**, or your bank mobile app (Meezan, HBL, UBL, Bank Alfalah).\n2. Tap **Bill Payment** → **Water / Sanitation** or **1Bill**.\n3. Select **WASA / Municipal Water (Punjab)** and enter your **8-digit Consumer ID**.\n4. The app will automatically fetch the **current payable amount** and **due date** on screen—take a screenshot for your records.\n5. Confirm payment via MPIN and keep the digital TID receipt in case a meter reader asks for proof.\n\n### Handling Wrong Meter Readings or Sewerage Blockages\n\nIf your Sahiwal bill suddenly jumps because of an estimated reading or commercial tariff misclassification, do not pay silently and hope it fixes itself. Call **1334** or file a ticket on the **Punjab Citizen Portal** with a photo of your previous paid bill and your street address. Keep your complaint tracking number ready if you visit the Municipal Corporation Sahiwal revenue branch for a bill correction.",
+      "contentUr": "## واسا ساہیوال آن لائن بلنگ، واٹر ٹیرف و معلومات 2026\nواسا ساہیوال شہر بھر میں پینے کے صاف پانی کی فراہمی، ٹیوب ویلز کے انتظام اور زیر زمین سیوریج لائنوں کی دیکھ بھال کا ذمہ دار ہے۔\n\nشہری اپنے 8 ہندسوں کے اکاؤنٹ نمبر سے آن لائن ڈپلیکیٹ بل ڈاؤن لوڈ کر سکتے ہیں اور ای پے پنجاب سے بل جمع کروا سکتے ہیں۔ شکایات کے لیے ہیلپ لائن 1334 یا 040-9200142 پر رابطہ کریں۔",
+      "relatedSlugs": [
+          "/bills/mepco-bill-check-online",
+          "/bills/lahore-water-sewerage-bill-guide-2026",
+          "/bills/karachi-water-board-bill-guide-2026"
+      ]
   },
   "wssp-peshawar-water-bill-guide": {
     "slug": "wssp-peshawar-water-bill-guide",
