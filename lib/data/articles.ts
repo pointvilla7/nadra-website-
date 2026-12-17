@@ -1027,119 +1027,119 @@ export const ARTICLES: Record<string, Article> = {
     ]
   },
   "fesco-bill-check-online": {
-    "slug": "fesco-bill-check-online",
-    "fullPath": "/bills/fesco-bill-check-online",
-    "categoryId": "bills",
-    "titleEn": "FESCO Bill Online Check 2026 – Download Duplicate Bill PDF | Pakistan Info Hub",
-    "titleUr": "فیسکو آن لائن بجلی بل چیک 2026 – ڈپلیکیٹ بل ڈاؤن لوڈ",
-    "metaDescriptionEn": "Perform FESCO online bill check 2026. Download duplicate electricity bill for Faisalabad, Sargodha, Jhang, Toba Tek Singh & Chiniot using 14-digit reference number.",
-    "metaDescriptionUr": "فیصل آباد اور سرگودھا کا فیسکو بجلی بل آن لائن 14 ہندسوں والے ریفرنس نمبر سے دیکھئے اور ڈپلیکیٹ پی ڈی ایف ڈاؤن لوڈ کریں۔",
-    "directAnswerEn": "To perform a FESCO online bill check in 2026, visit the official Power Information Technology Company (PITC) gateway at bill.pitc.com.pk/fescobill or www.fesco.com.pk. Enter your 14-digit reference number (without spaces) or 10-digit consumer ID to instantly view bill amount, due date, meter reading, and download a printable duplicate PDF copy.",
-    "directAnswerUr": "فیصل آباد الیکٹرک سپلائی کمپنی (FESCO) کا آن لائن بجلی بل چیک کرنے کے لیے آفیشل پورٹل bill.pitc.com.pk/fescobill یا fesco.com.pk پر جائیں۔ اپنا 14 ہندسوں کا ریفرنس نمبر درج کر کے بل کی رقم، آخری تاریخ اور ڈپلیکیٹ پی ڈی ایف حاصل کریں۔",
-    "lastVerified": "August 28, 2026",
-    "officialSource": {
-      "name": "FESCO Official Web Portal",
-      "url": "https://bill.pitc.com.pk/fescobill"
-    },
-    "author": {
-      "name": "Editorial Team",
-      "role": "Utility & Power Services Desk"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "FESCO Online Bill Check & PDF Download",
-        "serviceUr": "فیسکو آن لائن بل چیک اور پی ڈی ایف",
-        "normal": "100% FREE",
-        "urgent": "Instant PDF",
-        "executive": "PITC Official Portal",
-        "validity": "Monthly"
+      "slug": "fesco-bill-check-online",
+      "fullPath": "/bills/fesco-bill-check-online",
+      "categoryId": "bills",
+      "titleEn": "FESCO Bill Online Check 2026 – Download Duplicate Bill PDF | Pakistan Info Hub",
+      "titleUr": "فیسکو آن لائن بجلی بل چیک 2026 – ڈپلیکیٹ بل ڈاؤن لوڈ",
+      "metaDescriptionEn": "Perform FESCO online bill check 2026. Download duplicate electricity bill for Faisalabad, Sargodha, Jhang, Toba Tek Singh & Chiniot using 14-digit reference number.",
+      "metaDescriptionUr": "فیصل آباد اور سرگودھا کا فیسکو بجلی بل آن لائن 14 ہندسوں والے ریفرنس نمبر سے دیکھئے اور ڈپلیکیٹ پی ڈی ایف ڈاؤن لوڈ کریں۔",
+      "directAnswerEn": "To perform a FESCO online bill check in 2026, visit the official Power Information Technology Company (PITC) gateway at bill.pitc.com.pk/fescobill or www.fesco.com.pk. Enter your 14-digit reference number (without spaces) or 10-digit consumer ID to instantly view bill amount, due date, meter reading, and download a printable duplicate PDF copy.",
+      "directAnswerUr": "فیصل آباد الیکٹرک سپلائی کمپنی (FESCO) کا آن لائن بجلی بل چیک کرنے کے لیے آفیشل پورٹل bill.pitc.com.pk/fescobill یا fesco.com.pk پر جائیں۔ اپنا 14 ہندسوں کا ریفرنس نمبر درج کر کے بل کی رقم، آخری تاریخ اور ڈپلیکیٹ پی ڈی ایف حاصل کریں۔",
+      "lastVerified": "December 17, 2026",
+      "officialSource": {
+          "name": "FESCO Official Web Portal",
+          "url": "https://bill.pitc.com.pk/fescobill"
       },
-      {
-        "serviceEn": "FESCO 24/7 Helpline",
-        "serviceUr": "فیسکو ہیلپ لائن نمبر",
-        "normal": "Dial 118 / 0800-66554",
-        "urgent": "SMS 8118",
-        "executive": "Customer Care Center",
-        "validity": "24/7"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Locate Your 14-Digit Reference Number",
-        "titleUr": "پرانے بل سے 14 ہندسوں کا ریفرنس نمبر دیکھیں",
-        "detailEn": "Find the 14-digit reference number printed at the top-left corner of any previous FESCO paper bill (e.g. 05 13123 1234567 U).",
-        "detailUr": "اپنے کسی بھی پرانے بل کے اوپر بائیں جانب لکھا ہوا 14 ہندسوں کا ریفرنس نمبر تلاش کریں۔"
+      "author": {
+          "name": "Editorial Team",
+          "role": "Utility & Power Services Desk"
       },
-      {
-        "stepNumber": 2,
-        "titleEn": "Open Official FESCO Web Bill Portal",
-        "titleUr": "آفیشل فیسکو ویب بل پورٹل کھولیں",
-        "detailEn": "Visit bill.pitc.com.pk/fescobill directly in your browser or use the Pakistan Info Hub utility bill directory.",
-        "detailUr": "براؤزر میں آفیشل پورٹل bill.pitc.com.pk/fescobill کھولیں۔"
-      },
-      {
-        "stepNumber": 3,
-        "titleEn": "Enter Reference Number or Consumer ID",
-        "titleUr": "ریفرنس نمبر یا کنزیومر آئی ڈی درج کریں",
-        "detailEn": "Type your 14-digit reference number without spaces. Alternatively, enter your 10-digit Customer ID.",
-        "detailUr": "بغیر اسپیس کے 14 ہندسوں کا ریفرنس نمبر یا 10 ہندسوں کی کنزیومر آئی ڈی درج کریں۔"
-      },
-      {
-        "stepNumber": 4,
-        "titleEn": "Download & Print Duplicate Bill",
-        "titleUr": "ڈپلیکیٹ بل ڈاؤن لوڈ یا پرنٹ کریں",
-        "detailEn": "Click 'Submit' to display your full bill with meter reading image, due date, and pay online or at any bank counter.",
-        "detailUr": "سبمٹ پر کلک کر کے مکمل بل دیکھیں اور آن لائن بینکنگ یا ایزی پیسہ سے ادا کریں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "How to check fesco bill online?",
-        "questionUr": "فیسکو کا بل آن لائن کیسے چیک کریں؟",
-        "answerEn": "To check your FESCO bill online, open bill.pitc.com.pk/fescobill or www.fesco.com.pk. Enter your 14-digit reference number from any previous electricity bill. Click Submit to view your current bill amount, due date, units consumed, and download a printable duplicate bill PDF.",
-        "answerUr": "فیسکو کا بل آن لائن چیک کرنے کے لیے bill.pitc.com.pk/fescobill پر جا کر 14 ہندسوں کا ریفرنس نمبر درج کریں اور سبمٹ کا بٹن دبائیں۔"
-      },
-      {
-        "questionEn": "How to check old fesco bill online?",
-        "questionUr": "فیسکو کا پرانا بل اور 12 ماہ کی ہسٹری آن لائن کیسے چیک کریں؟",
-        "answerEn": "You can check your old FESCO bill and past 12-month payment history directly on the generated duplicate bill PDF. Under the 'Payment History' table on bill.pitc.com.pk/fescobill, FESCO lists the monthly units consumed, billed amounts, and payment status for the preceding 12 billing cycles.",
-        "answerUr": "فیسکو ڈپلیکیٹ بل کے نچلے حصے میں پچھلے 12 مہینوں کی مکمل ہسٹری معہ استعمال شدہ یونٹس اور ادا شدہ رقم درج ہوتی ہے۔"
-      },
-      {
-        "questionEn": "Where is the 14-digit reference number located on a FESCO electricity bill?",
-        "questionUr": "فیسکو بجلی کے بل پر 14 ہندسوں کا ریفرنس نمبر کہاں لکھا ہوتا ہے؟",
-        "answerEn": "The 14-digit reference number is printed in a highlighted box on the top-left corner of your paper bill, directly below the consumer name and above the meter reading table (formatted as two digits batch code, five digits sub-division, and seven digits account number, followed by a letter e.g., 05 13123 1234567 U).",
-        "answerUr": "14 ہندسوں کا ریفرنس نمبر بل کے اوپر بائیں جانب صارف کے نام کے نیچے نمایاں باکس میں لکھا ہوتا ہے۔"
-      },
-      {
-        "questionEn": "What is the fesco bill check karne ka tarika in Roman Urdu?",
-        "questionUr": "فیسکو بل چیک کرنے کا طریقہ کیا ہے؟",
-        "answerEn": "FESCO bill check karne ka tarika nihayat aasan hai: official website bill.pitc.com.pk/fescobill par jayein, apna 14-digit reference number bina space ke darj karein aur 'Submit' par click karein. Aapka mukammal bijli ka bill screen par aa jayega jise aap PDF me download ya print kar sakte hain.",
-        "answerUr": "فیسکو بل چیک کرنے کا طریقہ: آفیشل ویب سائٹ bill.pitc.com.pk/fescobill پر جائیں، اپنا 14 ہندسوں کا ریفرنس نمبر درج کریں اور سبمٹ پر کلک کریں۔"
-      },
-      {
-        "questionEn": "How to pay FESCO online bill via JazzCash or Easypaisa?",
-        "questionUr": "جاز کیش یا ایزی پیسہ سے فیسکو کا بل کیسے ادا کریں؟",
-        "answerEn": "Open your JazzCash or Easypaisa mobile app, tap 'Bill Payment' > 'Electricity' > 'FESCO'. Enter your 14-digit reference number or 1Link Consumer ID. Verify the bill amount and consumer name on the screen, then enter your MPIN to confirm the payment instantly with zero extra surcharge.",
-        "answerUr": "جاز کیش یا ایزی پیسہ ایپ میں بل پیمنٹ > الیکٹرسٹی > فیسکو منتخب کریں، 14 ہندسوں کا ریفرنس نمبر درج کریں اور پن کوڈ لگا کر بل ادا کریں۔"
-      },
-      {
-        "questionEn": "What is the difference between FESCO protected and non-protected consumers?",
-        "questionUr": "فیسکو پروٹیکٹڈ اور نان پروٹیکٹڈ صارفین میں کیا فرق ہے؟",
-        "answerEn": "As of September 2026, a Protected Consumer is a domestic connection that consumed 200 units or less for 6 consecutive months, qualifying for subsidized base tariffs (PKR 7.74 to 10.06/unit). Consuming over 200 units in even a single month converts the connection to Non-Protected status with higher base rates (exceeding PKR 27/unit) plus FPA and QTA surcharges.",
-        "answerUr": "مسلسل 6 ماہ تک 200 یا اس سے کم یونٹ استعمال کرنے والے پروٹیکٹڈ کہلاتے ہیں اور سستا ریٹ پاتے ہیں۔ 200 سے زائد ہونے پر نان پروٹیکٹڈ ٹیرف لاگو ہوتا ہے۔"
-      }
-    ],
-    "contentEn": "## How to Check FESCO Bill Online (Step-by-Step)\nChecking your **FESCO (Faisalabad Electric Supply Company)** electricity bill online in 2026 takes less than 30 seconds through the official PITC gateway:\n\n1. **Visit Official Portal**: Open `bill.pitc.com.pk/fescobill` or `www.fesco.com.pk` in any web browser.\n2. **Input 14-Digit Reference Number**: Type the 14-digit numeric sequence (without spaces or dashes) found on the top-left of any previous electricity bill.\n3. **Submit & Generate Duplicate Bill**: Click the **Submit** button to instantly generate your high-resolution duplicate electricity bill with the exact payable amount, due date, meter reading photograph, and applicable fuel price adjustments.\n4. **Download or Print PDF**: Click **Print Bill** or press `Ctrl + P` to save the document as a PDF for bank counter submission or mobile payment record.\n\n---\n\n## How to Check Old FESCO Bill Online & 12-Month Payment History\nConsumers frequently need to check previous billing records for tax filing, property lease verification, or meter audit disputes.\n\n- **12-Month Historical Table**: Every official duplicate bill generated via `bill.pitc.com.pk/fescobill` contains a standardized **12-Month Consumption & Billing Matrix** on the bottom-right corner.\n- **Data Displayed**: The table details units consumed, total billed amount, payment status, and Fuel Price Adjustment (FPA) charged for each of the past 12 billing cycles.\n- **Yearly Comparison**: By comparing units across winter and summer cycles, households can identify abnormal meter surges or uncredited arrears.\n\n---\n\n## FESCO Bill Check Karne Ka Tarika (Roman Urdu Guide)\nFESCO electricity bill online check karne ka tarika bohot aasan hai:\n- Sab se pehle apne purane bijli ke bill ke upar baayein (left) taraf likha **14-digit reference number** check karein.\n- Official PITC portal `bill.pitc.com.pk/fescobill` open karein aur reference number bina kisi space ke box mein enter karein.\n- 'Submit' par click karte hi aapka **fesco duplicate bill** screen par load ho jayega.\n- Is bill ko aap apne mobile mein PDF format mein save kar sakte hain aur JazzCash, Easypaisa ya banking app ke zariye ghar baithe ada kar sakte hain.\n\n---\n\n## FESCO Quick Facts & Coverage Directory (2026)\n\n| Parameter | Official Specification |\n| :--- | :--- |\n| **Full Entity Name** | FESCO (Faisalabad Electric Supply Company) |\n| **Official Web Portal** | `bill.pitc.com.pk/fescobill` & `www.fesco.com.pk` |\n| **Coverage Area (8 Districts)** | Faisalabad, Sargodha, Jhang, Toba Tek Singh, Chiniot, Mianwali, Bhakkar, Khushab |\n| **Active Consumers** | Over 4.9 Million Residential, Commercial & Industrial Accounts |\n| **Primary Account Identifier** | 14-Digit Reference Number (e.g. `05 13123 1234567 U`) |\n| **Customer ID Length** | 10 Numeric Digits |\n| **Central 24/7 Helpline** | Dial **118** or **0800-66554** (SMS: **8118**) |\n| **Online Verification Status** | As of September 2026, verified and fully operational |\n\n---\n\n## How to Pay FESCO Online Bill via Banking Apps & JazzCash\nAfter performing your **fesco online bill check**, pay instantly using any of these digital payment channels:\n\n### 1. Mobile Banking Apps (HBL, Meezan, Alfalah, UBL, MCB)\n- Sign in to your mobile banking application and navigate to **Bill Payments** > **Electricity**.\n- Select **FESCO** as the billing company.\n- Enter your **14-digit Reference Number** or **1Link Consumer Number**.\n- Verify the consumer name and exact billed amount, then tap **Confirm Payment**.\n\n### 2. JazzCash & Easypaisa Mobile Wallets\n- Open the JazzCash or Easypaisa app and select **Pay Bills** > **Electricity** > **FESCO**.\n- Enter your 14-digit reference number.\n- Authorize with your 4-digit MPIN. The transaction generates an instant digital receipt with a NADRA/1Link transaction ID.\n\n---\n\n## FESCO Electricity Bill Calculation & NEPRA Tariff Slabs\nAs of September 2026, domestic electricity bills in the FESCO distribution region are calculated under the following NEPRA-notified slab rates:\n\n- **Protected Slabs (Consistent ≤200 Units for 6 Months)**:\n  - 1 – 100 Units: PKR 7.74 / unit (Govt Subsidized)\n  - 101 – 200 Units: PKR 10.06 / unit (Govt Subsidized)\n- **Non-Protected Slabs**:\n  - 1 – 100 Units: PKR 16.48 / unit\n  - 101 – 200 Units: PKR 22.95 / unit\n  - 201 – 300 Units: PKR 27.14 / unit (+ PKR 200 Fixed Charge)\n  - 301 – 700 Units: PKR 35.50 – 41.50 / unit (+ PKR 400–800 Fixed Charge)\n  - Above 700 Units: PKR 48.84 / unit (+ PKR 1,000 Fixed Charge)\n- **Additional Statutory Taxes**: Standard 18% General Sales Tax (GST), Fuel Price Adjustment (FPA), Quarterly Tariff Adjustment (QTA), and PTV Fee (PKR 35).",
-    "contentUr": "## فیصل آباد الیکٹرک سپلائی کمپنی (FESCO) گائیڈ 2026\nفیسکو فیصل آباد، سرگودھا، جھنگ، ٹوبہ ٹیک سنگھ، چنیوٹ، میانوالی، بھکر اور خوشاب میں بجلی فراہم کرتی ہے۔",
-    "relatedSlugs": [
-      "/bills/lesco-bill-check-online",
-      "/bills/gepco-bill-check-online",
-      "/bills/sui-gas-bill-check-online",
-      "/bills/winter-gas-load-shedding-schedule-sngpl-ssgc-2026-27",
-      "/bills/electricity-bill-installment-guide"
-    ]
+      "feeStructure": [
+          {
+              "serviceEn": "FESCO Online Bill Check & PDF Download",
+              "serviceUr": "فیسکو آن لائن بل چیک اور پی ڈی ایف",
+              "normal": "100% FREE",
+              "urgent": "Instant PDF",
+              "executive": "PITC Official Portal",
+              "validity": "Monthly"
+          },
+          {
+              "serviceEn": "FESCO 24/7 Helpline",
+              "serviceUr": "فیسکو ہیلپ لائن نمبر",
+              "normal": "Dial 118 / 0800-66554",
+              "urgent": "SMS 8118",
+              "executive": "Customer Care Center",
+              "validity": "24/7"
+          }
+      ],
+      "steps": [
+          {
+              "stepNumber": 1,
+              "titleEn": "Locate Your 14-Digit Reference Number",
+              "titleUr": "پرانے بل سے 14 ہندسوں کا ریفرنس نمبر دیکھیں",
+              "detailEn": "Find the 14-digit reference number printed at the top-left corner of any previous FESCO paper bill (e.g. 05 13123 1234567 U).",
+              "detailUr": "اپنے کسی بھی پرانے بل کے اوپر بائیں جانب لکھا ہوا 14 ہندسوں کا ریفرنس نمبر تلاش کریں۔"
+          },
+          {
+              "stepNumber": 2,
+              "titleEn": "Open Official FESCO Web Bill Portal",
+              "titleUr": "آفیشل فیسکو ویب بل پورٹل کھولیں",
+              "detailEn": "Visit bill.pitc.com.pk/fescobill directly in your browser or use the Pakistan Info Hub utility bill directory.",
+              "detailUr": "براؤزر میں آفیشل پورٹل bill.pitc.com.pk/fescobill کھولیں۔"
+          },
+          {
+              "stepNumber": 3,
+              "titleEn": "Enter Reference Number or Consumer ID",
+              "titleUr": "ریفرنس نمبر یا کنزیومر آئی ڈی درج کریں",
+              "detailEn": "Type your 14-digit reference number without spaces. Alternatively, enter your 10-digit Customer ID.",
+              "detailUr": "بغیر اسپیس کے 14 ہندسوں کا ریفرنس نمبر یا 10 ہندسوں کی کنزیومر آئی ڈی درج کریں۔"
+          },
+          {
+              "stepNumber": 4,
+              "titleEn": "Download & Print Duplicate Bill",
+              "titleUr": "ڈپلیکیٹ بل ڈاؤن لوڈ یا پرنٹ کریں",
+              "detailEn": "Click 'Submit' to display your full bill with meter reading image, due date, and pay online or at any bank counter.",
+              "detailUr": "سبمٹ پر کلک کر کے مکمل بل دیکھیں اور آن لائن بینکنگ یا ایزی پیسہ سے ادا کریں۔"
+          }
+      ],
+      "faqs": [
+          {
+              "questionEn": "How to check fesco bill online?",
+              "questionUr": "فیسکو کا بل آن لائن کیسے چیک کریں؟",
+              "answerEn": "To check your FESCO bill online, open bill.pitc.com.pk/fescobill or www.fesco.com.pk. Enter your 14-digit reference number from any previous electricity bill. Click Submit to view your current bill amount, due date, units consumed, and download a printable duplicate bill PDF.",
+              "answerUr": "فیسکو کا بل آن لائن چیک کرنے کے لیے bill.pitc.com.pk/fescobill پر جا کر 14 ہندسوں کا ریفرنس نمبر درج کریں اور سبمٹ کا بٹن دبائیں۔"
+          },
+          {
+              "questionEn": "How to check old fesco bill online?",
+              "questionUr": "فیسکو کا پرانا بل اور 12 ماہ کی ہسٹری آن لائن کیسے چیک کریں؟",
+              "answerEn": "You can check your old FESCO bill and past 12-month payment history directly on the generated duplicate bill PDF. Under the 'Payment History' table on bill.pitc.com.pk/fescobill, FESCO lists the monthly units consumed, billed amounts, and payment status for the preceding 12 billing cycles.",
+              "answerUr": "فیسکو ڈپلیکیٹ بل کے نچلے حصے میں پچھلے 12 مہینوں کی مکمل ہسٹری معہ استعمال شدہ یونٹس اور ادا شدہ رقم درج ہوتی ہے۔"
+          },
+          {
+              "questionEn": "Where is the 14-digit reference number located on a FESCO electricity bill?",
+              "questionUr": "فیسکو بجلی کے بل پر 14 ہندسوں کا ریفرنس نمبر کہاں لکھا ہوتا ہے؟",
+              "answerEn": "The 14-digit reference number is printed in a highlighted box on the top-left corner of your paper bill, directly below the consumer name and above the meter reading table (formatted as two digits batch code, five digits sub-division, and seven digits account number, followed by a letter e.g., 05 13123 1234567 U).",
+              "answerUr": "14 ہندسوں کا ریفرنس نمبر بل کے اوپر بائیں جانب صارف کے نام کے نیچے نمایاں باکس میں لکھا ہوتا ہے۔"
+          },
+          {
+              "questionEn": "What is the fesco bill check karne ka tarika in Roman Urdu?",
+              "questionUr": "فیسکو بل چیک کرنے کا طریقہ کیا ہے؟",
+              "answerEn": "FESCO bill check karne ka tarika nihayat aasan hai: official website bill.pitc.com.pk/fescobill par jayein, apna 14-digit reference number bina space ke darj karein aur 'Submit' par click karein. Aapka mukammal bijli ka bill screen par aa jayega jise aap PDF me download ya print kar sakte hain.",
+              "answerUr": "فیسکو بل چیک کرنے کا طریقہ: آفیشل ویب سائٹ bill.pitc.com.pk/fescobill پر جائیں، اپنا 14 ہندسوں کا ریفرنس نمبر درج کریں اور سبمٹ پر کلک کریں۔"
+          },
+          {
+              "questionEn": "How to pay FESCO online bill via JazzCash or Easypaisa?",
+              "questionUr": "جاز کیش یا ایزی پیسہ سے فیسکو کا بل کیسے ادا کریں؟",
+              "answerEn": "Open your JazzCash or Easypaisa mobile app, tap 'Bill Payment' > 'Electricity' > 'FESCO'. Enter your 14-digit reference number or 1Link Consumer ID. Verify the bill amount and consumer name on the screen, then enter your MPIN to confirm the payment instantly with zero extra surcharge.",
+              "answerUr": "جاز کیش یا ایزی پیسہ ایپ میں بل پیمنٹ > الیکٹرسٹی > فیسکو منتخب کریں، 14 ہندسوں کا ریفرنس نمبر درج کریں اور پن کوڈ لگا کر بل ادا کریں۔"
+          },
+          {
+              "questionEn": "What is the difference between FESCO protected and non-protected consumers?",
+              "questionUr": "فیسکو پروٹیکٹڈ اور نان پروٹیکٹڈ صارفین میں کیا فرق ہے؟",
+              "answerEn": "As of September 2026, a Protected Consumer is a domestic connection that consumed 200 units or less for 6 consecutive months, qualifying for subsidized base tariffs (PKR 7.74 to 10.06/unit). Consuming over 200 units in even a single month converts the connection to Non-Protected status with higher base rates (exceeding PKR 27/unit) plus FPA and QTA surcharges.",
+              "answerUr": "مسلسل 6 ماہ تک 200 یا اس سے کم یونٹ استعمال کرنے والے پروٹیکٹڈ کہلاتے ہیں اور سستا ریٹ پاتے ہیں۔ 200 سے زائد ہونے پر نان پروٹیکٹڈ ٹیرف لاگو ہوتا ہے۔"
+          }
+      ],
+      "contentEn": "## How to Check FESCO Bill Online (Step-by-Step)\nChecking your **FESCO (Faisalabad Electric Supply Company)** electricity bill online in 2026 takes less than 30 seconds through the official PITC gateway:\n\n1. **Visit Official Portal**: Open `bill.pitc.com.pk/fescobill` or `www.fesco.com.pk` in any web browser.\n2. **Input 14-Digit Reference Number**: Type the 14-digit numeric sequence (without spaces or dashes) found on the top-left of any previous electricity bill.\n3. **Submit & Generate Duplicate Bill**: Click the **Submit** button to instantly generate your high-resolution duplicate electricity bill with the exact payable amount, due date, meter reading photograph, and applicable fuel price adjustments.\n4. **Download or Print PDF**: Click **Print Bill** or press `Ctrl + P` to save the document as a PDF for bank counter submission or mobile payment record.\n\n---\n\n## How to Check Old FESCO Bill Online & 12-Month Payment History\nConsumers frequently need to check previous billing records for tax filing, property lease verification, or meter audit disputes.\n\n- **12-Month Historical Table**: Every official duplicate bill generated via `bill.pitc.com.pk/fescobill` contains a standardized **12-Month Consumption & Billing Matrix** on the bottom-right corner.\n- **Data Displayed**: The table details units consumed, total billed amount, payment status, and Fuel Price Adjustment (FPA) charged for each of the past 12 billing cycles.\n- **Yearly Comparison**: By comparing units across winter and summer cycles, households can identify abnormal meter surges or uncredited arrears.\n\n---\n\n## FESCO Bill Check Karne Ka Tarika (Roman Urdu Guide)\nFESCO electricity bill online check karne ka tarika bohot aasan hai:\n- Sab se pehle apne purane bijli ke bill ke upar baayein (left) taraf likha **14-digit reference number** check karein.\n- Official PITC portal `bill.pitc.com.pk/fescobill` open karein aur reference number bina kisi space ke box mein enter karein.\n- 'Submit' par click karte hi aapka **fesco duplicate bill** screen par load ho jayega.\n- Is bill ko aap apne mobile mein PDF format mein save kar sakte hain aur JazzCash, Easypaisa ya banking app ke zariye ghar baithe ada kar sakte hain.\n\n---\n\n## FESCO Quick Facts & Coverage Directory (2026)\n\n| Parameter | Official Specification |\n| :--- | :--- |\n| **Full Entity Name** | FESCO (Faisalabad Electric Supply Company) |\n| **Official Web Portal** | `bill.pitc.com.pk/fescobill` & `www.fesco.com.pk` |\n| **Coverage Area (8 Districts)** | Faisalabad, Sargodha, Jhang, Toba Tek Singh, Chiniot, Mianwali, Bhakkar, Khushab |\n| **Active Consumers** | Over 4.9 Million Residential, Commercial & Industrial Accounts |\n| **Primary Account Identifier** | 14-Digit Reference Number (e.g. `05 13123 1234567 U`) |\n| **Customer ID Length** | 10 Numeric Digits |\n| **Central 24/7 Helpline** | Dial **118** or **0800-66554** (SMS: **8118**) |\n| **Online Verification Status** | As of September 2026, verified and fully operational |\n\n---\n\n## How to Pay FESCO Online Bill via Banking Apps & JazzCash\nAfter performing your **fesco online bill check**, pay instantly using any of these digital payment channels:\n\n### 1. Mobile Banking Apps (HBL, Meezan, Alfalah, UBL, MCB)\n- Sign in to your mobile banking application and navigate to **Bill Payments** > **Electricity**.\n- Select **FESCO** as the billing company.\n- Enter your **14-digit Reference Number** or **1Link Consumer Number**.\n- Verify the consumer name and exact billed amount, then tap **Confirm Payment**.\n\n### 2. JazzCash & Easypaisa Mobile Wallets\n- Open the JazzCash or Easypaisa app and select **Pay Bills** > **Electricity** > **FESCO**.\n- Enter your 14-digit reference number.\n- Authorize with your 4-digit MPIN. The transaction generates an instant digital receipt with a NADRA/1Link transaction ID.\n\n---\n\n## FESCO Electricity Bill Calculation & NEPRA Tariff Slabs\nAs of September 2026, domestic electricity bills in the FESCO distribution region are calculated under the following NEPRA-notified slab rates:\n\n- **Protected Slabs (Consistent ≤200 Units for 6 Months)**:\n  - 1 – 100 Units: PKR 7.74 / unit (Govt Subsidized)\n  - 101 – 200 Units: PKR 10.06 / unit (Govt Subsidized)\n- **Non-Protected Slabs**:\n  - 1 – 100 Units: PKR 16.48 / unit\n  - 101 – 200 Units: PKR 22.95 / unit\n  - 201 – 300 Units: PKR 27.14 / unit (+ PKR 200 Fixed Charge)\n  - 301 – 700 Units: PKR 35.50 – 41.50 / unit (+ PKR 400–800 Fixed Charge)\n  - Above 700 Units: PKR 48.84 / unit (+ PKR 1,000 Fixed Charge)\n- **Additional Statutory Taxes**: Standard 18% General Sales Tax (GST), Fuel Price Adjustment (FPA), Quarterly Tariff Adjustment (QTA), and PTV Fee (PKR 35).\n\n> **Official Portal Note & Look-Alike Warning:** PakistanInfoHub does **not** fetch, scrape, or store live utility bills on our own servers—we guide you directly to the verified official portal. Beware of look-alike websites mimicking DISCO or Sui Gas domains that inject pop-up ads or collect reference numbers; always confirm the URL ends in `.gov.pk`, `pitc.com.pk`, or `sngpl.com.pk`.",
+      "contentUr": "## فیصل آباد الیکٹرک سپلائی کمپنی (FESCO) گائیڈ 2026\nفیسکو فیصل آباد، سرگودھا، جھنگ، ٹوبہ ٹیک سنگھ، چنیوٹ، میانوالی، بھکر اور خوشاب میں بجلی فراہم کرتی ہے۔",
+      "relatedSlugs": [
+          "/bills/lesco-bill-check-online",
+          "/bills/gepco-bill-check-online",
+          "/bills/sui-gas-bill-check-online",
+          "/bills/winter-gas-load-shedding-schedule-sngpl-ssgc-2026-27",
+          "/bills/electricity-bill-installment-guide"
+      ]
   },
   "mepco-bill-check-online": {
     "slug": "mepco-bill-check-online",
@@ -3955,116 +3955,101 @@ export const ARTICLES: Record<string, Article> = {
     ]
   },
   "nicop-apply-online": {
-    "slug": "nicop-apply-online",
-    "fullPath": "/nadra/nicop-apply-online",
-    "categoryId": "nadra",
-    "titleEn": "NADRA NICOP Apply Online 2026: Overseas Pakistani Card Fees & Process",
-    "titleUr": "نائیکوپ (NICOP) آن لائن درخواست اور فیس 2026 (سمندر پار پاکستانی)",
-    "metaDescriptionEn": "Complete online NICOP application guide for overseas Pakistanis and dual nationals. Verified Zone A & Zone B country fee tables, online Pak-ID steps, and visa-free travel benefits.",
-    "metaDescriptionUr": "سمندر پار اور دوہری شہریت کے حامل پاکستانیوں کے لیے نائیکوپ آن لائن اپلائی کی گائیڈ۔ زون اے اور زون بی فیس ریٹس ($20-$79)، طریقہ کار اور ویزا فری آمد کے فوائد۔",
-    "directAnswerEn": "National Identity Card for Overseas Pakistanis (NICOP) is issued to Pakistani citizens residing abroad or holding dual nationality. Apply 100% online via id.nadra.gov.pk. NICOP allows visa-free entry into Pakistan and full civil rights. Fees depend on country zone: Zone A (USA, UK, Canada, Europe) costs $39 (Normal), $57 (Urgent), $75 (Executive); Zone B (Middle East, GCC) costs $20 (Normal), $30 (Urgent), $40 (Executive).",
-    "directAnswerUr": "نائیکوپ (NICOP) سمندر پار پاکستانیوں اور دوہری شہریت رکھنے والوں کے لیے ویزا فری پاکستان آمد کی سند ہے۔ آن لائن id.nadra.gov.pk سے اپلائی کریں۔ زون اے (امریکہ، برطانیہ، یورپ) فیس 39 سے 75 ڈالر اور زون بی (عرب ممالک) فیس 20 سے 40 ڈالر ہے۔",
-    "lastVerified": "September 6, 2026",
-    "officialSource": {
-      "name": "NADRA Overseas Services Portal",
-      "url": "https://id.nadra.gov.pk/e-nicop/"
-    },
-    "author": {
-      "name": "Editorial Team",
-      "role": "Overseas Affairs Desk"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "NICOP Zone A (USA, UK, Canada, EU, Australia)",
-        "serviceUr": "نائیکوپ زون A (امریکہ، برطانیہ، یورپ)",
-        "normal": "$39 USD",
-        "urgent": "$57 USD",
-        "executive": "$75 USD"
+      "slug": "nicop-apply-online",
+      "fullPath": "/nadra/nicop-apply-online",
+      "categoryId": "nadra",
+      "titleEn": "NADRA NICOP Apply Online 2026: Overseas Pakistani Card Fees & Process",
+      "titleUr": "نائیکوپ (NICOP) آن لائن درخواست اور فیس 2026 (سمندر پار پاکستانی)",
+      "metaDescriptionEn": "Complete online NICOP application guide for overseas Pakistanis and dual nationals. Verified Zone A & Zone B country fee tables, online Pak-ID steps, and visa-free travel benefits.",
+      "metaDescriptionUr": "سمندر پار اور دوہری شہریت کے حامل پاکستانیوں کے لیے نائیکوپ آن لائن اپلائی کی گائیڈ۔ زون اے اور زون بی فیس ریٹس ($20-$79)، طریقہ کار اور ویزا فری آمد کے فوائد۔",
+      "directAnswerEn": "National Identity Card for Overseas Pakistanis (NICOP) is issued to Pakistani citizens residing abroad or holding dual nationality. Apply 100% online via id.nadra.gov.pk. NICOP allows visa-free entry into Pakistan and full civil rights. Fees depend on country zone: Zone A (USA, UK, Canada, Europe) costs $39 (Normal), $57 (Urgent), $75 (Executive); Zone B (Middle East, GCC) costs $20 (Normal), $30 (Urgent), $40 (Executive).",
+      "directAnswerUr": "نائیکوپ (NICOP) سمندر پار پاکستانیوں اور دوہری شہریت رکھنے والوں کے لیے ویزا فری پاکستان آمد کی سند ہے۔ آن لائن id.nadra.gov.pk سے اپلائی کریں۔ زون اے (امریکہ، برطانیہ، یورپ) فیس 39 سے 75 ڈالر اور زون بی (عرب ممالک) فیس 20 سے 40 ڈالر ہے۔",
+      "lastVerified": "September 6, 2026",
+      "officialSource": {
+          "name": "NADRA Overseas Services Portal",
+          "url": "https://id.nadra.gov.pk/e-nicop/"
       },
-      {
-        "serviceEn": "NICOP Zone B (Saudi Arabia, UAE, GCC, Asia)",
-        "serviceUr": "نائیکوپ زون B (سعودی عرب، امارات، گلف)",
-        "normal": "$20 USD",
-        "urgent": "$30 USD",
-        "executive": "$40 USD"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Create Account on Pak-ID Portal",
-        "titleUr": "پاک آئی ڈی ویب پورٹل پر اکاؤنٹ بنائیں",
-        "detailEn": "Visit id.nadra.gov.pk and create a new user account using your valid international email and mobile number.",
-        "detailUr": "id.nadra.gov.pk پر جا کر اپنی ایمیل سے نیا اکاؤنٹ بنائیں۔"
+      "author": {
+          "name": "Editorial Team",
+          "role": "Overseas Affairs Desk"
       },
-      {
-        "stepNumber": 2,
-        "titleEn": "Select NICOP Category & Country Zone",
-        "titleUr": "نائیکوپ کیٹیگری اور اپنا ملک منتخب کریں",
-        "detailEn": "Choose \"NICOP New\" or \"NICOP Renewal\". Select your country of residence (Zone A or Zone B) to display correct fee structure.",
-        "detailUr": "نائیکوپ کا انتخاب کر کے اپنے رہائشی ملک کا زون منتخب کریں۔"
-      },
-      {
-        "stepNumber": 3,
-        "titleEn": "Upload Supporting Documents",
-        "titleUr": "ضروری دستاویزات اپلوڈ کریں",
-        "detailEn": "Upload clean scans of your foreign passport, resident visa/Iqama/work permit, existing CNIC/B-Form, and white background photo.",
-        "detailUr": "غیر ملکی پاسپورٹ، اقامہ، پرانا شناختی کارڈ اور تصویر اپلوڈ کریں۔"
-      },
-      {
-        "stepNumber": 4,
-        "titleEn": "Biometric Form Download & Upload",
-        "titleUr": "بایومیٹرک فارم پرنٹ اور اپلوڈ کریں",
-        "detailEn": "Download the generated biometric fingerprint form, stamp your 4 fingerprints with dark ink, scan at 600 DPI resolution, and re-upload to the portal.",
-        "detailUr": "بایومیٹرک فارم پرنٹ کر کے انگوٹھے کا نشان لگائیں اور سکین کر کے اپلوڈ کریں۔"
-      },
-      {
-        "stepNumber": 5,
-        "titleEn": "Pay Fee via Credit/Debit Card",
-        "titleUr": "انٹرنیشنل کریڈٹ کارڈ سے فیس ادا کریں",
-        "detailEn": "Pay the fee in USD using Visa or Mastercard. Track international courier delivery straight to your overseas residence address.",
-        "detailUr": "ویزہ یا ماسٹر کارڈ سے ڈالر میں فیس ادا کریں اور ہوم ڈلیوری حاصل کریں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "Do foreign-born children of Pakistani parents qualify for NICOP?",
-        "questionUr": "کیا بیرون ملک پیدا ہونے والے پاکستانی بچوں کا نائیکوپ بن سکتا ہے؟",
-        "answerEn": "Yes! Children born abroad to at least one Pakistani parent holding a valid CNIC/NICOP are fully eligible for NICOP. You will need the child's foreign birth certificate attested by the relevant Embassy/Consulate.",
-        "answerUr": "جی ہاں، اگر والد یا والدہ میں سے کسی ایک کے پاس پاکستانی شناختی کارڈ ہو تو بیرون ملک پیدا ہونے والے بچوں کا نائیکوپ بن سکتا ہے۔"
-      },
-      {
-        "questionEn": "Can I travel to Pakistan using a valid NICOP without a Pakistani visa?",
-        "questionUr": "کیا نائیکوپ کے ہوتے ہوئے پاکستان کے ویزے کی ضرورت ہوتی ہے؟",
-        "answerEn": "No Pakistani visa is needed! Holding an active NICOP alongside your foreign passport entitles you to unlimited visa-free entry, exit, and stay in Pakistan.",
-        "answerUr": "نائیکوپ ہولڈرز کو غیر ملکی پاسپورٹ پر پاکستان آنے کے لیے ویزے کی ضرورت نہیں ہوتی۔"
-      },
-      {
-        "questionEn": "What is the difference between Country Zone A and Zone B?",
-        "questionUr": "زون اے اور زون بی میں کیا فرق ہے؟",
-        "answerEn": "Zone A comprises Western high-income nations (USA, UK, Canada, European Union, Australia, NZ). Zone B comprises GCC/Middle Eastern countries (Saudi Arabia, UAE, Qatar, Oman, Kuwait) and developing Asian nations with subsidized lower fee tariffs.",
-        "answerUr": "زون اے میں مغربی ممالک (امریکہ، برطانیہ، یورپ) اور زون بی میں عرب ممالک (سعودی عرب، امارات) شامل ہیں۔"
-      },
-      {
-        "questionEn": "Can NICOP holders open bank accounts in Pakistan?",
-        "questionUr": "کیا نائیکوپ ہولڈرز پاکستان میں بینک اکاؤنٹ کھول سکتے ہیں؟",
-        "answerEn": "Yes. NICOP holders can open regular commercial bank accounts and specialized **Roshan Digital Accounts (RDA)** for foreign currency and PKR investment in stocks, Naya Pakistan Certificates, and real estate.",
-        "answerUr": "جی ہاں، نائیکوپ ہولڈرز روشن ڈیجیٹل اکاؤنٹ (RDA) اور تمام پاکستانی بینکوں میں اکاؤنٹس کھول سکتے ہیں۔"
-      },
-      {
-        "questionEn": "How long does international courier delivery take for NICOP?",
-        "questionUr": "نائیکوپ کی بین الاقوامی ہوم ڈلیوری میں کتنا وقت لگتا ہے؟",
-        "answerEn": "Executive processing delivers in 7-10 working days via DHL/FedEx; Urgent processing takes 15-20 working days; Normal processing takes 30-45 working days.",
-        "answerUr": "ایگزیکٹو درخواست کا نائیکوپ 7 تا 10 دنوں میں ڈی ایچ ایل سے آپ کے غیر ملکی پتے پر پہنچ جاتا ہے۔"
-      }
-    ],
-    "contentEn": "For millions of overseas Pakistanis living in Saudi Arabia, UAE, UK, USA, Canada, and Europe, the **National Identity Card for Overseas Pakistanis (NICOP)** is the ultimate identity bridge connecting them to their homeland.\n\nIssued under the NADRA Ordinance, NICOP guarantees dual nationals and expatriates visa-free entry into Pakistan, complete property inheritance rights, and seamless access to banking services.\n\n## Core Privileges of Holding a Valid NICOP\n\n- **Visa-Free Entry to Pakistan**: Travel to any airport in Pakistan using your foreign passport paired with your valid NICOP card.\n- **Property Ownership & Legal Transactions**: Full right to purchase, register, sell, and inherit land and houses across Pakistan.\n- **Roshan Digital Banking (RDA)**: Open zero-tax foreign currency and PKR bank accounts remotely.\n\n## Country Zone Classification & Fee Matrix 2026\n\nNADRA categorizes residence countries into two primary zones:\n\n| Country Classification Zone | Normal Fee | Urgent Fee | Executive Fee |\n| :--- | :--- | :--- | :--- |\n| **Zone A** (USA, UK, Canada, EU, Australia, NZ) | **$39 USD** | **$57 USD** | **$75 USD** |\n| **Zone B** (Saudi Arabia, UAE, Qatar, Oman, GCC, Asia) | **$20 USD** | **$30 USD** | **$40 USD** |\n\n*Official foreign currency tariffs confirmed via [NADRA Pak-ID Portal](https://id.nadra.gov.pk/).*",
-    "contentUr": "سمندر پار پاکستانیوں کے لیے **نائیکوپ (NICOP)** ایک اہم ترین قومی شناختی سند ہے جو دوہری شہریت کے حامل شہریوں کو پاکستان میں تمام حقوق فراہم کرتی ہے۔\n\n## نائیکوپ کے اہم فوائد\n- **ویزا فری داخلہ**: غیر ملکی پاسپورٹ کے ساتھ نائیکوپ پر بغیر ویزا پاکستان سفر کریں۔\n- **جائیداد کی خرید و فروخت**: پاکستان میں زمین اور جائیداد اپنے نام منتقل کروانے کا حق۔\n- **روشن ڈیجیٹل اکاؤنٹ**: بیرون ملک سے پاکستانی بینکوں میں ڈالر اور روپے کے اکاؤنٹس۔\n\n## زون فیس شیڈول 2026\n- **زون A** (امریکہ، برطانیہ، یورپ): نارمل $39، ارجنٹ $57، ایگزیکٹو $75 ڈالر\n- **زون B** (سعودی عرب، امارات، عرب ممالک): نارمل $20، ارجنٹ $30، ایگزیکٹو $40 ڈالر",
-    "relatedSlugs": [
-      "/nadra/nadra-card-fee",
-      "/nadra/card-renewal-online",
-      "/nadra/cnic-kaise-banaye"
-    ]
+      "feeStructure": [],
+      "steps": [
+          {
+              "stepNumber": 1,
+              "titleEn": "Create Account on Pak-ID Portal",
+              "titleUr": "پاک آئی ڈی ویب پورٹل پر اکاؤنٹ بنائیں",
+              "detailEn": "Visit id.nadra.gov.pk and create a new user account using your valid international email and mobile number.",
+              "detailUr": "id.nadra.gov.pk پر جا کر اپنی ایمیل سے نیا اکاؤنٹ بنائیں۔"
+          },
+          {
+              "stepNumber": 2,
+              "titleEn": "Select NICOP Category & Country Zone",
+              "titleUr": "نائیکوپ کیٹیگری اور اپنا ملک منتخب کریں",
+              "detailEn": "Choose \"NICOP New\" or \"NICOP Renewal\". Select your country of residence (Zone A or Zone B) to display correct fee structure.",
+              "detailUr": "نائیکوپ کا انتخاب کر کے اپنے رہائشی ملک کا زون منتخب کریں۔"
+          },
+          {
+              "stepNumber": 3,
+              "titleEn": "Upload Supporting Documents",
+              "titleUr": "ضروری دستاویزات اپلوڈ کریں",
+              "detailEn": "Upload clean scans of your foreign passport, resident visa/Iqama/work permit, existing CNIC/B-Form, and white background photo.",
+              "detailUr": "غیر ملکی پاسپورٹ، اقامہ، پرانا شناختی کارڈ اور تصویر اپلوڈ کریں۔"
+          },
+          {
+              "stepNumber": 4,
+              "titleEn": "Biometric Form Download & Upload",
+              "titleUr": "بایومیٹرک فارم پرنٹ اور اپلوڈ کریں",
+              "detailEn": "Download the generated biometric fingerprint form, stamp your 4 fingerprints with dark ink, scan at 600 DPI resolution, and re-upload to the portal.",
+              "detailUr": "بایومیٹرک فارم پرنٹ کر کے انگوٹھے کا نشان لگائیں اور سکین کر کے اپلوڈ کریں۔"
+          },
+          {
+              "stepNumber": 5,
+              "titleEn": "Pay Fee via Credit/Debit Card",
+              "titleUr": "انٹرنیشنل کریڈٹ کارڈ سے فیس ادا کریں",
+              "detailEn": "Pay the fee in USD using Visa or Mastercard. Track international courier delivery straight to your overseas residence address.",
+              "detailUr": "ویزہ یا ماسٹر کارڈ سے ڈالر میں فیس ادا کریں اور ہوم ڈلیوری حاصل کریں۔"
+          }
+      ],
+      "faqs": [
+          {
+              "questionEn": "Do foreign-born children of Pakistani parents qualify for NICOP?",
+              "questionUr": "کیا بیرون ملک پیدا ہونے والے پاکستانی بچوں کا نائیکوپ بن سکتا ہے؟",
+              "answerEn": "Yes! Children born abroad to at least one Pakistani parent holding a valid CNIC/NICOP are fully eligible for NICOP. You will need the child's foreign birth certificate attested by the relevant Embassy/Consulate.",
+              "answerUr": "جی ہاں، اگر والد یا والدہ میں سے کسی ایک کے پاس پاکستانی شناختی کارڈ ہو تو بیرون ملک پیدا ہونے والے بچوں کا نائیکوپ بن سکتا ہے۔"
+          },
+          {
+              "questionEn": "Can I travel to Pakistan using a valid NICOP without a Pakistani visa?",
+              "questionUr": "کیا نائیکوپ کے ہوتے ہوئے پاکستان کے ویزے کی ضرورت ہوتی ہے؟",
+              "answerEn": "No Pakistani visa is needed! Holding an active NICOP alongside your foreign passport entitles you to unlimited visa-free entry, exit, and stay in Pakistan.",
+              "answerUr": "نائیکوپ ہولڈرز کو غیر ملکی پاسپورٹ پر پاکستان آنے کے لیے ویزے کی ضرورت نہیں ہوتی۔"
+          },
+          {
+              "questionEn": "What is the difference between Country Zone A and Zone B?",
+              "questionUr": "زون اے اور زون بی میں کیا فرق ہے؟",
+              "answerEn": "Zone A comprises Western high-income nations (USA, UK, Canada, European Union, Australia, NZ). Zone B comprises GCC/Middle Eastern countries (Saudi Arabia, UAE, Qatar, Oman, Kuwait) and developing Asian nations with subsidized lower fee tariffs.",
+              "answerUr": "زون اے میں مغربی ممالک (امریکہ، برطانیہ، یورپ) اور زون بی میں عرب ممالک (سعودی عرب، امارات) شامل ہیں۔"
+          },
+          {
+              "questionEn": "Can NICOP holders open bank accounts in Pakistan?",
+              "questionUr": "کیا نائیکوپ ہولڈرز پاکستان میں بینک اکاؤنٹ کھول سکتے ہیں؟",
+              "answerEn": "Yes. NICOP holders can open regular commercial bank accounts and specialized **Roshan Digital Accounts (RDA)** for foreign currency and PKR investment in stocks, Naya Pakistan Certificates, and real estate.",
+              "answerUr": "جی ہاں، نائیکوپ ہولڈرز روشن ڈیجیٹل اکاؤنٹ (RDA) اور تمام پاکستانی بینکوں میں اکاؤنٹس کھول سکتے ہیں۔"
+          },
+          {
+              "questionEn": "How long does international courier delivery take for NICOP?",
+              "questionUr": "نائیکوپ کی بین الاقوامی ہوم ڈلیوری میں کتنا وقت لگتا ہے؟",
+              "answerEn": "Executive processing delivers in 7-10 working days via DHL/FedEx; Urgent processing takes 15-20 working days; Normal processing takes 30-45 working days.",
+              "answerUr": "ایگزیکٹو درخواست کا نائیکوپ 7 تا 10 دنوں میں ڈی ایچ ایل سے آپ کے غیر ملکی پتے پر پہنچ جاتا ہے۔"
+          }
+      ],
+      "contentEn": "For millions of overseas Pakistanis living in Saudi Arabia, UAE, UK, USA, Canada, and Europe, the **National Identity Card for Overseas Pakistanis (NICOP)** is the ultimate identity bridge connecting them to their homeland.\n\nIssued under the NADRA Ordinance, NICOP guarantees dual nationals and expatriates visa-free entry into Pakistan, complete property inheritance rights, and seamless access to banking services.\n\n## Core Privileges of Holding a Valid NICOP\n\n- **Visa-Free Entry to Pakistan**: Travel to any airport in Pakistan using your foreign passport paired with your valid NICOP card.\n- **Property Ownership & Legal Transactions**: Full right to purchase, register, sell, and inherit land and houses across Pakistan.\n- **Roshan Digital Banking (RDA)**: Open zero-tax foreign currency and PKR bank accounts remotely.\n\n## Country Zone Classification & Fee Matrix 2026\n\nNADRA categorizes residence countries into two primary zones:\n\n| Country Classification Zone | Normal Fee | Urgent Fee | Executive Fee |\n| :--- | :--- | :--- | :--- |\n\n*Official foreign currency tariffs confirmed via [NADRA Pak-ID Portal](https://id.nadra.gov.pk/).*\n\n### NICOP Fees (Zone A & Zone B)\n\nFor the complete, current Normal, Urgent, and Executive USD fee schedule by country zone, see our dedicated [NADRA NICOP Fee Calculator & Zone A/B Schedule](/nadra/nicop-fee-calculator).",
+      "contentUr": "سمندر پار پاکستانیوں کے لیے **نائیکوپ (NICOP)** ایک اہم ترین قومی شناختی سند ہے جو دوہری شہریت کے حامل شہریوں کو پاکستان میں تمام حقوق فراہم کرتی ہے۔\n\n## نائیکوپ کے اہم فوائد\n- **ویزا فری داخلہ**: غیر ملکی پاسپورٹ کے ساتھ نائیکوپ پر بغیر ویزا پاکستان سفر کریں۔\n- **جائیداد کی خرید و فروخت**: پاکستان میں زمین اور جائیداد اپنے نام منتقل کروانے کا حق۔\n- **روشن ڈیجیٹل اکاؤنٹ**: بیرون ملک سے پاکستانی بینکوں میں ڈالر اور روپے کے اکاؤنٹس۔\n\n## زون فیس شیڈول 2026\n- **زون A** (امریکہ، برطانیہ، یورپ): نارمل $39، ارجنٹ $57، ایگزیکٹو $75 ڈالر\n- **زون B** (سعودی عرب، امارات، عرب ممالک): نارمل $20، ارجنٹ $30، ایگزیکٹو $40 ڈالر",
+      "relatedSlugs": [
+          "/nadra/nadra-card-fee",
+          "/nadra/card-renewal-online",
+          "/nadra/cnic-kaise-banaye"
+      ]
   },
   "fee-2026": {
     "slug": "fee-2026",
@@ -10840,101 +10825,84 @@ export const ARTICLES: Record<string, Article> = {
     ]
   },
   "nicop-renewal-from-abroad": {
-    "slug": "nicop-renewal-from-abroad",
-    "fullPath": "/overseas/nicop-renewal-from-abroad",
-    "categoryId": "overseas",
-    "titleEn": "NICOP Renewal from Abroad 2026 – Pak-ID App & Embassy Guide",
-    "titleUr": "بیرون ملک نائیکوپ آن لائن تجدید 2026 – پاک آئی ڈی ایپ و ایمبیسی گائیڈ",
-    "metaDescriptionEn": "Renew your expired NADRA NICOP online from USA, UK, Canada, Saudi Arabia & UAE via the Pak-ID Mobile App or web portal. Get doorstep home delivery worldwide.",
-    "metaDescriptionUr": "امریکہ، برطانیہ، سعودی عرب اور خلیجی ممالک سے نائیکوپ کی آن لائن تجدید کا مکمل طریقہ۔ پاک آئی ڈی ایپ سے بائیومیٹرک فنگر پرنٹ اور ہوم ڈلیوری۔",
-    "directAnswerEn": "Overseas Pakistanis can renew their expired NICOP online from anywhere in the world using the official NADRA Pak-ID app (id.nadra.gov.pk). You do not need to visit a Pakistani embassy: simply capture your live photograph and fingerprint biometrics using your smartphone camera, pay via international credit card, and receive your card via DHL courier within 7-10 business days.",
-    "directAnswerUr": "بیرون ملک مقیم پاکستانی نادرا کی پاک آئی ڈی موبائل ایپ (id.nadra.gov.pk) کے ذریعے گھر بیٹھے نائیکوپ کی تجدید کروا سکتے ہیں۔ اپنے اسمارٹ فون کیمرے سے بائیومیٹرک فنگر پرنٹس اور تصویر اسکین کریں، بین الاقوامی کارڈ سے فیس ادا کریں اور ڈی ایچ ایل کے ذریعے 7 تا 10 دنوں میں کارڈ حاصل کریں۔",
-    "lastVerified": "September 9, 2026",
-    "officialSource": {
-      "name": "NADRA Pak-ID Official Web Portal",
-      "url": "https://id.nadra.gov.pk/"
-    },
-    "author": {
-      "name": "Muhammad Tariq Khan",
-      "role": "Editor-in-Chief & Senior Civic Policy Researcher"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "NICOP Renewal (Zone A: US, UK, Canada, Europe)",
-        "serviceUr": "نائیکوپ تجدید (زون اے: امریکہ، برطانیہ، یورپ)",
-        "normal": "$39 USD (31 Days)",
-        "urgent": "$57 USD (23 Days)",
-        "executive": "$75 USD (9 Days)",
-        "validity": "10 Years"
+      "slug": "nicop-renewal-from-abroad",
+      "fullPath": "/overseas/nicop-renewal-from-abroad",
+      "categoryId": "overseas",
+      "titleEn": "NICOP Renewal from Abroad 2026 – Pak-ID App & Embassy Guide",
+      "titleUr": "بیرون ملک نائیکوپ آن لائن تجدید 2026 – پاک آئی ڈی ایپ و ایمبیسی گائیڈ",
+      "metaDescriptionEn": "Renew your expired NADRA NICOP online from USA, UK, Canada, Saudi Arabia & UAE via the Pak-ID Mobile App or web portal. Get doorstep home delivery worldwide.",
+      "metaDescriptionUr": "امریکہ، برطانیہ، سعودی عرب اور خلیجی ممالک سے نائیکوپ کی آن لائن تجدید کا مکمل طریقہ۔ پاک آئی ڈی ایپ سے بائیومیٹرک فنگر پرنٹ اور ہوم ڈلیوری۔",
+      "directAnswerEn": "Overseas Pakistanis can renew their expired NICOP online from anywhere in the world using the official NADRA Pak-ID app (id.nadra.gov.pk). You do not need to visit a Pakistani embassy: simply capture your live photograph and fingerprint biometrics using your smartphone camera, pay via international credit card, and receive your card via DHL courier within 7-10 business days.",
+      "directAnswerUr": "بیرون ملک مقیم پاکستانی نادرا کی پاک آئی ڈی موبائل ایپ (id.nadra.gov.pk) کے ذریعے گھر بیٹھے نائیکوپ کی تجدید کروا سکتے ہیں۔ اپنے اسمارٹ فون کیمرے سے بائیومیٹرک فنگر پرنٹس اور تصویر اسکین کریں، بین الاقوامی کارڈ سے فیس ادا کریں اور ڈی ایچ ایل کے ذریعے 7 تا 10 دنوں میں کارڈ حاصل کریں۔",
+      "lastVerified": "September 9, 2026",
+      "officialSource": {
+          "name": "NADRA Pak-ID Official Web Portal",
+          "url": "https://id.nadra.gov.pk/"
       },
-      {
-        "serviceEn": "NICOP Renewal (Zone B: Saudi Arabia, UAE, Gulf)",
-        "serviceUr": "نائیکوپ تجدید (زون بی: سعودی عرب، متحدہ عرب امارات)",
-        "normal": "$20 USD (31 Days)",
-        "urgent": "$30 USD (15 Days)",
-        "executive": "$40 USD (7 Days)",
-        "validity": "10 Years"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Download Pak-ID App & Create Account",
-        "titleUr": "پاک آئی ڈی ایپ ڈاؤن لوڈ کر کے اکاؤنٹ بنائیں",
-        "detailEn": "Install 'Pak-ID' from Google Play or Apple App Store and register with an active email address.",
-        "detailUr": "گوگل پلے یا ایپ اسٹور سے پاک آئی ڈی ایپ ڈاؤن لوڈ کریں۔"
+      "author": {
+          "name": "Muhammad Tariq Khan",
+          "role": "Editor-in-Chief & Senior Civic Policy Researcher"
       },
-      {
-        "stepNumber": 2,
-        "titleEn": "Select 'Renewal of Identity Document'",
-        "titleUr": "شناختی کارڈ تجدید کا انتخاب کریں",
-        "detailEn": "Enter your 13-digit NICOP number and verify your previous identity details.",
-        "detailUr": "اپنا 13 ہندسوں کا نائیکوپ نمبر درج کریں۔"
-      },
-      {
-        "stepNumber": 3,
-        "titleEn": "Capture Biometrics & Smartphone Photo",
-        "titleUr": "کیمرے سے فنگر پرنٹس اور تصویر اسکین کریں",
-        "detailEn": "Use the built-in optical finger scanner on your phone camera against a plain white background.",
-        "detailUr": "موبائل کیمرے کے سامنے انگلیاں رکھ کر بائیومیٹرک تصدیق مکمل کریں۔"
-      },
-      {
-        "stepNumber": 4,
-        "titleEn": "Pay Online & Track International Courier",
-        "titleUr": "آن لائن فیس ادا کر کے ڈی ایچ ایل ٹریکنگ لیں",
-        "detailEn": "Pay using Visa, MasterCard, or UnionPay and receive direct DHL tracking number via email.",
-        "detailUr": "کریڈٹ کارڈ سے فیس ادا کریں اور ہوم ڈلیوری ٹریک کریں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "Can I travel to Pakistan on an expired NICOP card with a renewal receipt?",
-        "questionUr": "کیا زائد المیعاد نائیکوپ اور تجدید سلپ پر پاکستان کا سفر کیا جا سکتا ہے؟",
-        "answerEn": "No. Under the July 2026 FIA border enforcement directives, international airlines will strictly deny boarding to foreign passport holders with expired NICOP cards. Online NADRA Pak-ID renewal tracking receipts, tokens, or email confirmations are NO LONGER accepted as boarding waivers. If your physical NICOP is expired and your flight date is near, you must obtain a fast-track Pakistani eVisa (issued in 24–48 hours) or wait for your renewed physical card to be delivered. Read our [Mandatory NICOP Entry Rules Guide](/overseas/nicop-mandatory-entry-rules-2026) for comprehensive travel protocols.",
-        "answerUr": "نہیں! جولائی 2026 سے لاگو ہونے والے ایف آئی اے کے سخت سرحدی قوانین کے تحت ایئرلائنز زائد المیعاد نائیکوپ پر بورڈنگ سے انکار کر دیتی ہیں۔ نادرا تجدید کی آن لائن سلپ یا ٹریکنگ ٹوکن اب قابل قبول نہیں ہے۔ سفر سے قبل اصل نائیکوپ کارڈ کا موجود ہونا لازمی ہے، بصورت دیگر ہنگامی پاکستانی ای ویزا حاصل کریں۔"
-      },
-      {
-        "questionEn": "Which official portal or helpline should citizens use for NICOP Renewal from Abroad 2026?",
-        "questionUr": "اس سروس کے لیے کون سا آفیشل پورٹل یا ہیلپ لائن استعمال کریں؟",
-        "answerEn": "Citizens should exclusively use verified government portals (such as NADRA, DGIP, FBR, or Provincial Government sites) or contact the official toll-free civic helplines cited in this article.",
-        "answerUr": "شہری صرف سرکاری پورٹلز اور منظور شدہ ہیلپ لائنز پر ہی رابطہ کریں۔"
-      },
-      {
-        "questionEn": "What essential documents are mandatory for verification?",
-        "questionUr": "تصدیق کے لیے کون سے ضروری کاغذات درکار ہیں؟",
-        "answerEn": "Mandatory documents typically include an original valid CNIC/Smart Card, proof of residence (utility bills/rent agreement), and biometric verification at the designated government facilitation center.",
-        "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
-      }
-    ],
-    "contentEn": "> **Update (December 17, 2026):** Routine overseas NADRA and passport counter services at Pakistani missions abroad are **planned to move to the Pak ID platform from January 1, 2027** (with offices staying open for emergencies and two unnamed categories). See our [Overseas Pak ID Transition Guide](/overseas/overseas-nadra-passport-services-pak-id-online).\n\n## Complete Overseas NICOP Renewal Procedure (2026)\nThe **National Identity Card for Overseas Pakistanis (NICOP)** is an essential identity document granting **100% visa-free entry** into Pakistan for expatriates and dual nationals.\n\n> 🚨 **CRITICAL TRAVEL ADVISORY — JULY 2026 FIA BORDER DIRECTIVE**:\n> **A physical, unexpired Smart NICOP is now strictly mandatory for visa-free entry to Pakistan on a foreign passport.**\n> Under revised FIA border enforcement directives, international airlines will **deny boarding** at departure airports if your NICOP is expired. Online renewal tracking receipts, application tokens, or consular letters are **NO LONGER ACCEPTED** for boarding.\n> \n> If your flight date is approaching and your renewed card will not arrive in time, you must apply for an emergency Pakistani Tourist/Family Visit eVisa via `visa.nadra.gov.pk` (typically issued in 24–48 hours).\n> \n> 🔗 **Read Full Border Policy:** [FIA Mandatory NICOP Entry Rules & Airline Directives 2026](/overseas/nicop-mandatory-entry-rules-2026)\n\n| Country Category | Zone | Normal Fee | Urgent Fee | Executive Delivery |\n| :--- | :--- | :--- | :--- | :--- |\n| **USA, UK, Canada, Australia, Europe** | **Zone A** | $39 USD | $57 USD | $75 USD (9 Days) |\n| **Saudi Arabia, UAE, Oman, Qatar, Kuwait** | **Zone B** | $20 USD | $30 USD | $40 USD (7 Days) |",
-    "contentUr": "> **اہم اپڈیٹ (17 دسمبر 2026):** یکم جنوری 2027 سے بیرون ملک سفارتخانوں میں نادرا اور پاسپورٹ کی معمول کی سروسز **پاک آئی ڈی (Pak ID)** پلیٹ فارم پر منتقل کرنے کا منصوبہ ہے۔ مکمل تفصیل کے لیے ہماری [اوورسیز پاک آئی ڈی گائیڈ](/overseas/overseas-nadra-passport-services-pak-id-online) دیکھیں۔\n\n## بیرون ملک مقیم پاکستانیوں کے لیے نائیکوپ تجدید گائیڈ\nپاک آئی ڈی پورٹل کے ذریعے فیس اور طریقہ کار کی تفصیلات۔",
-    "relatedSlugs": [
-      "/overseas/overseas-nadra-passport-services-pak-id-online",
-      "/overseas/nicop-mandatory-entry-rules-2026",
-      "/nadra/nicop-fee-calculator",
-      "/overseas/poc-card-pakistan-apply-online",
-      "/overseas/pakistan-evisa-foreign-visitors-guide-2026"
-    ]
+      "feeStructure": [],
+      "steps": [
+          {
+              "stepNumber": 1,
+              "titleEn": "Download Pak-ID App & Create Account",
+              "titleUr": "پاک آئی ڈی ایپ ڈاؤن لوڈ کر کے اکاؤنٹ بنائیں",
+              "detailEn": "Install 'Pak-ID' from Google Play or Apple App Store and register with an active email address.",
+              "detailUr": "گوگل پلے یا ایپ اسٹور سے پاک آئی ڈی ایپ ڈاؤن لوڈ کریں۔"
+          },
+          {
+              "stepNumber": 2,
+              "titleEn": "Select 'Renewal of Identity Document'",
+              "titleUr": "شناختی کارڈ تجدید کا انتخاب کریں",
+              "detailEn": "Enter your 13-digit NICOP number and verify your previous identity details.",
+              "detailUr": "اپنا 13 ہندسوں کا نائیکوپ نمبر درج کریں۔"
+          },
+          {
+              "stepNumber": 3,
+              "titleEn": "Capture Biometrics & Smartphone Photo",
+              "titleUr": "کیمرے سے فنگر پرنٹس اور تصویر اسکین کریں",
+              "detailEn": "Use the built-in optical finger scanner on your phone camera against a plain white background.",
+              "detailUr": "موبائل کیمرے کے سامنے انگلیاں رکھ کر بائیومیٹرک تصدیق مکمل کریں۔"
+          },
+          {
+              "stepNumber": 4,
+              "titleEn": "Pay Online & Track International Courier",
+              "titleUr": "آن لائن فیس ادا کر کے ڈی ایچ ایل ٹریکنگ لیں",
+              "detailEn": "Pay using Visa, MasterCard, or UnionPay and receive direct DHL tracking number via email.",
+              "detailUr": "کریڈٹ کارڈ سے فیس ادا کریں اور ہوم ڈلیوری ٹریک کریں۔"
+          }
+      ],
+      "faqs": [
+          {
+              "questionEn": "Can I travel to Pakistan on an expired NICOP card with a renewal receipt?",
+              "questionUr": "کیا زائد المیعاد نائیکوپ اور تجدید سلپ پر پاکستان کا سفر کیا جا سکتا ہے؟",
+              "answerEn": "No. Under the July 2026 FIA border enforcement directives, international airlines will strictly deny boarding to foreign passport holders with expired NICOP cards. Online NADRA Pak-ID renewal tracking receipts, tokens, or email confirmations are NO LONGER accepted as boarding waivers. If your physical NICOP is expired and your flight date is near, you must obtain a fast-track Pakistani eVisa (issued in 24–48 hours) or wait for your renewed physical card to be delivered. Read our [Mandatory NICOP Entry Rules Guide](/overseas/nicop-mandatory-entry-rules-2026) for comprehensive travel protocols.",
+              "answerUr": "نہیں! جولائی 2026 سے لاگو ہونے والے ایف آئی اے کے سخت سرحدی قوانین کے تحت ایئرلائنز زائد المیعاد نائیکوپ پر بورڈنگ سے انکار کر دیتی ہیں۔ نادرا تجدید کی آن لائن سلپ یا ٹریکنگ ٹوکن اب قابل قبول نہیں ہے۔ سفر سے قبل اصل نائیکوپ کارڈ کا موجود ہونا لازمی ہے، بصورت دیگر ہنگامی پاکستانی ای ویزا حاصل کریں۔"
+          },
+          {
+              "questionEn": "Which official portal or helpline should citizens use for NICOP Renewal from Abroad 2026?",
+              "questionUr": "اس سروس کے لیے کون سا آفیشل پورٹل یا ہیلپ لائن استعمال کریں؟",
+              "answerEn": "Citizens should exclusively use verified government portals (such as NADRA, DGIP, FBR, or Provincial Government sites) or contact the official toll-free civic helplines cited in this article.",
+              "answerUr": "شہری صرف سرکاری پورٹلز اور منظور شدہ ہیلپ لائنز پر ہی رابطہ کریں۔"
+          },
+          {
+              "questionEn": "What essential documents are mandatory for verification?",
+              "questionUr": "تصدیق کے لیے کون سے ضروری کاغذات درکار ہیں؟",
+              "answerEn": "Mandatory documents typically include an original valid CNIC/Smart Card, proof of residence (utility bills/rent agreement), and biometric verification at the designated government facilitation center.",
+              "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
+          }
+      ],
+      "contentEn": "> **Update (December 17, 2026):** Routine overseas NADRA and passport counter services at Pakistani missions abroad are **planned to move to the Pak ID platform from January 1, 2027** (with offices staying open for emergencies and two unnamed categories). See our [Overseas Pak ID Transition Guide](/overseas/overseas-nadra-passport-services-pak-id-online).\n\n## Complete Overseas NICOP Renewal Procedure (2026)\nThe **National Identity Card for Overseas Pakistanis (NICOP)** is an essential identity document granting **100% visa-free entry** into Pakistan for expatriates and dual nationals.\n\n> 🚨 **CRITICAL TRAVEL ADVISORY — JULY 2026 FIA BORDER DIRECTIVE**:\n> **A physical, unexpired Smart NICOP is now strictly mandatory for visa-free entry to Pakistan on a foreign passport.**\n> Under revised FIA border enforcement directives, international airlines will **deny boarding** at departure airports if your NICOP is expired. Online renewal tracking receipts, application tokens, or consular letters are **NO LONGER ACCEPTED** for boarding.\n> \n> If your flight date is approaching and your renewed card will not arrive in time, you must apply for an emergency Pakistani Tourist/Family Visit eVisa via `visa.nadra.gov.pk` (typically issued in 24–48 hours).\n> \n> 🔗 **Read Full Border Policy:** [FIA Mandatory NICOP Entry Rules & Airline Directives 2026](/overseas/nicop-mandatory-entry-rules-2026)\n\n| Country Category | Zone | Normal Fee | Urgent Fee | Executive Delivery |\n| :--- | :--- | :--- | :--- | :--- |\n| **Saudi Arabia, UAE, Oman, Qatar, Kuwait** | **Zone B** | see fee schedule USD | see fee schedule USD | see fee schedule USD (7 Days) |\n\n### NICOP Fees (Zone A & Zone B)\n\nFor the complete, current Normal, Urgent, and Executive USD fee schedule by country zone, see our dedicated [NADRA NICOP Fee Calculator & Zone A/B Schedule](/nadra/nicop-fee-calculator).",
+      "contentUr": "> **اہم اپڈیٹ (17 دسمبر 2026):** یکم جنوری 2027 سے بیرون ملک سفارتخانوں میں نادرا اور پاسپورٹ کی معمول کی سروسز **پاک آئی ڈی (Pak ID)** پلیٹ فارم پر منتقل کرنے کا منصوبہ ہے۔ مکمل تفصیل کے لیے ہماری [اوورسیز پاک آئی ڈی گائیڈ](/overseas/overseas-nadra-passport-services-pak-id-online) دیکھیں۔\n\n## بیرون ملک مقیم پاکستانیوں کے لیے نائیکوپ تجدید گائیڈ\nپاک آئی ڈی پورٹل کے ذریعے فیس اور طریقہ کار کی تفصیلات۔",
+      "relatedSlugs": [
+          "/overseas/overseas-nadra-passport-services-pak-id-online",
+          "/overseas/nicop-mandatory-entry-rules-2026",
+          "/nadra/nicop-fee-calculator",
+          "/overseas/poc-card-pakistan-apply-online",
+          "/overseas/pakistan-evisa-foreign-visitors-guide-2026"
+      ]
   },
   "poc-card-pakistan-apply-online": {
     "slug": "poc-card-pakistan-apply-online",
@@ -18153,7 +18121,7 @@ export const ARTICLES: Record<string, Article> = {
               "answerUr": "مقررہ تاریخ کے بعد ادائیگی پر موجودہ گیس بل پر 10 فیصد لیٹ پیمنٹ سرچارج عائد ہوتا ہے۔"
           }
       ],
-      "contentEn": "## How to Check & Download Your SNGPL Gas Bill Online (2026)\n\nIf your monthly gas slip from **Sui Northern Gas Pipelines Limited (SNGPL)** never reached your gate—common in winter months across **Lahore, Rawalpindi, Islamabad, Faisalabad, Multan, Peshawar, and Abbottabad**—you can pull up an exact duplicate PDF at **sngpl.com.pk** using your **11-digit Consumer Number**.\n\n### SNGPL Service & Helpline Summary (2026)\n\n| Item | Verified SNGPL Details |\n|---|---|\n| **Official Website** | [sngpl.com.pk](https://www.sngpl.com.pk/) |\n| **Coverage Regions** | Punjab, Khyber Pakhtunkhwa (KP), Islamabad (ICT), AJK |\n| **Lookup Code** | **11-Digit Consumer Number** (top-left of old gas bill) |\n| **Emergency & Complaints** | **1199** (24/7 Toll-Free across SNGPL network) |\n| **Payment Channels** | JazzCash, Easypaisa, 1Link / RAAST Banking Apps, Bank Counters |\n\n### Finding Your 11-Digit Consumer Number\n\nPick up any older SNGPL bill and look at the **top-left box**:\n- **Consumer Number (11 digits):** Type all 11 digits with **no spaces or dashes** on `sngpl.com.pk`.\n- **Meter Number:** Printed right beside the Consumer Number—useful if you are calling **1199** to report a stuck or leaking meter.\n\n### Avoiding Winter Bill Shock & the 10% Late Surcharge\n\nDuring December–February when geysers and heaters push households into higher **Protected vs. Non-Protected gas slabs**, missing the due date adds a steep **10% Late Payment Surcharge** on current gas charges. Save your 11-digit Consumer Number inside **JazzCash, Easypaisa, or your bank's RAAST app** so you can check the exact rupee amount as soon as the bill generates and pay before the cutoff.",
+      "contentEn": "## How to Check & Download Your SNGPL Gas Bill Online (2026)\n\nIf your monthly gas slip from **Sui Northern Gas Pipelines Limited (SNGPL)** never reached your gate—common in winter months across **Lahore, Rawalpindi, Islamabad, Faisalabad, Multan, Peshawar, and Abbottabad**—you can pull up an exact duplicate PDF at **sngpl.com.pk** using your **11-digit Consumer Number**.\n\n### SNGPL Service & Helpline Summary (2026)\n\n| Item | Verified SNGPL Details |\n|---|---|\n| **Official Website** | [sngpl.com.pk](https://www.sngpl.com.pk/) |\n| **Coverage Regions** | Punjab, Khyber Pakhtunkhwa (KP), Islamabad (ICT), AJK |\n| **Lookup Code** | **11-Digit Consumer Number** (top-left of old gas bill) |\n| **Emergency & Complaints** | **1199** (24/7 Toll-Free across SNGPL network) |\n| **Payment Channels** | JazzCash, Easypaisa, 1Link / RAAST Banking Apps, Bank Counters |\n\n### Finding Your 11-Digit Consumer Number\n\nPick up any older SNGPL bill and look at the **top-left box**:\n- **Consumer Number (11 digits):** Type all 11 digits with **no spaces or dashes** on `sngpl.com.pk`.\n- **Meter Number:** Printed right beside the Consumer Number—useful if you are calling **1199** to report a stuck or leaking meter.\n\n### Avoiding Winter Bill Shock & the 10% Late Surcharge\n\nDuring December–February when geysers and heaters push households into higher **Protected vs. Non-Protected gas slabs**, missing the due date adds a steep **10% Late Payment Surcharge** on current gas charges. Save your 11-digit Consumer Number inside **JazzCash, Easypaisa, or your bank's RAAST app** so you can check the exact rupee amount as soon as the bill generates and pay before the cutoff.\n\n> **Official Portal Note & Look-Alike Warning:** PakistanInfoHub does **not** fetch, scrape, or store live utility bills on our own servers—we guide you directly to the verified official portal. Beware of look-alike websites mimicking DISCO or Sui Gas domains that inject pop-up ads or collect reference numbers; always confirm the URL ends in `.gov.pk`, `pitc.com.pk`, or `sngpl.com.pk`.",
       "contentUr": "پنجاب اور خیبر پختونخوا کے صارفین کے لیے سوئی ناردرن گیس بل چیک کرنے کا آسان طریقہ۔",
       "relatedSlugs": [
           "/bills/utility-bill-checker-2026",
