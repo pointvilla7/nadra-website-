@@ -96,7 +96,7 @@ export const NinthClassBoardResultTemplate: React.FC<NinthClassBoardResultTempla
         author: { '@type': 'Organization', name: 'Pakistan Info Hub', url: 'https://www.pakistaninfohub.com' },
         publisher: { '@type': 'Organization', name: 'Pakistan Info Hub', url: 'https://www.pakistaninfohub.com' },
         datePublished: '2026-09-02',
-        dateModified: '2026-09-02',
+        dateModified: board.passingCriteriaEn ? '2026-12-17' : '2026-09-02',
         mainEntityOfPage: `https://www.pakistaninfohub.com/education/${board.slug}`,
       },
       {
@@ -172,7 +172,9 @@ export const NinthClassBoardResultTemplate: React.FC<NinthClassBoardResultTempla
           </h1>
 
           <p className="text-base text-slate-600 dark:text-slate-300 max-w-3xl leading-relaxed font-sans">
-            {board.statusType === 'in-progress' ? (
+            {board.introSummaryEn ? (
+              board.introSummaryEn
+            ) : board.statusType === 'in-progress' ? (
               <>
                 Check the latest official schedule and announcement updates for <strong>{board.boardFullNameEn} 9th Class (SSC Part-I) Annual Examination Result 2026</strong>. {board.announcementDateEn}. Use the verified portal link below or send your Roll Number to SMS code <strong>{board.smsCode}</strong> as soon as the gazette goes live.
               </>
@@ -359,7 +361,13 @@ export const NinthClassBoardResultTemplate: React.FC<NinthClassBoardResultTempla
               </div>
             </div>
             <p className="text-xs text-slate-600 dark:text-slate-400 font-sans leading-relaxed">
-              <strong>Tip for Result Day:</strong> Web servers for BISE boards frequently crash or return HTTP 502/504 errors on announcement morning. The SMS gateway operates via direct cellular telecom channels and typically delivers your score in 60-120 seconds.
+              {board.smsGuideEn ? (
+                board.smsGuideEn
+              ) : (
+                <>
+                  <strong>Tip for Result Day:</strong> Web servers for BISE boards frequently crash or return HTTP 502/504 errors on announcement morning. The SMS gateway operates via direct cellular telecom channels and typically delivers your score in 60-120 seconds.
+                </>
+              )}
             </p>
           </div>
         </section>
@@ -410,7 +418,8 @@ export const NinthClassBoardResultTemplate: React.FC<NinthClassBoardResultTempla
               </span>
             </div>
 
-            {/* IBCC & Federal Board 10-Tier Grading System Section */}
+            {/* IBCC & Federal Board 10-Tier Grading System Section (shown for boards without custom breakdown) */}
+            {!board.hideSharedGradingTable && (
         <section className="doc-card p-5 sm:p-7 rounded-2xl border-2 border-doc-brass/40 bg-white dark:bg-slate-900 shadow-md space-y-4 font-sans">
           <div className="flex items-center gap-2.5">
             <Scale className="w-6 h-6 text-doc-brass shrink-0" />
@@ -470,6 +479,37 @@ export const NinthClassBoardResultTemplate: React.FC<NinthClassBoardResultTempla
             </table>
           </div>
         </section>
+            )}
+
+        {/* Board-Specific Passing Marks, Grading & Supplementary Exam Guide */}
+        {(board.passingCriteriaEn || board.supplementaryGuideEn) && (
+          <section className="doc-card p-5 sm:p-6 rounded-2xl border border-doc-brass/40 bg-white dark:bg-slate-900 shadow-sm space-y-4 font-sans">
+            <h2 className="text-lg sm:text-xl font-serif font-bold text-doc-ink dark:text-white flex items-center gap-2">
+              <Scale className="w-5 h-5 text-doc-brass shrink-0" />
+              <span>{board.nameEn} Passing Marks, Grading &amp; Supplementary Exam Rules</span>
+            </h2>
+            {board.passingCriteriaEn && (
+              <div className="space-y-1.5">
+                <h3 className="text-sm font-serif font-bold text-doc-ink dark:text-white">
+                  Passing Marks &amp; Grading Breakdown
+                </h3>
+                <p className="text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+                  {board.passingCriteriaEn}
+                </p>
+              </div>
+            )}
+            {board.supplementaryGuideEn && (
+              <div className="space-y-1.5 pt-3 border-t border-slate-100 dark:border-slate-800">
+                <h3 className="text-sm font-serif font-bold text-doc-ink dark:text-white">
+                  Supplementary / Second Annual Examination Guidance
+                </h3>
+                <p className="text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+                  {board.supplementaryGuideEn}
+                </p>
+              </div>
+            )}
+          </section>
+        )}
 
         {/* In-depth Narrative Analysis */}
             <div className="doc-card p-5 sm:p-6 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm space-y-3">
@@ -550,7 +590,13 @@ export const NinthClassBoardResultTemplate: React.FC<NinthClassBoardResultTempla
             </Link>
           </div>
           <p className="text-sm text-slate-700 dark:text-slate-300 font-sans leading-relaxed">
-            If you are unsatisfied with your obtained marks in any subject, you can apply for paper rechecking (re-scrutiny) within <strong>{board.recheckingDeadline}</strong>.
+            {board.recheckingProcessEn ? (
+              board.recheckingProcessEn
+            ) : (
+              <>
+                If you are unsatisfied with your obtained marks in any subject, you can apply for paper rechecking (re-scrutiny) within <strong>{board.recheckingDeadline}</strong>.
+              </>
+            )}
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs font-sans text-slate-700 dark:text-slate-300">
             <div className="p-3 rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
