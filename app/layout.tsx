@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from 'next';
+import Script from 'next/script';
 import { Analytics } from '@vercel/analytics/next';
 import './globals.css';
 import { ClientLayout } from '@/components/ClientLayout';
@@ -117,6 +118,12 @@ export default function RootLayout({
         <ClientLayout>{children}</ClientLayout>
         <Analytics />
         <GoogleAnalytics />
+        <Script
+          type="module"
+          src="https://static.cloudflareinsights.com/beacon.min.js"
+          data-cf-beacon='{"token": "6b1569bdd25c4100a748f5fdb8c9ad68"}'
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   );
