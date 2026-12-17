@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { BISP_FACTS } from '@/lib/data/facts';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { DirectAnswerBox } from '@/components/DirectAnswerBox';
 import { VerifiedBadge } from '@/components/VerifiedBadge';
@@ -73,7 +74,7 @@ const jsonLd = {
       author: { '@type': 'Organization', name: 'Pakistan Info Hub', url: 'https://www.pakistaninfohub.com' },
       publisher: { '@type': 'Organization', name: 'Pakistan Info Hub', url: 'https://www.pakistaninfohub.com' },
       datePublished: '2026-08-22',
-      dateModified: '2026-08-22',
+      dateModified: BISP_FACTS.lastVerifiedIso,
       mainEntityOfPage: 'https://www.pakistaninfohub.com/welfare/bisp-kafaalat-vs-nashonuma-vs-taleemi-wazaif-explained-2026',
     },
     {
@@ -160,9 +161,22 @@ export default function BispSubProgramsExplainedPage() {
         <DirectAnswerBox
           topicTitleEn="What is the Key Difference Between Kafaalat, Taleemi Wazaif, and Nashonuma?"
           topicTitleUr="کفالت، تعلیمی وظائف اور نشوونما میں کیا بنیادی فرق ہے؟"
-          answerEn="These are three distinct programs under BISP. Benazir Kafaalat provides unconditional quarterly cash transfers to eligible women. Benazir Taleemi Wazaif provides conditional education stipends for school-going children (requiring 70% attendance). Benazir Nashonuma provides specialized maternal/infant nutrition support at DHQ/THQ hospitals. Check all three via 8171."
-          answerUr="یہ بی آئی ایس پی کے 3 الگ پروگرام ہیں۔ کفالت خواتین کے لیے غیر مشروط سہ ماہی وظیفہ ہے۔ تعلیمی وظائف اسکول جانے والے بچوں کے لیے ہے جس میں 70 فیصد اسکول حاضری لازمی ہے۔ نشوونما حاملہ خواتین اور 2 سال سے کم عمر بچوں کی خوراک کے لیے ہسپتالوں میں قائم ہے۔ اسٹیٹس 8171 سے چیک کریں۔"
+          answerEn={`BISP runs three distinct programs: Benazir Kafaalat (${BISP_FACTS.kafaalatAmountFormatted} quarterly in ${BISP_FACTS.quarterLabel}, unconditional), Taleemi Wazaif (conditional on 70% school attendance), and Nashonuma (maternal/infant nutrition at DHQ/THQ hospitals). Registration is free; check status via ${BISP_FACTS.smsCode} or call ${BISP_FACTS.helpline}. Verified ${BISP_FACTS.lastVerified}.`}
+          answerUr="یہ بی آئی ایس پی کے 3 الگ پروگرام ہیں۔ کفالت خواتین کے لیے غیر مشروط سہ ماہی وظیفہ (14,500 روپے) ہے۔ تعلیمی وظائف اسکول جانے والے بچوں کے لیے ہے جس میں 70 فیصد اسکول حاضری لازمی ہے۔ نشوونما حاملہ خواتین اور 2 سال سے کم عمر بچوں کی خوراک کے لیے ہسپتالوں میں قائم ہے۔ اسٹیٹس 8171 سے چیک کریں۔"
         />
+
+        {/* Jan-Mar 2027 Confirmed vs Planned Box */}
+        <div className="p-5 rounded-2xl bg-slate-100 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 text-xs sm:text-sm space-y-2">
+          <p className="font-bold text-doc-ink dark:text-white">
+            {BISP_FACTS.quarterLabel} &amp; {BISP_FACTS.nextQuarterLabel} Status (Verified {BISP_FACTS.lastVerified})
+          </p>
+          <p className="text-slate-700 dark:text-slate-300 leading-relaxed">
+            <strong>Confirmed:</strong> Kafaalat pays <strong>{BISP_FACTS.kafaalatAmountFormatted}</strong> in {BISP_FACTS.quarterLabel} (paid in phases, up from {BISP_FACTS.kafaalatPreviousAmountFormatted} in early 2026); Nashonuma pays Rs. 3,500/qtr (mothers &amp; boys under 2) and Rs. 4,000/qtr (girls under 2) after the Feb 2026 Rs. 500 hike; BISP rolled out {BISP_FACTS.walletCountLabel} and approved inclusion of never-married women aged 45+ on {BISP_FACTS.age45PolicyDate}.
+          </p>
+          <p className="text-slate-700 dark:text-slate-300 leading-relaxed">
+            <strong>Planned for {BISP_FACTS.nextQuarterLabel} (Not Officially Notified):</strong> A proposed increase to <strong>{BISP_FACTS.kafaalatPlanned2027Formatted}</strong> from January 2027 mentioned in a June 2026 government briefing has not yet been formally notified on <code>bisp.gov.pk</code>. Official helpline: <strong>{BISP_FACTS.helpline}</strong>.
+          </p>
+        </div>
 
         {/* Section 1: Side-by-Side Comparison Matrix */}
         <section className="space-y-4">
@@ -191,7 +205,7 @@ export default function BispSubProgramsExplainedPage() {
                     Benazir Kafaalat
                   </td>
                   <td className="px-4 py-3 text-xs text-slate-600 dark:text-slate-300">
-                    Ever-married women from households with PMT score ≤ 32
+                    Ever-married women (and never-married women aged 45+ per Nov 17, 2026 BISP Board approval) with PMT ≤ 32
                   </td>
                   <td className="px-4 py-3 text-xs font-mono font-bold text-emerald-600 dark:text-emerald-400">
                     Unconditional (No school/work condition)

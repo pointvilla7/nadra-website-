@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { BISP_FACTS } from '@/lib/data/facts';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { DirectAnswerBox } from '@/components/DirectAnswerBox';
 import { VerifiedBadge } from '@/components/VerifiedBadge';
@@ -81,7 +82,7 @@ const jsonLd = {
       author: { '@type': 'Organization', name: 'Pakistan Info Hub', url: 'https://www.pakistaninfohub.com' },
       publisher: { '@type': 'Organization', name: 'Pakistan Info Hub', url: 'https://www.pakistaninfohub.com' },
       datePublished: '2026-09-04',
-      dateModified: '2026-09-06',
+      dateModified: BISP_FACTS.lastVerifiedIso,
       mainEntityOfPage: 'https://www.pakistaninfohub.com/welfare/benazir-taleemi-wazaif-check-online-registration-2026',
     },
     {
@@ -257,10 +258,10 @@ export default function BenazirTaleemiWazaifPage() {
             quarterly Kafaalat baseline, the PMT 32/37 cutoff criteria, and the mandatory in-person Tehsil Office enrollment workflow.
           </p>
           <GeoTrustBadge
-            lastVerified="September 6, 2026"
+            lastVerified={BISP_FACTS.lastVerified}
             officialSource={{
               name: 'BISP 8171 Portal (bisp.gov.pk)',
-              url: 'https://8171.bisp.gov.pk/',
+              url: BISP_FACTS.portalUrl,
             }}
             author={{
               name: 'Syeda Fatima Zahra',
@@ -273,7 +274,7 @@ export default function BenazirTaleemiWazaifPage() {
         <DirectAnswerBox
           topicTitleEn="Can You Register for Benazir Taleemi Wazaif Online in 2026?"
           topicTitleUr="کیا بے نظیر تعلیمی وظائف کی رجسٹریشن آن لائن ہو سکتی ہے؟"
-          answerEn="Benazir Taleemi Wazaif is BISP's conditional education stipend for school-going children whose mothers are active Benazir Kafaalat beneficiaries (quarterly stipend PKR 14,500; PMT score ≤ 32, or ≤ 37 for households with disabled members). Online registration does not exist; initial child enrollment strictly requires an in-person visit to your local BISP Tehsil Office with the child's NADRA B-Form and a stamped school verification slip. Only eligibility and disbursement status can be checked online via 8171."
+          answerEn={`Benazir Taleemi Wazaif is BISP's conditional education stipend for children whose mothers are active Benazir Kafaalat beneficiaries (${BISP_FACTS.kafaalatAmountFormatted} quarterly in ${BISP_FACTS.quarterLabel}; PMT ≤ 32, or ≤ 37 for disabled members). Online registration does not exist; enroll in person at a BISP Tehsil Office (free of cost) and check status via ${BISP_FACTS.smsCode} or helpline ${BISP_FACTS.helpline}.`}
           answerUr="بے نظیر تعلیمی وظائف بینظیر انکم سپورٹ پروگرام (BISP) کا تعلیمی وظیفہ ہے، جو صرف ان بچوں کو ملتا ہے جن کی والدہ پہلے سے بینظیر کفالت کی فعال بینیفشری ہوں (سہ ماہی قسط 14,500 روپے؛ پی ایم ٹی اسکور 32 یا معذور افراد کے لیے 37)۔ تعلیمی وظائف کی آن لائن رجسٹریشن کا کوئی طریقہ موجود نہیں ہے؛ بچے کا اندراج کروانے کے لیے نادرا ب فارم اور اسکول داخلہ تصدیق نامہ لے کر قریبی بی آئی ایس پی تحصیل دفتر جانا لازمی ہے۔ آن لائن صرف 8171 پورٹل کے ذریعے اہلیت اور وظیفے کا اسٹیٹس چیک کیا جا سکتا ہے۔"
         />
 
@@ -588,10 +589,19 @@ export default function BenazirTaleemiWazaifPage() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs text-slate-600 dark:text-slate-300">
               <div className="p-3.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-1.5">
                 <p className="font-bold text-doc-ink dark:text-white text-xs">
-                  1. Benazir Kafaalat Quarterly Baseline: PKR 14,500
+                  1. Benazir Kafaalat Quarterly Baseline ({BISP_FACTS.quarterLabel}): {BISP_FACTS.kafaalatAmountFormatted}
                 </p>
                 <p className="leading-relaxed">
-                  The primary unconditional cash grant paid to mothers was officially enhanced to <strong>Rs. 14,500 per quarter</strong> in 2026 (up from Rs. 13,500 in 2025 and Rs. 10,500 in 2024). All Taleemi Wazaif education stipends are credited directly on top of this Rs. 14,500 baseline.
+                  The primary unconditional cash grant paid to mothers is <strong>{BISP_FACTS.kafaalatAmountFormatted} per quarter</strong> for {BISP_FACTS.quarterLabel} (paid in phases, up from {BISP_FACTS.kafaalatPreviousAmountFormatted} in early 2026). All Taleemi Wazaif education stipends are credited on top of this baseline via {BISP_FACTS.walletCountLabel} or partner banks. Registration is 100% free; report deductions at <strong>{BISP_FACTS.helpline}</strong>.
+                </p>
+              </div>
+
+              <div className="p-3.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-1.5">
+                <p className="font-bold text-doc-ink dark:text-white text-xs">
+                  1b. {BISP_FACTS.nextQuarterLabel} Outlook (Confirmed vs. Planned)
+                </p>
+                <p className="leading-relaxed">
+                  <strong>Confirmed:</strong> {BISP_FACTS.kafaalatAmountFormatted} Kafaalat rate, Feb 2026 +Rs. 500 Taleemi Wazaif/Nashonuma rates, Digital Wallet rollout, and the {BISP_FACTS.age45PolicyDate} inclusion of never-married women aged 45+. <strong>Planned (Not Officially Notified):</strong> A proposed increase to <strong>{BISP_FACTS.kafaalatPlanned2027Formatted}</strong> from January 2027 mentioned in a June 2026 government briefing—await official BISP notification on <code>bisp.gov.pk</code>.
                 </p>
               </div>
 

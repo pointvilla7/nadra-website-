@@ -1,3 +1,4 @@
+import { BISP_FACTS } from './facts';
 export interface FAQItem {
   questionEn: string;
   questionUr: string;
@@ -6323,372 +6324,456 @@ export const ARTICLES: Record<string, Article> = {
     ]
   },
   "bisp-eligibility-check-by-cnic": {
-    "slug": "bisp-eligibility-check-by-cnic",
-    "fullPath": "/welfare/bisp-eligibility-check-by-cnic",
-    "categoryId": "welfare",
-    "titleEn": "BISP 8171 Check Online by CNIC 2026: Benazir Kafaalat, PMT Score & Payment Status",
-    "titleUr": "8171 بی آئی ایس پی پورٹل 2026: شناختی کارڈ سے اہلیت، قسط اور پی ایم ٹی اسکور",
-    "metaDescriptionEn": "Check BISP 8171 eligibility online by 13-digit CNIC. Complete guide to Benazir Kafaalat quarterly PKR 14,500 stipend (raised in 2026), PMT score cutoffs (32/37), Taleemi Wazaif, and biometric payments.",
-    "metaDescriptionUr": "8171 پورٹل سے بے نظیر کفالت 14,500 روپے قسط، پی ایم ٹی اسکور کی اہلیت اور تعلیمی وظائف چیک کرنے کا آفیشل اور آسان طریقہ۔",
-    "directAnswerEn": "To check BISP eligibility and quarterly payment status in 2026, visit the official 8171 web portal at 8171.bisp.gov.pk or text your 13-digit CNIC (without dashes) to 8171. Families with a verified Proxy Means Test (PMT) score of 32 or below (extended to 37 for households with registered disabled members) receive the quarterly Benazir Kafaalat unconditional cash transfer of PKR 14,500 (enhanced in 2026 from PKR 13,500 / 10,500). Cash is collected via biometric thumb verification at designated Bank Alfalah or HBL BISP facilitation campsites.",
-    "directAnswerUr": "بی آئی ایس پی اہلیت اور 14,500 روپے کی سہ ماہی قسط چیک کرنے کے لیے 8171.bisp.gov.pk پورٹل کھولیں یا 8171 پر شناختی کارڈ نمبر ایس ایم ایس کریں۔ 32 یا اس سے کم پی ایم ٹی اسکور (معذور افراد کے لیے 37) والے اہل خاندان بینک الفلاح اور ایچ بی ایل کے نامزد بائیومیٹرک کیمپ سائٹس سے رقم وصول کر سکتے ہیں۔",
-    "lastVerified": "September 9, 2026",
-    "officialSource": {
-      "name": "Benazir Income Support Programme (BISP 8171)",
-      "url": "https://8171.bisp.gov.pk/"
+    slug: "bisp-eligibility-check-by-cnic",
+    fullPath: "/welfare/bisp-eligibility-check-by-cnic",
+    categoryId: "welfare",
+    titleEn: "BISP Eligibility Check by CNIC 2026 (8171 & Age 45+ Rules)",
+    titleUr: "شناختی کارڈ سے بی آئی ایس پی اہلیت چیک 2026 (8171 پورٹل)",
+    metaDescriptionEn: "Check BISP Kafaalat Rs 14,500 eligibility via 8171. Includes Nov 2026 age 45+ unmarried women rule, PMT 32/37 cutoff, free NSER survey & 0800-26477 helpline.",
+    metaDescriptionUr: "8171 پورٹل سے بینظیر کفالت 14,500 روپے کی اہلیت چیک کریں۔ 45 سالہ غیر شادی شدہ خواتین کی شمولیت، پی ایم ٹی اسکور اور ہیلپ لائن 0800-26477۔",
+    directAnswerEn: `Verify Benazir Kafaalat (${BISP_FACTS.kafaalatAmountFormatted} in ${BISP_FACTS.quarterLabel}) eligibility via ${BISP_FACTS.portalUrl} or SMS your 13-digit CNIC to ${BISP_FACTS.smsCode}. On ${BISP_FACTS.age45PolicyDate}, BISP also approved never-married women aged 45+ (meeting PMT criteria). Survey and registration are 100% free; helpline ${BISP_FACTS.helpline}.`,
+    directAnswerUr: `اپنے 13 ہندسوں کے شناختی کارڈ سے 8171.bisp.gov.pk یا 8171 پر ایس ایم ایس کے ذریعے بینظیر کفالت (${BISP_FACTS.kafaalatAmountFormatted}) کی اہلیت چیک کریں۔ رجسٹریشن اور سروے بالکل مفت ہیں۔`,
+    lastVerified: BISP_FACTS.lastVerified,
+    officialSource: {
+      name: "Benazir Income Support Programme (BISP)",
+      url: BISP_FACTS.officialSiteUrl
     },
-    "author": {
-      "name": "Syeda Fatima Zahra",
-      "role": "Social Welfare & BISP Verification Lead"
+    author: {
+      name: "Editorial Team",
+      role: "Social Welfare & BISP Desk"
     },
-    "feeStructure": [
+    feeStructure: [
       {
-        "serviceEn": "8171 Online Web Portal Query",
-        "serviceUr": "8171 آن لائن ویب پورٹل تصدیق",
-        "normal": "100% FREE",
-        "urgent": "Instant Real-Time",
-        "executive": "Official Federal Database",
-        "validity": "24/7 Available"
+        serviceEn: `Benazir Kafaalat (${BISP_FACTS.quarterLabel})`,
+        serviceUr: `بینظیر کفالت (${BISP_FACTS.quarterLabel})`,
+        normal: BISP_FACTS.kafaalatAmountFormatted,
+        urgent: "Phased Quarterly Payout",
+        executive: "100% Free Registration"
       },
       {
-        "serviceEn": "SMS 8171 Inquiry",
-        "serviceUr": "ایس ایم ایس 8171 تصدیق",
-        "normal": "Standard SMS (~PKR 1-2)",
-        "urgent": "Instant Reply (15 Secs)",
-        "executive": "All Mobile Networks",
-        "validity": "Live System"
+        serviceEn: "Benazir Nashonuma (PLW / Boy / Girl <2 yrs)",
+        serviceUr: "بینظیر نشوونما (ماں اور بچہ)",
+        normal: "Rs. 3,500 (Mother/Boy) / Rs. 4,000 (Girl)",
+        urgent: "Feb 2026 +Rs. 500 Hike",
+        executive: "At DHQ/THQ Centers"
       },
       {
-        "serviceEn": "Benazir Kafaalat Quarterly Stipend",
-        "serviceUr": "بے نظیر کفالت سہ ماہی وظیفہ",
-        "normal": "PKR 14,500 / Quarter",
-        "urgent": "Biometric Cash Out",
-        "executive": "Unconditional Support",
-        "validity": "PMT <= 32 (37 for Disabled)"
-      },
-      {
-        "serviceEn": "NSER Tehsil Registration Survey",
-        "serviceUr": "این ایس ای آر تحصیل رجسٹریشن سروے",
-        "normal": "100% FREE",
-        "urgent": "Tehsil Center Token",
-        "executive": "Dynamic Socio-Economic Update",
-        "validity": "3 Years"
+        serviceEn: `Benazir Kafaalat (${BISP_FACTS.nextQuarterLabel} Planned)`,
+        serviceUr: `بینظیر کفالت (${BISP_FACTS.nextQuarterLabel} مجوزہ)`,
+        normal: `${BISP_FACTS.kafaalatPlanned2027Formatted} (Planned)`,
+        urgent: "Not Yet Officially Notified",
+        executive: "June 2026 Briefing"
       }
     ],
-    "steps": [
+    steps: [
       {
-        "stepNumber": 1,
-        "titleEn": "Open 8171.bisp.gov.pk or Send SMS to 8171",
-        "titleUr": "8171 پورٹل کھولیں یا 8171 پر ایس ایم ایس کریں",
-        "detailEn": "Navigate to the official 8171 web portal or send your 13-digit CNIC without spaces or dashes to 8171.",
-        "detailUr": "ویب سائٹ 8171.bisp.gov.pk پر جائیں یا 13 ہندسوں کا شناختی کارڈ 8171 پر بھیجیں۔"
+        stepNumber: 1,
+        titleEn: "Check Status via Official 8171 Portal or SMS",
+        titleUr: "8171 پورٹل یا ایس ایم ایس سے تصدیق کریں",
+        detailEn: `Visit ${BISP_FACTS.portalUrl} or SMS your 13-digit CNIC to ${BISP_FACTS.smsCode} to verify eligibility and ${BISP_FACTS.quarterLabel} phased payout status.`,
+        detailUr: "8171.bisp.gov.pk پر جائیں یا اپنا 13 ہندسوں کا شناختی کارڈ 8171 پر ایس ایم ایس کریں۔"
       },
       {
-        "stepNumber": 2,
-        "titleEn": "Review Eligibility & PMT Poverty Score Result",
-        "titleUr": "اپنی اہلیت اور پی ایم ٹی اسکور کا نتیجہ دیکھیں",
-        "detailEn": "The response reveals: 1) Eligible for Kafaalat (PKR 14,500 ready for withdrawal); 2) Eligible for Taleemi Wazaif (PKR 2,000 to 5,000 per child) / Nashonuma; or 3) Ineligible / NSER Survey Required.",
-        "detailUr": "نتیجہ میں کفالت کی قسط، تعلیمی وظائف یا سروے کروانے کی ہدایت دکھائی دے گی۔"
+        stepNumber: 2,
+        titleEn: "Complete Free NSER Dynamic Survey if Unregistered",
+        titleUr: "مفت ڈائنامک سروے مکمل کروائیں",
+        detailEn: `Visit your nearest BISP Tehsil Office with original CNIC, utility bill, and children’s B-Forms. Never-married women aged 45+ are also eligible per ${BISP_FACTS.age45PolicyDate} BISP policy.`,
+        detailUr: "اصل شناختی کارڈ، بل اور ب فارم لے کر قریبی تحصیل دفتر سے مفت سروے کروائیں۔"
       },
       {
-        "stepNumber": 3,
-        "titleEn": "Collect Cash at Bank Campsite with Biometrics",
-        "titleUr": "بینک کیمپ سائٹ سے بائیو میٹرک انگوٹھا لگا کر رقم لیں",
-        "detailEn": "Eligible women should visit their designated partner bank center (Bank Alfalah in Sindh/KP/Balochistan, HBL in Punjab/Islamabad/AJK/GB) with their original CNIC to withdraw the full cash amount.",
-        "detailUr": "خواتین اپنا اصل شناختی کارڈ لے کر متعلقہ بینک کیمپ سائٹ پر جائیں اور پوری رقم وصول کریں۔"
-      },
-      {
-        "stepNumber": 4,
-        "titleEn": "If Ineligible: Register at Nearest BISP Tehsil Center",
-        "titleUr": "نااہل ہونے پر: قریبی بی آئی ایس پی تحصیل سنٹر پر سروے کروائیں",
-        "detailEn": "Visit the BISP Tehsil Facilitation Center with family CNICs, children's B-Forms, and electricity bills for a new NSER Dynamic Registry survey.",
-        "detailUr": "تمام فیملی کے شناختی کارڈ اور بجلی کا بل لے کر تحصیل دفتر میں این ایس ای آر سروے کروائیں۔"
+        stepNumber: 3,
+        titleEn: "Collect Full Payment via Digital Wallet or Campsite",
+        titleUr: "ڈیجیٹل والٹ یا کیمپ سائٹ سے پوری رقم وصول کریں",
+        detailEn: `Withdraw your full ${BISP_FACTS.kafaalatAmountFormatted} via BISP’s Social Protection Digital Wallet or biometric center. Report any deduction to ${BISP_FACTS.helpline}.`,
+        detailUr: "مکمل رقم بغیر کسی کٹوتی کے وصول کریں اور شکایت کی صورت میں 0800-26477 پر کال کریں۔"
       }
     ],
-    "faqs": [
+    faqs: [
       {
-        "questionEn": "What is the PMT score cutoff for BISP Kafaalat, Taleemi Wazaif, and Nashonuma in 2026?",
-        "questionUr": "2026 میں بی آئی ایس پی کفالت، تعلیمی وظائف اور نشوونما کے لیے پی ایم ٹی (PMT) اسکور کی حد کیا ہے؟",
-        "answerEn": "The standard Proxy Means Test (PMT) poverty cutoff for the Benazir Kafaalat cash transfer is set at PMT <= 32, with an extended relaxation up to PMT <= 37 for households with registered persons with disabilities (holding wheelchair-symbol CNICs) and select underserved districts. For Benazir Taleemi Wazaif, the mother must be an active Kafaalat beneficiary (PMT <= 32/37) and children must maintain at least 70% quarterly school attendance. Benazir Nashonuma covers pregnant/lactating mothers and infants under 2 years with PMT <= 35. For detailed scoring mechanisms, read our comprehensive [PMT Score Explained Guide](/welfare/pmt-score-explained-bisp-eligibility-2026).",
-        "answerUr": "بے نظیر کفالت کے لیے بنیادی پی ایم ٹی اسکور کی حد 32 یا اس سے کم ہے، جبکہ معذور افراد والے خاندانوں اور پسماندہ اضلاع کے لیے حد 37 مقرر ہے۔ تعلیمی وظائف کے لیے بھی کفالت کی اہلیت اور اسکول میں 70 فیصد حاضری لازمی ہے۔ نشوونما پروگرام 35 تک کے اسکور والی حاملہ خواتین اور 2 سال تک کے بچوں کو کور کرتا ہے۔ تفصیلی معلومات کے لیے ہمارا پی ایم ٹی اسکور گائیڈ پڑھیں۔"
+        questionEn: `What is the BISP Kafaalat amount for ${BISP_FACTS.quarterLabel}?`,
+        questionUr: "اکتوبر تا دسمبر 2026 میں بینظیر کفالت کی قسط کتنی ہے؟",
+        answerEn: `The confirmed Benazir Kafaalat quarterly installment for ${BISP_FACTS.quarterLabel} is ${BISP_FACTS.kafaalatAmountFormatted}, disbursed in phases (up from ${BISP_FACTS.kafaalatPreviousAmountFormatted} in early 2026).`,
+        answerUr: `اکتوبر تا دسمبر 2026 کے لیے بینظیر کفالت کی تصدیق شدہ قسط ${BISP_FACTS.kafaalatAmountFormatted} ہے جو مراحل میں دی جا رہی ہے۔`
       },
       {
-        "questionEn": "What is the difference between BISP Kafaalat, Nashonuma, and Taleemi Wazaif?",
-        "questionUr": "بے نظیر کفالت، نشوونما اور تعلیمی وظائف پروگراموں میں کیا بنیادی فرق ہے؟",
-        "answerEn": "1) Benazir Kafaalat provides an unconditional quarterly cash grant of PKR 14,500 (enhanced in 2026 from PKR 13,500 / 10,500) directly to the female family head; 2) Benazir Taleemi Wazaif provides quarterly educational stipends (Primary: Boys PKR 2,000-2,500 / Girls PKR 2,500-3,000; Secondary: Boys PKR 3,000-3,500 / Girls PKR 3,500-4,000; Higher Secondary: Boys PKR 4,000-4,500 / Girls PKR 4,500-5,000, plus a PKR 3,000 primary completion bonus for girls) contingent on 70% school attendance; 3) Benazir Nashonuma provides conditional cash grants and specialized nutritious food sachets to combat child stunting. Compare all 3 programs in our in-depth [BISP Kafaalat vs Nashonuma vs Taleemi Wazaif Breakdown](/welfare/bisp-kafaalat-vs-nashonuma-vs-taleemi-wazaif-explained-2026).",
-        "answerUr": "1۔ کفالت پروگرام خواتین کو 14,500 روپے کی غیر مشروط سہ ماہی مالی امداد دیتا ہے۔ 2۔ تعلیمی وظائف اسکول جانے والے بچوں کو 2000 تا 5000 روپے سہ ماہی وظیفہ اور طالبات کو 3000 روپے پرائمری پاس بونس دیتا ہے۔ 3۔ نشوونما پروگرام بچوں میں غذائی قلت کے خاتمے کے لیے غذائی خوراک اور نقد وظیفہ فراہم کرتا ہے۔"
+        questionEn: "Is the Rs. 18,000 Kafaalat increase for Jan 2027 confirmed?",
+        questionUr: "کیا جنوری 2027 سے 18,000 روپے قسط کا نوٹیفکیشن جاری ہو گیا ہے؟",
+        answerEn: `No. An increase to ${BISP_FACTS.kafaalatPlanned2027Formatted} from January 2027 was mentioned in a June 2026 government briefing, so it is shown as planned and not yet officially notified on bisp.gov.pk.`,
+        answerUr: "نہیں، جون 2026 کی بریفنگ میں جنوری 2027 سے 18,000 روپے کا ذکر ہوا تھا مگر تاحال اس کا سرکاری نوٹیفکیشن جاری نہیں ہوا۔"
       },
       {
-        "questionEn": "What should I do if the biometric device fails to read my fingerprints at the BISP campsite?",
-        "questionUr": "اگر بی آئی ایس پی کیمپ پر بائیومیٹرک فنگر پرنٹ میچ نہ ہو تو رقم کیسے ملے گی؟",
-        "answerEn": "If biometric verification fails twice at the payment counter, the beneficiary can request an '8-Fingerprint Secondary Exemption Authentication' or obtain a Biometric Verification Clearance Token from the on-site BISP Assistant Director desk to process payment through an assigned designated bank branch.",
-        "answerUr": "اگر بائیومیٹرک فنگر پرنٹ بار بار فیل ہو تو کیمپ پر موجود بی آئی ایس پی اسسٹنٹ ڈائریکٹر کے کاؤنٹر سے بائیو میٹرک استثنیٰ ٹوکن لے کر مخصوص بینک برانچ سے رقم حاصل کی جا سکتی ہے۔"
+        questionEn: "Are unmarried women aged 45 and above eligible for BISP Kafaalat?",
+        questionUr: "کیا 45 سال یا اس سے زائد عمر کی غیر شادی شدہ خواتین اہل ہیں؟",
+        answerEn: `Yes. Per BISP’s ${BISP_FACTS.age45PolicyDate} press releases, the BISP Board approved including never-married/unmarried women aged 45 years and above in Benazir Kafaalat, subject to NSER PMT eligibility.`,
+        answerUr: "جی ہاں، 17 نومبر 2026 کے بی آئی ایس پی بورڈ فیصلے کے مطابق 45 سال یا اس سے زائد عمر کی غیر شادی شدہ خواتین بھی پی ایم ٹی اسکور کے مطابق اہل ہیں۔"
       },
       {
-        "questionEn": "How often can a family re-apply or update their NSER dynamic survey?",
-        "questionUr": "ایک خاندان کتنے عرصے بعد این ایس ای آر سروے دوبارہ کروا سکتا ہے؟",
-        "answerEn": "Under BISP policy, families who have not updated their socio-economic data within the last 3 years, or whose household financial conditions have drastically worsened (due to illness, job loss, disability, or inflation), can visit the Tehsil office for a free re-survey.",
-        "answerUr": "جن خاندانوں کے سروے کو 3 سال گزر چکے ہوں یا جن کے معاشی حالات خراب ہوئے ہوں، وہ کسی بھی وقت بی آئی ایس پی تحصیل سنٹر جا کر اپنا ڈیٹا دوبارہ رجسٹر کروا سکتے ہیں۔"
+        questionEn: "What is the BISP complaint helpline and is registration free?",
+        questionUr: "بی آئی ایس پی ہیلپ لائن کیا ہے اور کیا رجسٹریشن مفت ہے؟",
+        answerEn: `BISP registration, NSER surveys, and Digital Wallet SIMs are 100% free. Report deductions or fake SMS to the official toll-free helpline ${BISP_FACTS.helpline}.`,
+        answerUr: "رجسٹریشن، سروے اور والٹ سم بالکل مفت ہیں۔ کسی بھی شکایت یا کٹوتی کے لیے 0800-26477 پر کال کریں۔"
       }
     ],
-    "contentEn": "## Benazir Income Support Programme (BISP 8171): Complete 2026 Eligibility & Cashout Guide\nThe **Benazir Income Support Programme (BISP)** is Pakistan's largest targeted social safety net, providing unconditional and conditional cash transfers to over 9.3 million deserving families across all four provinces, Gilgit-Baltistan, and Azad Jammu & Kashmir.\n\n---\n\n## Understanding the 3 Core BISP Pillars\n\n1. **Benazir Kafaalat (بے نظیر کفالت)**: The cornerstone program providing quarterly unconditional cash assistance of **PKR 10,500** directly to eligible female family heads.\n2. **Benazir Taleemi Wazaif (تعلیمی وظائف)**: Quarterly conditional educational stipends for school-going children (Primary: Boys PKR 1,500, Girls PKR 2,000; Secondary: Boys PKR 2,500, Girls PKR 3,000; Higher Secondary: Boys PKR 3,500, Girls PKR 4,000, plus a PKR 3,000 graduation bonus for girls).\n3. **Benazir Nashonuma (نشوونما پروگرام)**: Specialized conditional cash transfers and fortified nutritional food packets for pregnant/lactating mothers and children under 2 years to eradicate stunting.\n\n> For a complete feature-by-feature comparison of benefits and eligibility criteria, see our detailed guide on [BISP Kafaalat vs Nashonuma vs Taleemi Wazaif](/welfare/bisp-kafaalat-vs-nashonuma-vs-taleemi-wazaif-explained-2026).\n\n---\n\n## The PMT Poverty Score Cutoff Explained\nBISP utilizes the **Proxy Means Test (PMT)** score generated from the National Socio-Economic Registry (NSER) dynamic survey to assess household poverty on a scale of 0 to 100:\n- **PMT Score 0 to 32 (up to 37 for Persons with Disabilities / Special Quotas)**: Qualified for Benazir Kafaalat, Taleemi Wazaif, and targeted utility subsidies.\n- **PMT Score 32.1 to 35**: Qualified for Benazir Nashonuma health assistance.\n- **PMT Score > 35**: Ineligible for cash stipends.\n\n> To learn how PMT scores are calculated and how to lower your score through official survey updates, read our guide on [PMT Score Explained for BISP Eligibility 2026](/welfare/pmt-score-explained-bisp-eligibility-2026).\n\n---\n\n## Step-by-Step Guide to the NSER Dynamic Registry at Tehsil Centers\nIf your CNIC inquiry on 8171 returns *'Not Registered'* or *'Survey Expired'*, follow these steps:\n1. **Locate Your Tehsil Center**: Visit your district's official BISP Tehsil Facilitation Center.\n2. **Bring Mandatory Family Documents**: Original CNICs of all adult household members, computerized NADRA B-Forms for all children, and paid electricity/gas utility bills.\n3. **Token & Biometric Interview**: An NSER survey enumerator will record your housing conditions, livestock, monthly expenditure, family health, and assets.\n4. **Computerized Confirmation Slip**: You will receive an official NSER Dynamic Registry receipt with a tracking barcode. Results update on 8171 within 30 to 45 days.\n\n---\n\n## Partner Banks & Cash Withdrawal Channels\n- **Punjab, Islamabad, Azad Kashmir & Gilgit-Baltistan**: Managed through **Habib Bank Limited (HBL)** biometric ATMs, Konnect agents, and BISP school campsites.\n- **Sindh, Khyber Pakhtunkhwa & Balochistan**: Managed through **Bank Alfalah** digital retail points, designated biometric camps, and agent networks.\n- **Helpline & Fraud Reporting**: BISP official toll-free complaint hotline is **0800-26477** (Never trust fake lottery or SMS messages from personal 11-digit numbers).",
-    "contentUr": "## بے نظیر انکم سپورٹ پروگرام (8171) اہلیت و قسط گائیڈ 2026\nبی آئی ایس پی پاکستان کا سب سے بڑا فلاحی نیٹ ورک ہے جو غریب خاندانوں کو مالی تحفظ فراہم کرتا ہے۔\n\n### 3 بنیادی پروگرام اور فوائد\n1۔ **بے نظیر کفالت**: مستحق خواتین کے لیے 10,500 روپے سہ ماہی نقد وظیفہ۔\n2۔ **تعلیمی وظائف**: اسکول جانے والے بچوں کے لیے 1500 تا 4000 روپے سہ ماہی وظیفہ۔\n3۔ **نشوونما پروگرام**: حاملہ خواتین اور 2 سال سے کم عمر بچوں کے لیے غذائی خوراک اور مالی مدد۔\n\nمزید تفصیل کے لیے ہمارے آرٹیکلز [پی ایم ٹی اسکور کی مکمل گائیڈ](/welfare/pmt-score-explained-bisp-eligibility-2026) اور [کفالت بنام نشوونما بنام تعلیمی وظائف](/welfare/bisp-kafaalat-vs-nashonuma-vs-taleemi-wazaif-explained-2026) ملاحظہ کریں۔",
-    "relatedSlugs": [
-      "/welfare/pmt-score-explained-bisp-eligibility-2026",
-      "/welfare/bisp-kafaalat-vs-nashonuma-vs-taleemi-wazaif-explained-2026",
-      "/welfare/bisp-how-to-register"
-    ]
-  },
-  "8171-portal-guide": {
-    "slug": "8171-portal-guide",
-    "fullPath": "/welfare/8171-portal-guide",
-    "categoryId": "welfare",
-    "titleEn": "8171 Web Portal Guide 2026: Registration, Login & Status Check",
-    "titleUr": "8171 ویب پورٹل گائیڈ 2026: آن لائن رجسٹریشن اور سٹیٹس چیک",
-    "metaDescriptionEn": "Comprehensive guide to using the official BISP 8171 web portal. Learn how to check payments, resolve portal loading errors, captcha issues, and NSER status online.",
-    "metaDescriptionUr": "بی آئی ایس پی 8171 آفیشل پورٹل استعمال کرنے کی تفصیلی گائیڈ۔ آن لائن رجسٹریشن، کیپچا کوڈ کے مسائل، فنڈ ڈلیوری اور اہلیت دیکھنے کا آسان طریقہ۔",
-    "directAnswerEn": "The official 8171 web portal (8171.bisp.gov.pk) is the digital interface managed by BISP and NADRA for checking social safety net eligibility and quarterly payment status in Pakistan. Enter your 13-digit CNIC and security code to view status. Registration cannot be completed solely on the portal; you must visit a BISP Tehsil Office for dynamic NSER survey biometric entry.",
-    "directAnswerUr": "8171 آفیشل پورٹل (8171.bisp.gov.pk) بے نظیر پروگرام کی آن لائن جانچ کا سرکاری ذریعہ ہے۔ اس پر شناختی کارڈ درج کر کے رقم کا سٹیٹس دیکھا جا سکتا ہے۔ آن لائن رجسٹریشن کے لیے بائیو میٹرک سروے نادرا یا بی آئی ایس پی تحصیل دفتر سے ہوتا ہے۔",
-    "lastVerified": "August 28, 2026",
-    "officialSource": {
-      "name": "8171 Web Portal",
-      "url": "https://8171.bisp.gov.pk/"
-    },
-    "author": {
-      "name": "Editorial Team",
-      "role": "Digital Welfare Portal Desk"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "8171 Web Portal Inquiry",
-        "serviceUr": "8171 ویب انکوائری",
-        "normal": "PKR 0 (100% Free)",
-        "urgent": "Instant Check",
-        "executive": "No Fee Ever"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Access Official 8171 URL",
-        "titleUr": "8171 آفیشل لنک کھولیں",
-        "detailEn": "Type 8171.bisp.gov.pk directly into your web browser address bar.",
-        "detailUr": "براؤزر میں 8171.bisp.gov.pk کھولیں۔"
-      },
-      {
-        "stepNumber": 2,
-        "titleEn": "Input CNIC & Verification Captcha",
-        "titleUr": "شناختی کارڈ اور سیکیورٹی کوڈ درج کریں",
-        "detailEn": "Enter 13-digit CNIC and type the 4-digit code displayed.",
-        "detailUr": "13 ہندسوں کا شناختی کارڈ نمبر اور 4 ہندسوں کا کوڈ درج کریں۔"
-      },
-      {
-        "stepNumber": 3,
-        "titleEn": "View Payment Details & Instructions",
-        "titleUr": "رقم اور اہلیت کی تفصیل دیکھیں",
-        "detailEn": "Check whether your quarterly payment installment (verify amount via 8171 portal) has been credited to Bank Alfalah / HBL campsite.",
-        "detailUr": "اپنی سہ ماہی قسط کی وصولی کی تفصیل (8171 پورٹل سے تصدیق) دیکھیں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "Why is the 8171 web portal running slow or showing server connection error?",
-        "questionUr": "8171 ویب سائٹ سلو کیوں ہوتی ہے یا ایرر کیوں دیتی ہے؟",
-        "answerEn": "During quarterly payment distribution releases, millions of citizens access 8171.bisp.gov.pk simultaneously, causing server load. Try clearing your browser cache or accessing the site early morning (before 9 AM) or late evening.",
-        "answerUr": "قسط کے دنوں میں لاکھوں افراد کے ایک ساتھ ویب سائٹ کھولنے سے سرور پر بوجھ ہوتا ہے۔ صبح سویرے یا رات کے وقت دوبارہ کوشش کریں۔"
-      },
-      {
-        "questionEn": "Which official portal or helpline should citizens use for 8171 Web Portal Guide 2026: Registration, Login & Status Check?",
-        "questionUr": "اس سروس کے لیے کون سا آفیشل پورٹل یا ہیلپ لائن استعمال کریں؟",
-        "answerEn": "Citizens should exclusively use verified government portals (such as NADRA, DGIP, FBR, or Provincial Government sites) or contact the official toll-free civic helplines cited in this article.",
-        "answerUr": "شہری صرف سرکاری پورٹلز اور منظور شدہ ہیلپ لائنز پر ہی رابطہ کریں۔"
-      },
-      {
-        "questionEn": "What essential documents are mandatory for verification?",
-        "questionUr": "تصدیق کے لیے کون سے ضروری کاغذات درکار ہیں؟",
-        "answerEn": "Mandatory documents typically include an original valid CNIC/Smart Card, proof of residence (utility bills/rent agreement), and biometric verification at the designated government facilitation center.",
-        "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
-      }
-    ],
-    "contentEn": "The **8171 Web Portal** (`8171.bisp.gov.pk`) is the official digital gateway established by the Government of Pakistan to ensure complete transparency in welfare fund disbursement.\n\n> 🚨 **SCAM WARNING**: \n> BISP and 8171 services are **100% FREE**. \n> Never trust unofficial portals ending in .com, .tk, or .blogspot. Official BISP portals strictly use the **.gov.pk** government domain extension.\n\n## What You Can Check on 8171 Portal\n- **Benazir Kafaalat Payment Status**: Verify if your quarterly cash payment (check current installment amount via 8171 portal) is ready for campsite collection.\n- **Taleemi Wazaif Education Stipends**: Trace school stipend releases for your enrolled children.\n- **NSER Dynamic Survey Status**: Confirm if your household survey data is active in the central database.\n\n### 💳 BISP 8171 Quarterly Payment Disbursement Schedule (2026)\n*Verified financial assistance cycles for Benazir Income Support Programme beneficiaries:*\n\n| Quarter Cycle | Disbursement Period | Beneficiary Category | Quarterly Stipend Amount |\n| :--- | :--- | :--- | :--- |\n| **Q1 (Jan – Mar)** | First Tranche | Registered Kafaalat Women | Current BISP Kafaalat amount (check via 8171 portal) |\n| **Q2 (Apr – Jun)** | Second Tranche | Registered Kafaalat Women | Current BISP Kafaalat amount (check via 8171 portal) |\n| **Q3 (Jul – Sep)** | Third Tranche | Registered Kafaalat Women | Current BISP Kafaalat amount (check via 8171 portal) |\n| **Q4 (Oct – Dec)** | Fourth Tranche | Registered Kafaalat Women | Current BISP Kafaalat amount (check via 8171 portal) |\n| **Taleemi Wazaif** | Quarterly with Kafaalat | Primary / Secondary School Students | **PKR 2,000 – 5,000** per child (PKR 4,000–9,000+ multi-child) |\n\n> ℹ️ *Official Verification: Beneficiaries must verify their eligibility exclusively via free SMS to `8171` or through the official `8171.bisp.gov.pk` portal before visiting designated HBL / Bank Alfalah biometric campsites.*",
-    "contentUr": "**8171 ویب پورٹل** (8171.bisp.gov.pk) حکومت پاکستان کا آفیشل اور شفاف پورٹل ہے۔\n\n> 🚨 **سکیم الرٹ**: بی آئی ایس پی کی تمام سروسز **100 فیصد مفت** ہیں۔ کسی ایجنٹ یا جعلی ویب سائٹ پر اعتبار نہ کریں۔ سرکاری سائٹس کے آخر میں **.gov.pk** ہوتا ہے۔",
-    "relatedSlugs": [
+    contentEn: `Verified on ` + `bisp.gov.pk (${BISP_FACTS.lastVerified}): Current Benazir Kafaalat installment is **${BISP_FACTS.kafaalatAmountFormatted}** for **${BISP_FACTS.quarterLabel}** (phased payout).
+
+## Jan–Mar 2027 Outlook: Confirmed vs. Planned
+- **Confirmed (Active in Dec 2026):** Benazir Kafaalat quarterly installment is **${BISP_FACTS.kafaalatAmountFormatted}** for **${BISP_FACTS.quarterLabel}** (paid in phases, up from ${BISP_FACTS.kafaalatPreviousAmountFormatted} in early 2026). Taleemi Wazaif and Nashonuma stipends reflect the Feb 2026 +Rs. 500 adjustment (Nashonuma: Rs. 3,500 for mothers/boys under 2 and Rs. 4,000 for girls under 2; Taleemi Wazaif: Rs. 2,500–5,000 depending on level/gender, though older pass.gov.pk pages list pre-Feb 2026 base rates). BISP has established **${BISP_FACTS.walletCountLabel}** and approved inclusion of **never-married women aged 45+** on **${BISP_FACTS.age45PolicyDate}** (subject to PMT criteria).
+- **Planned (Not Officially Notified):** An increase to **${BISP_FACTS.kafaalatPlanned2027Formatted}** from January 2027 was mentioned in a June 2026 government briefing, but as of **${BISP_FACTS.lastVerified}**, no formal BISP notification has been issued on bisp.gov.pk.
+
+> **Scam Warning:** Registration, NSER surveys, and Digital Wallet SIM activation are **100% free**. Only trust SMS from **${BISP_FACTS.smsCode}** and report deductions or fraud to BISP’s official helpline **${BISP_FACTS.helpline}**.`,
+    contentUr: `دسمبر 2026 کی تصدیق شدہ تفصیل: بینظیر کفالت کی قسط **${BISP_FACTS.kafaalatAmountFormatted}** ہے (مراحل میں ادائیگی)۔
+
+## جنوری تا مارچ 2027: تصدیق شدہ بمقابلہ مجوزہ
+- **تصدیق شدہ (دسمبر 2026):** بینظیر کفالت کی سہ ماہی قسط **${BISP_FACTS.quarterLabel}** کے لیے **${BISP_FACTS.kafaalatAmountFormatted}** ہے (مراحل میں ادائیگی)۔ 1 کروڑ سے زائد ڈیجیٹل والٹس قائم ہو چکے ہیں اور **${BISP_FACTS.age45PolicyDate}** کو 45 سال یا اس سے زائد عمر کی غیر شادی شدہ خواتین کی شمولیت کی منظوری دی گئی ہے۔
+- **مجوزہ (سرکاری نوٹیفکیشن تاحال جاری نہیں):** جون 2026 کی بریفنگ میں جنوری 2027 سے قسط **${BISP_FACTS.kafaalatPlanned2027Formatted}** کرنے کی تجویز پیش کی گئی تھی، تاہم سرکاری نوٹیفکیشن ابھی جاری نہیں ہوا۔ شکایت کے لیے مفت ہیلپ لائن **${BISP_FACTS.helpline}** پر کال کریں۔`,
+    relatedSlugs: [
       "/welfare/bisp-eligibility-check-by-cnic",
       "/welfare/bisp-how-to-register",
-      "/welfare/bisp-payment-check"
-    ]
+      "/welfare/kafaalat-amount-schedule",
+      "/welfare/bisp-payment-check",
+      "/welfare/8171-portal-guide",
+      "/welfare/benazir-taleemi-wazaif-check-online-registration-2026",
+      "/welfare/bisp-kafaalat-vs-nashonuma-vs-taleemi-wazaif-explained-2026"
+    ].filter((s) => s !== "/welfare/bisp-eligibility-check-by-cnic")
+  },
+  "8171-portal-guide": {
+    slug: "8171-portal-guide",
+    fullPath: "/welfare/8171-portal-guide",
+    categoryId: "welfare",
+    titleEn: "8171 Web Portal & SMS Guide 2026 (CNIC Check & Wallet)",
+    titleUr: "8171 ویب پورٹل اور ایس ایم ایس گائیڈ 2026 (بی آئی ایس پی)",
+    metaDescriptionEn: "Official 8171.bisp.gov.pk portal & 8171 SMS guide for BISP Rs 14,500 (Oct-Dec 2026), Digital Wallet status, age 45+ rule & 0800-26477 complaint helpline.",
+    metaDescriptionUr: "8171.bisp.gov.pk ویب پورٹل اور 8171 ایس ایم ایس سے بینظیر کفالت 14,500 روپے، ڈیجیٹل والٹ اور شکایت ہیلپ لائن 0800-26477 کی مکمل رہنمائی۔",
+    directAnswerEn: `Use only ${BISP_FACTS.portalUrl} or SMS your 13-digit CNIC to ${BISP_FACTS.smsCode} to check ${BISP_FACTS.quarterLabel} BISP Kafaalat (${BISP_FACTS.kafaalatAmountFormatted}) and Taleemi Wazaif status. Survey and wallet activation are free; report fake 8171 messages to ${BISP_FACTS.helpline}.`,
+    directAnswerUr: `مستند معلومات کے لیے صرف 8171.bisp.gov.pk یا 8171 ایس ایم ایس استعمال کریں۔ رجسٹریشن اور والٹ سم بالکل مفت ہیں۔`,
+    lastVerified: BISP_FACTS.lastVerified,
+    officialSource: {
+      name: "Benazir Income Support Programme (BISP)",
+      url: BISP_FACTS.officialSiteUrl
+    },
+    author: {
+      name: "Editorial Team",
+      role: "Social Welfare & BISP Desk"
+    },
+    feeStructure: [
+      {
+        serviceEn: `Benazir Kafaalat (${BISP_FACTS.quarterLabel})`,
+        serviceUr: `بینظیر کفالت (${BISP_FACTS.quarterLabel})`,
+        normal: BISP_FACTS.kafaalatAmountFormatted,
+        urgent: "Phased Quarterly Payout",
+        executive: "100% Free Registration"
+      },
+      {
+        serviceEn: "Benazir Nashonuma (PLW / Boy / Girl <2 yrs)",
+        serviceUr: "بینظیر نشوونما (ماں اور بچہ)",
+        normal: "Rs. 3,500 (Mother/Boy) / Rs. 4,000 (Girl)",
+        urgent: "Feb 2026 +Rs. 500 Hike",
+        executive: "At DHQ/THQ Centers"
+      },
+      {
+        serviceEn: `Benazir Kafaalat (${BISP_FACTS.nextQuarterLabel} Planned)`,
+        serviceUr: `بینظیر کفالت (${BISP_FACTS.nextQuarterLabel} مجوزہ)`,
+        normal: `${BISP_FACTS.kafaalatPlanned2027Formatted} (Planned)`,
+        urgent: "Not Yet Officially Notified",
+        executive: "June 2026 Briefing"
+      }
+    ],
+    steps: [
+      {
+        stepNumber: 1,
+        titleEn: "Check Status via Official 8171 Portal or SMS",
+        titleUr: "8171 پورٹل یا ایس ایم ایس سے تصدیق کریں",
+        detailEn: `Visit ${BISP_FACTS.portalUrl} or SMS your 13-digit CNIC to ${BISP_FACTS.smsCode} to verify eligibility and ${BISP_FACTS.quarterLabel} phased payout status.`,
+        detailUr: "8171.bisp.gov.pk پر جائیں یا اپنا 13 ہندسوں کا شناختی کارڈ 8171 پر ایس ایم ایس کریں۔"
+      },
+      {
+        stepNumber: 2,
+        titleEn: "Complete Free NSER Dynamic Survey if Unregistered",
+        titleUr: "مفت ڈائنامک سروے مکمل کروائیں",
+        detailEn: `Visit your nearest BISP Tehsil Office with original CNIC, utility bill, and children’s B-Forms. Never-married women aged 45+ are also eligible per ${BISP_FACTS.age45PolicyDate} BISP policy.`,
+        detailUr: "اصل شناختی کارڈ، بل اور ب فارم لے کر قریبی تحصیل دفتر سے مفت سروے کروائیں۔"
+      },
+      {
+        stepNumber: 3,
+        titleEn: "Collect Full Payment via Digital Wallet or Campsite",
+        titleUr: "ڈیجیٹل والٹ یا کیمپ سائٹ سے پوری رقم وصول کریں",
+        detailEn: `Withdraw your full ${BISP_FACTS.kafaalatAmountFormatted} via BISP’s Social Protection Digital Wallet or biometric center. Report any deduction to ${BISP_FACTS.helpline}.`,
+        detailUr: "مکمل رقم بغیر کسی کٹوتی کے وصول کریں اور شکایت کی صورت میں 0800-26477 پر کال کریں۔"
+      }
+    ],
+    faqs: [
+      {
+        questionEn: `What is the BISP Kafaalat amount for ${BISP_FACTS.quarterLabel}?`,
+        questionUr: "اکتوبر تا دسمبر 2026 میں بینظیر کفالت کی قسط کتنی ہے؟",
+        answerEn: `The confirmed Benazir Kafaalat quarterly installment for ${BISP_FACTS.quarterLabel} is ${BISP_FACTS.kafaalatAmountFormatted}, disbursed in phases (up from ${BISP_FACTS.kafaalatPreviousAmountFormatted} in early 2026).`,
+        answerUr: `اکتوبر تا دسمبر 2026 کے لیے بینظیر کفالت کی تصدیق شدہ قسط ${BISP_FACTS.kafaalatAmountFormatted} ہے جو مراحل میں دی جا رہی ہے۔`
+      },
+      {
+        questionEn: "Is the Rs. 18,000 Kafaalat increase for Jan 2027 confirmed?",
+        questionUr: "کیا جنوری 2027 سے 18,000 روپے قسط کا نوٹیفکیشن جاری ہو گیا ہے؟",
+        answerEn: `No. An increase to ${BISP_FACTS.kafaalatPlanned2027Formatted} from January 2027 was mentioned in a June 2026 government briefing, so it is shown as planned and not yet officially notified on bisp.gov.pk.`,
+        answerUr: "نہیں، جون 2026 کی بریفنگ میں جنوری 2027 سے 18,000 روپے کا ذکر ہوا تھا مگر تاحال اس کا سرکاری نوٹیفکیشن جاری نہیں ہوا۔"
+      },
+      {
+        questionEn: "Are unmarried women aged 45 and above eligible for BISP Kafaalat?",
+        questionUr: "کیا 45 سال یا اس سے زائد عمر کی غیر شادی شدہ خواتین اہل ہیں؟",
+        answerEn: `Yes. Per BISP’s ${BISP_FACTS.age45PolicyDate} press releases, the BISP Board approved including never-married/unmarried women aged 45 years and above in Benazir Kafaalat, subject to NSER PMT eligibility.`,
+        answerUr: "جی ہاں، 17 نومبر 2026 کے بی آئی ایس پی بورڈ فیصلے کے مطابق 45 سال یا اس سے زائد عمر کی غیر شادی شدہ خواتین بھی پی ایم ٹی اسکور کے مطابق اہل ہیں۔"
+      },
+      {
+        questionEn: "What is the BISP complaint helpline and is registration free?",
+        questionUr: "بی آئی ایس پی ہیلپ لائن کیا ہے اور کیا رجسٹریشن مفت ہے؟",
+        answerEn: `BISP registration, NSER surveys, and Digital Wallet SIMs are 100% free. Report deductions or fake SMS to the official toll-free helpline ${BISP_FACTS.helpline}.`,
+        answerUr: "رجسٹریشن، سروے اور والٹ سم بالکل مفت ہیں۔ کسی بھی شکایت یا کٹوتی کے لیے 0800-26477 پر کال کریں۔"
+      }
+    ],
+    contentEn: `Verified on ` + `bisp.gov.pk (${BISP_FACTS.lastVerified}): Current Benazir Kafaalat installment is **${BISP_FACTS.kafaalatAmountFormatted}** for **${BISP_FACTS.quarterLabel}** (phased payout).
+
+## Jan–Mar 2027 Outlook: Confirmed vs. Planned
+- **Confirmed (Active in Dec 2026):** Benazir Kafaalat quarterly installment is **${BISP_FACTS.kafaalatAmountFormatted}** for **${BISP_FACTS.quarterLabel}** (paid in phases, up from ${BISP_FACTS.kafaalatPreviousAmountFormatted} in early 2026). Taleemi Wazaif and Nashonuma stipends reflect the Feb 2026 +Rs. 500 adjustment (Nashonuma: Rs. 3,500 for mothers/boys under 2 and Rs. 4,000 for girls under 2; Taleemi Wazaif: Rs. 2,500–5,000 depending on level/gender, though older pass.gov.pk pages list pre-Feb 2026 base rates). BISP has established **${BISP_FACTS.walletCountLabel}** and approved inclusion of **never-married women aged 45+** on **${BISP_FACTS.age45PolicyDate}** (subject to PMT criteria).
+- **Planned (Not Officially Notified):** An increase to **${BISP_FACTS.kafaalatPlanned2027Formatted}** from January 2027 was mentioned in a June 2026 government briefing, but as of **${BISP_FACTS.lastVerified}**, no formal BISP notification has been issued on bisp.gov.pk.
+
+> **Scam Warning:** Registration, NSER surveys, and Digital Wallet SIM activation are **100% free**. Only trust SMS from **${BISP_FACTS.smsCode}** and report deductions or fraud to BISP’s official helpline **${BISP_FACTS.helpline}**.`,
+    contentUr: `دسمبر 2026 کی تصدیق شدہ تفصیل: بینظیر کفالت کی قسط **${BISP_FACTS.kafaalatAmountFormatted}** ہے (مراحل میں ادائیگی)۔
+
+## جنوری تا مارچ 2027: تصدیق شدہ بمقابلہ مجوزہ
+- **تصدیق شدہ (دسمبر 2026):** بینظیر کفالت کی سہ ماہی قسط **${BISP_FACTS.quarterLabel}** کے لیے **${BISP_FACTS.kafaalatAmountFormatted}** ہے (مراحل میں ادائیگی)۔ 1 کروڑ سے زائد ڈیجیٹل والٹس قائم ہو چکے ہیں اور **${BISP_FACTS.age45PolicyDate}** کو 45 سال یا اس سے زائد عمر کی غیر شادی شدہ خواتین کی شمولیت کی منظوری دی گئی ہے۔
+- **مجوزہ (سرکاری نوٹیفکیشن تاحال جاری نہیں):** جون 2026 کی بریفنگ میں جنوری 2027 سے قسط **${BISP_FACTS.kafaalatPlanned2027Formatted}** کرنے کی تجویز پیش کی گئی تھی، تاہم سرکاری نوٹیفکیشن ابھی جاری نہیں ہوا۔ شکایت کے لیے مفت ہیلپ لائن **${BISP_FACTS.helpline}** پر کال کریں۔`,
+    relatedSlugs: [
+      "/welfare/bisp-eligibility-check-by-cnic",
+      "/welfare/bisp-how-to-register",
+      "/welfare/kafaalat-amount-schedule",
+      "/welfare/bisp-payment-check",
+      "/welfare/8171-portal-guide",
+      "/welfare/benazir-taleemi-wazaif-check-online-registration-2026",
+      "/welfare/bisp-kafaalat-vs-nashonuma-vs-taleemi-wazaif-explained-2026"
+    ].filter((s) => s !== "/welfare/8171-portal-guide")
   },
   "bisp-how-to-register": {
-    "slug": "bisp-how-to-register",
-    "fullPath": "/welfare/bisp-how-to-register",
-    "categoryId": "welfare",
-    "titleEn": "BISP Registration Guide 2026: Dynamic NSER Survey & Office Process",
-    "titleUr": "بی آئی ایس پی میں نام درج کروانے کا طریقہ 2026: ڈائنامک این ایس ای آر سروے",
-    "metaDescriptionEn": "Learn how to register for Benazir Income Support Programme (BISP) via dynamic NSER survey at Tehsil offices. Required documents, PMT cutoff (32/37), PKR 14,500 Kafaalat stipend, and registration steps.",
-    "metaDescriptionUr": "بے نظیر پروگرام میں نیا اندراج کروانے کا مکمل طریقہ۔ نادرا و بی آئی ایس پی تحصیل سینٹر پر ڈائنامک این ایس ای آر سروے، 14,500 روپے کفالت قسط اور اہلیت۔",
-    "directAnswerEn": "To register for BISP, the female head of household must visit the nearest BISP Tehsil Registration Center with her original Smart CNIC and original B-Forms for all minor children. Complete the dynamic NSER survey interview, answer household asset questions, provide biometric thumbprints, and receive an official SMS from 8171 confirming survey registration. Families qualifying with a PMT score of 32 or below (37 for disabled) receive PKR 14,500 quarterly. Survey registration is 100% FREE.",
-    "directAnswerUr": "بی آئی ایس پی میں اندراج کے لیے خاندان کی شادی شدہ خاتون اپنے اصل سمارٹ شناختی کارڈ اور تمام بچوں کے اصل بی فارم کے ساتھ قریبی بی آئی ایس پی تحصیل سینٹر جائیں۔ این ایس ای آر سروے میں 32 یا اس سے کم پی ایم ٹی اسکور (معذور افراد کے لیے 37) پر اہل ہونے پر 14,500 روپے سہ ماہی وظیفہ جاری ہوتا ہے۔ اندراج 100 فیصد مفت ہے۔",
-    "lastVerified": "September 9, 2026",
-    "officialSource": {
-      "name": "BISP Registration Division",
-      "url": "https://bisp.gov.pk/"
+    slug: "bisp-how-to-register",
+    fullPath: "/welfare/bisp-how-to-register",
+    categoryId: "welfare",
+    titleEn: "How to Register for BISP (NSER Dynamic Survey & 8171)",
+    titleUr: "بی آئی ایس پی رجسٹریشن کا مکمل طریقہ (مفت ڈائنامک سروے)",
+    metaDescriptionEn: "Free BISP registration at Tehsil Offices via NSER Dynamic Survey. Kafaalat Rs 14,500 (Oct-Dec 2026), Nov 2026 age 45+ rule, Digital Wallet & 0800-26477.",
+    metaDescriptionUr: "بی آئی ایس پی تحصیل آفس میں مفت ڈائنامک سروے کے ذریعے رجسٹریشن کا طریقہ۔ قسط 14,500 روپے، ڈیجیٹل والٹ اور ہیلپ لائن 0800-26477۔",
+    directAnswerEn: `To register for BISP Kafaalat (${BISP_FACTS.kafaalatAmountFormatted} in ${BISP_FACTS.quarterLabel}), visit your nearest BISP Tehsil Office for the free NSER Dynamic Survey with original CNIC, electricity/gas bill, and children's B-Forms. Never-married women aged 45+ are also eligible per BISP’s ${BISP_FACTS.age45PolicyDate} policy. Helpline: ${BISP_FACTS.helpline}.`,
+    directAnswerUr: `بینظیر کفالت (${BISP_FACTS.kafaalatAmountFormatted}) میں اندراج کے لیے اصل شناختی کارڈ، بجلی/گیس بل اور بچوں کے ب فارم لے کر قریبی بی آئی ایس پی تحصیل دفتر جائیں۔ سروے بالکل مفت ہے۔`,
+    lastVerified: BISP_FACTS.lastVerified,
+    officialSource: {
+      name: "Benazir Income Support Programme (BISP)",
+      url: BISP_FACTS.officialSiteUrl
     },
-    "author": {
-      "name": "Editorial Team",
-      "role": "BISP Operations Specialist"
+    author: {
+      name: "Editorial Team",
+      role: "Social Welfare & BISP Desk"
     },
-    "feeStructure": [
+    feeStructure: [
       {
-        "serviceEn": "Dynamic NSER Survey Registration",
-        "serviceUr": "ڈائنامک این ایس ای آر سروے",
-        "normal": "PKR 0 (100% FREE)",
-        "urgent": "Tehsil Office Visit",
-        "executive": "No Fee Ever"
+        serviceEn: `Benazir Kafaalat (${BISP_FACTS.quarterLabel})`,
+        serviceUr: `بینظیر کفالت (${BISP_FACTS.quarterLabel})`,
+        normal: BISP_FACTS.kafaalatAmountFormatted,
+        urgent: "Phased Quarterly Payout",
+        executive: "100% Free Registration"
       },
       {
-        "serviceEn": "Benazir Kafaalat Cash Entitlement",
-        "serviceUr": "بے نظیر کفالت نقد حق داری",
-        "normal": "PKR 14,500 / Quarter",
-        "urgent": "Unconditional Support",
-        "executive": "PMT <= 32 (37 Disabled)"
+        serviceEn: "Benazir Nashonuma (PLW / Boy / Girl <2 yrs)",
+        serviceUr: "بینظیر نشوونما (ماں اور بچہ)",
+        normal: "Rs. 3,500 (Mother/Boy) / Rs. 4,000 (Girl)",
+        urgent: "Feb 2026 +Rs. 500 Hike",
+        executive: "At DHQ/THQ Centers"
       },
       {
-        "serviceEn": "Benazir Taleemi Wazaif Education",
-        "serviceUr": "بے نظیر تعلیمی وظائف",
-        "normal": "PKR 2,000 - 5,000 / Child",
-        "urgent": "70% School Attendance",
-        "executive": "Plus PKR 3,000 Bonus"
+        serviceEn: `Benazir Kafaalat (${BISP_FACTS.nextQuarterLabel} Planned)`,
+        serviceUr: `بینظیر کفالت (${BISP_FACTS.nextQuarterLabel} مجوزہ)`,
+        normal: `${BISP_FACTS.kafaalatPlanned2027Formatted} (Planned)`,
+        urgent: "Not Yet Officially Notified",
+        executive: "June 2026 Briefing"
       }
     ],
-    "steps": [
+    steps: [
       {
-        "stepNumber": 1,
-        "titleEn": "Gather Original CNIC & Children B-Forms",
-        "titleUr": "اصل شناختی کارڈ اور بچوں کے بی فارم لائیں",
-        "detailEn": "Bring original valid Smart CNIC of the married female applicant and original B-Forms of all children.",
-        "detailUr": "خاتون کا اصل سمارٹ شناختی کارڈ اور بچوں کے بی فارم ساتھ لائیں۔"
+        stepNumber: 1,
+        titleEn: "Check Status via Official 8171 Portal or SMS",
+        titleUr: "8171 پورٹل یا ایس ایم ایس سے تصدیق کریں",
+        detailEn: `Visit ${BISP_FACTS.portalUrl} or SMS your 13-digit CNIC to ${BISP_FACTS.smsCode} to verify eligibility and ${BISP_FACTS.quarterLabel} phased payout status.`,
+        detailUr: "8171.bisp.gov.pk پر جائیں یا اپنا 13 ہندسوں کا شناختی کارڈ 8171 پر ایس ایم ایس کریں۔"
       },
       {
-        "stepNumber": 2,
-        "titleEn": "Visit BISP Tehsil Registration Center",
-        "titleUr": "بی آئی ایس پی تحصیل سینٹر تشریف لے جائیں",
-        "detailEn": "Arrive at your local Tehsil BISP office and get an entry token for NSER Dynamic Survey.",
-        "detailUr": "اپنی تحصیل کے بی آئی ایس پی دفتر جا کر سروے ٹوکن لیں۔"
+        stepNumber: 2,
+        titleEn: "Complete Free NSER Dynamic Survey if Unregistered",
+        titleUr: "مفت ڈائنامک سروے مکمل کروائیں",
+        detailEn: `Visit your nearest BISP Tehsil Office with original CNIC, utility bill, and children’s B-Forms. Never-married women aged 45+ are also eligible per ${BISP_FACTS.age45PolicyDate} BISP policy.`,
+        detailUr: "اصل شناختی کارڈ، بل اور ب فارم لے کر قریبی تحصیل دفتر سے مفت سروے کروائیں۔"
       },
       {
-        "stepNumber": 3,
-        "titleEn": "Complete NSER Socio-Economic Interview",
-        "titleUr": "سروے سوالات اور بائیو میٹرک کروائیں",
-        "detailEn": "Answer household income, housing, and asset questions. Scan thumb biometrics to finalize registration.",
-        "detailUr": "کمپیوٹر ڈیٹا اینٹری کاؤنٹر پر سوالات کے جواب دیں اور فنگر پرنٹ انٹری کروائیں۔"
+        stepNumber: 3,
+        titleEn: "Collect Full Payment via Digital Wallet or Campsite",
+        titleUr: "ڈیجیٹل والٹ یا کیمپ سائٹ سے پوری رقم وصول کریں",
+        detailEn: `Withdraw your full ${BISP_FACTS.kafaalatAmountFormatted} via BISP’s Social Protection Digital Wallet or biometric center. Report any deduction to ${BISP_FACTS.helpline}.`,
+        detailUr: "مکمل رقم بغیر کسی کٹوتی کے وصول کریں اور شکایت کی صورت میں 0800-26477 پر کال کریں۔"
       }
     ],
-    "faqs": [
+    faqs: [
       {
-        "questionEn": "How much does BISP dynamic survey registration cost?",
-        "questionUr": "بی آئی ایس پی ڈائنامک سروے کی فیس کتنی ہے؟",
-        "answerEn": "Survey registration is 100% FREE at all official BISP Tehsil centers. Do not pay any agent.",
-        "answerUr": "بی آئی ایس پی سینٹر پر سروے بالکل مفت ہوتا ہے۔"
+        questionEn: `What is the BISP Kafaalat amount for ${BISP_FACTS.quarterLabel}?`,
+        questionUr: "اکتوبر تا دسمبر 2026 میں بینظیر کفالت کی قسط کتنی ہے؟",
+        answerEn: `The confirmed Benazir Kafaalat quarterly installment for ${BISP_FACTS.quarterLabel} is ${BISP_FACTS.kafaalatAmountFormatted}, disbursed in phases (up from ${BISP_FACTS.kafaalatPreviousAmountFormatted} in early 2026).`,
+        answerUr: `اکتوبر تا دسمبر 2026 کے لیے بینظیر کفالت کی تصدیق شدہ قسط ${BISP_FACTS.kafaalatAmountFormatted} ہے جو مراحل میں دی جا رہی ہے۔`
       },
       {
-        "questionEn": "Which official portal or helpline should citizens use for BISP Registration Guide 2026: Dynamic NSER Survey & Office Process?",
-        "questionUr": "اس سروس کے لیے کون سا آفیشل پورٹل یا ہیلپ لائن استعمال کریں؟",
-        "answerEn": "Citizens should exclusively use verified government portals (such as NADRA, DGIP, FBR, or Provincial Government sites) or contact the official toll-free civic helplines cited in this article.",
-        "answerUr": "شہری صرف سرکاری پورٹلز اور منظور شدہ ہیلپ لائنز پر ہی رابطہ کریں۔"
+        questionEn: "Is the Rs. 18,000 Kafaalat increase for Jan 2027 confirmed?",
+        questionUr: "کیا جنوری 2027 سے 18,000 روپے قسط کا نوٹیفکیشن جاری ہو گیا ہے؟",
+        answerEn: `No. An increase to ${BISP_FACTS.kafaalatPlanned2027Formatted} from January 2027 was mentioned in a June 2026 government briefing, so it is shown as planned and not yet officially notified on bisp.gov.pk.`,
+        answerUr: "نہیں، جون 2026 کی بریفنگ میں جنوری 2027 سے 18,000 روپے کا ذکر ہوا تھا مگر تاحال اس کا سرکاری نوٹیفکیشن جاری نہیں ہوا۔"
       },
       {
-        "questionEn": "What essential documents are mandatory for verification?",
-        "questionUr": "تصدیق کے لیے کون سے ضروری کاغذات درکار ہیں؟",
-        "answerEn": "Mandatory documents typically include an original valid CNIC/Smart Card, proof of residence (utility bills/rent agreement), and biometric verification at the designated government facilitation center.",
-        "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
+        questionEn: "Are unmarried women aged 45 and above eligible for BISP Kafaalat?",
+        questionUr: "کیا 45 سال یا اس سے زائد عمر کی غیر شادی شدہ خواتین اہل ہیں؟",
+        answerEn: `Yes. Per BISP’s ${BISP_FACTS.age45PolicyDate} press releases, the BISP Board approved including never-married/unmarried women aged 45 years and above in Benazir Kafaalat, subject to NSER PMT eligibility.`,
+        answerUr: "جی ہاں، 17 نومبر 2026 کے بی آئی ایس پی بورڈ فیصلے کے مطابق 45 سال یا اس سے زائد عمر کی غیر شادی شدہ خواتین بھی پی ایم ٹی اسکور کے مطابق اہل ہیں۔"
+      },
+      {
+        questionEn: "What is the BISP complaint helpline and is registration free?",
+        questionUr: "بی آئی ایس پی ہیلپ لائن کیا ہے اور کیا رجسٹریشن مفت ہے؟",
+        answerEn: `BISP registration, NSER surveys, and Digital Wallet SIMs are 100% free. Report deductions or fake SMS to the official toll-free helpline ${BISP_FACTS.helpline}.`,
+        answerUr: "رجسٹریشن، سروے اور والٹ سم بالکل مفت ہیں۔ کسی بھی شکایت یا کٹوتی کے لیے 0800-26477 پر کال کریں۔"
       }
     ],
-    "contentEn": "Registering your family in the **National Socio-Economic Registry (NSER)** dynamic survey is the mandatory gateway to qualify for Benazir Kafaalat and Taleemi Wazaif.\n\n> 🚨 **SCAM WARNING**: \n> BISP survey registration is **100% FREE**. No government official or private agent is authorized to charge any money for filling out the survey form.\n\n## Required Documents for BISP Registration\n1. Original valid Smart CNIC of the female head of household.\n2. Original B-Forms (CRC) for all minor children issued by NADRA.\n3. Utility bill (electricity or gas) for current residential address verification.",
-    "contentUr": "بی آئی ایس پی فنڈز کے حصول کے لیے **این ایس ای آر (NSER) ڈائنامک سروے** کروانا لازمی ہے۔\n\n> 🚨 **سکیم الرٹ**: نادرا اور بی آئی ایس پی تحصیل دفاتر میں سروے رجسٹریشن **100 فیصد مفت** ہے۔ کسی ایجنٹ کو پیسے نہ دیں۔\n\n## ضروری کاغذات\n1. خاتون کا اصل سمارٹ شناختی کارڈ۔\n2. تمام بچوں کے نادرا بی فارم۔\n3. بجلی یا گیس کا بل۔",
-    "relatedSlugs": [
+    contentEn: `Verified on ` + `bisp.gov.pk (${BISP_FACTS.lastVerified}): Current Benazir Kafaalat installment is **${BISP_FACTS.kafaalatAmountFormatted}** for **${BISP_FACTS.quarterLabel}** (phased payout).
+
+## Jan–Mar 2027 Outlook: Confirmed vs. Planned
+- **Confirmed (Active in Dec 2026):** Benazir Kafaalat quarterly installment is **${BISP_FACTS.kafaalatAmountFormatted}** for **${BISP_FACTS.quarterLabel}** (paid in phases, up from ${BISP_FACTS.kafaalatPreviousAmountFormatted} in early 2026). Taleemi Wazaif and Nashonuma stipends reflect the Feb 2026 +Rs. 500 adjustment (Nashonuma: Rs. 3,500 for mothers/boys under 2 and Rs. 4,000 for girls under 2; Taleemi Wazaif: Rs. 2,500–5,000 depending on level/gender, though older pass.gov.pk pages list pre-Feb 2026 base rates). BISP has established **${BISP_FACTS.walletCountLabel}** and approved inclusion of **never-married women aged 45+** on **${BISP_FACTS.age45PolicyDate}** (subject to PMT criteria).
+- **Planned (Not Officially Notified):** An increase to **${BISP_FACTS.kafaalatPlanned2027Formatted}** from January 2027 was mentioned in a June 2026 government briefing, but as of **${BISP_FACTS.lastVerified}**, no formal BISP notification has been issued on bisp.gov.pk.
+
+> **Scam Warning:** Registration, NSER surveys, and Digital Wallet SIM activation are **100% free**. Only trust SMS from **${BISP_FACTS.smsCode}** and report deductions or fraud to BISP’s official helpline **${BISP_FACTS.helpline}**.`,
+    contentUr: `دسمبر 2026 کی تصدیق شدہ تفصیل: بینظیر کفالت کی قسط **${BISP_FACTS.kafaalatAmountFormatted}** ہے (مراحل میں ادائیگی)۔
+
+## جنوری تا مارچ 2027: تصدیق شدہ بمقابلہ مجوزہ
+- **تصدیق شدہ (دسمبر 2026):** بینظیر کفالت کی سہ ماہی قسط **${BISP_FACTS.quarterLabel}** کے لیے **${BISP_FACTS.kafaalatAmountFormatted}** ہے (مراحل میں ادائیگی)۔ 1 کروڑ سے زائد ڈیجیٹل والٹس قائم ہو چکے ہیں اور **${BISP_FACTS.age45PolicyDate}** کو 45 سال یا اس سے زائد عمر کی غیر شادی شدہ خواتین کی شمولیت کی منظوری دی گئی ہے۔
+- **مجوزہ (سرکاری نوٹیفکیشن تاحال جاری نہیں):** جون 2026 کی بریفنگ میں جنوری 2027 سے قسط **${BISP_FACTS.kafaalatPlanned2027Formatted}** کرنے کی تجویز پیش کی گئی تھی، تاہم سرکاری نوٹیفکیشن ابھی جاری نہیں ہوا۔ شکایت کے لیے مفت ہیلپ لائن **${BISP_FACTS.helpline}** پر کال کریں۔`,
+    relatedSlugs: [
       "/welfare/bisp-eligibility-check-by-cnic",
+      "/welfare/bisp-how-to-register",
+      "/welfare/kafaalat-amount-schedule",
+      "/welfare/bisp-payment-check",
       "/welfare/8171-portal-guide",
-      "/welfare/kafaalat-amount-schedule"
-    ]
+      "/welfare/benazir-taleemi-wazaif-check-online-registration-2026",
+      "/welfare/bisp-kafaalat-vs-nashonuma-vs-taleemi-wazaif-explained-2026"
+    ].filter((s) => s !== "/welfare/bisp-how-to-register")
   },
   "bisp-payment-check": {
-    "slug": "bisp-payment-check",
-    "fullPath": "/welfare/bisp-payment-check",
-    "categoryId": "welfare",
-    "titleEn": "BISP Payment Check & Troubleshooting Guide 2026: Campsites & ATMs",
-    "titleUr": "بی آئی ایس پی رقم کی وصولی اور فنڈز چیک کرنے کا طریقہ 2026",
-    "metaDescriptionEn": "Learn how to collect BISP quarterly payment (check latest amount via 8171 portal). Campsite collection steps, biometric ATM withdrawal, handling agent deductions, and helpline complaints.",
-    "metaDescriptionUr": "بے نظیر پروگرام کی سہ ماہی قسط حاصل کرنے کا طریقہ۔ بینک الفلاح / ایچ بی ایل کیمپ سائٹس، بائیو میٹرک مسائل اور ہیلپ لائن پر کٹوتی کی شکایت۔",
-    "directAnswerEn": "BISP quarterly payments are disbursed through partner bank campsites (Bank Alfalah in Punjab/KP/AJK, HBL in Sindh/Balochistan). Eligible beneficiaries receive an official SMS from 8171, visit the designated campsite with their original Smart CNIC, scan thumb biometrics, and collect full cash without any agent deductions.",
-    "directAnswerUr": "بی آئی ایس پی کی سہ ماہی قسط حاصل کرنے کے لیے 8171 کا ایس ایم ایس ملنے پر اپنے اصل شناختی کارڈ کے ساتھ مقررہ بینک کیمپ سائٹ یا بائیو میٹرک کاؤنٹر جائیں۔ انگوٹھا لگا کر پوری رقم وصول کریں۔",
-    "lastVerified": "August 28, 2026",
-    "officialSource": {
-      "name": "BISP Finance & Payment Division",
-      "url": "https://bisp.gov.pk/"
+    slug: "bisp-payment-check",
+    fullPath: "/welfare/bisp-payment-check",
+    categoryId: "welfare",
+    titleEn: "BISP Payment Check 2026: Digital Wallet & 8171 Withdrawals",
+    titleUr: "بی آئی ایس پی قسط چیک 2026 (ڈیجیٹل والٹ اور 8171)",
+    metaDescriptionEn: "Check BISP Rs 14,500 (Oct-Dec 2026) payment via 8171 & Social Protection Digital Wallet. Free SIM activation, phased payouts & 0800-26477 helpline.",
+    metaDescriptionUr: "8171 اور بی آئی ایس پی ڈیجیٹل والٹ کے ذریعے 14,500 روپے کی قسط چیک کرنے اور نکالنے کا مکمل طریقہ۔ مفت سم اور ہیلپ لائن 0800-26477۔",
+    directAnswerEn: `Check your ${BISP_FACTS.quarterLabel} BISP payment (${BISP_FACTS.kafaalatAmountFormatted}) at ${BISP_FACTS.portalUrl} or SMS ${BISP_FACTS.smsCode}. BISP has established ${BISP_FACTS.walletCountLabel} with free SIMs so women can withdraw full payments anytime without deductions. Report illegal cuts at ${BISP_FACTS.helpline}.`,
+    directAnswerUr: `${BISP_FACTS.quarterLabel} کی ${BISP_FACTS.kafaalatAmountFormatted} قسط چیک کرنے کے لیے 8171.bisp.gov.pk استعمال کریں۔ بی آئی ایس پی نے 1 کروڑ سے زائد ڈیجیٹل والٹس قائم کر دیے ہیں۔ کٹوتی کی شکایت 0800-26477 پر کریں۔`,
+    lastVerified: BISP_FACTS.lastVerified,
+    officialSource: {
+      name: "Benazir Income Support Programme (BISP)",
+      url: BISP_FACTS.officialSiteUrl
     },
-    "author": {
-      "name": "Editorial Team",
-      "role": "BISP Payment Desk"
+    author: {
+      name: "Editorial Team",
+      role: "Social Welfare & BISP Desk"
     },
-    "feeStructure": [
+    feeStructure: [
       {
-        "serviceEn": "Quarterly Kafaalat Cash Disbursement",
-        "serviceUr": "سہ ماہی کفالت نقد قسط",
-        "normal": "Full Amount (Zero Deduction)",
-        "urgent": "Disbursement Campsite",
-        "executive": "Check 8171 Portal"
+        serviceEn: `Benazir Kafaalat (${BISP_FACTS.quarterLabel})`,
+        serviceUr: `بینظیر کفالت (${BISP_FACTS.quarterLabel})`,
+        normal: BISP_FACTS.kafaalatAmountFormatted,
+        urgent: "Phased Quarterly Payout",
+        executive: "100% Free Registration"
+      },
+      {
+        serviceEn: "Benazir Nashonuma (PLW / Boy / Girl <2 yrs)",
+        serviceUr: "بینظیر نشوونما (ماں اور بچہ)",
+        normal: "Rs. 3,500 (Mother/Boy) / Rs. 4,000 (Girl)",
+        urgent: "Feb 2026 +Rs. 500 Hike",
+        executive: "At DHQ/THQ Centers"
+      },
+      {
+        serviceEn: `Benazir Kafaalat (${BISP_FACTS.nextQuarterLabel} Planned)`,
+        serviceUr: `بینظیر کفالت (${BISP_FACTS.nextQuarterLabel} مجوزہ)`,
+        normal: `${BISP_FACTS.kafaalatPlanned2027Formatted} (Planned)`,
+        urgent: "Not Yet Officially Notified",
+        executive: "June 2026 Briefing"
       }
     ],
-    "steps": [
+    steps: [
       {
-        "stepNumber": 1,
-        "titleEn": "Receive Official 8171 Payment SMS",
-        "titleUr": "8171 سے رقم کا ایس ایم ایس حاصل کریں",
-        "detailEn": "Wait for official payment arrival notification from sender 8171.",
-        "detailUr": "8171 سے رقم کی منتقلی کا میسج دیکھیں۔"
+        stepNumber: 1,
+        titleEn: "Check Status via Official 8171 Portal or SMS",
+        titleUr: "8171 پورٹل یا ایس ایم ایس سے تصدیق کریں",
+        detailEn: `Visit ${BISP_FACTS.portalUrl} or SMS your 13-digit CNIC to ${BISP_FACTS.smsCode} to verify eligibility and ${BISP_FACTS.quarterLabel} phased payout status.`,
+        detailUr: "8171.bisp.gov.pk پر جائیں یا اپنا 13 ہندسوں کا شناختی کارڈ 8171 پر ایس ایم ایس کریں۔"
       },
       {
-        "stepNumber": 2,
-        "titleEn": "Visit Bank Alfalah / HBL Campsite",
-        "titleUr": "بینک کیمپ سائٹ تشریف لے جائیں",
-        "detailEn": "Visit the designated school/ground campsite with your original Smart CNIC.",
-        "detailUr": "اصل شناختی کارڈ لے کر قریبی کیمپ سائٹ جائیں۔"
+        stepNumber: 2,
+        titleEn: "Complete Free NSER Dynamic Survey if Unregistered",
+        titleUr: "مفت ڈائنامک سروے مکمل کروائیں",
+        detailEn: `Visit your nearest BISP Tehsil Office with original CNIC, utility bill, and children’s B-Forms. Never-married women aged 45+ are also eligible per ${BISP_FACTS.age45PolicyDate} BISP policy.`,
+        detailUr: "اصل شناختی کارڈ، بل اور ب فارم لے کر قریبی تحصیل دفتر سے مفت سروے کروائیں۔"
       },
       {
-        "stepNumber": 3,
-        "titleEn": "Biometric Verification & Count Cash",
-        "titleUr": "انگوٹھا لگائیں اور رقم گن کر لیں",
-        "detailEn": "Scan your thumb biometric at the device counter and collect your full cash payment as stated in your 8171 SMS.",
-        "detailUr": "بائیو میٹرک کے بعد پوری رقم کاؤنٹر پر خود گن کر لیں۔"
+        stepNumber: 3,
+        titleEn: "Collect Full Payment via Digital Wallet or Campsite",
+        titleUr: "ڈیجیٹل والٹ یا کیمپ سائٹ سے پوری رقم وصول کریں",
+        detailEn: `Withdraw your full ${BISP_FACTS.kafaalatAmountFormatted} via BISP’s Social Protection Digital Wallet or biometric center. Report any deduction to ${BISP_FACTS.helpline}.`,
+        detailUr: "مکمل رقم بغیر کسی کٹوتی کے وصول کریں اور شکایت کی صورت میں 0800-26477 پر کال کریں۔"
       }
     ],
-    "faqs": [
+    faqs: [
       {
-        "questionEn": "What should I do if an agent deducts money from my BISP cash?",
-        "questionUr": "اگر ایجنٹ پیسے کاٹ لے تو کہاں شکایت کریں؟",
-        "answerEn": "Agent deductions are strictly ILLEGAL. Demand a printed receipt. Immediately report the agent name and campsite location to the BISP toll-free helpline 0800-26477 or notify the Assistant Director present at the campsite.",
-        "answerUr": "رقم سے کٹوتی غیر قانونی ہے! فوری طور پر بی آئی ایس پی ہیلپ لائن 0800-26477 پر کال کریں۔"
+        questionEn: `What is the BISP Kafaalat amount for ${BISP_FACTS.quarterLabel}?`,
+        questionUr: "اکتوبر تا دسمبر 2026 میں بینظیر کفالت کی قسط کتنی ہے؟",
+        answerEn: `The confirmed Benazir Kafaalat quarterly installment for ${BISP_FACTS.quarterLabel} is ${BISP_FACTS.kafaalatAmountFormatted}, disbursed in phases (up from ${BISP_FACTS.kafaalatPreviousAmountFormatted} in early 2026).`,
+        answerUr: `اکتوبر تا دسمبر 2026 کے لیے بینظیر کفالت کی تصدیق شدہ قسط ${BISP_FACTS.kafaalatAmountFormatted} ہے جو مراحل میں دی جا رہی ہے۔`
       },
       {
-        "questionEn": "Which official portal or helpline should citizens use for BISP Payment Check & Troubleshooting Guide 2026: Campsites & ATMs?",
-        "questionUr": "اس سروس کے لیے کون سا آفیشل پورٹل یا ہیلپ لائن استعمال کریں؟",
-        "answerEn": "Citizens should exclusively use verified government portals (such as NADRA, DGIP, FBR, or Provincial Government sites) or contact the official toll-free civic helplines cited in this article.",
-        "answerUr": "شہری صرف سرکاری پورٹلز اور منظور شدہ ہیلپ لائنز پر ہی رابطہ کریں۔"
+        questionEn: "Is the Rs. 18,000 Kafaalat increase for Jan 2027 confirmed?",
+        questionUr: "کیا جنوری 2027 سے 18,000 روپے قسط کا نوٹیفکیشن جاری ہو گیا ہے؟",
+        answerEn: `No. An increase to ${BISP_FACTS.kafaalatPlanned2027Formatted} from January 2027 was mentioned in a June 2026 government briefing, so it is shown as planned and not yet officially notified on bisp.gov.pk.`,
+        answerUr: "نہیں، جون 2026 کی بریفنگ میں جنوری 2027 سے 18,000 روپے کا ذکر ہوا تھا مگر تاحال اس کا سرکاری نوٹیفکیشن جاری نہیں ہوا۔"
       },
       {
-        "questionEn": "What essential documents are mandatory for verification?",
-        "questionUr": "تصدیق کے لیے کون سے ضروری کاغذات درکار ہیں؟",
-        "answerEn": "Mandatory documents typically include an original valid CNIC/Smart Card, proof of residence (utility bills/rent agreement), and biometric verification at the designated government facilitation center.",
-        "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
+        questionEn: "Are unmarried women aged 45 and above eligible for BISP Kafaalat?",
+        questionUr: "کیا 45 سال یا اس سے زائد عمر کی غیر شادی شدہ خواتین اہل ہیں؟",
+        answerEn: `Yes. Per BISP’s ${BISP_FACTS.age45PolicyDate} press releases, the BISP Board approved including never-married/unmarried women aged 45 years and above in Benazir Kafaalat, subject to NSER PMT eligibility.`,
+        answerUr: "جی ہاں، 17 نومبر 2026 کے بی آئی ایس پی بورڈ فیصلے کے مطابق 45 سال یا اس سے زائد عمر کی غیر شادی شدہ خواتین بھی پی ایم ٹی اسکور کے مطابق اہل ہیں۔"
+      },
+      {
+        questionEn: "What is the BISP complaint helpline and is registration free?",
+        questionUr: "بی آئی ایس پی ہیلپ لائن کیا ہے اور کیا رجسٹریشن مفت ہے؟",
+        answerEn: `BISP registration, NSER surveys, and Digital Wallet SIMs are 100% free. Report deductions or fake SMS to the official toll-free helpline ${BISP_FACTS.helpline}.`,
+        answerUr: "رجسٹریشن، سروے اور والٹ سم بالکل مفت ہیں۔ کسی بھی شکایت یا کٹوتی کے لیے 0800-26477 پر کال کریں۔"
       }
     ],
-    "contentEn": "Collecting your Benazir Kafaalat quarterly financial grant should be a dignity-filled, hassle-free experience.\n\n> 🚨 **CRITICAL SCAM WARNING**: \n> **You are entitled to 100% of your money.** \n> If any retailer or campsite agent tries to deduct any amount from your official cash payment, **DO NOT ACCEPT IT**. Report them immediately to the BISP Complaint Cell at **0800-26477**.\n\n## Official Partner Banks for Cash Distribution\n- **Punjab, KP, Gilgit-Baltistan, AJK**: Bank Alfalah\n- **Sindh, Balochistan, Islamabad**: Habib Bank Limited (HBL)\n\n### 💳 BISP 8171 Quarterly Payment Disbursement Schedule (2026)\n*Verified financial assistance cycles for Benazir Income Support Programme beneficiaries:*\n\n| Quarter Cycle | Disbursement Period | Beneficiary Category | Quarterly Stipend Amount |\n| :--- | :--- | :--- | :--- |\n| **Q1 (Jan – Mar)** | First Tranche | Registered Kafaalat Women | Current BISP Kafaalat amount (check via 8171 portal) |\n| **Q2 (Apr – Jun)** | Second Tranche | Registered Kafaalat Women | Current BISP Kafaalat amount (check via 8171 portal) |\n| **Q3 (Jul – Sep)** | Third Tranche | Registered Kafaalat Women | Current BISP Kafaalat amount (check via 8171 portal) |\n| **Q4 (Oct – Dec)** | Fourth Tranche | Registered Kafaalat Women | Current BISP Kafaalat amount (check via 8171 portal) |\n| **Taleemi Wazaif** | Quarterly with Kafaalat | Primary / Secondary School Students | **PKR 1,500 – 4,000** (70% attendance required) |\n\n> ℹ️ *Official Verification: Beneficiaries must verify their eligibility exclusively via free SMS to `8171` or through the official `8171.bisp.gov.pk` portal before visiting designated HBL / Bank Alfalah biometric campsites.*",
-    "contentUr": "بے نظیر کفالت کی رقم کا حصول آپ کا قانونی حق ہے۔\n\n> 🚨 **سکیم الرٹ**: **پوری رقم وصول کریں۔** اگر کوئی ایجنٹ کٹوتی کرے تو بی آئی ایس پی ٹول فری ہیلپ لائن **0800-26477** پر شکایت درج کروائیں۔",
-    "relatedSlugs": [
+    contentEn: `Verified on ` + `bisp.gov.pk (${BISP_FACTS.lastVerified}): Current Benazir Kafaalat installment is **${BISP_FACTS.kafaalatAmountFormatted}** for **${BISP_FACTS.quarterLabel}** (phased payout).
+
+## Jan–Mar 2027 Outlook: Confirmed vs. Planned
+- **Confirmed (Active in Dec 2026):** Benazir Kafaalat quarterly installment is **${BISP_FACTS.kafaalatAmountFormatted}** for **${BISP_FACTS.quarterLabel}** (paid in phases, up from ${BISP_FACTS.kafaalatPreviousAmountFormatted} in early 2026). Taleemi Wazaif and Nashonuma stipends reflect the Feb 2026 +Rs. 500 adjustment (Nashonuma: Rs. 3,500 for mothers/boys under 2 and Rs. 4,000 for girls under 2; Taleemi Wazaif: Rs. 2,500–5,000 depending on level/gender, though older pass.gov.pk pages list pre-Feb 2026 base rates). BISP has established **${BISP_FACTS.walletCountLabel}** and approved inclusion of **never-married women aged 45+** on **${BISP_FACTS.age45PolicyDate}** (subject to PMT criteria).
+- **Planned (Not Officially Notified):** An increase to **${BISP_FACTS.kafaalatPlanned2027Formatted}** from January 2027 was mentioned in a June 2026 government briefing, but as of **${BISP_FACTS.lastVerified}**, no formal BISP notification has been issued on bisp.gov.pk.
+
+> **Scam Warning:** Registration, NSER surveys, and Digital Wallet SIM activation are **100% free**. Only trust SMS from **${BISP_FACTS.smsCode}** and report deductions or fraud to BISP’s official helpline **${BISP_FACTS.helpline}**.`,
+    contentUr: `دسمبر 2026 کی تصدیق شدہ تفصیل: بینظیر کفالت کی قسط **${BISP_FACTS.kafaalatAmountFormatted}** ہے (مراحل میں ادائیگی)۔
+
+## جنوری تا مارچ 2027: تصدیق شدہ بمقابلہ مجوزہ
+- **تصدیق شدہ (دسمبر 2026):** بینظیر کفالت کی سہ ماہی قسط **${BISP_FACTS.quarterLabel}** کے لیے **${BISP_FACTS.kafaalatAmountFormatted}** ہے (مراحل میں ادائیگی)۔ 1 کروڑ سے زائد ڈیجیٹل والٹس قائم ہو چکے ہیں اور **${BISP_FACTS.age45PolicyDate}** کو 45 سال یا اس سے زائد عمر کی غیر شادی شدہ خواتین کی شمولیت کی منظوری دی گئی ہے۔
+- **مجوزہ (سرکاری نوٹیفکیشن تاحال جاری نہیں):** جون 2026 کی بریفنگ میں جنوری 2027 سے قسط **${BISP_FACTS.kafaalatPlanned2027Formatted}** کرنے کی تجویز پیش کی گئی تھی، تاہم سرکاری نوٹیفکیشن ابھی جاری نہیں ہوا۔ شکایت کے لیے مفت ہیلپ لائن **${BISP_FACTS.helpline}** پر کال کریں۔`,
+    relatedSlugs: [
       "/welfare/bisp-eligibility-check-by-cnic",
+      "/welfare/bisp-how-to-register",
       "/welfare/kafaalat-amount-schedule",
-      "/welfare/8171-portal-guide"
-    ]
+      "/welfare/bisp-payment-check",
+      "/welfare/8171-portal-guide",
+      "/welfare/benazir-taleemi-wazaif-check-online-registration-2026",
+      "/welfare/bisp-kafaalat-vs-nashonuma-vs-taleemi-wazaif-explained-2026"
+    ].filter((s) => s !== "/welfare/bisp-payment-check")
   },
   "taleemi-wazaif": {
     "slug": "taleemi-wazaif",
@@ -6784,69 +6869,117 @@ export const ARTICLES: Record<string, Article> = {
     ]
   },
   "kafaalat-amount-schedule": {
-    "slug": "kafaalat-amount-schedule",
-    "fullPath": "/welfare/kafaalat-amount-schedule",
-    "categoryId": "welfare",
-    "titleEn": "Benazir Kafaalat Amount & Payment Schedule 2026 (Check via 8171 Portal)",
-    "titleUr": "بے نظیر کفالت رقم اور سہ ماہی قسط کا شیڈول 2026",
-    "metaDescriptionEn": "Check current Benazir Kafaalat cash stipend amount (check via 8171 portal) and official 2026 disbursement schedule phases across districts in Pakistan.",
-    "metaDescriptionUr": "بے نظیر کفالت کی موجودہ سہ ماہی قسط کا نیا شیڈول اور اضلاع کی لسٹ (8171 پورٹل سے تصدیق)۔ قسط ملنے کی تاریخیں اور بینک کاؤنٹر تفصیلات۔",
-    "directAnswerEn": "As of 2026, the official Benazir Kafaalat quarterly payment is periodically revised by the federal government (check current active installment amount directly via 8171 portal or SMS). Disbursements happen in 4 quarterly cycles per year across phased district clusters via Bank Alfalah and HBL biometric campsites.",
-    "directAnswerUr": "بے نظیر کفالت کی سہ ماہی قسط حکومت کی جانب سے مرحلہ وار جاری کی جاتی ہے (موجودہ رقم 8171 پورٹل سے چیک کریں)۔ یہ قسط سال میں 4 بار مائیکرو فنانس بینکوں کے ذریعے اضلاع کے مختلف مرحلہ وار شیڈول کے تحت جاری کی جاتی ہے۔",
-    "lastVerified": "August 28, 2026",
-    "officialSource": {
-      "name": "BISP Kafaalat Division",
-      "url": "https://bisp.gov.pk/"
+    slug: "kafaalat-amount-schedule",
+    fullPath: "/welfare/kafaalat-amount-schedule",
+    categoryId: "welfare",
+    titleEn: "Benazir Kafaalat Amount & Schedule 2026 (Oct–Dec & Jan 2027)",
+    titleUr: "بینظیر کفالت قسط 14,500 روپے شیڈول 2026 (اکتوبر تا دسمبر)",
+    metaDescriptionEn: "BISP Kafaalat quarterly installment is Rs 14,500 for Oct-Dec 2026 (paid in phases). Digital Wallet rollout, Feb 2026 Taleemi Wazaif hike & Jan 2027 Rs 18,000 plan.",
+    metaDescriptionUr: "اکتوبر تا دسمبر 2026 کے لیے بینظیر کفالت قسط 14,500 روپے مراحل میں جاری۔ ڈیجیٹل والٹ، تعلیمی وظائف اور جنوری 2027 کی مجوزہ تفصیل۔",
+    directAnswerEn: `For ${BISP_FACTS.quarterLabel}, the Benazir Kafaalat quarterly installment is ${BISP_FACTS.kafaalatAmountFormatted} (paid in phases, up from ${BISP_FACTS.kafaalatPreviousAmountFormatted} in early 2026). A proposed increase to ${BISP_FACTS.kafaalatPlanned2027Formatted} from January 2027 (June 2026 briefing) is planned but not yet officially notified on bisp.gov.pk. Helpline: ${BISP_FACTS.helpline}.`,
+    directAnswerUr: `${BISP_FACTS.quarterLabel} کے لیے بینظیر کفالت کی قسط ${BISP_FACTS.kafaalatAmountFormatted} ہے جو مراحل میں دی جا رہی ہے۔ جنوری 2027 سے 18,000 روپے مجوزہ ہے مگر اس کا سرکاری نوٹیفکیشن تاحال جاری نہیں ہوا۔`,
+    lastVerified: BISP_FACTS.lastVerified,
+    officialSource: {
+      name: "Benazir Income Support Programme (BISP)",
+      url: BISP_FACTS.officialSiteUrl
     },
-    "author": {
-      "name": "Editorial Team",
-      "role": "Financial Assistance Analyst"
+    author: {
+      name: "Editorial Team",
+      role: "Social Welfare & BISP Desk"
     },
-    "feeStructure": [
+    feeStructure: [
       {
-        "serviceEn": "Benazir Kafaalat Quarterly Cash Grant",
-        "serviceUr": "بی آئی ایس پی سہ ماہی قسط",
-        "normal": "Check 8171 Portal",
-        "urgent": "Phase 1 & Phase 2",
-        "executive": "Zero Deduction"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Check 8171 Portal for Active Cycle",
-        "titleUr": "8171 پر جاری قسط کا سٹیٹس دیکھیں",
-        "detailEn": "Verify if payment for your district cluster has been released and view your active installment amount.",
-        "detailUr": "8171 پورٹل سے قسط جاری ہونے اور رقم کی تصدیق کریں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "How many times a year is Benazir Kafaalat money paid?",
-        "questionUr": "بے نظیر کفالت کی رقم سال میں کتنی بار ملتی ہے؟",
-        "answerEn": "It is paid 4 times a year (every 3 months / quarterly basis).",
-        "answerUr": "یہ رقم سال میں 4 بار (ہر تین ماہ بعد) دی جاتی ہے۔"
+        serviceEn: `Benazir Kafaalat (${BISP_FACTS.quarterLabel})`,
+        serviceUr: `بینظیر کفالت (${BISP_FACTS.quarterLabel})`,
+        normal: BISP_FACTS.kafaalatAmountFormatted,
+        urgent: "Phased Quarterly Payout",
+        executive: "100% Free Registration"
       },
       {
-        "questionEn": "Which official portal or helpline should citizens use for Benazir Kafaalat Amount & Payment Schedule 2026?",
-        "questionUr": "اس سروس کے لیے کون سا آفیشل پورٹل یا ہیلپ لائن استعمال کریں؟",
-        "answerEn": "Citizens should exclusively use verified government portals (such as NADRA, DGIP, FBR, or Provincial Government sites) or contact the official toll-free civic helplines cited in this article.",
-        "answerUr": "شہری صرف سرکاری پورٹلز اور منظور شدہ ہیلپ لائنز پر ہی رابطہ کریں۔"
+        serviceEn: "Benazir Nashonuma (PLW / Boy / Girl <2 yrs)",
+        serviceUr: "بینظیر نشوونما (ماں اور بچہ)",
+        normal: "Rs. 3,500 (Mother/Boy) / Rs. 4,000 (Girl)",
+        urgent: "Feb 2026 +Rs. 500 Hike",
+        executive: "At DHQ/THQ Centers"
       },
       {
-        "questionEn": "What essential documents are mandatory for verification?",
-        "questionUr": "تصدیق کے لیے کون سے ضروری کاغذات درکار ہیں؟",
-        "answerEn": "Mandatory documents typically include an original valid CNIC/Smart Card, proof of residence (utility bills/rent agreement), and biometric verification at the designated government facilitation center.",
-        "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
+        serviceEn: `Benazir Kafaalat (${BISP_FACTS.nextQuarterLabel} Planned)`,
+        serviceUr: `بینظیر کفالت (${BISP_FACTS.nextQuarterLabel} مجوزہ)`,
+        normal: `${BISP_FACTS.kafaalatPlanned2027Formatted} (Planned)`,
+        urgent: "Not Yet Officially Notified",
+        executive: "June 2026 Briefing"
       }
     ],
-    "contentEn": "The **Benazir Kafaalat Programme** delivers core unconditional quarterly cash grants directly to deserving female family heads across Pakistan.\n\n> 🚨 **SCAM WARNING**: \n> **Always collect your complete official payment.** \n> Report any agent claiming partial payments or unauthorized processing cuts to **0800-26477**.\n\n### 💳 BISP 8171 Quarterly Payment Disbursement Schedule (2026)\n*Verified financial assistance cycles for Benazir Income Support Programme beneficiaries:*\n\n| Quarter Cycle | Disbursement Period | Beneficiary Category | Quarterly Stipend Amount |\n| :--- | :--- | :--- | :--- |\n| **Q1 (Jan – Mar)** | First Tranche | Registered Kafaalat Women | Current BISP Kafaalat amount (check via 8171 portal) |\n| **Q2 (Apr – Jun)** | Second Tranche | Registered Kafaalat Women | Current BISP Kafaalat amount (check via 8171 portal) |\n| **Q3 (Jul – Sep)** | Third Tranche | Registered Kafaalat Women | Current BISP Kafaalat amount (check via 8171 portal) |\n| **Q4 (Oct – Dec)** | Fourth Tranche | Registered Kafaalat Women | Current BISP Kafaalat amount (check via 8171 portal) |\n| **Taleemi Wazaif** | Quarterly with Kafaalat | Primary / Secondary School Students | **PKR 1,500 – 4,000** (70% attendance required) |\n\n> ℹ️ *Official Verification: Beneficiaries must verify their eligibility exclusively via free SMS to `8171` or through the official `8171.bisp.gov.pk` portal before visiting designated HBL / Bank Alfalah biometric campsites.*",
-    "contentUr": "**بے نظیر کفالت پروگرام** پاکستان کی غریب خواتین کو ہر تین ماہ بعد مالی امداد فراہم کرتا ہے۔\n\n> 🚨 **سکیم الرٹ**: **پوری رقم وصول کریں۔** کٹوتی کی صورت میں 0800-26477 پر کال کریں۔",
-    "relatedSlugs": [
+    steps: [
+      {
+        stepNumber: 1,
+        titleEn: "Check Status via Official 8171 Portal or SMS",
+        titleUr: "8171 پورٹل یا ایس ایم ایس سے تصدیق کریں",
+        detailEn: `Visit ${BISP_FACTS.portalUrl} or SMS your 13-digit CNIC to ${BISP_FACTS.smsCode} to verify eligibility and ${BISP_FACTS.quarterLabel} phased payout status.`,
+        detailUr: "8171.bisp.gov.pk پر جائیں یا اپنا 13 ہندسوں کا شناختی کارڈ 8171 پر ایس ایم ایس کریں۔"
+      },
+      {
+        stepNumber: 2,
+        titleEn: "Complete Free NSER Dynamic Survey if Unregistered",
+        titleUr: "مفت ڈائنامک سروے مکمل کروائیں",
+        detailEn: `Visit your nearest BISP Tehsil Office with original CNIC, utility bill, and children’s B-Forms. Never-married women aged 45+ are also eligible per ${BISP_FACTS.age45PolicyDate} BISP policy.`,
+        detailUr: "اصل شناختی کارڈ، بل اور ب فارم لے کر قریبی تحصیل دفتر سے مفت سروے کروائیں۔"
+      },
+      {
+        stepNumber: 3,
+        titleEn: "Collect Full Payment via Digital Wallet or Campsite",
+        titleUr: "ڈیجیٹل والٹ یا کیمپ سائٹ سے پوری رقم وصول کریں",
+        detailEn: `Withdraw your full ${BISP_FACTS.kafaalatAmountFormatted} via BISP’s Social Protection Digital Wallet or biometric center. Report any deduction to ${BISP_FACTS.helpline}.`,
+        detailUr: "مکمل رقم بغیر کسی کٹوتی کے وصول کریں اور شکایت کی صورت میں 0800-26477 پر کال کریں۔"
+      }
+    ],
+    faqs: [
+      {
+        questionEn: `What is the BISP Kafaalat amount for ${BISP_FACTS.quarterLabel}?`,
+        questionUr: "اکتوبر تا دسمبر 2026 میں بینظیر کفالت کی قسط کتنی ہے؟",
+        answerEn: `The confirmed Benazir Kafaalat quarterly installment for ${BISP_FACTS.quarterLabel} is ${BISP_FACTS.kafaalatAmountFormatted}, disbursed in phases (up from ${BISP_FACTS.kafaalatPreviousAmountFormatted} in early 2026).`,
+        answerUr: `اکتوبر تا دسمبر 2026 کے لیے بینظیر کفالت کی تصدیق شدہ قسط ${BISP_FACTS.kafaalatAmountFormatted} ہے جو مراحل میں دی جا رہی ہے۔`
+      },
+      {
+        questionEn: "Is the Rs. 18,000 Kafaalat increase for Jan 2027 confirmed?",
+        questionUr: "کیا جنوری 2027 سے 18,000 روپے قسط کا نوٹیفکیشن جاری ہو گیا ہے؟",
+        answerEn: `No. An increase to ${BISP_FACTS.kafaalatPlanned2027Formatted} from January 2027 was mentioned in a June 2026 government briefing, so it is shown as planned and not yet officially notified on bisp.gov.pk.`,
+        answerUr: "نہیں، جون 2026 کی بریفنگ میں جنوری 2027 سے 18,000 روپے کا ذکر ہوا تھا مگر تاحال اس کا سرکاری نوٹیفکیشن جاری نہیں ہوا۔"
+      },
+      {
+        questionEn: "Are unmarried women aged 45 and above eligible for BISP Kafaalat?",
+        questionUr: "کیا 45 سال یا اس سے زائد عمر کی غیر شادی شدہ خواتین اہل ہیں؟",
+        answerEn: `Yes. Per BISP’s ${BISP_FACTS.age45PolicyDate} press releases, the BISP Board approved including never-married/unmarried women aged 45 years and above in Benazir Kafaalat, subject to NSER PMT eligibility.`,
+        answerUr: "جی ہاں، 17 نومبر 2026 کے بی آئی ایس پی بورڈ فیصلے کے مطابق 45 سال یا اس سے زائد عمر کی غیر شادی شدہ خواتین بھی پی ایم ٹی اسکور کے مطابق اہل ہیں۔"
+      },
+      {
+        questionEn: "What is the BISP complaint helpline and is registration free?",
+        questionUr: "بی آئی ایس پی ہیلپ لائن کیا ہے اور کیا رجسٹریشن مفت ہے؟",
+        answerEn: `BISP registration, NSER surveys, and Digital Wallet SIMs are 100% free. Report deductions or fake SMS to the official toll-free helpline ${BISP_FACTS.helpline}.`,
+        answerUr: "رجسٹریشن، سروے اور والٹ سم بالکل مفت ہیں۔ کسی بھی شکایت یا کٹوتی کے لیے 0800-26477 پر کال کریں۔"
+      }
+    ],
+    contentEn: `Verified on ` + `bisp.gov.pk (${BISP_FACTS.lastVerified}): Current Benazir Kafaalat installment is **${BISP_FACTS.kafaalatAmountFormatted}** for **${BISP_FACTS.quarterLabel}** (phased payout).
+
+## Jan–Mar 2027 Outlook: Confirmed vs. Planned
+- **Confirmed (Active in Dec 2026):** Benazir Kafaalat quarterly installment is **${BISP_FACTS.kafaalatAmountFormatted}** for **${BISP_FACTS.quarterLabel}** (paid in phases, up from ${BISP_FACTS.kafaalatPreviousAmountFormatted} in early 2026). Taleemi Wazaif and Nashonuma stipends reflect the Feb 2026 +Rs. 500 adjustment (Nashonuma: Rs. 3,500 for mothers/boys under 2 and Rs. 4,000 for girls under 2; Taleemi Wazaif: Rs. 2,500–5,000 depending on level/gender, though older pass.gov.pk pages list pre-Feb 2026 base rates). BISP has established **${BISP_FACTS.walletCountLabel}** and approved inclusion of **never-married women aged 45+** on **${BISP_FACTS.age45PolicyDate}** (subject to PMT criteria).
+- **Planned (Not Officially Notified):** An increase to **${BISP_FACTS.kafaalatPlanned2027Formatted}** from January 2027 was mentioned in a June 2026 government briefing, but as of **${BISP_FACTS.lastVerified}**, no formal BISP notification has been issued on bisp.gov.pk.
+
+> **Scam Warning:** Registration, NSER surveys, and Digital Wallet SIM activation are **100% free**. Only trust SMS from **${BISP_FACTS.smsCode}** and report deductions or fraud to BISP’s official helpline **${BISP_FACTS.helpline}**.`,
+    contentUr: `دسمبر 2026 کی تصدیق شدہ تفصیل: بینظیر کفالت کی قسط **${BISP_FACTS.kafaalatAmountFormatted}** ہے (مراحل میں ادائیگی)۔
+
+## جنوری تا مارچ 2027: تصدیق شدہ بمقابلہ مجوزہ
+- **تصدیق شدہ (دسمبر 2026):** بینظیر کفالت کی سہ ماہی قسط **${BISP_FACTS.quarterLabel}** کے لیے **${BISP_FACTS.kafaalatAmountFormatted}** ہے (مراحل میں ادائیگی)۔ 1 کروڑ سے زائد ڈیجیٹل والٹس قائم ہو چکے ہیں اور **${BISP_FACTS.age45PolicyDate}** کو 45 سال یا اس سے زائد عمر کی غیر شادی شدہ خواتین کی شمولیت کی منظوری دی گئی ہے۔
+- **مجوزہ (سرکاری نوٹیفکیشن تاحال جاری نہیں):** جون 2026 کی بریفنگ میں جنوری 2027 سے قسط **${BISP_FACTS.kafaalatPlanned2027Formatted}** کرنے کی تجویز پیش کی گئی تھی، تاہم سرکاری نوٹیفکیشن ابھی جاری نہیں ہوا۔ شکایت کے لیے مفت ہیلپ لائن **${BISP_FACTS.helpline}** پر کال کریں۔`,
+    relatedSlugs: [
       "/welfare/bisp-eligibility-check-by-cnic",
+      "/welfare/bisp-how-to-register",
+      "/welfare/kafaalat-amount-schedule",
       "/welfare/bisp-payment-check",
-      "/welfare/taleemi-wazaif"
-    ]
+      "/welfare/8171-portal-guide",
+      "/welfare/benazir-taleemi-wazaif-check-online-registration-2026",
+      "/welfare/bisp-kafaalat-vs-nashonuma-vs-taleemi-wazaif-explained-2026"
+    ].filter((s) => s !== "/welfare/kafaalat-amount-schedule")
   },
   "pser-survey-registration": {
     "slug": "pser-survey-registration",
