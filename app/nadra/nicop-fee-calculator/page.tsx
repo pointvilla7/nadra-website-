@@ -161,6 +161,13 @@ export default function NicopFeeCalculatorPage() {
       </section>
 
       {/* Primary Tool Mount — Centered Card */}
+      <div className="p-4 sm:p-5 rounded-2xl bg-amber-50 dark:bg-amber-950/30 border border-amber-400/40 text-xs sm:text-sm text-slate-800 dark:text-slate-200 font-sans">
+        <strong>Update (December 17, 2026):</strong> Routine overseas NADRA &amp; passport counter services at missions abroad are <strong>planned to move to Pak ID from January 1, 2027</strong> (with offices open for emergencies and two unnamed categories).{' '}
+        <Link href="/overseas/overseas-nadra-passport-services-pak-id-online" className="underline font-bold text-doc-seal dark:text-red-400">
+          Read the Pak ID Overseas Transition Guide →
+        </Link>
+      </div>
+
       <section className="py-2 flex justify-center">
         <NicopFeeCalculator />
       </section>

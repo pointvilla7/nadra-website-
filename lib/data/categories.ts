@@ -809,6 +809,11 @@ export const CATEGORIES: Category[] = [
     "badgeText": "text-amber-800 dark:text-amber-300",
     "popularSearches": [
       {
+        "en": "Overseas NADRA & Passport Move to Pak ID (Jan 2027)",
+        "ur": "اوورسیز نادرا و پاسپورٹ پاک آئی ڈی منتقلی (جنوری 2027)",
+        "slug": "/overseas/overseas-nadra-passport-services-pak-id-online"
+      },
+      {
         "en": "Pakistan e-Visa Foreign Visitors 2026",
         "ur": "پاکستان ای ویزا غیر ملکیوں کے لیے 2026",
         "slug": "/overseas/pakistan-evisa-foreign-visitors-guide-2026"

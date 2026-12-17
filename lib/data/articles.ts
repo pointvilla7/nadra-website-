@@ -724,9 +724,10 @@ export const ARTICLES: Record<string, Article> = {
         "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
       }
     ],
-    "contentEn": "Step-by-step e-services portal guide for overseas passport renewal and DHL tracking.",
-    "contentUr": "بیرون ملک پاکستانی سفارت خانوں اور ڈی ایچ ایل ہوم ڈیلیوری کا طریقہ۔",
+    "contentEn": "> **Update (December 17, 2026):** Routine overseas NADRA and passport counter services at Pakistani missions abroad are **planned to move to the Pak ID platform from January 1, 2027** (with offices staying open for emergencies and two unnamed categories). See our [Overseas Pak ID Transition Guide](/overseas/overseas-nadra-passport-services-pak-id-online).\n\nStep-by-step e-services portal guide for overseas passport renewal and DHL tracking.",
+    "contentUr": "> **اہم اپڈیٹ (17 دسمبر 2026):** یکم جنوری 2027 سے بیرون ملک سفارتخانوں میں نادرا اور پاسپورٹ کی معمول کی سروسز **پاک آئی ڈی (Pak ID)** پلیٹ فارم پر منتقل کرنے کا منصوبہ ہے۔ مکمل تفصیل کے لیے ہماری [اوورسیز پاک آئی ڈی گائیڈ](/overseas/overseas-nadra-passport-services-pak-id-online) دیکھیں۔\n\nبیرون ملک پاکستانی سفارت خانوں اور ڈی ایچ ایل ہوم ڈیلیوری کا طریقہ۔",
     "relatedSlugs": [
+      "/overseas/overseas-nadra-passport-services-pak-id-online",
       "/passport/online-apply",
       "/nadra/nicop-apply-online",
       "/passport/tracking-status"
@@ -11171,9 +11172,10 @@ export const ARTICLES: Record<string, Article> = {
         "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
       }
     ],
-    "contentEn": "## Complete Overseas NICOP Renewal Procedure (2026)\nThe **National Identity Card for Overseas Pakistanis (NICOP)** is an essential identity document granting **100% visa-free entry** into Pakistan for expatriates and dual nationals.\n\n> 🚨 **CRITICAL TRAVEL ADVISORY — JULY 2026 FIA BORDER DIRECTIVE**:\n> **A physical, unexpired Smart NICOP is now strictly mandatory for visa-free entry to Pakistan on a foreign passport.**\n> Under revised FIA border enforcement directives, international airlines will **deny boarding** at departure airports if your NICOP is expired. Online renewal tracking receipts, application tokens, or consular letters are **NO LONGER ACCEPTED** for boarding.\n> \n> If your flight date is approaching and your renewed card will not arrive in time, you must apply for an emergency Pakistani Tourist/Family Visit eVisa via `visa.nadra.gov.pk` (typically issued in 24–48 hours).\n> \n> 🔗 **Read Full Border Policy:** [FIA Mandatory NICOP Entry Rules & Airline Directives 2026](/overseas/nicop-mandatory-entry-rules-2026)\n\n| Country Category | Zone | Normal Fee | Urgent Fee | Executive Delivery |\n| :--- | :--- | :--- | :--- | :--- |\n| **USA, UK, Canada, Australia, Europe** | **Zone A** | $39 USD | $57 USD | $75 USD (9 Days) |\n| **Saudi Arabia, UAE, Oman, Qatar, Kuwait** | **Zone B** | $20 USD | $30 USD | $40 USD (7 Days) |",
-    "contentUr": "## بیرون ملک مقیم پاکستانیوں کے لیے نائیکوپ تجدید گائیڈ\nپاک آئی ڈی پورٹل کے ذریعے فیس اور طریقہ کار کی تفصیلات۔",
+    "contentEn": "> **Update (December 17, 2026):** Routine overseas NADRA and passport counter services at Pakistani missions abroad are **planned to move to the Pak ID platform from January 1, 2027** (with offices staying open for emergencies and two unnamed categories). See our [Overseas Pak ID Transition Guide](/overseas/overseas-nadra-passport-services-pak-id-online).\n\n## Complete Overseas NICOP Renewal Procedure (2026)\nThe **National Identity Card for Overseas Pakistanis (NICOP)** is an essential identity document granting **100% visa-free entry** into Pakistan for expatriates and dual nationals.\n\n> 🚨 **CRITICAL TRAVEL ADVISORY — JULY 2026 FIA BORDER DIRECTIVE**:\n> **A physical, unexpired Smart NICOP is now strictly mandatory for visa-free entry to Pakistan on a foreign passport.**\n> Under revised FIA border enforcement directives, international airlines will **deny boarding** at departure airports if your NICOP is expired. Online renewal tracking receipts, application tokens, or consular letters are **NO LONGER ACCEPTED** for boarding.\n> \n> If your flight date is approaching and your renewed card will not arrive in time, you must apply for an emergency Pakistani Tourist/Family Visit eVisa via `visa.nadra.gov.pk` (typically issued in 24–48 hours).\n> \n> 🔗 **Read Full Border Policy:** [FIA Mandatory NICOP Entry Rules & Airline Directives 2026](/overseas/nicop-mandatory-entry-rules-2026)\n\n| Country Category | Zone | Normal Fee | Urgent Fee | Executive Delivery |\n| :--- | :--- | :--- | :--- | :--- |\n| **USA, UK, Canada, Australia, Europe** | **Zone A** | $39 USD | $57 USD | $75 USD (9 Days) |\n| **Saudi Arabia, UAE, Oman, Qatar, Kuwait** | **Zone B** | $20 USD | $30 USD | $40 USD (7 Days) |",
+    "contentUr": "> **اہم اپڈیٹ (17 دسمبر 2026):** یکم جنوری 2027 سے بیرون ملک سفارتخانوں میں نادرا اور پاسپورٹ کی معمول کی سروسز **پاک آئی ڈی (Pak ID)** پلیٹ فارم پر منتقل کرنے کا منصوبہ ہے۔ مکمل تفصیل کے لیے ہماری [اوورسیز پاک آئی ڈی گائیڈ](/overseas/overseas-nadra-passport-services-pak-id-online) دیکھیں۔\n\n## بیرون ملک مقیم پاکستانیوں کے لیے نائیکوپ تجدید گائیڈ\nپاک آئی ڈی پورٹل کے ذریعے فیس اور طریقہ کار کی تفصیلات۔",
     "relatedSlugs": [
+      "/overseas/overseas-nadra-passport-services-pak-id-online",
       "/overseas/nicop-mandatory-entry-rules-2026",
       "/overseas/nicop-fee-usa-uk-saudi-uae-2026",
       "/overseas/poc-card-pakistan-apply-online"
@@ -11259,9 +11261,10 @@ export const ARTICLES: Record<string, Article> = {
         "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
       }
     ],
-    "contentEn": "## NADRA Pakistan Origin Card (POC) Legal Privileges\nA valid **POC (Pakistan Origin Card)** provides extensive civic and economic privileges:\n- **Visa-Free Entry**: Permanent exemption from Pakistani entry visa requirements.\n- **Indefinite Stay**: Stay in Pakistan for unlimited duration without police registration.\n- **Real Estate Ownership**: Purchase and sell residential property across all provinces.\n- **Banking**: Open local PKR and Foreign Currency (FCY) bank accounts.",
-    "contentUr": "## پی او سی کارڈ مکمل رہنمائی اور قانونی حقوق\nنادرا پاکستان اوریجن کارڈ حاصل کرنے کا طریقہ اور غیر ملکی شریک حیات کے حقوق۔",
+    "contentEn": "> **Update (December 17, 2026):** Routine overseas NADRA and passport counter services at Pakistani missions abroad are **planned to move to the Pak ID platform from January 1, 2027** (with offices staying open for emergencies and two unnamed categories). See our [Overseas Pak ID Transition Guide](/overseas/overseas-nadra-passport-services-pak-id-online).\n\n## NADRA Pakistan Origin Card (POC) Legal Privileges\nA valid **POC (Pakistan Origin Card)** provides extensive civic and economic privileges:\n- **Visa-Free Entry**: Permanent exemption from Pakistani entry visa requirements.\n- **Indefinite Stay**: Stay in Pakistan for unlimited duration without police registration.\n- **Real Estate Ownership**: Purchase and sell residential property across all provinces.\n- **Banking**: Open local PKR and Foreign Currency (FCY) bank accounts.",
+    "contentUr": "> **اہم اپڈیٹ (17 دسمبر 2026):** یکم جنوری 2027 سے بیرون ملک سفارتخانوں میں نادرا اور پاسپورٹ کی معمول کی سروسز **پاک آئی ڈی (Pak ID)** پلیٹ فارم پر منتقل کرنے کا منصوبہ ہے۔ مکمل تفصیل کے لیے ہماری [اوورسیز پاک آئی ڈی گائیڈ](/overseas/overseas-nadra-passport-services-pak-id-online) دیکھیں۔\n\n## پی او سی کارڈ مکمل رہنمائی اور قانونی حقوق\nنادرا پاکستان اوریجن کارڈ حاصل کرنے کا طریقہ اور غیر ملکی شریک حیات کے حقوق۔",
     "relatedSlugs": [
+      "/overseas/overseas-nadra-passport-services-pak-id-online",
       "/nadra/cnic-vs-nicop-vs-poc-comparison",
       "/overseas/nicop-renewal-from-abroad",
       "/overseas/overseas-pakistani-bank-account-nrp"
@@ -15345,9 +15348,10 @@ export const ARTICLES: Record<string, Article> = {
         "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
       }
     ],
-    "contentEn": "Guide on MOFA document attestation in Pakistan.",
-    "contentUr": "وزارت خارجہ سے دستاویزات کی تصدیق کا طریقہ۔",
+    "contentEn": "> **Update (December 17, 2026):** Routine overseas NADRA and passport counter services at Pakistani missions abroad are **planned to move to the Pak ID platform from January 1, 2027** (with offices staying open for emergencies and two unnamed categories). See our [Overseas Pak ID Transition Guide](/overseas/overseas-nadra-passport-services-pak-id-online).\n\nGuide on MOFA document attestation in Pakistan.",
+    "contentUr": "> **اہم اپڈیٹ (17 دسمبر 2026):** یکم جنوری 2027 سے بیرون ملک سفارتخانوں میں نادرا اور پاسپورٹ کی معمول کی سروسز **پاک آئی ڈی (Pak ID)** پلیٹ فارم پر منتقل کرنے کا منصوبہ ہے۔ مکمل تفصیل کے لیے ہماری [اوورسیز پاک آئی ڈی گائیڈ](/overseas/overseas-nadra-passport-services-pak-id-online) دیکھیں۔\n\nوزارت خارجہ سے دستاویزات کی تصدیق کا طریقہ۔",
     "relatedSlugs": [
+      "/overseas/overseas-nadra-passport-services-pak-id-online",
       "/education/hec-degree-attestation-process",
       "/overseas/nicop-renewal-from-abroad"
     ]
@@ -15484,9 +15488,10 @@ export const ARTICLES: Record<string, Article> = {
         "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
       }
     ],
-    "contentEn": "Complete breakdown of NADRA NICOP fees worldwide.",
-    "contentUr": "دنیا بھر کے لیے نادرا نائیکوپ فیس چارٹ۔",
+    "contentEn": "> **Update (December 17, 2026):** Routine overseas NADRA and passport counter services at Pakistani missions abroad are **planned to move to the Pak ID platform from January 1, 2027** (with offices staying open for emergencies and two unnamed categories). See our [Overseas Pak ID Transition Guide](/overseas/overseas-nadra-passport-services-pak-id-online).\n\nComplete breakdown of NADRA NICOP fees worldwide.",
+    "contentUr": "> **اہم اپڈیٹ (17 دسمبر 2026):** یکم جنوری 2027 سے بیرون ملک سفارتخانوں میں نادرا اور پاسپورٹ کی معمول کی سروسز **پاک آئی ڈی (Pak ID)** پلیٹ فارم پر منتقل کرنے کا منصوبہ ہے۔ مکمل تفصیل کے لیے ہماری [اوورسیز پاک آئی ڈی گائیڈ](/overseas/overseas-nadra-passport-services-pak-id-online) دیکھیں۔\n\nدنیا بھر کے لیے نادرا نائیکوپ فیس چارٹ۔",
     "relatedSlugs": [
+      "/overseas/overseas-nadra-passport-services-pak-id-online",
       "/overseas/nicop-renewal-from-abroad",
       "/overseas/overseas-pakistanis-foundation-opf-schemes"
     ]
@@ -22161,6 +22166,60 @@ export const ARTICLES: Record<string, Article> = {
       "/bills/new-electricity-connection-application-guide-2026",
       "/bills/fesco-bill-check-online-duplicate-2026",
       "/bills/sui-gas-bill-check-online"
+    ]
+  },
+  "overseas-nadra-passport-services-pak-id-online": {
+    "slug": "overseas-nadra-passport-services-pak-id-online",
+    "fullPath": "/overseas/overseas-nadra-passport-services-pak-id-online",
+    "categoryId": "overseas",
+    "titleEn": "Overseas NADRA & Passport Move to Pak ID (Jan 2027)",
+    "titleUr": "اوورسیز نادرا و پاسپورٹ خدمات کی پاک آئی ڈی منتقلی (جنوری 2027)",
+    "metaDescriptionEn": "Planned for Jan 1, 2027: overseas NADRA, passport & visa services move to Pak ID. What changes, emergency counters, local-currency fees & scam warning.",
+    "metaDescriptionUr": "یکم جنوری 2027 سے بیرون ملک نادرا، پاسپورٹ اور ویزا خدمات کی پاک آئی ڈی پر منتقلی کا منصوبہ۔",
+    "directAnswerEn": "Planned for January 1, 2027 (announced December 12, 2026), routine NADRA and passport counters at Pakistani missions abroad will stop public walk-in services. Overseas passport, NICOP, POC, and visa applications are moving to the Pak ID platform, while mission offices stay open for emergencies and two designated categories not yet publicly named.",
+    "directAnswerUr": "12 دسمبر 2026 کے اعلان کے مطابق یکم جنوری 2027 سے بیرون ملک سفارتخانوں میں نادرا اور پاسپورٹ کے معمول کے کاؤنٹرز بند کر کے خدمات پاک آئی ڈی پر منتقل کرنے کا منصوبہ ہے۔",
+    "lastVerified": "December 17, 2026",
+    "officialSource": {
+      "name": "Ministry of Interior & NADRA",
+      "url": "https://id.nadra.gov.pk/"
+    },
+    "author": {
+      "name": "Editorial Team",
+      "role": "Overseas & Consular Desk"
+    },
+    "feeStructure": [
+      {
+        "serviceEn": "NICOP / POC / e-Passport (Overseas)",
+        "serviceUr": "نائیکوپ / پی او سی / ای پاسپورٹ (اوورسیز)",
+        "normal": "Local / Zone Currency",
+        "urgent": "Local / Zone Currency",
+        "executive": "Pak ID App / Official Portal"
+      }
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "titleEn": "Apply via Official Pak ID App or .gov.pk Portal",
+        "titleUr": "آفیشل پاک آئی ڈی ایپ یا .gov.pk پورٹل استعمال کریں",
+        "detailEn": "Use Pak ID (id.nadra.gov.pk) for NICOP/POC, visa.nadra.gov.pk for visas, and onlinemrp.dgip.gov.pk for passport renewal.",
+        "detailUr": "نائیکوپ/پی او سی کے لیے id.nadra.gov.pk اور پاسپورٹ رینیول کے لیے onlinemrp.dgip.gov.pk استعمال کریں۔"
+      }
+    ],
+    "faqs": [
+      {
+        "questionEn": "What changes for overseas Pakistanis on January 1, 2027?",
+        "questionUr": "یکم جنوری 2027 سے بیرون ملک مقیم پاکستانیوں کے لیے کیا تبدیلی متوقع ہے؟",
+        "answerEn": "Planned for January 1, 2027, routine NADRA and passport counters abroad stop public services, shifting passport, NICOP/POC, and visa services to Pak ID.",
+        "answerUr": "یکم جنوری 2027 سے بیرون ملک معمول کے کاؤنٹرز بند کر کے خدمات پاک آئی ڈی پر منتقل کرنے کا منصوبہ ہے۔"
+      }
+    ],
+    "contentEn": "Planned for Jan 1, 2027 overseas NADRA and passport transition to Pak ID.",
+    "contentUr": "یکم جنوری 2027 سے بیرون ملک نادرا اور پاسپورٹ خدمات کی پاک آئی ڈی منتقلی کا منصوبہ۔",
+    "relatedSlugs": [
+      "/overseas/nicop-renewal-from-abroad",
+      "/overseas/poc-card-pakistan-apply-online",
+      "/passport/overseas-pakistani-passport-renewal",
+      "/passport/fee-2026"
     ]
   }
 };
