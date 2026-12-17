@@ -186,6 +186,16 @@ export const NinthClassBoardResultTemplate: React.FC<NinthClassBoardResultTempla
           </p>
         </header>
 
+        {/* Quick Answer Box right below H1 when board.quickAnswerEn is provided */}
+        {board.quickAnswerEn && (
+          <DirectAnswerBox
+            topicTitleEn={`Quick Answer: ${board.nameEn} 9th Class Result 2026`}
+            topicTitleUr={`${board.nameUr} نہم کلاس رزلٹ 2026 کا فوری طریقہ`}
+            answerEn={board.quickAnswerEn}
+            answerUr={`${board.nameUr} نہم کلاس رزلٹ 2026 چیک کرنے کے لیے اپنا رول نمبر ${board.smsCode} پر SMS کریں یا سرکاری ویب سائٹ (${board.resultPortalUrl}) پر رول نمبر درج کر کے رزلٹ کارڈ دیکھیں۔`}
+          />
+        )}
+
         {/* Announcement Status Banner */}
         <div className={`p-4 rounded-2xl border flex items-start gap-3.5 ${
           board.statusType === 'in-progress'
@@ -209,13 +219,15 @@ export const NinthClassBoardResultTemplate: React.FC<NinthClassBoardResultTempla
           </div>
         </div>
 
-        {/* Direct Answer Box */}
-        <DirectAnswerBox
-          topicTitleEn={`How to Check ${board.nameEn} 9th Class Result 2026 Right Now`}
-          topicTitleUr={`${board.nameUr} نہم کلاس رزلٹ چیک کرنے کا فوری طریقہ`}
-          answerEn={`To check your ${board.nameEn} 9th class result 2026 right now: (1) Fastest Method (No Internet Needed): Send your 6-digit Roll Number via SMS to ${board.smsCode} to get your total marks within 1-2 minutes (~PKR 2 + tax). (2) Online Portal: Visit official ${board.nameEn} portal (${board.resultPortalUrl}), enter your roll number, solve CAPTCHA if prompted, and click View Result. If the website is slow, SMS is 100% reliable during peak traffic.`}
-          answerUr={`${board.nameUr} نہم کلاس رزلٹ 2026 چیک کرنے کا تیز ترین طریقہ: (1) بغیر انٹرنیٹ کے: اپنا رول نمبر ایس ایم ایس میں لکھ کر ${board.smsCode} پر بھیجیں، 1 سے 2 منٹ میں کل نمبر موصول ہو جائیں گے۔ (2) آن لائن پورٹل: سرکاری ویب سائٹ (${board.resultPortalUrl}) پر جائیں، رول نمبر درج کریں اور رزلٹ کارڈ دیکھیں۔ سرور رش کی صورت میں ایس ایم ایس طریقہ سب سے محفوظ ہے۔`}
-        />
+        {/* Direct Answer Box (legacy fallback when quickAnswerEn is not set) */}
+        {!board.quickAnswerEn && (
+          <DirectAnswerBox
+            topicTitleEn={`How to Check ${board.nameEn} 9th Class Result 2026 Right Now`}
+            topicTitleUr={`${board.nameUr} نہم کلاس رزلٹ چیک کرنے کا فوری طریقہ`}
+            answerEn={`To check your ${board.nameEn} 9th class result 2026 right now: (1) Fastest Method (No Internet Needed): Send your 6-digit Roll Number via SMS to ${board.smsCode} to get your total marks within 1-2 minutes (~PKR 2 + tax). (2) Online Portal: Visit official ${board.nameEn} portal (${board.resultPortalUrl}), enter your roll number, solve CAPTCHA if prompted, and click View Result. If the website is slow, SMS is 100% reliable during peak traffic.`}
+            answerUr={`${board.nameUr} نہم کلاس رزلٹ 2026 چیک کرنے کا تیز ترین طریقہ: (1) بغیر انٹرنیٹ کے: اپنا رول نمبر ایس ایم ایس میں لکھ کر ${board.smsCode} پر بھیجیں، 1 سے 2 منٹ میں کل نمبر موصول ہو جائیں گے۔ (2) آن لائن پورٹل: سرکاری ویب سائٹ (${board.resultPortalUrl}) پر جائیں، رول نمبر درج کریں اور رزلٹ کارڈ دیکھیں۔ سرور رش کی صورت میں ایس ایم ایس طریقہ سب سے محفوظ ہے۔`}
+          />
+        )}
 
         {/* Interactive Roll Number Guided Lookup Box */}
         <section aria-label="Interactive Roll Number Checker" className="space-y-4">
@@ -371,6 +383,38 @@ export const NinthClassBoardResultTemplate: React.FC<NinthClassBoardResultTempla
             </p>
           </div>
         </section>
+
+        {/* Board-Specific Result Verification Comparison Table */}
+        {board.methodTableRows && board.methodTableRows.length > 0 && (
+          <section className="space-y-3">
+            <h2 className="text-xl font-serif font-bold text-doc-ink dark:text-white flex items-center gap-2">
+              <BookOpen className="w-5 h-5 text-doc-brass" />
+              <span>{board.nameEn} Result Check Methods Compared (2026)</span>
+            </h2>
+            <div className="overflow-x-auto rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm">
+              <table className="w-full text-left text-xs font-sans border-collapse">
+                <thead>
+                  <tr className="bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 font-mono uppercase text-[11px]">
+                    <th className="px-4 py-3 font-bold">Method</th>
+                    <th className="px-4 py-3 font-bold">Official Channel</th>
+                    <th className="px-4 py-3 font-bold">Exact Steps</th>
+                    <th className="px-4 py-3 font-bold">Response Time</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-slate-100 dark:divide-slate-800">
+                  {board.methodTableRows.map((row, idx) => (
+                    <tr key={idx} className="hover:bg-slate-50 dark:hover:bg-slate-800/40">
+                      <td className="px-4 py-3 font-bold text-doc-ink dark:text-white whitespace-nowrap">{row.method}</td>
+                      <td className="px-4 py-3 font-mono text-[11px] text-doc-seal dark:text-amber-400">{row.channel}</td>
+                      <td className="px-4 py-3 text-slate-700 dark:text-slate-300 leading-relaxed">{row.steps}</td>
+                      <td className="px-4 py-3 font-mono text-[11px] text-slate-600 dark:text-slate-400 whitespace-nowrap">{row.responseTime}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </section>
+        )}
 
         {/* Board Performance & Historical Gazette Analysis */}
         {board.passingStats && (
@@ -683,8 +727,11 @@ export const NinthClassBoardResultTemplate: React.FC<NinthClassBoardResultTempla
           items={board.faqs}
         />
 
-        {/* Official Sources Citation */}
-        <footer className="text-xs text-slate-500 dark:text-slate-500 font-sans space-y-1.5 border-t border-slate-200 dark:border-slate-800 pt-6">
+        {/* Official Sources Citation & Independent Guide Disclaimer */}
+        <footer className="text-xs text-slate-500 dark:text-slate-500 font-sans space-y-2.5 border-t border-slate-200 dark:border-slate-800 pt-6">
+          <p className="text-[11px] text-slate-600 dark:text-slate-400 leading-relaxed">
+            <strong>Disclaimer:</strong> PakistanInfoHub is an independent educational guide and is not affiliated with, endorsed by, or the official portal of {board.boardFullNameEn}. Always verify final marksheets and official notifications directly on {board.officialWebsite}.
+          </p>
           <p className="font-bold text-slate-700 dark:text-slate-400">Official Board Links & Sources:</p>
           <div className="flex flex-wrap gap-x-4 gap-y-1">
             <a
