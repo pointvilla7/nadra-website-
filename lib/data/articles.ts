@@ -171,90 +171,116 @@ export const ARTICLES: Record<string, Article> = {
       ]
   },
   "succession-certificate-online": {
-    "slug": "succession-certificate-online",
-    "fullPath": "/nadra/succession-certificate-online",
-    "categoryId": "nadra",
-    "titleEn": "NADRA Succession Certificate & Letter of Administration 2026",
-    "titleUr": "نادرا سکسیشن سرٹیفکیٹ و لیٹر آف ایڈمنسٹریشن آن لائن گائیڈ 2026",
-    "metaDescriptionEn": "Apply online for NADRA Succession Certificate & Letter of Administration. Fee structure, legal heir biometric verification, and bank asset transfer rules.",
-    "metaDescriptionUr": "نادرا جانشینی سرٹیفکیٹ آن لائن اپلائی کرنے کا طریقہ۔ وارثان کی بائیو میٹرک، فیس شیڈول اور بینک اکاؤنٹ میں رقم منتقلی۔",
-    "directAnswerEn": "NADRA issues Succession Certificates within 15 days for legal heirs to claim moveable assets (bank accounts, stocks, vehicles) of deceased citizens. Apply online at succession.nadra.gov.pk or at NRC. Fee is PKR 10,000 for assets up to 100,000 PKR and PKR 20,000 for assets above 100,000 PKR.",
-    "directAnswerUr": "نادرا سکسیشن سرٹیفکیٹ 15 دن میں بینک اکاؤنٹس اور گاڑیوں کی وراثت منتقلی کے لیے جاری کیا جاتا ہے۔ 1 لاکھ تک کے اثاثوں پر فیس 10,000 روپے اور 1 لاکھ سے زائد پر 20,000 روپے ہے۔",
-    "lastVerified": "September 6, 2026",
-    "officialSource": {
-      "name": "NADRA Succession Portal",
-      "url": "https://succession.nadra.gov.pk/"
-    },
-    "author": {
-      "name": "Editorial Team",
-      "role": "Legal Services Specialist"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "Assets up to PKR 100,000",
-        "serviceUr": "1 لاکھ روپے تک اثاثے",
-        "normal": "PKR 10,000",
-        "urgent": "15 Days Issue",
-        "executive": "Online Portal"
+      "slug": "succession-certificate-online",
+      "fullPath": "/nadra/succession-certificate-online",
+      "categoryId": "nadra",
+      "titleEn": "NADRA Succession Certificate Online 2026: Fees, Documents & Steps",
+      "titleUr": "نادرا سکسیشن سرٹیفکیٹ و لیٹر آف ایڈمنسٹریشن آن لائن گائیڈ 2026",
+      "metaDescriptionEn": "Apply for a NADRA Succession Certificate or Letter of Administration in 2026. Verified Rs 20,000 / Rs 10,000 fees, biometric rules, and 15-day public notice.",
+      "metaDescriptionUr": "نادرا جانشینی سرٹیفکیٹ آن لائن اپلائی کرنے کا طریقہ۔ وارثان کی بائیو میٹرک، فیس شیڈول اور بینک اکاؤنٹ میں رقم منتقلی۔",
+      "directAnswerEn": "To get a NADRA Succession Certificate (for movable assets) or Letter of Administration (for property), apply at any Succession Facilitation Unit or succession.nadra.gov.pk with the NADRA Death Cancellation Certificate, FRC, and asset details. Fees are Rs. 20,000 (assets >= Rs. 100,000; Rs. 22,000 in Sindh) or Rs. 10,000 (under Rs. 100,000).",
+      "directAnswerUr": "نادرا سکسیشن سرٹیفکیٹ 15 دن میں بینک اکاؤنٹس اور گاڑیوں کی وراثت منتقلی کے لیے جاری کیا جاتا ہے۔ 1 لاکھ تک کے اثاثوں پر فیس 10,000 روپے اور 1 لاکھ سے زائد پر 20,000 روپے ہے۔",
+      "lastVerified": "December 17, 2026",
+      "officialSource": {
+          "name": "NADRA Succession Portal",
+          "url": "https://succession.nadra.gov.pk/"
       },
-      {
-        "serviceEn": "Assets above PKR 100,000",
-        "serviceUr": "1 لاکھ روپے سے زائد اثاثے",
-        "normal": "PKR 20,000",
-        "urgent": "15 Days Issue",
-        "executive": "Online Portal"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Create Account on Succession Portal",
-        "titleUr": "سکسیشن پورٹل پر اکاؤنٹ بنائیں",
-        "detailEn": "Register at succession.nadra.gov.pk using CNIC and active mobile number.",
-        "detailUr": "شناختی کارڈ اور موبائل نمبر سے پورٹل پر لاگ ان کریں۔"
+      "author": {
+          "name": "Editorial Team",
+          "role": "Legal Services Specialist"
       },
-      {
-        "stepNumber": 2,
-        "titleEn": "Enter Asset Details & Legal Heirs",
-        "titleUr": "وراثتی تفصیلات اور اثاثے درج کریں",
-        "detailEn": "List all legal heirs (children, spouse, parents) and bank account numbers.",
-        "detailUr": "تمام وراثان اور بینک اکاؤنٹس کی تفصیل درج کریں۔"
-      },
-      {
-        "stepNumber": 3,
-        "titleEn": "Biometric Verification of Heirs",
-        "titleUr": "تمام وارثان کی بائیو میٹرک تصدیق",
-        "detailEn": "All heirs complete biometric scan at NRC or via Pak-ID app.",
-        "detailUr": "تمام ورثاء نادرا سینٹر یا موبائل ایپ سے بائیو میٹرک تصدیق کریں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "How long does NADRA succession certificate take?",
-        "questionUr": "نادرا سکسیشن سرٹیفکیٹ کتنے دن میں ملتا ہے؟",
-        "answerEn": "In undisputed cases, the certificate is issued within 15 working days following public newspaper advertisement.",
-        "answerUr": "بغیر کسی تنازعے کے 15 ورکنگ دنوں میں سرٹیفکیٹ جاری کر دیا جاتا ہے۔"
-      },
-      {
-        "questionEn": "Which official portal or helpline should citizens use for NADRA Succession Certificate & Letter of Administration 2026?",
-        "questionUr": "اس سروس کے لیے کون سا آفیشل پورٹل یا ہیلپ لائن استعمال کریں؟",
-        "answerEn": "Citizens should exclusively use verified government portals (such as NADRA, DGIP, FBR, or Provincial Government sites) or contact the official toll-free civic helplines cited in this article.",
-        "answerUr": "شہری صرف سرکاری پورٹلز اور منظور شدہ ہیلپ لائنز پر ہی رابطہ کریں۔"
-      },
-      {
-        "questionEn": "What essential documents are mandatory for verification?",
-        "questionUr": "تصدیق کے لیے کون سے ضروری کاغذات درکار ہیں؟",
-        "answerEn": "Mandatory documents typically include an original valid CNIC/Smart Card, proof of residence (utility bills/rent agreement), and biometric verification at the designated government facilitation center.",
-        "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
-      }
-    ],
-    "contentEn": "Complete rules for obtaining legal succession certificate without civil court delays.",
-    "contentUr": "عدالتی چکروں کے بغیر نادرا سے وراثت نامہ حاصل کرنے کی مکمل معلوماتی گائیڈ۔",
-    "relatedSlugs": [
-      "/nadra/death-cancellation-certificate",
-      "/nadra/family-registration-certificate",
-      "/nadra/executive-center-timings-fees"
-    ]
+      "feeStructure": [
+          {
+              "serviceEn": "Assets >= Rs. 100,000",
+              "serviceUr": "1 لاکھ یا زائد مالیت کے اثاثے",
+              "normal": "Rs. 20,000 (Rs. 22,000 Sindh)",
+              "urgent": "15-Day Gazette Notice",
+              "executive": "Movable & Immovable"
+          },
+          {
+              "serviceEn": "Assets < Rs. 100,000",
+              "serviceUr": "1 لاکھ سے کم مالیت کے اثاثے",
+              "normal": "Rs. 10,000",
+              "urgent": "15-Day Gazette Notice",
+              "executive": "Simplified Tier"
+          },
+          {
+              "serviceEn": "Duplicate / Amended Certificate",
+              "serviceUr": "ڈپلیکیٹ یا ترمیمی سرٹیفکیٹ",
+              "normal": "Rs. 5,000",
+              "urgent": "SFU Counter",
+              "executive": "Re-issuance"
+          },
+          {
+              "serviceEn": "Decline Certificate (Disputed)",
+              "serviceUr": "ڈیکلائن سرٹیفکیٹ (متنازع کیس)",
+              "normal": "Rs. 15,000 (>=100k) / Rs. 5,000 (<100k)",
+              "urgent": "For Civil Court",
+              "executive": "If Heirs Disagree"
+          }
+      ],
+      "steps": [
+          {
+              "stepNumber": 1,
+              "titleEn": "Complete Death Cancellation & FRC First",
+              "titleUr": "فوتیدگی سرٹیفکیٹ اور FRC مکمل کریں",
+              "detailEn": "Cancel the deceased's CNIC at NADRA first and obtain an updated Family Registration Certificate (FRC) listing all legal heirs.",
+              "detailUr": "پہلے متوفی کا شناختی کارڈ منسوخ کروا کر تمام ورثاء پر مشتمل FRC حاصل کریں۔"
+          },
+          {
+              "stepNumber": 2,
+              "titleEn": "Submit Application & Asset Details at SFU",
+              "titleUr": "SFU یا آن لائن پورٹل پر درخواست دیں",
+              "detailEn": "Visit a NADRA Succession Facilitation Unit (SFU) or start at succession.nadra.gov.pk with bank statements, share certificates, or property fard/registry.",
+              "detailUr": "بینک سٹیٹمنٹس یا جائیداد کے کاغذات کے ساتھ نادرا SFU یا آن لائن پورٹل پر درخواست جمع کروائیں۔"
+          },
+          {
+              "stepNumber": 3,
+              "titleEn": "14-Day Public Notice & All-Heir Biometrics",
+              "titleUr": "14 دن کا عوامی نوٹس اور ورثاء کی بائیومیٹرک",
+              "detailEn": "NADRA publishes a 14-day public notice in newspapers/portal. All legal heirs complete biometric verification at any NRC (including overseas via Pakistan Missions/Pak-ID) before issuance.",
+              "detailUr": "14 دن کے عوامی نوٹس اور تمام ورثاء کی بائیومیٹرک تصدیق کے بعد سرٹیفکیٹ جاری ہوتا ہے۔"
+          }
+      ],
+      "faqs": [
+          {
+              "questionEn": "What is the official NADRA Succession Certificate fee in 2026?",
+              "questionUr": "2026 میں نادرا جانشینی سرٹیفکیٹ کی آفیشل فیس کتنی ہے؟",
+              "answerEn": "NADRA charges Rs. 20,000 for assets valued at Rs. 100,000 or more (Rs. 22,000 in Sindh) and Rs. 10,000 for assets under Rs. 100,000. Duplicate or amended certificates cost Rs. 5,000.",
+              "answerUr": "1 لاکھ روپے یا زائد مالیت کے اثاثوں کے لیے فیس 20,000 روپے (سندھ میں 22,000 روپے) اور 1 لاکھ سے کم کے لیے 10,000 روپے ہے۔"
+          },
+          {
+              "questionEn": "What is the difference between a Succession Certificate and a Letter of Administration?",
+              "questionUr": "جانشینی سرٹیفکیٹ اور لیٹر آف ایڈمنسٹریشن میں کیا فرق ہے؟",
+              "answerEn": "A Succession Certificate covers movable assets (bank accounts, savings certificates, shares, vehicles), whereas a Letter of Administration covers immovable property (plots, houses, agricultural land).",
+              "answerUr": "جانشینی سرٹیفکیٹ منقولہ اثاثوں (بینک اکاؤنٹ، شیئرز) کے لیے جبکہ لیٹر آف ایڈمنسٹریشن غیر منقولہ جائیداد (گھر، پلاٹ، زمین) کے لیے ہوتا ہے۔"
+          },
+          {
+              "questionEn": "Can overseas heirs complete NADRA succession biometrics without flying to Pakistan?",
+              "questionUr": "کیا بیرون ملک مقیم ورثاء پاکستان آئے بغیر بائیومیٹرک تصدیق کروا سکتے ہیں؟",
+              "answerEn": "Yes. Legal heirs living abroad can complete biometric verification at designated NADRA counters in Pakistani Embassies/Consulates or through Pak-ID where enabled.",
+              "answerUr": "جی ہاں، بیرون ملک مقیم ورثاء پاکستانی سفارتخانے یا پاک آئی ڈی ایپ کے ذریعے بائیومیٹرک تصدیق کروا سکتے ہیں۔"
+          },
+          {
+              "questionEn": "What happens if one legal heir disputes the asset list or refuses biometrics?",
+              "questionUr": "اگر کوئی وارث اعتراض کرے یا بائیومیٹرک نہ کروائے تو کیا ہوگا؟",
+              "answerEn": "NADRA only processes undisputed cases. If an objection is filed during the 14-day public notice or an heir refuses verification, NADRA issues a Decline Certificate (Rs. 15,000 / Rs. 5,000) so the family can take the matter to Civil Court.",
+              "answerUr": "متنازع صورت میں نادرا ڈیکلائن سرٹیفکیٹ جاری کرتا ہے جس کے بعد معاملہ سول کورٹ میں لے جانا ہوتا ہے۔"
+          },
+          {
+              "questionEn": "Where is NADRA Succession Certificate currently available?",
+              "questionUr": "نادرا جانشینی سرٹیفکیٹ کن صوبوں میں دستیاب ہے؟",
+              "answerEn": "NADRA Succession Facilitation Units (SFUs) operate across Islamabad (ICT), Punjab, Sindh, Khyber Pakhtunkhwa, and Balochistan for undisputed inheritance cases.",
+              "answerUr": "یہ سہولت اسلام آباد، پنجاب، سندھ، خیبر پختونخوا اور بلوچستان کے نادرا SFU سینٹرز میں دستیاب ہے۔"
+          }
+      ],
+      "contentEn": "## Fast-Track Inheritance Without Years in Civil Court\n\nBefore **NADRA Succession Facilitation Units (SFUs)** launched, Pakistani families had to spend 1 to 3 years in civil courts just to unlock a deceased parent's bank account or transfer a house. Today, for **undisputed** inheritance cases, NADRA issues both the **Succession Certificate** (for bank balances, stocks, NSS certificates, and vehicles) and the **Letter of Administration** (for houses, plots, and land) within roughly **15 to 20 days**.\n\n### Official NADRA Succession Fee Schedule (2026)\n\n| Category | Asset Value | Verified Fee |\n|---|---|---|\n| **Standard Case** | Rs. 100,000 or more | **Rs. 20,000** (**Rs. 22,000** in Sindh) |\n| **Small Estate** | Under Rs. 100,000 | **Rs. 10,000** |\n| **Duplicate / Amendment** | Any value | **Rs. 5,000** |\n| **Decline Certificate** | Disputed / Incomplete | **Rs. 15,000** (>=100k) / **Rs. 5,000** (<100k) |\n\n### Prerequisites Before Visiting an SFU\n\n1. **Cancel the Deceased's CNIC First:** You must have the **NADRA Death Cancellation Certificate** before opening a succession file.\n2. **Updated FRC:** Every legal heir (spouse, sons, daughters, parents if alive) must appear accurately on the **Family Registration Certificate**.\n3. **Exact Asset Proof:** Bring a bank balance certificate (showing account title and balance on date of death), property *fard*/registry, or CDC/NSS statement.\n\n### How the 14-Day Public Notice & Biometrics Work\n\nOnce you file at **succession.nadra.gov.pk** or an SFU counter, NADRA publishes a **14-day public notice** inviting objections. If no one objects, all legal heirs complete thumb biometrics at any NADRA center nationwide (or via Pakistani Missions abroad). Because NADRA only handles **undisputed** cases, any disagreement among heirs results in a **Decline Certificate**, after which the family approaches a Civil Court.",
+      "contentUr": "عدالتی چکروں کے بغیر نادرا سے وراثت نامہ حاصل کرنے کی مکمل معلوماتی گائیڈ۔",
+      "relatedSlugs": [
+          "/nadra/death-cancellation-certificate",
+          "/nadra/family-registration-certificate",
+          "/nadra/executive-center-timings-fees"
+      ]
   },
   "cnic-name-address-modification": {
     "slug": "cnic-name-address-modification",
@@ -1229,103 +1255,112 @@ export const ARTICLES: Record<string, Article> = {
     ]
   },
   "ssgc-duplicate-bill-check": {
-    "slug": "ssgc-duplicate-bill-check",
-    "fullPath": "/bills/ssgc-duplicate-bill-check",
-    "categoryId": "bills",
-    "titleEn": "SSGC Duplicate Bill Check 2026 – Karachi, Sindh & Balochistan Gas Bill | Pakistan Info Hub",
-    "titleUr": "ایس ایس جی سی ڈپلیکیٹ گیس بل چیک 2026 – کراچی، سندھ و بلوچستان",
-    "metaDescriptionEn": "Check SSGC duplicate bill online 2026. View and print Sui Southern gas bill for Karachi, Hyderabad, Quetta, Sukkur using 10-digit customer number.",
-    "metaDescriptionUr": "ایس ایس جی سی ڈپلیکیٹ گیس بل چیک 2026۔ کراچی، حیدرآباد، کوئٹہ اور سکھر کا سوئی سدرن گیس بل 10 ہندسوں والے کسٹمر نمبر سے چیک کریں۔",
-    "directAnswerEn": "To check your SSGC duplicate gas bill online in 2026, visit the official Sui Southern portal at https://www.ssgc.com.pk/customer-service/duplicate-bill/. Enter your 10-digit Customer Number to view, verify, and download your latest gas bill PDF.",
-    "directAnswerUr": "سوئی سدرن (SSGC) کا ڈپلیکیٹ گیس بل آن لائن چیک کرنے کے لیے ssgc.com.pk پر جائیں اور اپنا 10 ہندسوں کا کسٹمر نمبر درج کریں۔ کراچی اور بلوچستان کے صارفین کا بل فوری دستیاب ہوگا۔",
-    "lastVerified": "August 28, 2026",
-    "officialSource": {
-      "name": "SSGC Customer Web Portal",
-      "url": "https://www.ssgc.com.pk/"
-    },
-    "author": {
-      "name": "Editorial Team",
-      "role": "Gas Services Desk"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "SSGC Duplicate Bill Check",
-        "serviceUr": "ایس ایس جی سی ڈپلیکیٹ بل",
-        "normal": "100% FREE",
-        "urgent": "Instant PDF",
-        "executive": "SSGC Customer Portal",
-        "validity": "Monthly"
+      "slug": "ssgc-duplicate-bill-check",
+      "fullPath": "/bills/ssgc-duplicate-bill-check",
+      "categoryId": "bills",
+      "titleEn": "SSGC Duplicate Bill Check Online 2026: Karachi, Sindh & Balochistan",
+      "titleUr": "ایس ایس جی سی ڈپلیکیٹ گیس بل چیک 2026 – کراچی، سندھ و بلوچستان",
+      "metaDescriptionEn": "Check and print your SSGC duplicate gas bill online at ssgc.com.pk using your Customer Number. Covers Karachi, Sindh & Balochistan, 1199 helpline & JazzCash.",
+      "metaDescriptionUr": "ایس ایس جی سی ڈپلیکیٹ گیس بل چیک 2026۔ کراچی، حیدرآباد، کوئٹہ اور سکھر کا سوئی سدرن گیس بل 10 ہندسوں والے کسٹمر نمبر سے چیک کریں۔",
+      "directAnswerEn": "To check your SSGC duplicate gas bill online, visit ssgc.com.pk, click View Bill, and enter your 10-digit Customer Number from any old Sui Southern slip. You can pay via JazzCash, Easypaisa, or RAAST banking apps, and call 1199 for Karachi, interior Sindh, and Balochistan gas complaints.",
+      "directAnswerUr": "سوئی سدرن (SSGC) کا ڈپلیکیٹ گیس بل آن لائن چیک کرنے کے لیے ssgc.com.pk پر جائیں اور اپنا 10 ہندسوں کا کسٹمر نمبر درج کریں۔ کراچی اور بلوچستان کے صارفین کا بل فوری دستیاب ہوگا۔",
+      "lastVerified": "December 17, 2026",
+      "officialSource": {
+          "name": "SSGC Official Portal",
+          "url": "https://www.ssgc.com.pk/"
       },
-      {
-        "serviceEn": "Protected Domestic Gas Slab (≤0.9 hm3)",
-        "serviceUr": "پروٹیکٹڈ گھریلو گیس سلیب",
-        "normal": "Subsidized Baseline Tariff",
-        "urgent": "Lowest Rate",
-        "executive": "Domestic Kitchens",
-        "validity": "Active 2026"
+      "author": {
+          "name": "Editorial Team",
+          "role": "Gas Services Desk"
       },
-      {
-        "serviceEn": "SSGC Emergency Helpline",
-        "serviceUr": "ایس ایس جی سی ایمرجنسی ہیلپ لائن",
-        "normal": "Dial 1199",
-        "urgent": "Landline: 021-99021000",
-        "executive": "24/7 Support",
-        "validity": "Sindh & Balochistan"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Open SSGC e-Bill Portal",
-        "titleUr": "ایس ایس جی سی ای بل پورٹل کھولیں",
-        "detailEn": "Access ssgc.com.pk/ebill.",
-        "detailUr": "ویب سائٹ ssgc.com.pk/ebill پر جائیں۔"
-      },
-      {
-        "stepNumber": 2,
-        "titleEn": "Enter 10-Digit Customer Number",
-        "titleUr": "10 ہندسوں کا کسٹمر نمبر درج کریں",
-        "detailEn": "Type your Customer Number found on previous bills.",
-        "detailUr": "اپنا 10 ہندسوں کا کسٹمر نمبر لکھیں۔"
-      },
-      {
-        "stepNumber": 3,
-        "titleEn": "Download & Settle Bill",
-        "titleUr": "بل ڈاؤن لوڈ کریں اور ادائیگی مکمل کریں",
-        "detailEn": "Pay using 1Link billing in any bank app.",
-        "detailUr": "بینکنگ ایپ کے ذریعے بل جمع کروائیں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "How to download SSGC duplicate gas bill online in Karachi?",
-        "questionUr": "کراچی میں سوئی سدرن (SSGC) کا ڈپلیکیٹ گیس بل آن لائن کیسے ڈاؤن لوڈ کریں؟",
-        "answerEn": "To download your SSGC bill in Karachi, Hyderabad, or Quetta, enter your 10-digit Customer Number on the official SSGC duplicate bill page. The system provides a downloadable PDF with billing details and consumer barcode.",
-        "answerUr": "کراچی اور حیدرآباد کے صارفین آفیشل SSGC پورٹل پر اپنا 10 ہندسوں کا کسٹمر نمبر درج کر کے بارکوڈ شدہ اصل ڈپلیکیٹ بل پی ڈی ایف فارمیٹ میں ڈاؤن لوڈ کر سکتے ہیں۔"
-      },
-      {
-        "questionEn": "How do I report low gas pressure in winter in Karachi or Quetta?",
-        "questionUr": "کراچی یا کوئٹہ میں کم گیس پریشر کی شکایت کیسے درج کروائیں؟",
-        "answerEn": "Call 1199 immediately with your Customer Number or lodge a complaint on the SSGC Customer Connect mobile app.",
-        "answerUr": "فوری طور پر 1199 پر کال کریں یا کسٹمر کنیکٹ ایپ پر شکایت درج کروائیں۔"
-      },
-      {
-        "questionEn": "What is the difference between Protected and Non-Protected SSGC gas consumers?",
-        "questionUr": "سوئی سدرن کے پروٹیکٹڈ اور نان پروٹیکٹڈ گیس صارفین میں کیا فرق ہے؟",
-        "answerEn": "Consumers using up to 0.9 hm3 (hectometers cubed) per month qualify as Protected Consumers with subsidized base tariffs and reduced meter rent. Consuming above 0.9 hm3 triggers progressive non-protected rate brackets with higher per-MMBTU unit rates.",
-        "answerUr": "ماہانہ 0.9 ہیکٹومیٹر تک گیس استعمال کرنے والے صارفین پروٹیکٹڈ رہتے ہیں اور ان کا ٹیرف کم ہوتا ہے، جبکہ اس سے زائد استعمال پر نان پروٹیکٹڈ ریٹس لاگو ہوتے ہیں۔"
-      }
-    ],
-    "contentEn": "## Sui Southern Gas Company (SSGC) Complete Billing Guide 2026\n**Sui Southern Gas Company (SSGC)** provides natural gas transmission and distribution to over 3.2 million domestic, commercial, and industrial consumers across **Sindh and Balochistan**, including Karachi, Hyderabad, Sukkur, Quetta, and Gwadar.\n\n---\n\n## Understanding the MMBTU & Volume Calculation Formula\nGas meters measure volume consumed in hundreds of cubic meters (Hm3). This volume is converted into heat energy (MMBTU) based on the Gross Calorific Value (GCV) of natural gas supplied from Sui, Badin, and imported RLNG terminals at Port Qasim.\n\n---\n\n## Winter Load Management & Quetta Emergency Relief\nDuring extreme sub-zero winter temperatures in Quetta, Ziarat, and Kalat, SSGC provides emergency LPG cylinder air-mix distribution and implements specialized winter heating tariff slabs to prevent excessive billing for mountain populations.\n\n---\n\n## Consumer Rights under OGRA Regulations\n- **Billing Notice**: Physical or digital gas bills must be delivered at least 7 days before the due date.\n- **Disconnection Notice**: 7-day formal notice is mandatory before disconnection; disconnections are prohibited on weekends and public holidays.\n- **Meter Accuracy Challenge**: Consumers can challenge meter acceleration with an OGRA laboratory testing fee; confirmed error grants retroactive 6-month bill adjustments.",
-    "contentUr": "## سوئی سدرن گیس کمپنی (SSGC) گائیڈ 2026\nسندھ اور بلوچستان کے صارفین کے لیے سوئی سدرن گیس کا بل آن لائن حاصل کرنے کا طریقہ۔",
-    "relatedSlugs": [
-      "/bills/sui-gas-bill-check-online",
-      "/bills/wapda-bill-complaint-number",
-      "/bills/qesco-bill-check-online",
-      "/bills/electricity-bill-installment-guide",
-      "/bills/wasa-sahiwal-bill-check-online",
-      "/bills/wasa-multan-bill-check-online"
-    ]
+      "feeStructure": [
+          {
+              "serviceEn": "SSGC Duplicate Gas Bill",
+              "serviceUr": "سوئی سدرن ڈپلیکیٹ بل",
+              "normal": "ssgc.com.pk (View Bill)",
+              "urgent": "10-Digit Customer No.",
+              "executive": "Free PDF Print"
+          },
+          {
+              "serviceEn": "Gas Leak & Billing Helpline",
+              "serviceUr": "گیس شکایات ہیلپ لائن",
+              "normal": "1199 (24/7 Toll-Free)",
+              "urgent": "Sindh & Balochistan",
+              "executive": "Immediate Support"
+          },
+          {
+              "serviceEn": "Digital Payment",
+              "serviceUr": "آن لائن بل ادائیگی",
+              "normal": "JazzCash / Easypaisa / Banks",
+              "urgent": "1Link / RAAST",
+              "executive": "Instant Clearance"
+          }
+      ],
+      "steps": [
+          {
+              "stepNumber": 1,
+              "titleEn": "Find Your 10-Digit Customer Number",
+              "titleUr": "10 ہندسوں کا کسٹمر نمبر تلاش کریں",
+              "detailEn": "Check the top-left section of an older SSGC gas bill for your 10-digit Customer Number (Account ID).",
+              "detailUr": "پرانے سوئی سدرن بل کے اوپری بائیں حصے پر 10 ہندسوں کا کسٹمر نمبر دیکھیں۔"
+          },
+          {
+              "stepNumber": 2,
+              "titleEn": "Open SSGC View Bill Portal",
+              "titleUr": "SSGC ویب پورٹل کھولیں",
+              "detailEn": "Go to ssgc.com.pk, open the View Bill page, enter your Customer Number, complete captcha verification, and click Submit.",
+              "detailUr": "ssgc.com.pk پر View Bill کھول کر کسٹمر نمبر درج کریں۔"
+          },
+          {
+              "stepNumber": 3,
+              "titleEn": "Save PDF or Pay Digitally",
+              "titleUr": "PDF محفوظ کریں یا آن لائن ادا کریں",
+              "detailEn": "Download the duplicate PDF copy or pay directly via JazzCash, Easypaisa, or any banking app under SSGC Gas.",
+              "detailUr": "بل کی کاپی ڈاؤن لوڈ کریں یا جیز کیش/ایزی پیسہ سے ادا کریں۔"
+          }
+      ],
+      "faqs": [
+          {
+              "questionEn": "Which areas does SSGC supply gas to?",
+              "questionUr": "سوئی سدرن (SSGC) کن علاقوں کو گیس فراہم کرتا ہے؟",
+              "answerEn": "Sui Southern Gas Company (SSGC) serves all of Sindh (including Karachi, Hyderabad, Sukkur, Larkana) and Balochistan (including Quetta, Kalat, Sibi).",
+              "answerUr": "سوئی سدرن پورے سندھ (کراچی، حیدرآباد، سکھر، لاڑکانہ) اور بلوچستان (کوئٹہ، قلات، سبی) کو گیس فراہم کرتا ہے۔"
+          },
+          {
+              "questionEn": "What number do I need to check my SSGC duplicate bill online?",
+              "questionUr": "SSGC ڈپلیکیٹ بل آن لائن چیک کرنے کے لیے کون سا نمبر درکار ہوتا ہے؟",
+              "answerEn": "Enter your 10-digit Customer Number printed on the top-left of any previous SSGC bill on ssgc.com.pk.",
+              "answerUr": "پرانے بل کے اوپری بائیں کونے پر لکھا ہوا 10 ہندسوں کا کسٹمر نمبر ssgc.com.pk پر درج کریں۔"
+          },
+          {
+              "questionEn": "What is the difference between SNGPL and SSGC?",
+              "questionUr": "SNGPL اور SSGC میں کیا فرق ہے؟",
+              "answerEn": "SNGPL serves Punjab, KP, Islamabad, and AJK (11-digit Consumer Number), whereas SSGC serves Sindh and Balochistan (10-digit Customer Number). Both share emergency helpline 1199.",
+              "answerUr": "SNGPL پنجاب، کے پی اور اسلام آباد کے لیے ہے جبکہ SSGC سندھ اور بلوچستان کے لیے ہے۔ دونوں کی ہیلپ لائن 1199 ہے۔"
+          },
+          {
+              "questionEn": "Can I pay my SSGC bill through JazzCash or Easypaisa?",
+              "questionUr": "کیا SSGC گیس کا بل جیز کیش یا ایزی پیسہ سے ادا ہو سکتا ہے؟",
+              "answerEn": "Yes. Select Gas Bills → SSGC in JazzCash, Easypaisa, or any banking app, enter your 10-digit Customer Number, confirm the amount, and pay.",
+              "answerUr": "جی ہاں، جیز کیش، ایزی پیسہ یا بینک ایپ میں SSGC منتخب کر کے 10 ہندسوں کے نمبر سے ادائیگی کی جا سکتی ہے۔"
+          },
+          {
+              "questionEn": "What is the SSGC helpline for gas leaks or wrong meter reading?",
+              "questionUr": "گیس لیکج یا غلط میٹر ریڈنگ کی شکایت کس نمبر پر کریں؟",
+              "answerEn": "Call 1199 anytime (24/7) from Karachi, interior Sindh, or Balochistan, or submit a complaint through ssgc.com.pk.",
+              "answerUr": "کراچی، سندھ اور بلوچستان سے 24 گھنٹے ہیلپ لائن 1199 پر کال کریں۔"
+          }
+      ],
+      "contentEn": "## Downloading Your SSGC Duplicate Gas Bill Across Sindh & Balochistan\n\nWhether you live in **Karachi, Hyderabad, Sukkur, Larkana, or Quetta**, losing a paper slip from **Sui Southern Gas Company (SSGC)** does not require a trip to a Customer Facilitation Center. You can pull up the exact printable duplicate bill on **ssgc.com.pk** using your **10-digit Customer Number**.\n\n### SSGC Portal & Helpline Overview (2026)\n\n| Feature | Verified SSGC Information |\n|---|---|\n| **Official Portal** | [ssgc.com.pk](https://www.ssgc.com.pk/) (View Bill section) |\n| **Service Regions** | Karachi, Interior Sindh, and Balochistan |\n| **Required Code** | **10-Digit Customer Number** (top-left of old paper bill) |\n| **24/7 Helpline** | **1199** (gas leaks, low pressure, wrong billing) |\n| **Payment Options** | JazzCash, Easypaisa, RAAST / 1Link Bank Apps |\n\n### Customer Number vs. Meter Number on SSGC Bills\n\nCheck the **top-left header** of any older SSGC slip:\n1. **Customer Number (10 digits):** This is the code `ssgc.com.pk` and banking apps use to fetch your bill.\n2. **Meter Number:** Printed below your name and address—keep this ready when calling **1199** for a faulty or slow meter inspection.\n\n### Avoiding the 10% Late Payment Surcharge\n\nIf an SSGC bill crosses the due date, a **10% Late Payment Surcharge** is added automatically to current gas charges. Adding your 10-digit Customer Number inside **JazzCash, Easypaisa, or your bank app** lets you see the exact bill before the cutoff date and pay in 30 seconds without waiting in Karachi or Quetta bank queues.",
+      "contentUr": "## سوئی سدرن گیس کمپنی (SSGC) گائیڈ 2026\nسندھ اور بلوچستان کے صارفین کے لیے سوئی سدرن گیس کا بل آن لائن حاصل کرنے کا طریقہ۔",
+      "relatedSlugs": [
+          "/bills/sui-gas-bill-check-online",
+          "/bills/wapda-bill-complaint-number",
+          "/bills/qesco-bill-check-online",
+          "/bills/electricity-bill-installment-guide",
+          "/bills/wasa-sahiwal-bill-check-online",
+          "/bills/wasa-multan-bill-check-online"
+      ]
   },
   "electricity-bill-installment-guide": {
     "slug": "electricity-bill-installment-guide",
@@ -2538,77 +2573,110 @@ export const ARTICLES: Record<string, Article> = {
     ]
   },
   "benazir-nashonuma-program-guide": {
-    "slug": "benazir-nashonuma-program-guide",
-    "fullPath": "/welfare/benazir-nashonuma-program-guide",
-    "categoryId": "welfare",
-    "titleEn": "Benazir Nashonuma Program 2026: PKR 2,500 Monthly Cash & Food Support",
-    "titleUr": "بے نظیر نشوونما پروگرام 2026: 2500 روپے ماہانہ وظیفہ و ہیلتھ گائیڈ",
-    "metaDescriptionEn": "Benazir Nashonuma Program eligibility, registration at Tehsil Nashonuma Centers, PKR 2,000 (boy) / PKR 2,500 (girl) monthly stipend for pregnant mothers & infants.",
-    "metaDescriptionUr": "حاملہ خواتین اور 2 سال سے کم عمر بچوں کے لیے بے نظیر نشوونما 2500 روپے ماہانہ وظیفہ اور مفت غذائی پیکٹ۔",
-    "directAnswerEn": "Benazir Nashonuma Program provides specialized health and cash support for pregnant & lactating mothers and infants under 2 years. Beneficiaries receive PKR 2,000 monthly for a boy child and PKR 2,500 monthly for a girl child, along with free specialized nutritious food packets at DHQ/THQ Nashonuma Centers.",
-    "directAnswerUr": "بے نظیر نشوونما پروگرام کے تحت حاملہ خواتین اور 2 سال تک کے بچوں کی ماؤں کو لڑکے کی پیدائش پر 2000 اور لڑکی پر 2500 روپے ماہانہ ملتے ہیں۔",
-    "lastVerified": "August 28, 2026",
-    "officialSource": {
-      "name": "BISP Nashonuma Directorate",
-      "url": "https://bisp.gov.pk/"
-    },
-    "author": {
-      "name": "Editorial Team",
-      "role": "Maternal Health & Welfare Desk"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "Monthly Girl Child Cash Grant",
-        "serviceUr": "لڑکی کی پیدائش پر ماہانہ وظیفہ",
-        "normal": "PKR 2,500 / month",
-        "urgent": "DHQ Nashonuma Center",
-        "executive": "100% FREE"
+      "slug": "benazir-nashonuma-program-guide",
+      "fullPath": "/welfare/benazir-nashonuma-program-guide",
+      "categoryId": "welfare",
+      "titleEn": "Benazir Nashonuma Program 2026: Rs 3,500–4,000 Stipend & Registration",
+      "titleUr": "بے نظیر نشوونما پروگرام 2026: 2500 روپے ماہانہ وظیفہ و ہیلتھ گائیڈ",
+      "metaDescriptionEn": "Benazir Nashonuma Program 2026 eligibility, verified quarterly stipends (Rs 3,500 mother/boy, Rs 4,000 girl), BISP Facilitation Center registration & 8171 check.",
+      "metaDescriptionUr": "حاملہ خواتین اور 2 سال سے کم عمر بچوں کے لیے بے نظیر نشوونما 2500 روپے ماہانہ وظیفہ اور مفت غذائی پیکٹ۔",
+      "directAnswerEn": "Benazir Nashonuma (under BISP) provides quarterly conditional cash stipends plus nutritious food supplements to pregnant/lactating mothers and children under age 2 in BISP Kafaalat families. Verified 2026 stipends are Rs. 3,500/quarter for mothers and boys, and Rs. 4,000/quarter for girls. Register free at Tehsil Hospital Nashonuma Centers.",
+      "directAnswerUr": "بے نظیر نشوونما پروگرام کے تحت حاملہ خواتین اور 2 سال تک کے بچوں کی ماؤں کو لڑکے کی پیدائش پر 2000 اور لڑکی پر 2500 روپے ماہانہ ملتے ہیں۔",
+      "lastVerified": "December 17, 2026",
+      "officialSource": {
+          "name": "BISP Benazir Nashonuma Program",
+          "url": "https://bisp.gov.pk/"
       },
-      {
-        "serviceEn": "Monthly Boy Child Cash Grant",
-        "serviceUr": "لڑکے کی پیدائش پر ماہانہ وظیفہ",
-        "normal": "PKR 2,000 / month",
-        "urgent": "DHQ Nashonuma Center",
-        "executive": "100% FREE"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Visit DHQ / THQ Hospital Nashonuma Desk",
-        "titleUr": "ہسپتال کے بے نظیر نشوونما ڈیسک پر جائیں",
-        "detailEn": "Bring original CNIC and pregnancy immunisation card to closest Nashonuma Center.",
-        "detailUr": "اصل شناختی کارڈ لے کر قریبی سرکاری ہسپتال کے نشوونما سینٹر جائیں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "Who can register for Benazir Nashonuma Program?",
-        "questionUr": "بے نظیر نشوونما پروگرام میں کون رجسٹر ہو سکتا ہے؟",
-        "answerEn": "BISP Kafaalat beneficiary mothers who are pregnant or have infants under 24 months.",
-        "answerUr": "بی آئی ایس پی کی اہلیت رکھنے والی حاملہ خواتین اور 2 سال سے چھوٹے بچے کی مائیں۔"
+      "author": {
+          "name": "Editorial Team",
+          "role": "Maternal Health & Welfare Desk"
       },
-      {
-        "questionEn": "Which official portal or helpline should citizens use for Benazir Nashonuma Program 2026: PKR 2,500 Monthly Cash & Food Support?",
-        "questionUr": "اس سروس کے لیے کون سا آفیشل پورٹل یا ہیلپ لائن استعمال کریں؟",
-        "answerEn": "Citizens should exclusively use verified government portals (such as NADRA, DGIP, FBR, or Provincial Government sites) or contact the official toll-free civic helplines cited in this article.",
-        "answerUr": "شہری صرف سرکاری پورٹلز اور منظور شدہ ہیلپ لائنز پر ہی رابطہ کریں۔"
-      },
-      {
-        "questionEn": "What essential documents are mandatory for verification?",
-        "questionUr": "تصدیق کے لیے کون سے ضروری کاغذات درکار ہیں؟",
-        "answerEn": "Mandatory documents typically include an original valid CNIC/Smart Card, proof of residence (utility bills/rent agreement), and biometric verification at the designated government facilitation center.",
-        "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
-      }
-    ],
-    "contentEn": "Complete rules for claiming monthly health cash grants under Benazir Nashonuma initiative.",
-    "contentUr": "بچوں کی نشوونما اور ماؤں کی صحت کے لیے 2500 روپے وظیفہ کا گائیڈ۔",
-    "relatedSlugs": [
-      "/welfare/bisp-eligibility-check-by-cnic",
-      "/welfare/taleemi-wazaif",
-      "/welfare/laptop-scheme-registration",
-      "/welfare/kisan-card-punjab-apply-online"
-    ]
+      "feeStructure": [
+          {
+              "serviceEn": "Pregnant / Lactating Mother",
+              "serviceUr": "حاملہ یا دودھ پلانے والی ماں",
+              "normal": "Rs. 3,500 / Quarter",
+              "urgent": "Plus Nutritious Food",
+              "executive": "BISP Kafaalat Required"
+          },
+          {
+              "serviceEn": "Boy Child (Under 2 Years)",
+              "serviceUr": "لڑکا (2 سال سے کم عمر)",
+              "normal": "Rs. 3,500 / Quarter",
+              "urgent": "Plus Maamta / Wawa Mum",
+              "executive": "Vaccination & Checkups"
+          },
+          {
+              "serviceEn": "Girl Child (Under 2 Years)",
+              "serviceUr": "لڑکی (2 سال سے کم عمر)",
+              "normal": "Rs. 4,000 / Quarter",
+              "urgent": "Plus Nutritional Sachets",
+              "executive": "Up to Rs. 42,500 Lifecycle"
+          }
+      ],
+      "steps": [
+          {
+              "stepNumber": 1,
+              "titleEn": "Confirm Active BISP Kafaalat Eligibility",
+              "titleUr": "BISP کفالت اہلیت کی تصدیق کریں",
+              "detailEn": "Check your 13-digit CNIC via SMS 8171 or your local BISP Tehsil office—Benazir Nashonuma is linked to registered BISP Kafaalat households.",
+              "detailUr": "اپنا شناختی کارڈ نمبر 8171 پر SMS کر کے BISP کفالت اہلیت کی تصدیق کریں۔"
+          },
+          {
+              "stepNumber": 2,
+              "titleEn": "Visit Tehsil Hospital Nashonuma Center",
+              "titleUr": "تحصیل ہسپتال نشوونما سینٹر جائیں",
+              "detailEn": "Bring your original CNIC, pregnancy/antenatal card or child's NADRA B-Form (CRC), and immunization card to the Benazir Nashonuma Facilitation Center inside your DHQ/THQ hospital.",
+              "detailUr": "شناختی کارڈ، حمل کا کارڈ یا بچے کا بے فارم اور حفاظتی ٹیکوں کا کارڈ لے کر DHQ/THQ ہسپتال سینٹر جائیں۔"
+          },
+          {
+              "stepNumber": 3,
+              "titleEn": "Complete Checkups & Collect Quarterly Stipend",
+              "titleUr": "معائنہ کروائیں اور سہ ماہی وظیفہ حاصل کریں",
+              "detailEn": "Attend scheduled quarterly antenatal/growth checkups and collect specialized nutritional sachets along with your Rs. 3,500 or Rs. 4,000 BISP installment.",
+              "detailUr": "باقاعدہ معائنہ اور غذائی پیکٹس کے ساتھ سہ ماہی وظیفہ وصول کریں۔"
+          }
+      ],
+      "faqs": [
+          {
+              "questionEn": "What is the quarterly cash stipend for Benazir Nashonuma in 2026?",
+              "questionUr": "2026 میں بینظیر نشوونما پروگرام کا سہ ماہی وظیفہ کتنا ہے؟",
+              "answerEn": "Verified 2026 quarterly stipends are Rs. 3,500 for a pregnant or lactating mother, Rs. 3,500 for a boy under 2 years, and Rs. 4,000 for a girl under 2 years, alongside specialized nutritional food.",
+              "answerUr": "حاملہ/دودھ پلانے والی ماں کے لیے 3,500 روپے، لڑکے کے لیے 3,500 روپے اور لڑکی کے لیے 4,000 روپے سہ ماہی وظیفہ ہے۔"
+          },
+          {
+              "questionEn": "Can a family apply for Benazir Nashonuma without BISP Kafaalat registration?",
+              "questionUr": "کیا BISP کفالت کے بغیر بینظیر نشوونما پروگرام میں شامل ہوا جا سکتا ہے؟",
+              "answerEn": "No. Benazir Nashonuma is strictly tied to active BISP Kafaalat beneficiary households (meeting the NSER PMT score criteria). Unregistered families must complete the free NSER Dynamic Survey at a BISP Tehsil office first.",
+              "answerUr": "نہیں، پہلے BISP تحصیل آفس میں مفت NSER ڈائنامک سروے کے ذریعے کفالت پروگرام میں اہل ہونا ضروری ہے۔"
+          },
+          {
+              "questionEn": "What documents are required at a Benazir Nashonuma Center?",
+              "questionUr": "بینظیر نشوونما سینٹر میں رجسٹریشن کے لیے کون سے کاغذات درکار ہیں؟",
+              "answerEn": "Bring the mother's original CNIC, the registered mobile number, an antenatal/pregnancy card (for expectant mothers) or the child's NADRA B-Form and EPI vaccination card (for children under 2).",
+              "answerUr": "ماں کا اصل شناختی کارڈ، رجسٹرڈ موبائل نمبر، ہسپتال کارڈ یا بچے کا نادرا بے فارم اور حفاظتی ٹیکوں کا کارڈ درکار ہے۔"
+          },
+          {
+              "questionEn": "Is there any registration fee for Benazir Nashonuma?",
+              "questionUr": "کیا بینظیر نشوونما پروگرام کی کوئی رجسٹریشن فیس ہے؟",
+              "answerEn": "No. Registration, medical checkups, and nutritional supplements are 100% free. Never pay any agent or middleman; report deductions to BISP helpline 0800-26477.",
+              "answerUr": "نہیں، رجسٹریشن اور غذائی پیکٹس بالکل مفت ہیں۔ کسی ایجنٹ کو پیسے نہ دیں اور شکایت کی صورت میں 0800-26477 پر کال کریں۔"
+          },
+          {
+              "questionEn": "Which official SMS code is valid for BISP / Nashonuma messages?",
+              "questionUr": "BISP اور نشوونما پروگرام کے لیے کون سا آفیشل SMS کوڈ درست ہے؟",
+              "answerEn": "Only trust messages from official shortcode 8171. Ignore calls or WhatsApp messages from private mobile numbers claiming prize money or asking for OTPs.",
+              "answerUr": "صرف سرکاری کوڈ 8171 کے پیغامات پر بھروسہ کریں اور نجی نمبروں سے آنے والی جعلی کالز سے ہوشیار رہیں۔"
+          }
+      ],
+      "contentEn": "## How Benazir Nashonuma Supports Mothers & Infants (First 1,000 Days)\n\nOperated by the **Benazir Income Support Programme (BISP)** with the World Food Programme and provincial health departments, **Benazir Nashonuma** targets childhood stunting during the critical first 1,000 days (from pregnancy until a child turns two). Eligible mothers receive both **quarterly cash stipends** and **specialized nutritious food** (such as *Maamta* and *Wawa Mum* sachets) free at government hospital Facilitation Centers.\n\n### Benazir Nashonuma Quarterly Stipend Table (2026)\n\n| Beneficiary Category | Quarterly Stipend | Additional Support |\n|---|---|---|\n| **Pregnant / Lactating Mother** | **Rs. 3,500 / quarter** | Antenatal checkups & nutritional supplements |\n| **Boy Child (0–24 Months)** | **Rs. 3,500 / quarter** | Growth monitoring & immunization compliance |\n| **Girl Child (0–24 Months)** | **Rs. 4,000 / quarter** | Growth monitoring & nutritional sachets |\n\n*(Total cumulative cash support can reach up to Rs. 42,500 across the full pregnancy-to-age-2 lifecycle.)*\n\n### Where to Register (No Online Form Needed)\n\nUnlike general surveys, you do not apply on a third-party website. Visit the **Benazir Nashonuma Facilitation Center** inside your district or tehsil headquarters (**DHQ / THQ**) hospital with your **original CNIC**, **child's NADRA B-Form**, and **vaccination card**. Note that **active BISP Kafaalat eligibility** is required—if you are not yet enrolled in Kafaalat, complete the free NSER Dynamic Survey at your BISP Tehsil office first.\n\n> **Scam Warning:** BISP registration, Nashonuma checkups, and food sachets are **100% free**. Only trust SMS alerts from **8171** and report any deduction or agent demand to **0800-26477**.",
+      "contentUr": "بچوں کی نشوونما اور ماؤں کی صحت کے لیے 2500 روپے وظیفہ کا گائیڈ۔",
+      "relatedSlugs": [
+          "/welfare/bisp-eligibility-check-by-cnic",
+          "/welfare/taleemi-wazaif",
+          "/welfare/laptop-scheme-registration",
+          "/welfare/kisan-card-punjab-apply-online"
+      ]
   },
   "punjab-himmat-card-registration": {
     "slug": "punjab-himmat-card-registration",
@@ -5042,151 +5110,112 @@ export const ARTICLES: Record<string, Article> = {
     ]
   },
   "lesco-bill-check-online": {
-    "slug": "lesco-bill-check-online",
-    "fullPath": "/bills/lesco-bill-check-online",
-    "categoryId": "bills",
-    "titleEn": "LESCO Bill Online Check 2026 – Download Duplicate Electricity Bill PDF | Pakistan Info Hub",
-    "titleUr": "لیسکو آن لائن بل چیک 2026: ڈپلیکیٹ بجلی بل پی ڈی ایف ڈاؤن لوڈ کریں",
-    "metaDescriptionEn": "Perform LESCO bill online check 2026. Download duplicate electricity bill for Lahore, Kasur, Okara, Sheikhupura using 14-digit reference number or 10-digit customer ID.",
-    "metaDescriptionUr": "لاہور، قصور، اوکاڑہ اور شیخوپورہ کا لیسکو بجلی کا بل آن لائن 14 ہندسوں والے ریفرنس نمبر یا کسٹمر آئی ڈی سے دیکھئے اور ڈاؤن لوڈ کریں۔",
-    "directAnswerEn": "To perform a LESCO bill online check in 2026, visit the official PITC portal at bill.pitc.com.pk/lescobill or lesco.gov.pk. Enter your 14-digit reference number (e.g. 01 11223 1234567 U) or 10-digit customer ID to view your electricity bill amount, due date, units consumed, and download a duplicate PDF bill for payment.",
-    "directAnswerUr": "لیسکو (LESCO) بجلی کا بل آن لائن چیک اور ڈاؤن لوڈ کرنے کے لیے bill.pitc.com.pk/lescobill پر جائیں۔ اپنے پرانے بل سے 14 ہندسوں کا ریفرنس نمبر یا 10 ہندسوں کی کسٹمر آئی ڈی درج کریں۔ بل کی رقم، آخری تاریخ اور یونٹس چیک کر کے پرنٹ شدہ ڈپلیکیٹ بل ڈاؤن لوڈ کریں۔",
-    "lastVerified": "August 28, 2026",
-    "officialSource": {
-      "name": "LESCO Official Portal",
-      "url": "https://bill.pitc.com.pk/lescobill"
-    },
-    "author": {
-      "name": "Editorial Team",
-      "role": "Utility & Power Services Desk"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "Online LESCO Duplicate Bill Check",
-        "serviceUr": "آن لائن لیسکو ڈپلیکیٹ بل چیک",
-        "normal": "100% FREE",
-        "urgent": "Instant PDF Download",
-        "executive": "Official PITC Portal",
-        "validity": "Updated Monthly"
+      "slug": "lesco-bill-check-online",
+      "fullPath": "/bills/lesco-bill-check-online",
+      "categoryId": "bills",
+      "titleEn": "LESCO Bill Check Online 2026: Lahore, Kasur & Sheikhupura Duplicate Bill",
+      "titleUr": "لیسکو آن لائن بل چیک 2026: ڈپلیکیٹ بجلی بل پی ڈی ایف ڈاؤن لوڈ کریں",
+      "metaDescriptionEn": "Check and print your LESCO duplicate electricity bill online at bill.pitc.com.pk/lescobill. 14-digit Reference No guide, 118 helpline, SMS 8118 & JazzCash.",
+      "metaDescriptionUr": "لاہور، قصور، اوکاڑہ اور شیخوپورہ کا لیسکو بجلی کا بل آن لائن 14 ہندسوں والے ریفرنس نمبر یا کسٹمر آئی ڈی سے دیکھئے اور ڈاؤن لوڈ کریں۔",
+      "directAnswerEn": "To check your LESCO duplicate electricity bill online, open bill.pitc.com.pk/lescobill and enter your 14-digit Reference Number from the top-left of any old LESCO bill (digits only, without U or R). Pay via JazzCash, Easypaisa, or RAAST, and call 118 or text 8118 for outages.",
+      "directAnswerUr": "لیسکو (LESCO) بجلی کا بل آن لائن چیک اور ڈاؤن لوڈ کرنے کے لیے bill.pitc.com.pk/lescobill پر جائیں۔ اپنے پرانے بل سے 14 ہندسوں کا ریفرنس نمبر یا 10 ہندسوں کی کسٹمر آئی ڈی درج کریں۔ بل کی رقم، آخری تاریخ اور یونٹس چیک کر کے پرنٹ شدہ ڈپلیکیٹ بل ڈاؤن لوڈ کریں۔",
+      "lastVerified": "December 17, 2026",
+      "officialSource": {
+          "name": "PITC LESCO Web Bill Portal",
+          "url": "https://bill.pitc.com.pk/lescobill"
       },
-      {
-        "serviceEn": "Domestic Tariff (Protected: 1-100 Units)",
-        "serviceUr": "پروٹیکٹڈ گھریلو ٹیرف (1 تا 100 یونٹ)",
-        "normal": "PKR 7.74 / unit",
-        "urgent": "Govt Subsidized",
-        "executive": "Exempt from Fuel Surcharge",
-        "validity": "Active 2026"
+      "author": {
+          "name": "Editorial Team",
+          "role": "Utility & Power Services Desk"
       },
-      {
-        "serviceEn": "Domestic Tariff (Protected: 101-200 Units)",
-        "serviceUr": "پروٹیکٹڈ گھریلو ٹیرف (101 تا 200 یونٹ)",
-        "normal": "PKR 10.06 / unit",
-        "urgent": "Govt Subsidized",
-        "executive": "Standard GST Slabs",
-        "validity": "Active 2026"
-      },
-      {
-        "serviceEn": "Domestic Tariff (Non-Protected: 201-300 Units)",
-        "serviceUr": "نان پروٹیکٹڈ (201 تا 300 یونٹ)",
-        "normal": "PKR 27.10 / unit",
-        "urgent": "Full Cost Tariff",
-        "executive": "FPA + QTA Surcharges",
-        "validity": "Active 2026"
-      },
-      {
-        "serviceEn": "Domestic Peak Hours Tariff (>300 Units / TOU)",
-        "serviceUr": "پیک آورز ٹیرف (شام 5 تا رات 11 بجے)",
-        "normal": "PKR 48.50 / unit",
-        "urgent": "Peak Surcharge",
-        "executive": "TOU Smart Metering",
-        "validity": "Daily 5PM - 11PM"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Locate Your 14-Digit Reference Number",
-        "titleUr": "پرانے بل سے 14 ہندسوں کا ریفرنس نمبر تلاش کریں",
-        "detailEn": "Look at the top-left corner of any previous paper bill. Find the 14-digit numeric sequence with batch code (e.g. 04 11234 5678901 U).",
-        "detailUr": "اپنے کسی بھی پرانے بل کے اوپر بائیں جانب لکھا ہوا 14 ہندسوں کا ریفرنس نمبر دیکھیں۔"
-      },
-      {
-        "stepNumber": 2,
-        "titleEn": "Open Official PITC LESCO Portal",
-        "titleUr": "آفیشل پی آئی ٹی سی لیسکو پورٹل کھولیں",
-        "detailEn": "Navigate to bill.pitc.com.pk/lescobill or access via the Pakistan Info Hub bill directory assistant.",
-        "detailUr": "پورٹل bill.pitc.com.pk/lescobill کھولیں۔"
-      },
-      {
-        "stepNumber": 3,
-        "titleEn": "Input Reference Number or Customer ID",
-        "titleUr": "ریفرنس نمبر یا کسٹمر آئی ڈی درج کریں",
-        "detailEn": "Enter your reference number without spaces or dashes. Alternatively, input your 10-digit Customer ID.",
-        "detailUr": "بغیر اسپیس کے اپنا ریفرنس نمبر یا 10 ہندسوں کی کسٹمر آئی ڈی درج کریں۔"
-      },
-      {
-        "stepNumber": 4,
-        "titleEn": "Generate & View Duplicate Bill",
-        "titleUr": "ڈپلیکیٹ بل دیکھیں اور ڈاؤن لوڈ کریں",
-        "detailEn": "Click 'Submit'. The official high-resolution duplicate electricity bill will render on your screen showing payable amount, FPA, and due date.",
-        "detailUr": "سبمٹ پر کلک کریں، آپ کا مکمل بجلی کا بل معہ تصویر میٹر ریڈنگ اسکرین پر آ جائے گا۔"
-      },
-      {
-        "stepNumber": 5,
-        "titleEn": "Pay Online via 1Link Consumer Number",
-        "titleUr": "آن لائن بینکنگ یا ایزی پیسہ سے بل ادا کریں",
-        "detailEn": "Use your 14-digit reference number as the Consumer Number in your banking app (Meezan, HBL, JazzCash, Easypaisa) under '1Link Bill Payment > LESCO'.",
-        "detailUr": "اپنے بینکنگ ایپ یا ایزی پیسہ میں جا کر ریفرنس نمبر درج کریں اور بل فوری ادا کریں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "How to check lesco bill online?",
-        "questionUr": "لیسکو بل آن لائن کیسے چیک کریں؟",
-        "answerEn": "To check your LESCO bill online, visit bill.pitc.com.pk/lescobill or www.lesco.gov.pk. Enter your 14-digit reference number (found on the top-left of previous paper bills) or 10-digit Customer ID. Click Submit to view your current electricity bill amount, due date, meter reading, and download a duplicate PDF bill.",
-        "answerUr": "لیسکو بل آن لائن چیک کرنے کے لیے bill.pitc.com.pk/lescobill پر 14 ہندسوں کا ریفرنس نمبر یا 10 ہندسوں کی کسٹمر آئی ڈی درج کریں۔"
-      },
-      {
-        "questionEn": "How to check 12 month lesco bill online?",
-        "questionUr": "لیسکو کا 12 ماہ کا پرانا بل اور ہسٹری آن لائن کیسے چیک کریں؟",
-        "answerEn": "To check your 12-month LESCO bill history online, generate your duplicate bill at bill.pitc.com.pk/lescobill. On the lower right side of the generated duplicate bill, LESCO displays a complete 12-Month Consumption & Payment History table detailing units consumed, monthly billing amounts, and payment clearance status for each of the last 12 months.",
-        "answerUr": "لیسکو ڈپلیکیٹ بل کے نچلے حصے پر پچھلے 12 مہینوں کے استعمال شدہ یونٹس اور بل کی رقم کا مکمل چارٹ موجود ہوتا ہے۔"
-      },
-      {
-        "questionEn": "What is the reference number format for LESCO bill online check Lahore?",
-        "questionUr": "لاہور لیسکو بل کے ریفرنس نمبر کا فارمیٹ کیا ہے؟",
-        "answerEn": "The LESCO reference number is a 14-digit numeric code formatted as: 2 digits batch code + 5 digits sub-division code + 7 digits consumer account number, followed by a tariff category letter (e.g. 04 11234 5678901 U). When entering it online on bill.pitc.com.pk, omit all spaces and enter only the 14 numbers.",
-        "answerUr": "لیسکو ریفرنس نمبر 14 ہندسوں پر مشتمل ہوتا ہے جس میں بیچ کوڈ، سب ڈویژن اور اکاؤنٹ نمبر شامل ہوتا ہے۔"
-      },
-      {
-        "questionEn": "What is the lesco bill check karne ka tarika in Roman Urdu?",
-        "questionUr": "لیسکو بل چیک کرنے کا طریقہ کیا ہے؟",
-        "answerEn": "LESCO bill online check karne ka tarika bohot aasan hai: official portal `bill.pitc.com.pk/lescobill` open karein. Apne purane bill se 14-digit reference number bina space ke darj karein aur 'Submit' par click karein. Aapka duplicate electricity bill screen par aa jayega jise aap PDF download kar ke JazzCash ya mobile banking se foran pay kar sakte hain.",
-        "answerUr": "لیسکو بل چیک کرنے کا طریقہ: پی آئی ٹی سی پورٹل پر 14 ہندسوں کا ریفرنس نمبر درج کریں اور بل دیکھیں۔"
-      },
-      {
-        "questionEn": "What is the difference between protected and non-protected LESCO consumers?",
-        "questionUr": "پروٹیکٹڈ اور نان پروٹیکٹڈ بجلی صارفین میں کیا فرق ہے؟",
-        "answerEn": "A 'Protected Consumer' is a domestic household that consumed 200 units or less consistently for the last 6 consecutive months. They pay heavily subsidized base unit rates (PKR 7.74 to 10.06/unit). If consumption exceeds 200 units even in a single month, the connection falls into the 'Non-Protected' slab with base rates exceeding PKR 27/unit for the next 6 months.",
-        "answerUr": "جو صارفین مسلسل 6 ماہ تک 200 یا اس سے کم یونٹ استعمال کریں وہ پروٹیکٹڈ کہلاتے ہیں اور انہیں سستا ٹیرف ملتا ہے۔ ایک ماہ بھی 200 سے زیادہ ہونے پر صارف نان پروٹیکٹڈ ہو جاتا ہے۔"
-      },
-      {
-        "questionEn": "How to pay LESCO bill online via JazzCash or Easypaisa?",
-        "questionUr": "جاز کیش یا ایزی پیسہ سے لیسکو کا بل کیسے ادا کریں؟",
-        "answerEn": "Open your JazzCash or Easypaisa app > Tap 'Bill Payment' > 'Electricity' > 'LESCO'. Enter your 14-digit reference number. Verify the consumer name and exact amount payable, then enter your MPIN to complete the transaction.",
-        "answerUr": "جاز کیش یا ایزی پیسہ میں بل پیمنٹ > الیکٹرسٹی > لیسکو منتخب کریں اور 14 ہندسوں کا ریفرنس نمبر درج کر کے بل ادا کریں۔"
-      }
-    ],
-    "contentEn": "## How to Check LESCO Bill Online (Step-by-Step PDF Guide)\nChecking and downloading your **LESCO (Lahore Electric Supply Company)** duplicate bill in 2026 is simple:\n\n1. **Locate Reference Number**: Check the top-left corner of any previous paper bill for your **14-digit Reference Number** (e.g. `04 11234 5678901 U`) or **10-digit Customer ID**.\n2. **Access PITC LESCO Portal**: Navigate to `bill.pitc.com.pk/lescobill` or `www.lesco.gov.pk`.\n3. **Enter Reference Number**: Type the 14 numeric digits without spaces or dashes.\n4. **Generate & Download PDF**: Click **Submit** to view your bill with meter reading image, due date, and applicable surcharges. Click **Print Bill** to download the official PDF.\n\n---\n\n## How to Check 12 Month LESCO Bill Online & Consumption History\nUnderstanding your annual electricity consumption profile helps prevent sliding into costly non-protected slabs:\n\n- **12-Month History Table**: Every official LESCO duplicate bill generated via `bill.pitc.com.pk/lescobill` includes a comprehensive **12-Month Consumption Matrix** located on the lower right of the invoice.\n- **Data Provided**: The table displays monthly units consumed, billed amounts, payment dates, and fuel price adjustments charged across the last 12 billing cycles.\n- **Audit Verification**: Use this table to ensure previous monthly payments have been credited and no erroneous arrears are carried forward.\n\n---\n\n## Online Bill Check LESCO Lahore & District Circle Details (Kasur, Okara, Sheikhupura)\nLESCO manages electrical power distribution across 5 key administrative circles in Punjab:\n- **Lahore Circle (Central, Northern, Eastern, Southern)**: Covering all urban areas, DHA, Gulberg, Model Town, Johar Town, Shahdara, and Raiwind.\n- **Kasur Circle**: Serving Kasur City, Pattoki, Chunian, and Kot Radha Kishan.\n- **Okara Circle**: Supplying Okara City, Renala Khurd, and Depalpur.\n- **Sheikhupura Circle**: Covering Sheikhupura, Muridke, and Ferozewala.\n- **Nankana Sahib Circle**: Powering Nankana Sahib, Sangla Hill, and Shahkot.\n\n---\n\n## LESCO Bill Check Karne Ka Tarika (Roman Urdu Guide)\nLESCO bijli ka bill online check karne ka tarika bohot aasan hai:\n- Apne purane bill se **14-digit reference number** check karein jo top-left par likha hota hai.\n- Official PITC portal `bill.pitc.com.pk/lescobill` open karein aur reference number bina kisi space ke enter karein.\n- 'Submit' par click karte hi aapka **lesco duplicate bill** screen par aa jayega.\n- Is bill ko aap PDF mein save kar sakte hain aur JazzCash, Easypaisa ya mobile banking ke zariye ghar baithe ada kar sakte hain.\n\n---\n\n## LESCO Quick Facts & NEPRA Tariff Slabs (2026)\n\n| Parameter | Official Specification |\n| :--- | :--- |\n| **Full Entity Name** | LESCO (Lahore Electric Supply Company) |\n| **Official Web Portal** | `bill.pitc.com.pk/lescobill` & `www.lesco.gov.pk` |\n| **Jurisdiction Districts** | Lahore, Kasur, Okara, Sheikhupura, Nankana Sahib |\n| **Active Consumers** | Over 6.2 Million Residential, Commercial & Industrial Accounts |\n| **Primary Account Identifier** | 14-Digit Reference Number (e.g. `04 11234 5678901 U`) |\n| **Customer ID Length** | 10 Numeric Digits |\n| **Central 24/7 Helpline** | Dial **118** or **042-99205461** (SMS: **8118**) |\n| **Online Verification Status** | As of August 2026, verified and fully operational |\n\n---\n\n## How to Pay LESCO Online Bill via Banking Apps, JazzCash & Easypaisa\n1. **Via Mobile Banking Apps**: Open your bank app (Meezan, HBL, Bank Alfalah, UBL) > **Bill Payments** > **Electricity** > Select **LESCO** > Enter your **14-digit Reference Number** > Confirm payment.\n2. **Via JazzCash & Easypaisa**: Select **Pay Bills** > **Electricity** > **LESCO** > Enter reference number > Authorize with MPIN. Transaction receipt generates immediately.",
-    "contentUr": "## لاہور الیکٹرک سپلائی کمپنی (LESCO) بلنگ گائیڈ 2026\nلیسکو لاہور، قصور، اوکاڑہ، شیخوپورہ اور ننکانہ صاحب کے اضلاع کو بجلی فراہم کرتی ہے۔",
-    "relatedSlugs": [
-      "/bills/fesco-bill-check-online",
-      "/bills/gepco-bill-check-online",
-      "/bills/sui-gas-bill-check-online",
-      "/bills/wasa-multan-bill-check-online",
-      "/bills/wasa-gujranwala-bill-check-online",
-      "/bills/lesco-vs-fesco-bill-comparison"
-    ]
+      "feeStructure": [
+          {
+              "serviceEn": "LESCO Duplicate Bill",
+              "serviceUr": "لیسکو ڈپلیکیٹ بل",
+              "normal": "bill.pitc.com.pk/lescobill",
+              "urgent": "14-Digit Reference No.",
+              "executive": "Free PDF Print"
+          },
+          {
+              "serviceEn": "LESCO Helpline & SMS",
+              "serviceUr": "لیسکو ہیلپ لائن",
+              "normal": "118 / SMS 8118",
+              "urgent": "lesco.gov.pk",
+              "executive": "24/7 Outage Desk"
+          },
+          {
+              "serviceEn": "Digital Payment",
+              "serviceUr": "آن لائن ادائیگی",
+              "normal": "JazzCash / Easypaisa / Banks",
+              "urgent": "RAAST / 1Link",
+              "executive": "Instant Update"
+          }
+      ],
+      "steps": [
+          {
+              "stepNumber": 1,
+              "titleEn": "Locate Your 14-Digit Reference Number",
+              "titleUr": "14 ہندسوں کا ریفرنس نمبر تلاش کریں",
+              "detailEn": "Check the top-left corner of an old LESCO bill for the 14-digit Reference Number. Omit any trailing U (Urban) or R (Rural) letter.",
+              "detailUr": "پرانے لیسکو بل کے اوپری بائیں کونے پر 14 ہندسوں کا ریفرنس نمبر دیکھیں۔"
+          },
+          {
+              "stepNumber": 2,
+              "titleEn": "Open PITC LESCO Portal",
+              "titleUr": "PITC لیسکو پورٹل کھولیں",
+              "detailEn": "Visit bill.pitc.com.pk/lescobill, type the 14 digits without spaces, complete the captcha if prompted, and click Search.",
+              "detailUr": "bill.pitc.com.pk/lescobill پر جا کر 14 ہندسے درج کریں۔"
+          },
+          {
+              "stepNumber": 3,
+              "titleEn": "Save PDF or Pay Digitally",
+              "titleUr": "PDF محفوظ کریں یا آن لائن ادا کریں",
+              "detailEn": "Click Print Bill to download a PDF copy, or pay directly in JazzCash, Easypaisa, or your bank app under LESCO.",
+              "detailUr": "بل کی کاپی ڈاؤن لوڈ کریں یا جیز کیش/ایزی پیسہ سے ادا کریں۔"
+          }
+      ],
+      "faqs": [
+          {
+              "questionEn": "Which districts fall under LESCO jurisdiction?",
+              "questionUr": "لیسکو (LESCO) کن اضلاع کو بجلی فراہم کرتا ہے؟",
+              "answerEn": "Lahore Electric Supply Company (LESCO) serves five districts: Lahore, Kasur, Okara, Sheikhupura, and Nankana Sahib.",
+              "answerUr": "لیسکو لاہور، قصور، اوکاڑہ، شیخوپورہ اور ننکانہ صاحب کے اضلاع کو بجلی فراہم کرتا ہے۔"
+          },
+          {
+              "questionEn": "Where do I find the 14-digit Reference Number on a LESCO bill?",
+              "questionUr": "لیسکو بل پر 14 ہندسوں کا ریفرنس نمبر کہاں ہوتا ہے؟",
+              "answerEn": "It is printed in the top-left box right beside your 10-digit Consumer ID. Leave out any trailing U or R letter when entering it on bill.pitc.com.pk/lescobill.",
+              "answerUr": "یہ بل کے اوپری بائیں کونے میں کنزیومر آئی ڈی کے ساتھ لکھا ہوتا ہے؛ آخری حرف (U یا R) نہ لکھیں۔"
+          },
+          {
+              "questionEn": "How do I use LESCO SMS service 8118?",
+              "questionUr": "لیسکو کی 8118 SMS سروس کیسے استعمال کریں؟",
+              "answerEn": "You can call 118 or send outage/billing SMS alerts via 8118 (or log complaints online at ccms.pitc.com.pk with your 14-digit Reference Number).",
+              "answerUr": "بجلی کی شکایت کے لیے 118 پر کال کریں یا 8118 پر SMS اور ccms.pitc.com.pk استعمال کریں۔"
+          },
+          {
+              "questionEn": "Can I pay my LESCO bill in installments if the summer bill is too high?",
+              "questionUr": "اگر لیسکو کا بل زیادہ آ جائے تو کیا قسطیں ہو سکتی ہیں؟",
+              "answerEn": "Yes. Visit your local LESCO Sub-Divisional Officer (SDO) or Revenue Office before the due date with your original bill and CNIC to request official installment splitting.",
+              "answerUr": "جی ہاں، مقررہ تاریخ سے پہلے اپنے متعلقہ لیسکو SDO آفس میں اصل بل اور شناختی کارڈ لے جا کر اقساط کی درخواست دی جا سکتی ہے۔"
+          },
+          {
+              "questionEn": "What is the late payment surcharge on LESCO bills?",
+              "questionUr": "مقررہ تاریخ گزرنے پر لیسکو بل پر کتنا جرمانہ لگتا ہے؟",
+              "answerEn": "Missing the due date adds an automatic ~10% Late Payment Surcharge on current energy charges, visible in the Payable After Due Date box.",
+              "answerUr": "مقررہ تاریخ کے بعد ادائیگی پر موجودہ بل پر تقریباً 10 فیصد لیٹ پیمنٹ سرچارج لگتا ہے۔"
+          }
+      ],
+      "contentEn": "## Check & Print Your LESCO Electricity Bill Online (2026)\n\nFor households and shops across **Lahore, Kasur, Okara, Sheikhupura, and Nankana Sahib**, **LESCO (Lahore Electric Supply Company)** bills run through the central PITC portal at **bill.pitc.com.pk/lescobill**. Whether your paper copy blew away or you manage a rented flat, you can download a clean print-ready PDF in seconds.\n\n### LESCO Billing & Support Table (2026)\n\n| Detail | Verified LESCO Information |\n|---|---|\n| **Official Duplicate Portal** | [bill.pitc.com.pk/lescobill](https://bill.pitc.com.pk/lescobill) |\n| **Company Website** | [lesco.gov.pk](https://www.lesco.gov.pk/) |\n| **Covered Districts (5)** | Lahore, Kasur, Okara, Sheikhupura, Nankana Sahib |\n| **Required Code** | **14-Digit Reference Number** (top-left of old bill) |\n| **Helpline & SMS** | **118** / SMS **8118** / [ccms.pitc.com.pk](https://ccms.pitc.com.pk/) |\n| **Payment Channels** | JazzCash, Easypaisa, RAAST / 1Link Banking Apps |\n\n### 14-Digit Reference Number vs. 10-Digit Consumer ID\n\nCheck the **top-left header** of any older LESCO bill:\n- **14-Digit Reference Number:** Enter only the 14 numeric digits on `bill.pitc.com.pk/lescobill`. Drop spaces and any trailing letter (`U` for Urban or `R` for Rural).\n- **10-Digit Consumer ID:** Printed beside the Reference Number—some bank apps accept either code.\n\n### Avoiding the 10% Late Surcharge & Requesting Installments\n\nSummer peak slabs in Lahore routinely push residential bills higher. Missing the due date triggers a **~10% Late Payment Surcharge** on current charges—so paying via **JazzCash, Easypaisa, or a RAAST bank app** before midnight on the due date saves real money. If you genuinely cannot pay a large lump sum, visit your **LESCO SDO Revenue Office** *before* the due date expires to apply for official installment splitting.",
+      "contentUr": "## لاہور الیکٹرک سپلائی کمپنی (LESCO) بلنگ گائیڈ 2026\nلیسکو لاہور، قصور، اوکاڑہ، شیخوپورہ اور ننکانہ صاحب کے اضلاع کو بجلی فراہم کرتی ہے۔",
+      "relatedSlugs": [
+          "/bills/fesco-bill-check-online",
+          "/bills/gepco-bill-check-online",
+          "/bills/sui-gas-bill-check-online",
+          "/bills/wasa-multan-bill-check-online",
+          "/bills/wasa-gujranwala-bill-check-online",
+          "/bills/lesco-vs-fesco-bill-comparison"
+      ]
   },
   "k-electric-duplicate-bill": {
     "slug": "k-electric-duplicate-bill",
@@ -9168,355 +9197,319 @@ export const ARTICLES: Record<string, Article> = {
     ]
   },
   "wasa-rawalpindi-bill-check-online": {
-    "slug": "wasa-rawalpindi-bill-check-online",
-    "fullPath": "/bills/wasa-rawalpindi-bill-check-online",
-    "categoryId": "bills",
-    "titleEn": "WASA Rawalpindi Bill Check Online 2026 – Water & Sanitation Duplicate Bill | Pakistan Info Hub",
-    "titleUr": "واسا راولپنڈی آن لائن پانی بل چیک 2026 – ڈپلیکیٹ واٹر بل",
-    "metaDescriptionEn": "WASA Rawalpindi bill check online 2026. Check duplicate water bill for Rawalpindi & Murree using account number. Online payment through ePay Punjab.",
-    "metaDescriptionUr": "واسا راولپنڈی آن لائن پانی بل چیک 2026۔ راولپنڈی اور مری کا ڈپلیکیٹ واٹر اینڈ سینی ٹیشن بل آن لائن چیک کریں۔",
-    "directAnswerEn": "To check your WASA Rawalpindi water bill online in 2026, visit https://wasa.punjab.gov.pk/ or the WASA Rawalpindi portal. Enter your 8-digit Consumer Account Number to check payable water and sewerage charges and generate an ePay Punjab 1Link PSID for online payment.",
-    "directAnswerUr": "واسا راولپنڈی کا پانی کا بل آن لائن چیک کرنے کے لیے واسا پنجاب پورٹل پر اپنا 8 ہندسوں کا کنزیومر اکاؤنٹ نمبر درج کریں۔ راولپنڈی اور مری کے صارفین ڈپلیکیٹ بل دیکھنے کے ساتھ ای پے پنجاب سے آن لائن بل جمع کروا سکتے ہیں۔",
-    "lastVerified": "August 28, 2026",
-    "officialSource": {
-      "name": "WASA Rawalpindi Official Portal",
-      "url": "https://wasa.rawalpindi.gop.pk/"
-    },
-    "author": {
-      "name": "Editorial Team",
-      "role": "Water & Municipal Services Desk"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "Residential Water (Up to 5 Marla)",
-        "serviceUr": "گھریلو پانی (5 مرلہ تک)",
-        "normal": "PKR 350 – 550 / mo",
-        "urgent": "Unmetered Flat Slab",
-        "executive": "Water + Drainage",
-        "validity": "Monthly Bill"
+      "slug": "wasa-rawalpindi-bill-check-online",
+      "fullPath": "/bills/wasa-rawalpindi-bill-check-online",
+      "categoryId": "bills",
+      "titleEn": "WASA Rawalpindi Bill Check Online 2026: Duplicate Water Bill & 1334",
+      "titleUr": "واسا راولپنڈی آن لائن پانی بل چیک 2026 – ڈپلیکیٹ واٹر بل",
+      "metaDescriptionEn": "Check and download your WASA Rawalpindi duplicate water bill online at wasarwp.gop.pk. Consumer No guide, 1334 helpline, WhatsApp 0334-1334480 & JazzCash pay.",
+      "metaDescriptionUr": "واسا راولپنڈی آن لائن پانی بل چیک 2026۔ راولپنڈی اور مری کا ڈپلیکیٹ واٹر اینڈ سینی ٹیشن بل آن لائن چیک کریں۔",
+      "directAnswerEn": "To check your WASA Rawalpindi duplicate water bill online, visit wasarwp.gop.pk and enter your Consumer/Account Number from the top-left of any previous bill. Pay via 1Bill in JazzCash, Easypaisa, or bank apps, and use helpline 1334 or WhatsApp +92-334-1334480 for water complaints.",
+      "directAnswerUr": "واسا راولپنڈی کا پانی کا بل آن لائن چیک کرنے کے لیے واسا پنجاب پورٹل پر اپنا 8 ہندسوں کا کنزیومر اکاؤنٹ نمبر درج کریں۔ راولپنڈی اور مری کے صارفین ڈپلیکیٹ بل دیکھنے کے ساتھ ای پے پنجاب سے آن لائن بل جمع کروا سکتے ہیں۔",
+      "lastVerified": "December 17, 2026",
+      "officialSource": {
+          "name": "WASA Rawalpindi Official Portal",
+          "url": "https://www.wasarwp.gop.pk/"
       },
-      {
-        "serviceEn": "Residential Water (10 Marla – 1 Kanal)",
-        "serviceUr": "گھریلو پانی (10 مرلہ تا 1 کنال)",
-        "normal": "PKR 850 – 1,400 / mo",
-        "urgent": "Plot Size Slab",
-        "executive": "Water + Sewerage",
-        "validity": "Monthly Bill"
+      "author": {
+          "name": "Editorial Team",
+          "role": "Water & Municipal Services Desk"
       },
-      {
-        "serviceEn": "Commercial Connection (Shops / Offices)",
-        "serviceUr": "کمرشل کنکشن (دکانیں و دفاتر)",
-        "normal": "PKR 2,000 – 4,500 / mo",
-        "urgent": "Commercial Tariff",
-        "executive": "Metered / Assessed",
-        "validity": "Monthly Bill"
-      },
-      {
-        "serviceEn": "Service Stations & Industrial Units",
-        "serviceUr": "سروس اسٹیشن و صنعتی یونٹس",
-        "normal": "PKR 8,000 – 18,000 / mo",
-        "urgent": "High Volume Consumer",
-        "executive": "Dedicated Inspection",
-        "validity": "Monthly Bill"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Find 10-Digit Consumer Number",
-        "titleUr": "10 ہندسوں کا کنزیومر نمبر تلاش کریں",
-        "detailEn": "Locate the 10-digit Consumer Number in the top-left box of your Rawalpindi water bill.",
-        "detailUr": "اپنے راولپنڈی واٹر بل پر لکھا 10 ہندسوں کا کنزیومر نمبر دیکھیں۔"
-      },
-      {
-        "stepNumber": 2,
-        "titleEn": "Validate and Copy Number",
-        "titleUr": "نمبر چیک اور کاپی کریں",
-        "detailEn": "Confirm 10 digits in our tool and click 'Copy Number'.",
-        "detailUr": "ہمارے ٹول میں چیک کر کے کاپی کریں۔"
-      },
-      {
-        "stepNumber": 3,
-        "titleEn": "Open WASA Rawalpindi Portal",
-        "titleUr": "واسا راولپنڈی پورٹل پر جائیں",
-        "detailEn": "Click 'OPEN WASA Rawalpindi OFFICIAL BILL PORTAL' to reach https://wasa.rawalpindi.gop.pk/.",
-        "detailUr": "آفیشل پورٹل بٹن پر کلک کر کے سرکاری ویب سائٹ پر جائیں۔"
-      },
-      {
-        "stepNumber": 4,
-        "titleEn": "Pay Bill Online",
-        "titleUr": "آن لائن بل ادا کریں",
-        "detailEn": "Pay via 1Bill on mobile banking apps using your 10-digit consumer ID.",
-        "detailUr": "بینکنگ ایپ یا ایزی پیسہ سے 1Bill کے ذریعے بل جمع کریں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "How can I check and pay my WASA Rawalpindi water bill online?",
-        "questionUr": "واسا راولپنڈی کا پانی کا بل آن لائن کیسے چیک اور ادا کریں؟",
-        "answerEn": "Enter your 8-digit or 10-digit WASA consumer number on the official Punjab WASA duplicate bill portal (wasa.punjab.gov.pk or wasa.rawalpindi.gop.pk). You can inspect your billing cycle, unpaid arrears, and due dates. To pay online, generate an ePay Punjab 1Link PSID and complete payment through Easypaisa, JazzCash, or any mobile banking app.",
-        "answerUr": "پنجاب واسا کی ویب سائٹ پر اپنا کنزیومر نمبر درج کریں۔ واجب الادا رقم اور آخری تاریخ چیک کرنے کے بعد ای پے پنجاب یا 1Link پی ایس آئی ڈی سے کسی بھی بینکنگ ایپ یا ایزی پیسہ سے فوری ادائیگی کریں۔"
-      },
-      {
-        "questionEn": "What should I do if water supply is suspended or tubewell is faulty in my area?",
-        "questionUr": "اگر علاقے میں پانی کی سپلائی معطل ہو یا ٹیوب ویل خراب ہو تو کیا کریں؟",
-        "answerEn": "Lodge an immediate complaint by calling the 24/7 universal civic helpline 1334 or the WASA Rawalpindi central complaint control room at 051-5555498. For emergency water needs, consumers can book an official subsidized WASA water tanker directly through the Liaquat Bagh complaint office.",
-        "answerUr": "فوری شکایت کے لیے 24 گھنٹے فعال ٹول فری ہیلپ لائن 1334 یا واسا راولپنڈی شکایات سیل 051-5555498 پر کال کریں۔ ہنگامی ضرورت کی صورت میں لیاقت باغ دفتر سے سرکاری واٹر باؤزر (ٹینکر) بھی طلب کیا جا سکتا ہے۔"
-      },
-      {
-        "questionEn": "How are unmetered domestic water tariffs calculated in Rawalpindi?",
-        "questionUr": "راولپنڈی میں بغیر میٹر والے گھریلو پانی کے نرخ کس بنیاد پر طے ہوتے ہیں؟",
-        "answerEn": "Domestic water tariffs in Rawalpindi are categorized primarily by residential plot surface area (covered area slabs under 5 Marla, 5 to 10 Marla, and 1 Kanal+). Sewerage and sanitation charges are added at a standard percentage of the base water supply rate.",
-        "answerUr": "گھریلو پانی کے نرخ مکان کے رقبے (5 مرلہ، 10 مرلہ اور 1 کنال) کی بنیاد پر طے ہوتے ہیں، جبکہ سیوریج چارجز بنیادی واٹر ریٹ کے تناسب سے بل میں شامل کیے جاتے ہیں۔"
-      },
-      {
-        "questionEn": "Where is the WASA Rawalpindi head office for billing corrections?",
-        "questionUr": "بل درستگی کے لیے واسا راولپنڈی کا مرکزی دفتر کہاں واقع ہے؟",
-        "answerEn": "The main administrative headquarters of WASA Rawalpindi is situated at Liaquat Bagh, Murree Road, Rawalpindi. Operating revenue windows are open Monday through Thursday 9:00 AM to 5:00 PM and Friday 9:00 AM to 1:00 PM.",
-        "answerUr": "واسا راولپنڈی کا مرکزی دفتر لیاقت باغ، مری روڈ راولپنڈی پر واقع ہے جہاں دفتری اوقات میں بلنگ تصحیح کی ونڈوز فعال ہوتی ہیں۔"
-      }
-    ],
-    "contentEn": "## WASA Rawalpindi (Water and Sanitation Agency) Guide 2026\nWater and Sanitation Agency (WASA) Rawalpindi operates under the Rawalpindi Development Authority (RDA), providing municipal drinking water supply, storm water drainage, and sewage disposal services across urban Rawalpindi city and neighboring peri-urban zones.\n\n---\n\n### Primary Water Sources & Distribution Network\nRawalpindi relies on an integrated dual-source municipal water network:\n1. **Surface Water Reservoirs**: Treated surface water is supplied through the **Rawal Lake Filtration Plant** and the **Khanpur Dam Water Supply Scheme**, serving central Rawalpindi, Satellite Town, Shamsabad, and eastern zones.\n2. **Groundwater Tubewell Grid**: WASA maintains an active network of over 480 heavy-duty municipal tubewells across urban union councils to supplement dry-season requirements.\n\n---\n\n### Understanding Your 8-Digit Consumer Account Number\nEvery registered water connection in Rawalpindi is assigned a unique Consumer Account Number printed at the top-left corner of your monthly billing voucher:\n- **Zone Code**: Identifies the regional sub-division (e.g., Liaquat Bagh, Satellite Town, Khayaban-e-Sir Syed, Potohar Zone).\n- **Consumer Sequence**: Identifies your specific property meter or flat-rate connection.\n\n---\n\n### Step-by-Step Guide to Online Duplicate Bill Download\n1. Visit the verified Punjab WASA billing portal (`wasa.punjab.gov.pk`) or `wasa.rawalpindi.gop.pk`.\n2. Select **WASA Rawalpindi** from the agency dropdown list.\n3. Enter your 8-digit or 10-digit Consumer Account Number without dashes or spaces.\n4. Click **Search / View Duplicate Bill** to display your itemized bill voucher.\n5. Save the generated voucher as a high-resolution PDF for official records or print for counter payment.\n\n---\n\n### How to Pay Your WASA Rawalpindi Bill Online via ePay Punjab\n1. Open your preferred mobile banking app (Meezan, HBL, Bank Alfalah, Allied Bank) or Easypaisa/JazzCash.\n2. Navigate to **Bill Payment** > **Government Fees / Municipal Services** > **ePay Punjab**.\n3. Enter the 17-digit 1Link PSID generated on your duplicate bill.\n4. Verify the billing consumer name, due date, and payable sum.\n5. Authorize payment with zero transactional surcharges. Your payment status synchronizes into the WASA database within 30 minutes.\n\n---\n\n### Booking a WASA Water Tanker & Helplines\nDuring peak summer load or tubewell maintenance intervals, citizens can request a municipal water tanker:\n- **Universal Civic Helpline**: Dial **1334** (Toll-Free from any mobile network).\n- **Central Control Room (Liaquat Bagh)**: **051-5555498** / **051-5770732**.\n- **Complaints WhatsApp Desk**: Check official WASA notices for active seasonal emergency broadcast numbers.",
-    "contentUr": "## واسا راولپنڈی آن لائن بلنگ، واٹر ٹیرف و معلومات 2026\nراولپنڈی ڈویلپمنٹ اتھارٹی (RDA) کے تحت واسا راولپنڈی شہر بھر میں راول ڈیم، خانپور ڈیم اور 480 سے زائد ٹیوب ویلز کے ذریعے پانی فراہم کرتا ہے۔\n\nشہری اپنے 8 ہندسوں کے کنزیومر نمبر سے آن لائن ڈپلیکیٹ بل حاصل کر سکتے ہیں اور ای پے پنجاب یا 1Bill کے ذریعے گھر بیٹھے باآسانی بل ادا کر سکتے ہیں۔ ایمرجنسی میں پانی کے ٹینکر اور شکایات کے لیے 1334 یا 051-5555498 پر رابطہ کریں۔",
-    "relatedSlugs": [
-      "/bills/iesco-bill-check-online",
-      "/bills/lahore-water-sewerage-bill-guide-2026",
-      "/bills/ssgc-duplicate-bill-check"
-    ]
+      "feeStructure": [
+          {
+              "serviceEn": "WASA Rawalpindi Duplicate Bill",
+              "serviceUr": "واسا راولپنڈی ڈپلیکیٹ بل",
+              "normal": "wasarwp.gop.pk",
+              "urgent": "Consumer / Account No.",
+              "executive": "Free PDF Print"
+          },
+          {
+              "serviceEn": "Helpline & WhatsApp",
+              "serviceUr": "ہیلپ لائن اور واٹس ایپ",
+              "normal": "1334 (24/7)",
+              "urgent": "+92 334 1334480",
+              "executive": "complaint@wasarwp.gop.pk"
+          },
+          {
+              "serviceEn": "Online Payment",
+              "serviceUr": "آن لائن بل ادائیگی",
+              "normal": "JazzCash / Easypaisa / Banks",
+              "urgent": "1Bill Utility",
+              "executive": "Instant Clearance"
+          }
+      ],
+      "steps": [
+          {
+              "stepNumber": 1,
+              "titleEn": "Find Your WASA Rawalpindi Consumer No.",
+              "titleUr": "واسا راولپنڈی کنزیومر نمبر تلاش کریں",
+              "detailEn": "Check the top-left corner of an older WASA Rawalpindi water bill for your Consumer / Account Number.",
+              "detailUr": "پرانے واسا راولپنڈی بل کے اوپری بائیں کونے پر کنزیومر نمبر دیکھیں۔"
+          },
+          {
+              "stepNumber": 2,
+              "titleEn": "Open wasarwp.gop.pk Duplicate Portal",
+              "titleUr": "wasarwp.gop.pk پورٹل کھولیں",
+              "detailEn": "Visit www.wasarwp.gop.pk, open the Online Bill / Duplicate Bill section, enter your Consumer Number, and view your current slip.",
+              "detailUr": "www.wasarwp.gop.pk پر جا کر کنزیومر نمبر درج کریں اور بل دیکھیں۔"
+          },
+          {
+              "stepNumber": 3,
+              "titleEn": "Pay via 1Bill or Print for Bank",
+              "titleUr": "1Bill سے ادائیگی کریں یا پرنٹ لیں",
+              "detailEn": "Pay digitally via 1Bill in JazzCash, Easypaisa, or your bank app, or print the PDF for designated bank counters.",
+              "detailUr": "موبائل والٹ میں 1Bill کے ذریعے ادائیگی کریں یا پرنٹ لے کر بینک میں جمع کروائیں۔"
+          }
+      ],
+      "faqs": [
+          {
+              "questionEn": "What is the official website to check WASA Rawalpindi duplicate bills?",
+              "questionUr": "واسا راولپنڈی کا ڈپلیکیٹ بل چیک کرنے کی آفیشل ویب سائٹ کون سی ہے؟",
+              "answerEn": "The official portal is www.wasarwp.gop.pk, where residents can view and print duplicate water and sewerage bills using their Consumer Number.",
+              "answerUr": "آفیشل ویب سائٹ www.wasarwp.gop.pk ہے جہاں کنزیومر نمبر کے ذریعے ڈپلیکیٹ بل حاصل کیا جا سکتا ہے۔"
+          },
+          {
+              "questionEn": "What is the WASA Rawalpindi WhatsApp and helpline number?",
+              "questionUr": "واسا راولپنڈی کا واٹس ایپ اور ہیلپ لائن نمبر کیا ہے؟",
+              "answerEn": "Call 1334 (24/7) for water supply or sewerage emergencies, message the official WhatsApp chatbot at +92 334 1334480, or email complaint@wasarwp.gop.pk.",
+              "answerUr": "ایمرجنسی شکایت کے لیے 1334 پر کال کریں یا واٹس ایپ نمبر +92 334 1334480 پر رابطہ کریں۔"
+          },
+          {
+              "questionEn": "Does WASA Rawalpindi cover Chaklala Cantt and Rawalpindi Cantt?",
+              "questionUr": "کیا واسا راولپنڈی چکلالہ اور راولپنڈی کینٹ کے علاقوں کو بھی کور کرتا ہے؟",
+              "answerEn": "No. WASA Rawalpindi bills municipal city areas (Satellite Town, Sadiqabad, Dhoke Kashmirian, Pirwadhai, Committee Chowk, etc.), while Cantonment areas are billed separately by RCB/CCB.",
+              "answerUr": "نہیں، واسا راولپنڈی شہری علاقوں (سیٹلائٹ ٹاؤن، صادق آباد، کمیٹی چوک وغیرہ) کے لیے ہے جبکہ کینٹ کے علاقے RCB/CCB کے تحت آتے ہیں۔"
+          },
+          {
+              "questionEn": "How do I pay my WASA Rawalpindi bill online?",
+              "questionUr": "واسا راولپنڈی کا بل آن لائن کیسے ادا کریں؟",
+              "answerEn": "Use 1Bill / Water Bills in JazzCash, Easypaisa, or any Pakistani banking app with your WASA Consumer ID or 1Bill invoice number.",
+              "answerUr": "جیز کیش، ایزی پیسہ یا بینک ایپ میں 1Bill کے ذریعے کنزیومر نمبر درج کر کے ادائیگی کریں۔"
+          },
+          {
+              "questionEn": "What happens if I miss the WASA Rawalpindi due date?",
+              "questionUr": "مقررہ تاریخ کے بعد واسا راولپنڈی بل جمع کروانے پر کیا جرمانہ لگتا ہے؟",
+              "answerEn": "A ~10% late payment surcharge is added on current water/sewerage charges after the due date, and unpaid arrears can lead to disconnection.",
+              "answerUr": "مقررہ تاریخ گزرنے پر موجودہ بل پر تقریباً 10 فیصد لیٹ پیمنٹ سرچارج عائد ہوتا ہے۔"
+          }
+      ],
+      "contentEn": "## Check Your WASA Rawalpindi Water Bill Online (2026)\n\nIf you live in **Satellite Town, Sadiqabad, Khayaban-e-Sir Syed, Shamsabad, Committee Chowk, or Pirwadhai** and your monthly water slip did not arrive, **WASA Rawalpindi** offers direct online bill lookup at **www.wasarwp.gop.pk** plus a dedicated WhatsApp support line.\n\n### WASA Rawalpindi Quick Reference (2026)\n\n| Detail | Verified WASA Rawalpindi Info |\n|---|---|\n| **Official Portal** | [wasarwp.gop.pk](https://www.wasarwp.gop.pk/) |\n| **Coverage** | Municipal Rawalpindi City (excl. Rawalpindi & Chaklala Cantt) |\n| **Lookup Code** | **Consumer / Account Number** (top-left of paper slip) |\n| **24/7 Helpline & WhatsApp** | **1334** / WhatsApp **+92 334 1334480** / `complaint@wasarwp.gop.pk` |\n| **Payment Options** | 1Bill (JazzCash, Easypaisa, Banking Apps), Bank Counters |\n\n### City vs. Cantonment Confusion in Rawalpindi\n\nMany new tenants waste time searching for their house on `wasarwp.gop.pk` when they actually live in **Chaklala Scheme III, Peshawar Road Cantt, or Westridge**. Those areas fall under **Rawalpindi Cantonment Board (RCB)** or **Chaklala Cantonment Board (CCB)**—check your previous water bill header first to confirm it says **WASA Rawalpindi (RDA)**.\n\n### Paying via 1Bill & Reporting Water Shortages\n\nOnce you verify your payable amount on **wasarwp.gop.pk**, pay via **1Bill** inside JazzCash, Easypaisa, or any bank app before the due date to avoid the **10% late surcharge**. For leaking mains or tanker requests, call **1334** or message **+92 334 1334480** on WhatsApp.",
+      "contentUr": "## واسا راولپنڈی آن لائن بلنگ، واٹر ٹیرف و معلومات 2026\nراولپنڈی ڈویلپمنٹ اتھارٹی (RDA) کے تحت واسا راولپنڈی شہر بھر میں راول ڈیم، خانپور ڈیم اور 480 سے زائد ٹیوب ویلز کے ذریعے پانی فراہم کرتا ہے۔\n\nشہری اپنے 8 ہندسوں کے کنزیومر نمبر سے آن لائن ڈپلیکیٹ بل حاصل کر سکتے ہیں اور ای پے پنجاب یا 1Bill کے ذریعے گھر بیٹھے باآسانی بل ادا کر سکتے ہیں۔ ایمرجنسی میں پانی کے ٹینکر اور شکایات کے لیے 1334 یا 051-5555498 پر رابطہ کریں۔",
+      "relatedSlugs": [
+          "/bills/iesco-bill-check-online",
+          "/bills/lahore-water-sewerage-bill-guide-2026",
+          "/bills/ssgc-duplicate-bill-check"
+      ]
   },
   "wasa-multan-bill-check-online": {
-    "slug": "wasa-multan-bill-check-online",
-    "fullPath": "/bills/wasa-multan-bill-check-online",
-    "categoryId": "bills",
-    "titleEn": "WASA Multan Bill Check Online 2026 – MDA Water & Sewerage Bill | Pakistan Info Hub",
-    "titleUr": "واسا ملتان آن لائن پانی بل چیک 2026 – ڈپلیکیٹ واٹر بل",
-    "metaDescriptionEn": "WASA Multan bill check online 2026. Check duplicate water & sewerage bill for Multan city by consumer number. Online payment through ePay Punjab.",
-    "metaDescriptionUr": "واسا ملتان آن لائن پانی بل چیک 2026۔ ملتان شہر کا ڈپلیکیٹ واٹر بل 8 ہندسوں کے کنزیومر نمبر سے حاصل کریں۔",
-    "directAnswerEn": "To check your WASA Multan water bill online in 2026, navigate to https://wasa.punjab.gov.pk/. Enter your 8-digit Consumer Number to view current dues and generate ePay Punjab payment PSID for Multan city areas.",
-    "directAnswerUr": "واسا ملتان کا پانی کا بل آن لائن چیک کرنے کے لیے واسا پنجاب پورٹل پر 8 ہندسوں کا کنزیومر نمبر درج کریں۔ ملتان کے شہری ڈپلیکیٹ بل دیکھنے کے ساتھ آن لائن ادائیگی بھی کر سکتے ہیں۔",
-    "lastVerified": "August 28, 2026",
-    "officialSource": {
-      "name": "WASA Multan Duplicate Bill Portal",
-      "url": "https://wasamultan.gop.pk/duplicatebill"
-    },
-    "author": {
-      "name": "Editorial Team",
-      "role": "Water & Municipal Services Desk"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "Residential Water (Up to 5 Marla)",
-        "serviceUr": "گھریلو پانی (5 مرلہ تک)",
-        "normal": "PKR 300 – 480 / mo",
-        "urgent": "Unmetered Domestic",
-        "executive": "Water + Sanitation",
-        "validity": "Monthly Bill"
+      "slug": "wasa-multan-bill-check-online",
+      "fullPath": "/bills/wasa-multan-bill-check-online",
+      "categoryId": "bills",
+      "titleEn": "WASA Multan Bill Check Online 2026: Duplicate Water Bill & 1334",
+      "titleUr": "واسا ملتان آن لائن پانی بل چیک 2026 – ڈپلیکیٹ واٹر بل",
+      "metaDescriptionEn": "Check and print your WASA Multan duplicate water bill online at wasamultan.gop.pk using your Account Number (xxx/xxxxxx). 1334 helpline & 1Bill payment.",
+      "metaDescriptionUr": "واسا ملتان آن لائن پانی بل چیک 2026۔ ملتان شہر کا ڈپلیکیٹ واٹر بل 8 ہندسوں کے کنزیومر نمبر سے حاصل کریں۔",
+      "directAnswerEn": "To check your WASA Multan duplicate water bill online, visit wasamultan.gop.pk, open the Online Duplicate Bill portal, and enter your Account Number (formatted like xxx/xxxxxx). You can pay via 1Bill in JazzCash, Easypaisa, or banking apps, and call 1334 for Multan sewerage or water complaints.",
+      "directAnswerUr": "واسا ملتان کا پانی کا بل آن لائن چیک کرنے کے لیے واسا پنجاب پورٹل پر 8 ہندسوں کا کنزیومر نمبر درج کریں۔ ملتان کے شہری ڈپلیکیٹ بل دیکھنے کے ساتھ آن لائن ادائیگی بھی کر سکتے ہیں۔",
+      "lastVerified": "December 17, 2026",
+      "officialSource": {
+          "name": "WASA Multan Official Portal",
+          "url": "https://wasamultan.gop.pk/"
       },
-      {
-        "serviceEn": "Residential Water (7 to 10 Marla)",
-        "serviceUr": "گھریلو پانی (7 تا 10 مرلہ)",
-        "normal": "PKR 650 – 950 / mo",
-        "urgent": "Plot Size Slab",
-        "executive": "Water + Sewerage",
-        "validity": "Monthly Bill"
+      "author": {
+          "name": "Editorial Team",
+          "role": "Water & Municipal Services Desk"
       },
-      {
-        "serviceEn": "Residential Water (1 Kanal & Above)",
-        "serviceUr": "گھریلو پانی (1 کنال یا زائد)",
-        "normal": "PKR 1,200 – 1,800 / mo",
-        "urgent": "Covered Area Slab",
-        "executive": "Water + Drainage",
-        "validity": "Monthly Bill"
-      },
-      {
-        "serviceEn": "Commercial Connection (Markets / Offices)",
-        "serviceUr": "کمرشل کنکشن (مارکیٹس و دفاتر)",
-        "normal": "PKR 2,500 – 6,000 / mo",
-        "urgent": "Commercial Tariff",
-        "executive": "Metered / Assessed",
-        "validity": "Monthly Bill"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Find 8-Digit Multan Account Number",
-        "titleUr": "8 ہندسوں کا ملتان اکاؤنٹ نمبر تلاش کریں",
-        "detailEn": "Check the top box of your Multan water bill for your 8-digit Account ID.",
-        "detailUr": "اپنے ملتان واسا بل پر درج 8 ہندسوں کا اکاؤنٹ نمبر دیکھیں۔"
-      },
-      {
-        "stepNumber": 2,
-        "titleEn": "Validate and Copy Number",
-        "titleUr": "نمبر چیک اور کاپی کریں",
-        "detailEn": "Validate 8 digits in our tool and click 'Copy Number'.",
-        "detailUr": "ہمارے ٹول میں تصدیق کر کے کاپی کریں۔"
-      },
-      {
-        "stepNumber": 3,
-        "titleEn": "Open WASA Multan Portal",
-        "titleUr": "واسا ملتان پورٹل کھولیں",
-        "detailEn": "Click 'OPEN WASA Multan OFFICIAL BILL PORTAL' to reach https://wasamultan.gop.pk/duplicatebill.",
-        "detailUr": "آفیشل پورٹل بٹن پر کلک کر کے سرکاری ویب سائٹ پر جائیں۔"
-      },
-      {
-        "stepNumber": 4,
-        "titleEn": "Print Duplicate Bill",
-        "titleUr": "ڈپلیکیٹ بل پرنٹ کریں",
-        "detailEn": "Enter your 8-digit Account ID and download your duplicate bill.",
-        "detailUr": "اکاؤنٹ نمبر درج کر کے بل ڈاؤن لوڈ کریں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "How can I check and download my WASA Multan duplicate bill online?",
-        "questionUr": "واسا ملتان کا ڈپلیکیٹ بل آن لائن کیسے چیک اور ڈاؤن لوڈ کریں؟",
-        "answerEn": "Visit the official WASA Multan portal at wasamultan.gop.pk/duplicatebill or the Punjab WASA system (wasa.punjab.gov.pk). Enter your 8-digit Consumer Account Number to view your current dues, billing month, and printable duplicate copy.",
-        "answerUr": "واسا ملتان کے پورٹل (wasamultan.gop.pk/duplicatebill) پر جا کر اپنا 8 ہندسوں کا اکاؤنٹ نمبر درج کریں اور ڈپلیکیٹ بل کا مکمل واؤچر فوری حاصل کریں۔"
-      },
-      {
-        "questionEn": "What online payment methods are supported for WASA Multan bills?",
-        "questionUr": "واسا ملتان کے بل کی آن لائن ادائیگی کے کیا طریقے ہیں؟",
-        "answerEn": "Bills can be paid using the 17-digit 1Link PSID via ePay Punjab on any mobile banking application (such as Meezan, HBL, Bank of Punjab, UBL), Easypaisa, JazzCash, or over the counter at any 1Link commercial bank branch.",
-        "answerUr": "ای پے پنجاب ایپ، موبائل بینکنگ، ایزی پیسہ یا جاز کیش سے 17 ہندسوں کے پی ایس آئی ڈی کے ذریعے بغیر کسی اضافی چارجز کے بل ادا کیا جا سکتا ہے۔"
-      },
-      {
-        "questionEn": "How do I report low water pressure or sewerage overflow in Multan?",
-        "questionUr": "ملتان میں پانی کی کم سپلائی یا سیوریج ابلنے کی شکایت کیسے درج کروائیں؟",
-        "answerEn": "Dial the 24/7 universal civic helpline 1334 or call the WASA Multan Central Complaint Center at 061-9200881. Emergency desilting suction machines and repair teams are dispatched from regional subdivisions (Mumtazabad, Shah Rukn-e-Alam, Gulgasht).",
-        "answerUr": "ٹول فری ہیلپ لائن 1334 یا ملتان شکایات سنٹر 061-9200881 پر کال کریں۔ ممتاز آباد، شاہ رکن عالم اور گلگشت کے سب ڈویژنل دفاتر سے فوری ریسپانس ٹیم بھیجی جاتی ہے۔"
-      },
-      {
-        "questionEn": "Where is the WASA Multan head office located for new water connections?",
-        "questionUr": "نئے واٹر کنکشن اور بل درستگی کے لیے واسا ملتان کا ہیڈ آفس کہاں ہے؟",
-        "answerEn": "WASA Multan operates from the MDA Complex, Shamsabad, LMQ Road, Multan. Application forms for domestic and commercial connections can be submitted at the one-window facilitation counter.",
-        "answerUr": "واسا ملتان کا مرکزی دفتر ایم ڈی اے کمپلیکس، شمس آباد، ایل ایم کیو روڈ ملتان پر واقع ہے۔ نئے کنکشن کی درخواستیں ون ونڈو کاؤنٹر پر جمع ہوتی ہیں۔"
-      }
-    ],
-    "contentEn": "## WASA Multan (MDA) Water & Sanitation Guide 2026\nWater and Sanitation Agency (WASA) Multan operates under the administrative authority of the Multan Development Authority (MDA), overseeing potable groundwater extraction, urban drainage, and municipal sewerage networks across South Punjab's largest metropolis.\n\n---\n\n### Coverage Areas & Subdivisions in Multan City\nWASA Multan provides coverage across key urban zones, including:\n1. **Shah Rukn-e-Alam Subdivision**: New Multan, New Shah Rukn-e-Alam Colony, and industrial estates.\n2. **Mumtazabad Subdivision**: Dera Adda, Old Shujabad Road, Bohar Gate, and Mumtazabad residential pockets.\n3. **Bosan Road / Gulgasht Subdivision**: Gulgasht Colony, Bahauddin Zakariya University surrounding sectors, and Northern bypass extensions.\n4. **Cantt / Inner City**: Outer periphery connections coordinated with Cantonment municipal boards.\n\n---\n\n### Groundwater Extraction & Water Quality Standards\nUnlike northern districts supplied by dam reservoirs, Multan is entirely reliant on heavy-duty deep tubewells pumping from unconfined aquifers at depths of 400 to 600 feet. WASA operates water filtration plants to neutralize total dissolved solids (TDS) and conducts routine chlorination to eliminate bacteriological contamination before domestic delivery.\n\n---\n\n### Step-by-Step Guide to Retrieve Multan Duplicate Bills\n1. Visit `https://wasamultan.gop.pk/duplicatebill` or the unified `wasa.punjab.gov.pk` portal.\n2. Locate the 8-digit **Account Number** printed on any prior paper bill voucher.\n3. Enter the digits in the inquiry form and click **Submit / Search**.\n4. Review the generated voucher displaying consumer name, meter/connection type, current consumption charges, and payment due dates.\n5. Download the PDF voucher for record keeping or print for bank teller submission.\n\n---\n\n### Paying via ePay Punjab & 1Bill Digital Rails\nConsumers can settle WASA Multan bills without visiting bank branches:\n- **Bank Mobile Apps**: Select **Bill Payments** > **1Bill / ePay Punjab** > Enter the 17-digit PSID.\n- **Retail Wallets**: Easypaisa and JazzCash support direct ePay voucher settlement with instant digital receipt SMS.\n- **Payment Clearance**: Payments update within the WASA billing server within 1 banking hour.",
-    "contentUr": "## واسا ملتان (MDA) واٹر و سینی ٹیشن آن لائن گائیڈ 2026\nملتان ڈویلپمنٹ اتھارٹی کے زیر انتظام واسا ملتان پورے شہر میں پینے کے صاف پانی کی فراہمی، ٹیوب ویلز، فلٹریشن پلانٹس اور زیر زمین سیوریج کا نظام چلاتا ہے۔\n\nشہری اپنے 8 ہندسوں کے اکاؤنٹ نمبر کے ذریعے آفیشل ویب سائٹ سے ڈپلیکیٹ بل ڈاؤن لوڈ کر سکتے ہیں اور ای پے پنجاب سے آن لائن ادائیگی کر سکتے ہیں۔ کسی بھی قسم کی شکایت کے لیے ہیلپ لائن 1334 یا 061-9200881 پر رابطہ کریں۔",
-    "relatedSlugs": [
-      "/bills/mepco-bill-check-online",
-      "/bills/lahore-water-sewerage-bill-guide-2026",
-      "/bills/fesco-bill-check-online"
-    ]
+      "feeStructure": [
+          {
+              "serviceEn": "WASA Multan Duplicate Bill",
+              "serviceUr": "واسا ملتان ڈپلیکیٹ بل",
+              "normal": "wasamultan.gop.pk",
+              "urgent": "Account No. (xxx/xxxxxx)",
+              "executive": "Free PDF Print"
+          },
+          {
+              "serviceEn": "Helpline & Email",
+              "serviceUr": "ہیلپ لائن اور ای میل",
+              "normal": "1334 (24/7)",
+              "urgent": "info@wasamultan.gov.pk",
+              "executive": "MDA / WASA Multan"
+          },
+          {
+              "serviceEn": "Online Payment",
+              "serviceUr": "آن لائن بل ادائیگی",
+              "normal": "JazzCash / Easypaisa / Banks",
+              "urgent": "1Bill Utility",
+              "executive": "Instant Clearance"
+          }
+      ],
+      "steps": [
+          {
+              "stepNumber": 1,
+              "titleEn": "Check Your WASA Multan Account Format",
+              "titleUr": "واسا ملتان اکاؤنٹ نمبر چیک کریں",
+              "detailEn": "Locate your Account Number on the top-left of an old WASA Multan bill—it typically follows the slash format xxx/xxxxxx (zone/consumer).",
+              "detailUr": "پرانے واسا ملتان بل کے اوپری بائیں کونے پر اکاؤنٹ نمبر (xxx/xxxxxx فارمیٹ) دیکھیں۔"
+          },
+          {
+              "stepNumber": 2,
+              "titleEn": "Open wasamultan.gop.pk Portal",
+              "titleUr": "wasamultan.gop.pk پورٹل کھولیں",
+              "detailEn": "Visit wasamultan.gop.pk, select Duplicate Bill, enter your account number exactly as shown, and generate your printable copy.",
+              "detailUr": "wasamultan.gop.pk پر جا کر اکاؤنٹ نمبر درج کریں اور ڈپلیکیٹ بل پرنٹ کریں۔"
+          },
+          {
+              "stepNumber": 3,
+              "titleEn": "Pay via 1Bill or Bank Counter",
+              "titleUr": "1Bill یا بینک سے ادائیگی کریں",
+              "detailEn": "Pay using 1Bill in JazzCash, Easypaisa, or your banking app before the due date, or print the slip for bank deposit.",
+              "detailUr": "مقررہ تاریخ سے پہلے 1Bill یا بینک کے ذریعے بل ادا کریں۔"
+          }
+      ],
+      "faqs": [
+          {
+              "questionEn": "What is the official portal for WASA Multan duplicate bill check?",
+              "questionUr": "واسا ملتان کا ڈپلیکیٹ بل چیک کرنے کا آفیشل پورٹل کون سا ہے؟",
+              "answerEn": "Visit the official WASA Multan website at wasamultan.gop.pk and open the Online Duplicate Bill tool.",
+              "answerUr": "آفیشل ویب سائٹ wasamultan.gop.pk پر آن لائن ڈپلیکیٹ بل سیکشن استعمال کریں۔"
+          },
+          {
+              "questionEn": "Why does WASA Multan Account Number have a slash (xxx/xxxxxx)?",
+              "questionUr": "واسا ملتان اکاؤنٹ نمبر میں سلیش (/) کیوں ہوتا ہے؟",
+              "answerEn": "The first digits identify your Multan billing zone/ward and the digits after the slash identify your specific property connection. Enter it carefully as instructed on wasamultan.gop.pk.",
+              "answerUr": "شروع کے ہندسے ملتان کے زون/وارڈ اور سلیش کے بعد کے ہندسے آپ کے کنکشن کی نشاندہی کرتے ہیں۔"
+          },
+          {
+              "questionEn": "Which areas of Multan are covered by WASA Multan?",
+              "questionUr": "ملتان کے کون سے علاقے واسا ملتان کے تحت آتے ہیں؟",
+              "answerEn": "WASA Multan (under MDA) covers urban Multan colonies including Gulgasht, Bosan Road, Shah Rukn-e-Alam, Mumtazabad, New Multan, and Cantt-adjacent municipal wards.",
+              "answerUr": "گلگشت، بوسن روڈ، شاہ رکنِ عالم، ممتاز آباد اور نیو ملتان سمیت شہری علاقے واسا ملتان کے تحت آتے ہیں۔"
+          },
+          {
+              "questionEn": "What is the WASA Multan complaint helpline?",
+              "questionUr": "واسا ملتان کا شکایات ہیلپ لائن نمبر کیا ہے؟",
+              "answerEn": "Call 1334 (24/7) for sewerage blockages, low water pressure, or billing issues, or email info@wasamultan.gov.pk.",
+              "answerUr": "سیوریج یا پانی کی شکایات کے لیے 1334 پر کال کریں یا info@wasamultan.gov.pk پر ای میل کریں۔"
+          },
+          {
+              "questionEn": "Can I pay my WASA Multan bill via JazzCash or Easypaisa?",
+              "questionUr": "کیا واسا ملتان کا بل جیز کیش یا ایزی پیسہ سے ادا ہو سکتا ہے؟",
+              "answerEn": "Yes, use the 1Bill / Water Utility option in JazzCash, Easypaisa, or any banking app with your WASA Multan Account/1Bill ID.",
+              "answerUr": "جی ہاں، جیز کیش، ایزی پیسہ یا بینک ایپ میں 1Bill کے ذریعے ادائیگی کی جا سکتی ہے۔"
+          }
+      ],
+      "contentEn": "## Download Your WASA Multan Water & Sewerage Bill Online\n\nResidents across **Gulgasht Colony, Shah Rukn-e-Alam, Mumtazabad, New Multan, and Bosan Road** can check and print duplicate water bills anytime on **wasamultan.gop.pk** without visiting the MDA/WASA Multan revenue office.\n\n### WASA Multan Quick Summary (2026)\n\n| Feature | Verified WASA Multan Info |\n|---|---|\n| **Official Portal** | [wasamultan.gop.pk](https://wasamultan.gop.pk/) |\n| **Account Format** | **Zone/Account No. (`xxx/xxxxxx`)** on top-left of old bill |\n| **24/7 Helpline** | **1334** / Email: `info@wasamultan.gov.pk` |\n| **Digital Payment** | 1Bill (JazzCash, Easypaisa, Banking Apps) |\n| **Late Surcharge** | ~10% surcharge added on overdue current charges |\n\n### Getting the Account Number Format Right\n\nUnlike 8-digit plain numbers in some cities, **WASA Multan** bills commonly display an account number with a slash—for example, `104/002845`—where the first three digits represent your zone/circle. Check your previous paper bill's **top-left header** so you enter the exact digits on `wasamultan.gop.pk`.\n\n### Paying Online & Reporting Sewerage Issues\n\nOnce your duplicate slip loads, pay via **1Bill** in **JazzCash, Easypaisa, or your bank app** before the due date to avoid the **10% late payment surcharge**. For choked drains or water contamination in Multan, call **1334** (24/7) and keep your complaint number until the field crew resolves it.",
+      "contentUr": "## واسا ملتان (MDA) واٹر و سینی ٹیشن آن لائن گائیڈ 2026\nملتان ڈویلپمنٹ اتھارٹی کے زیر انتظام واسا ملتان پورے شہر میں پینے کے صاف پانی کی فراہمی، ٹیوب ویلز، فلٹریشن پلانٹس اور زیر زمین سیوریج کا نظام چلاتا ہے۔\n\nشہری اپنے 8 ہندسوں کے اکاؤنٹ نمبر کے ذریعے آفیشل ویب سائٹ سے ڈپلیکیٹ بل ڈاؤن لوڈ کر سکتے ہیں اور ای پے پنجاب سے آن لائن ادائیگی کر سکتے ہیں۔ کسی بھی قسم کی شکایت کے لیے ہیلپ لائن 1334 یا 061-9200881 پر رابطہ کریں۔",
+      "relatedSlugs": [
+          "/bills/mepco-bill-check-online",
+          "/bills/lahore-water-sewerage-bill-guide-2026",
+          "/bills/fesco-bill-check-online"
+      ]
   },
   "wasa-gujranwala-bill-check-online": {
-    "slug": "wasa-gujranwala-bill-check-online",
-    "fullPath": "/bills/wasa-gujranwala-bill-check-online",
-    "categoryId": "bills",
-    "titleEn": "WASA Gujranwala Bill Check Online 2026 – GDA Water Duplicate Bill | Pakistan Info Hub",
-    "titleUr": "واسا گوجرانوالہ آن لائن پانی بل چیک 2026 – ڈپلیکیٹ واٹر بل",
-    "metaDescriptionEn": "WASA Gujranwala bill check online 2026. Check duplicate water and sanitation bill for Gujranwala city using 8-digit consumer number via Punjab WASA.",
-    "metaDescriptionUr": "واسا گوجرانوالہ آن لائن پانی بل چیک 2026۔ گوجرانوالہ شہر کا ڈپلیکیٹ واٹر بل آن لائن حاصل کریں۔",
-    "directAnswerEn": "To check your WASA Gujranwala water bill online in 2026, visit https://wasa.punjab.gov.pk/. Submit your 8-digit Consumer ID to view duplicate bills across Gujranwala city zones.",
-    "directAnswerUr": "واسا گوجرانوالہ پانی کا بل آن لائن چیک کرنے کے لیے واسا پورٹل پر 8 ہندسوں کا کنزیومر نمبر درج کریں اور ڈپلیکیٹ بل فوری حاصل کریں۔",
-    "lastVerified": "August 28, 2026",
-    "officialSource": {
-      "name": "WASA Gujranwala Official Portal",
-      "url": "https://wasag.gop.pk/duplicate-bill/"
-    },
-    "author": {
-      "name": "Editorial Team",
-      "role": "Water & Municipal Services Desk"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "Residential Water (Up to 5 Marla)",
-        "serviceUr": "گھریلو پانی (5 مرلہ تک)",
-        "normal": "PKR 320 – 500 / mo",
-        "urgent": "Unmetered Domestic",
-        "executive": "Water + Sanitation",
-        "validity": "Monthly Bill"
+      "slug": "wasa-gujranwala-bill-check-online",
+      "fullPath": "/bills/wasa-gujranwala-bill-check-online",
+      "categoryId": "bills",
+      "titleEn": "WASA Gujranwala Bill Check Online 2026: Duplicate Bill & 1334",
+      "titleUr": "واسا گوجرانوالہ آن لائن پانی بل چیک 2026 – ڈپلیکیٹ واٹر بل",
+      "metaDescriptionEn": "Check and download your WASA Gujranwala duplicate water bill online at onlinebill.wasagujranwala.gop.pk using your 8-digit Account No. Helpline 1334 & WhatsApp.",
+      "metaDescriptionUr": "واسا گوجرانوالہ آن لائن پانی بل چیک 2026۔ گوجرانوالہ شہر کا ڈپلیکیٹ واٹر بل آن لائن حاصل کریں۔",
+      "directAnswerEn": "To check your WASA Gujranwala duplicate water bill online, open onlinebill.wasagujranwala.gop.pk and enter your 8-digit Account Number from the top-left of an old bill. You can pay via 1Bill in JazzCash, Easypaisa, or bank apps, and use 1334 or WhatsApp +92-330-0001334 for complaints.",
+      "directAnswerUr": "واسا گوجرانوالہ پانی کا بل آن لائن چیک کرنے کے لیے واسا پورٹل پر 8 ہندسوں کا کنزیومر نمبر درج کریں اور ڈپلیکیٹ بل فوری حاصل کریں۔",
+      "lastVerified": "December 17, 2026",
+      "officialSource": {
+          "name": "WASA Gujranwala Online Bill Portal",
+          "url": "https://onlinebill.wasagujranwala.gop.pk/"
       },
-      {
-        "serviceEn": "Residential Water (7 to 10 Marla)",
-        "serviceUr": "گھریلو پانی (7 تا 10 مرلہ)",
-        "normal": "PKR 700 – 1,100 / mo",
-        "urgent": "Plot Size Slab",
-        "executive": "Water + Sewerage",
-        "validity": "Monthly Bill"
+      "author": {
+          "name": "Editorial Team",
+          "role": "Water & Municipal Services Desk"
       },
-      {
-        "serviceEn": "Residential Water (1 Kanal & Above)",
-        "serviceUr": "گھریلو پانی (1 کنال یا زائد)",
-        "normal": "PKR 1,300 – 2,000 / mo",
-        "urgent": "Covered Area Slab",
-        "executive": "Water + Drainage",
-        "validity": "Monthly Bill"
-      },
-      {
-        "serviceEn": "Commercial Units (Markets & Small Industry)",
-        "serviceUr": "کمرشل یونٹس (مارکیٹس و فیکٹریاں)",
-        "normal": "PKR 3,000 – 7,500 / mo",
-        "urgent": "Commercial Tariff",
-        "executive": "Assessed Connection",
-        "validity": "Monthly Bill"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Locate 8-Digit Consumer ID",
-        "titleUr": "8 ہندسوں کا کنزیومر آئی ڈی تلاش کریں",
-        "detailEn": "Check the top-left box of your Gujranwala water bill for your 8-digit Consumer Account No.",
-        "detailUr": "اپنے گوجرانوالہ واسا بل پر درج 8 ہندسوں کا کنزیومر نمبر دیکھیں۔"
-      },
-      {
-        "stepNumber": 2,
-        "titleEn": "Validate and Copy Number",
-        "titleUr": "نمبر چیک اور کاپی کریں",
-        "detailEn": "Confirm 8 digits in our tool and click 'Copy Number'.",
-        "detailUr": "ہمارے ٹول میں تصدیق کر کے کاپی کریں۔"
-      },
-      {
-        "stepNumber": 3,
-        "titleEn": "Open WASA Gujranwala Portal",
-        "titleUr": "واسا گوجرانوالہ پورٹل کھولیں",
-        "detailEn": "Click 'OPEN WASA Gujranwala OFFICIAL BILL PORTAL' to reach https://wasag.gop.pk/duplicate-bill/.",
-        "detailUr": "آفیشل پورٹل بٹن پر کلک کر کے سرکاری ویب سائٹ پر جائیں۔"
-      },
-      {
-        "stepNumber": 4,
-        "titleEn": "Download Duplicate Bill",
-        "titleUr": "ڈپلیکیٹ بل حاصل کریں",
-        "detailEn": "Enter your Consumer ID and print your duplicate bill.",
-        "detailUr": "کنزیومر آئی ڈی درج کر کے بل پرنٹ کریں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "How can I check and print my WASA Gujranwala duplicate bill online?",
-        "questionUr": "واسا گوجرانوالہ کا ڈپلیکیٹ بل آن لائن کیسے چیک اور پرنٹ کریں؟",
-        "answerEn": "Open the official WASA Gujranwala duplicate bill portal at wasag.gop.pk/duplicate-bill/ or the central Punjab WASA portal (wasa.punjab.gov.pk). Enter your 8-digit Consumer ID to instantly view your monthly billing amount, meter category, and due date.",
-        "answerUr": "واسا گوجرانوالہ کے آفیشل پورٹل (wasag.gop.pk) پر جائیں اور اپنا 8 ہندسوں کا کنزیومر نمبر درج کریں۔ آپ کا ڈپلیکیٹ بل مکمل واؤچر کی صورت میں فوری اسکرین پر ظاہر ہو جائے گا۔"
-      },
-      {
-        "questionEn": "Can I pay my Gujranwala water and sanitation bill through mobile banking?",
-        "questionUr": "کیا گوجرانوالہ واٹر بل کی ادائیگی موبائل بینکنگ سے ممکن ہے؟",
-        "answerEn": "Yes. Using the 17-digit 1Link PSID printed on your duplicate bill, you can pay instantly via ePay Punjab on any Pakistani mobile banking app (HBL, Meezan, Bank Alfalah, BOP), Easypaisa, or JazzCash with zero service charges.",
-        "answerUr": "جی ہاں، ڈپلیکیٹ بل پر درج 17 ہندسوں کے پی ایس آئی ڈی کو استعمال کرتے ہوئے ای پے پنجاب، ایزی پیسہ، جاز کیش یا کسی بھی بینکنگ ایپ سے باآسانی بل جمع کرایا جا سکتا ہے۔"
-      },
-      {
-        "questionEn": "What is the emergency helpline for WASA Gujranwala sewerage and water issues?",
-        "questionUr": "واسا گوجرانوالہ میں سیوریج اور پانی کی شکایات کا ہیلپ لائن نمبر کیا ہے؟",
-        "answerEn": "For water line leakages, contamination, or choked sewer lines, call the toll-free universal helpline 1334 or the WASA Gujranwala complaint center at 055-9200115 / 055-9200116. Regional emergency units operate in Peoples Colony and Satellite Town.",
-        "answerUr": "کسی بھی خرابی یا سیوریج بلاکیج کی صورت میں ٹول فری 1334 یا واسا گوجرانوالہ کمپلینٹ سنٹر 055-9200115 پر کال کریں۔ پیپلز کالونی اور سیٹلائٹ ٹاؤن کے سب دفاتر فوری امداد فراہم کرتے ہیں۔"
-      },
-      {
-        "questionEn": "Where is the WASA Gujranwala head office situated?",
-        "questionUr": "واسا گوجرانوالہ کا مرکزی ہیڈ آفس کہاں واقع ہے؟",
-        "answerEn": "The main head office of WASA Gujranwala (under Gujranwala Development Authority - GDA) is located at Trust Plaza, G.T. Road, Gujranwala. Citizens can visit the revenue desk for billing adjustments, ownership transfers, and new connection permits.",
-        "answerUr": "واسا گوجرانوالہ کا مرکزی دفتر ٹرسٹ پلازہ، جی ٹی روڈ گوجرانوالہ پر واقع ہے جہاں نئے کنکشن اور بلنگ تصحیح کے لیے رابطہ کیا جا سکتا ہے۔"
-      }
-    ],
-    "contentEn": "## WASA Gujranwala (GDA) Water & Sanitation Guide 2026\nWater and Sanitation Agency (WASA) Gujranwala operates under the aegis of the Gujranwala Development Authority (GDA), administering municipal water filtration, underground drainage conduits, and sewerage disposal across Gujranwala district's dense industrial and residential hubs.\n\n---\n\n### Municipal Jurisdiction & Coverage Zones\nWASA Gujranwala delivers utility coverage across multiple residential and commercial zones, including:\n1. **Peoples Colony & Satellite Town**: High-density urban areas served by dedicated overhead water reservoirs and deep tubewells.\n2. **Civil Lines & Model Town**: Administrative and institutional zones with scheduled daily water supply cycles.\n3. **Rahwali & G.T. Road Belt**: Mixed residential-industrial sectors with ongoing pipeline modernization.\n4. **Walled City & Old Gujranwala**: Upgraded municipal sewer lines to prevent monsoon urban flooding.\n\n---\n\n### Safe Drinking Water & Filtration Plant Network\nDue to heavy industrialization and metallurgical workshops in Gujranwala, groundwater in upper strata can contain elevated heavy metal and salinity levels. WASA Gujranwala operates deep tubewells tapping pristine aquifers at depths greater than 450 feet, backed by ultra-filtration water filtration plants positioned at public parks and community centers.\n\n---\n\n### How to Download a Gujranwala Duplicate Water Bill\n1. Navigate to the official bill portal at `https://wasag.gop.pk/duplicate-bill/` or `wasa.punjab.gov.pk`.\n2. Locate the 8-digit **Consumer ID** printed on the upper left-hand quadrant of your paper bill.\n3. Input your Consumer ID into the query field and click **Search**.\n4. View your itemized duplicate bill showing consumer billing name, arrears, current tariff, and due date.\n5. Download the PDF file or print the challan for payment at authorized commercial banks.\n\n---\n\n### Online Payment Integration via ePay Punjab\n1. Launch your mobile banking application (such as HBL, Meezan, Bank Alfalah, Askari, BOP).\n2. Select **Bill Payment** > **ePay Punjab / 1Bill**.\n3. Enter the 17-digit PSID displayed on your WASA Gujranwala duplicate voucher.\n4. Confirm transaction details and execute payment without extra merchant fees.",
-    "contentUr": "## واسا گوجرانوالہ (GDA) آن لائن بلنگ، واٹر ٹیرف و معلومات 2026\nگوجرانوالہ ڈویلپمنٹ اتھارٹی کے زیر انتظام واسا گوجرانوالہ شہر کے تمام رہائشی اور صنعتی علاقوں میں پینے کے صاف پانی کی فراہمی اور سیوریج کا نظام منظم کرتا ہے۔\n\nصارفین اپنے 8 ہندسوں کے کنزیومر آئی ڈی کے ذریعے آن لائن ڈپلیکیٹ بل نکال سکتے ہیں اور ای پے پنجاب سے بل جمع کروا سکتے ہیں۔ شکایات اور ٹینکر سروس کے لیے 1334 یا 055-9200115 پر رابطہ کریں۔",
-    "relatedSlugs": [
-      "/bills/gepco-bill-check-online",
-      "/bills/lahore-water-sewerage-bill-guide-2026",
-      "/bills/k-electric-duplicate-bill"
-    ]
+      "feeStructure": [
+          {
+              "serviceEn": "WASA Gujranwala Duplicate Bill",
+              "serviceUr": "واسا گوجرانوالہ ڈپلیکیٹ بل",
+              "normal": "onlinebill.wasagujranwala.gop.pk",
+              "urgent": "8-Digit Account No.",
+              "executive": "Free PDF Print"
+          },
+          {
+              "serviceEn": "Helpline & WhatsApp",
+              "serviceUr": "ہیلپ لائن اور واٹس ایپ",
+              "normal": "1334 (24/7)",
+              "urgent": "+92 330-0001334",
+              "executive": "info@wasagujranwala.gop.pk"
+          },
+          {
+              "serviceEn": "Online Payment",
+              "serviceUr": "آن لائن ادائیگی",
+              "normal": "JazzCash / Easypaisa / Banks",
+              "urgent": "1Bill Utility",
+              "executive": "Instant Clearance"
+          }
+      ],
+      "steps": [
+          {
+              "stepNumber": 1,
+              "titleEn": "Locate Your 8-Digit Account Number",
+              "titleUr": "8 ہندسوں کا اکاؤنٹ نمبر تلاش کریں",
+              "detailEn": "Check the top-left corner of any previous WASA Gujranwala slip for your 8-digit Consumer / Account Number.",
+              "detailUr": "پرانے واسا گوجرانوالہ بل کے اوپری بائیں کونے پر 8 ہندسوں کا اکاؤنٹ نمبر دیکھیں۔"
+          },
+          {
+              "stepNumber": 2,
+              "titleEn": "Open onlinebill.wasagujranwala.gop.pk",
+              "titleUr": "واسا گوجرانوالہ بل پورٹل کھولیں",
+              "detailEn": "Visit onlinebill.wasagujranwala.gop.pk, enter your 8-digit Account Number without spaces, and click View / Print Bill.",
+              "detailUr": "onlinebill.wasagujranwala.gop.pk پر جا کر 8 ہندسوں کا نمبر درج کریں۔"
+          },
+          {
+              "stepNumber": 3,
+              "titleEn": "Pay via 1Bill or Print PDF",
+              "titleUr": "1Bill سے ادائیگی کریں یا PDF پرنٹ لیں",
+              "detailEn": "Save the PDF copy or pay directly via 1Bill in JazzCash, Easypaisa, or your bank mobile app before the due date.",
+              "detailUr": "مقررہ تاریخ سے پہلے 1Bill یا بینک ایپ کے ذریعے بل ادا کریں۔"
+          }
+      ],
+      "faqs": [
+          {
+              "questionEn": "What is the official website to check WASA Gujranwala bills online?",
+              "questionUr": "واسا گوجرانوالہ کا بل آن لائن چیک کرنے کی آفیشل ویب سائٹ کون سی ہے؟",
+              "answerEn": "The official duplicate bill portal is onlinebill.wasagujranwala.gop.pk, linked from wasagujranwala.gop.pk.",
+              "answerUr": "آفیشل پورٹل onlinebill.wasagujranwala.gop.pk ہے جو wasagujranwala.gop.pk سے منسلک ہے۔"
+          },
+          {
+              "questionEn": "How many digits is a WASA Gujranwala Account Number?",
+              "questionUr": "واسا گوجرانوالہ کا اکاؤنٹ نمبر کتنے ہندسوں کا ہوتا ہے؟",
+              "answerEn": "It is an 8-digit numeric Account Number printed on the top-left of your monthly paper bill.",
+              "answerUr": "یہ 8 ہندسوں کا نمبر ہوتا ہے جو بل کے اوپری بائیں کونے پر درج ہوتا ہے۔"
+          },
+          {
+              "questionEn": "What is the WASA Gujranwala WhatsApp and helpline number?",
+              "questionUr": "واسا گوجرانوالہ کا واٹس ایپ اور ہیلپ لائن نمبر کیا ہے؟",
+              "answerEn": "Call 1334 (24/7), message WASA Gujranwala WhatsApp support at +92 330-0001334, or email info@wasagujranwala.gop.pk.",
+              "answerUr": "24 گھنٹے ہیلپ لائن 1334 پر کال کریں یا واٹس ایپ نمبر +92 330-0001334 پر میسج کریں۔"
+          },
+          {
+              "questionEn": "Which colonies of Gujranwala are served by WASA Gujranwala?",
+              "questionUr": "گوجرانوالہ کے کن علاقوں میں واسا گوجرانوالہ سروس فراہم کرتا ہے؟",
+              "answerEn": "WASA Gujranwala serves urban colonies including Satellite Town, Model Town, People's Colony, Civil Lines, Trust Plaza, and surrounding municipal wards.",
+              "answerUr": "سیٹلائٹ ٹاؤن، ماڈل ٹاؤن، پیپلز کالونی، سول لائنز اور شہری وارڈز واسا گوجرانوالہ کے تحت آتے ہیں۔"
+          },
+          {
+              "questionEn": "What is the late payment surcharge for WASA Gujranwala?",
+              "questionUr": "واسا گوجرانوالہ بل تاخیر سے جمع کروانے پر کتنا جرمانہ ہوتا ہے؟",
+              "answerEn": "Paying after the due date adds a ~10% late payment surcharge on current water/sewerage charges.",
+              "answerUr": "مقررہ تاریخ کے بعد ادائیگی پر موجودہ بل پر تقریباً 10 فیصد سرچارج لگتا ہے۔"
+          }
+      ],
+      "contentEn": "## Check & Print Your WASA Gujranwala Water Bill (2026)\n\nHouseholds and commercial plazas across **Model Town, Satellite Town, People's Colony, Civil Lines, and Garjakh** in Gujranwala can download an exact duplicate water and sewerage bill at **onlinebill.wasagujranwala.gop.pk** using their **8-digit Account Number**.\n\n### WASA Gujranwala Portal & Support Table (2026)\n\n| Detail | Verified WASA Gujranwala Info |\n|---|---|\n| **Official Duplicate Portal** | [onlinebill.wasagujranwala.gop.pk](https://onlinebill.wasagujranwala.gop.pk/) |\n| **Main Website** | [wasagujranwala.gop.pk](https://wasagujranwala.gop.pk/) |\n| **Lookup Number** | **8-Digit Account Number** (top-left of old paper bill) |\n| **Helpline & WhatsApp** | **1334** / WhatsApp **+92 330-0001334** / `info@wasagujranwala.gop.pk` |\n| **Digital Payment** | 1Bill (JazzCash, Easypaisa, Banking Apps) |\n\n### Avoiding Duplicate Trips & Late Surcharges\n\nIf your Gujranwala paper slip is missing, enter your 8-digit Account Number at `onlinebill.wasagujranwala.gop.pk` without spaces to print a valid PDF—accepted at every designated bank branch. Better yet, pay via **1Bill** in **JazzCash, Easypaisa, or your bank app** before the due date to skip the **10% late payment surcharge**. For choked drains or broken water mains, message **+92 330-0001334** on WhatsApp or call **1334**.",
+      "contentUr": "## واسا گوجرانوالہ (GDA) آن لائن بلنگ، واٹر ٹیرف و معلومات 2026\nگوجرانوالہ ڈویلپمنٹ اتھارٹی کے زیر انتظام واسا گوجرانوالہ شہر کے تمام رہائشی اور صنعتی علاقوں میں پینے کے صاف پانی کی فراہمی اور سیوریج کا نظام منظم کرتا ہے۔\n\nصارفین اپنے 8 ہندسوں کے کنزیومر آئی ڈی کے ذریعے آن لائن ڈپلیکیٹ بل نکال سکتے ہیں اور ای پے پنجاب سے بل جمع کروا سکتے ہیں۔ شکایات اور ٹینکر سروس کے لیے 1334 یا 055-9200115 پر رابطہ کریں۔",
+      "relatedSlugs": [
+          "/bills/gepco-bill-check-online",
+          "/bills/lahore-water-sewerage-bill-guide-2026",
+          "/bills/k-electric-duplicate-bill"
+      ]
   },
   "wasa-sahiwal-bill-check-online": {
       "slug": "wasa-sahiwal-bill-check-online",
@@ -10981,101 +10974,111 @@ export const ARTICLES: Record<string, Article> = {
     ]
   },
   "how-to-become-tax-filer-pakistan-2026": {
-    "slug": "how-to-become-tax-filer-pakistan-2026",
-    "fullPath": "/tax/how-to-become-tax-filer-pakistan-2026",
-    "categoryId": "tax",
-    "titleEn": "How to Become a Tax Filer in Pakistan (2026 Iris Complete Guide)",
-    "titleUr": "پاکستان میں ٹیکس فائلر بننے کا طریقہ 2026 – آئرس مکمل گائیڈ",
-    "metaDescriptionEn": "Learn how to become a tax filer in Pakistan 2026. Step-by-step FBR Iris registration, filing annual income tax return, wealth statement, and ATL activation.",
-    "metaDescriptionUr": "پاکستان میں ٹیکس فائلر بننے کا مکمل اور قانونی طریقہ۔ آئرس پورٹل پر انکم ٹیکس ریٹرن، ویلتھ سٹیٹمنٹ اور فائلر لسٹ میں نام شامل کرنے کی رہنمائی۔",
-    "directAnswerEn": "To become a tax filer in Pakistan in 2026, register on FBR Iris (iris.fbr.gov.pk) with your CNIC, fill out the Annual Income Tax Return Form 114(1) declaring your annual income and deductible taxes, complete Wealth Statement Form 116, and submit with your 4-digit verification PIN to be placed on the Active Taxpayer List (ATL).",
-    "directAnswerUr": "پاکستان میں فائلر بننے کے لیے ایف بی آر آئرس پورٹل iris.fbr.gov.pk پر لاگ ان کریں، انکم ٹیکس ریٹرن فارم 114 اور ویلتھ سٹیٹمنٹ فارم 116 پر اپنی سالانہ آمدن و اثاثے درج کریں اور 4 ہندسوں والے پن کوڈ سے فارم جمع کروائیں۔",
-    "lastVerified": "September 9, 2026",
-    "officialSource": {
-      "name": "FBR Iris Portal",
-      "url": "https://iris.fbr.gov.pk/"
-    },
-    "author": {
-      "name": "Usman Ali Raza",
-      "role": "Financial & Loan Scheme Desk Lead"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "Filer Registration (Timely Filing)",
-        "serviceUr": "وقت پر فائلنگ (سرکاری فیس)",
-        "normal": "100% FREE",
-        "urgent": "Instant on ATL Update",
-        "executive": "Official FBR Gateway",
-        "validity": "Tax Year 2026"
+      "slug": "how-to-become-tax-filer-pakistan-2026",
+      "fullPath": "/tax/how-to-become-tax-filer-pakistan-2026",
+      "categoryId": "tax",
+      "titleEn": "How to Become a Tax Filer in Pakistan 2026 (FBR IRIS & ATL Guide)",
+      "titleUr": "پاکستان میں ٹیکس فائلر بننے کا طریقہ 2026 – آئرس مکمل گائیڈ",
+      "metaDescriptionEn": "Step-by-step guide to register on FBR IRIS 2.0, file your income tax return, and appear on the Active Taxpayer List (ATL) in 2026. Updated Rs 25,000 surcharge rule.",
+      "metaDescriptionUr": "پاکستان میں ٹیکس فائلر بننے کا مکمل اور قانونی طریقہ۔ آئرس پورٹل پر انکم ٹیکس ریٹرن، ویلتھ سٹیٹمنٹ اور فائلر لسٹ میں نام شامل کرنے کی رہنمائی۔",
+      "directAnswerEn": "To become an FBR tax filer in 2026, register for an NTN on iris.fbr.gov.pk using your CNIC, mobile number, and email, then submit your Income Tax Return (Form 114) and Wealth Statement (Form 116). Filing by the deadline puts you on the Active Taxpayer List (ATL) free; late filers face a Rs. 25,000 individual ATL surcharge.",
+      "directAnswerUr": "پاکستان میں فائلر بننے کے لیے ایف بی آر آئرس پورٹل iris.fbr.gov.pk پر لاگ ان کریں، انکم ٹیکس ریٹرن فارم 114 اور ویلتھ سٹیٹمنٹ فارم 116 پر اپنی سالانہ آمدن و اثاثے درج کریں اور 4 ہندسوں والے پن کوڈ سے فارم جمع کروائیں۔",
+      "lastVerified": "December 17, 2026",
+      "officialSource": {
+          "name": "FBR IRIS 2.0 Portal",
+          "url": "https://iris.fbr.gov.pk/"
       },
-      {
-        "serviceEn": "Late Filing ATL Surcharge (Individual)",
-        "serviceUr": "تاخیر سے فائلنگ پر اے ٹی ایل سرچارج",
-        "normal": "PKR 1,000",
-        "urgent": "Immediate Activation",
-        "executive": "National Bank / 1Link",
-        "validity": "Tax Year 2026"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Activate NTN on Iris Portal",
-        "titleUr": "آئرس پورٹل پر این ٹی این بنائیں",
-        "detailEn": "Log in at iris.fbr.gov.pk using your CNIC and secure password.",
-        "detailUr": "شناختی کارڈ اور پاس ورڈ سے آئرس لاگ ان کریں۔"
+      "author": {
+          "name": "Usman Ali Raza",
+          "role": "Financial & Loan Scheme Desk Lead"
       },
-      {
-        "stepNumber": 2,
-        "titleEn": "Open Declaration Form 114(1)",
-        "titleUr": "ڈیکلریشن فارم 114 کھولیں",
-        "detailEn": "Select 'Declaration' -> 'Salary / Business Return' for Tax Year 2026.",
-        "detailUr": "ڈیکلریشن مینو میں جا کر سالانہ ریٹرن فارم منتخب کریں۔"
-      },
-      {
-        "stepNumber": 3,
-        "titleEn": "Declare Income & Reconcile Wealth Statement",
-        "titleUr": "آمدن اور اثاثہ جات کی تفصیل لکھیں",
-        "detailEn": "Enter your gross receipts, bank balances, vehicles, property, and personal expenses under Section 116.",
-        "detailUr": "اپنی سالانہ آمدن، بینک بیلنس، جائیداد اور گھریلو اخراجات درج کریں۔"
-      },
-      {
-        "stepNumber": 4,
-        "titleEn": "Verify with 4-Digit PIN & Submit",
-        "titleUr": "4 ہندسوں کے پن سے تصدیق کر کے جمع کریں",
-        "detailEn": "Enter your confidential transaction PIN to submit your return. Verify Active status on ATL next Monday.",
-        "detailUr": "اپنا ٹرانزیکشن پن کوڈ درج کر کے ریٹرن فائنل جمع کروائیں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "What are the key financial benefits of becoming an FBR filer?",
-        "questionUr": "ٹیکس فائلر بننے کے کیا مالی فوائد ہیں؟",
-        "answerEn": "Filers pay half the withholding tax rates on vehicle token tax, car purchases, property registration, bank cash withdrawals (0% for filers vs 0.9% for non-filers), and dividend income.",
-        "answerUr": "فائلر کو پراپرٹی خریدنے، گاڑی کے ٹوکن ٹیکس، بینک ٹرانزیکشنز اور منافع پر آدھا یا صفر ٹیکس دینا پڑتا ہے۔"
-      },
-      {
-        "questionEn": "Do housewives or students need to file a tax return to become filers?",
-        "questionUr": "کیا گھریلو خواتین یا طلباء بھی فائلر بن سکتے ہیں؟",
-        "answerEn": "Yes, anyone with a valid CNIC can file a zero-tax return (Nil Return) declaring remittance or pocket allowance support to become a filer and enjoy reduced tax rates.",
-        "answerUr": "جی ہاں! کوئی بھی شہری نل ریٹرن (Nil Return) فائل کر کے باقاعدہ فائلر بن سکتا ہے۔"
-      },
-      {
-        "questionEn": "What essential documents are mandatory for verification?",
-        "questionUr": "تصدیق کے لیے کون سے ضروری کاغذات درکار ہیں؟",
-        "answerEn": "Mandatory documents typically include an original valid CNIC/Smart Card, proof of residence (utility bills/rent agreement), and biometric verification at the designated government facilitation center.",
-        "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
-      }
-    ],
-    "contentEn": "## Step-by-Step Guide to Becoming an Active FBR Filer\nBecoming an active tax filer in Pakistan is a straightforward digital process through **Iris 2.0 (Federal Board of Revenue)**. \n\n### Why Filer Status Matters in 2026\nUnder the Income Tax Ordinance 2001 (amended 2026), non-filers face punitive tax slabs:\n1. **Bank Cash Withdrawals**: Non-filers pay 0.9% advance tax on cash withdrawals exceeding PKR 50,000/day. Filers pay 0%.\n2. **Vehicle Registration**: Non-filers pay up to 200% higher advance tax based on engine displacement.\n3. **Property Purchase**: Filers pay 3% advance tax under Section 236K, whereas non-filers are charged up to 12% to 15%.",
-    "contentUr": "## ٹیکس فائلر بننے کا مکمل طریقہ کار 2026\nایف بی آر کے تحت سالانہ گوشوارے جمع کروا کر فائلر کے فوائد حاصل کرنے کی تفصیلی معلومات۔",
-    "relatedSlugs": [
-      "/tax/income-tax-return-filing-guide",
-      "/tax/withholding-tax-rates-filers-non-filers",
-      "/tax/fbr-bank-account-tax-deduction",
-      "/tax/fbr-property-valuation-tables-explained-2026",
-      "/tax/fbr-pos-invoicing-prize-scheme"
-    ]
+      "feeStructure": [
+          {
+              "serviceEn": "NTN Registration (IRIS)",
+              "serviceUr": "این ٹی این رجسٹریشن",
+              "normal": "Rs. 0 (Free)",
+              "urgent": "CNIC + Mobile + Email",
+              "executive": "Instant on iris.fbr.gov.pk"
+          },
+          {
+              "serviceEn": "On-Time Return -> ATL Status",
+              "serviceUr": "بروقت ریٹرن اور ATL سٹیٹس",
+              "normal": "Rs. 0 (Free)",
+              "urgent": "File by FBR Deadline",
+              "executive": "Auto-Active in ATL"
+          },
+          {
+              "serviceEn": "Late Return ATL Surcharge (Sec 182A)",
+              "serviceUr": "تاخیر سے ریٹرن پر ATL سرچارج",
+              "normal": "Rs. 25,000 (Individual)",
+              "urgent": "Rs. 50,000 (AOP)",
+              "executive": "Rs. 100,000 (Company)"
+          }
+      ],
+      "steps": [
+          {
+              "stepNumber": 1,
+              "titleEn": "Create Your FBR IRIS Account (NTN)",
+              "titleUr": "FBR IRIS اکاؤنٹ (NTN) بنائیں",
+              "detailEn": "Open iris.fbr.gov.pk, click Registration for Unregistered Person, enter your 13-digit CNIC, SIM registered in your own name, and email, then verify the OTP codes.",
+              "detailUr": "iris.fbr.gov.pk پر جا کر شناختی کارڈ، اپنے نام کی سم اور ای میل سے رجسٹریشن مکمل کریں۔"
+          },
+          {
+              "stepNumber": 2,
+              "titleEn": "File Return (114) & Wealth Statement (116)",
+              "titleUr": "انکم ٹیکس ریٹرن اور ویلتھ سٹیٹمنٹ جمع کروائیں",
+              "detailEn": "Log in to IRIS, open Declaration -> 114(1) Return of Income, enter salary/business income and tax deductions (CPRs), complete 116 Wealth Statement reconciliation, and click Submit.",
+              "detailUr": "IRIS میں لاگ ان کر کے آمدن اور اثاثوں (116 ویلتھ سٹیٹمنٹ) کا گوشوارہ جمع کروائیں۔"
+          },
+          {
+              "stepNumber": 3,
+              "titleEn": "Verify Active Taxpayer List (ATL) Status",
+              "titleUr": "ایکٹو ٹیکس پیئر لسٹ (ATL) سٹیٹس چیک کریں",
+              "detailEn": "Check your ATL status at e.fbr.gov.pk or SMS 'ATL [13-digit CNIC]' to 9966. If filed late, pay the Section 182A ATL surcharge PSID first.",
+              "detailUr": "9966 پر 'ATL [شناختی کارڈ نمبر]' SMS کر کے اپنا ایکٹو سٹیٹس تصدیق کریں۔"
+          }
+      ],
+      "faqs": [
+          {
+              "questionEn": "What is the FBR ATL late-filing surcharge for individuals in 2026?",
+              "questionUr": "2026 میں تاخیر سے ٹیکس ریٹرن جمع کروانے پر ATL سرچارج کتنا ہے؟",
+              "answerEn": "Under the updated Finance Act Section 182A rules, the late-filing ATL restoration surcharge was raised from the legacy Rs. 1,000 to Rs. 25,000 for individuals, Rs. 50,000 for AOPs, and Rs. 100,000 for companies.",
+              "answerUr": "نئے فنانس ایکٹ کے تحت انفرادی ٹیکس دہندگان کے لیے تاخیر کا ATL سرچارج 25,000 روپے، AOP کے لیے 50,000 اور کمپنیوں کے لیے 100,000 روپے ہے۔"
+          },
+          {
+              "questionEn": "Is there any fee to register an NTN and file on time on FBR IRIS?",
+              "questionUr": "کیا FBR IRIS پر NTN رجسٹریشن اور بروقت ریٹرن جمع کروانے کی کوئی فیس ہے؟",
+              "answerEn": "No. NTN registration and filing your return before FBR's annual due date (typically September 30 unless extended) are 100% free on iris.fbr.gov.pk.",
+              "answerUr": "نہیں، NTN بنوانا اور مقررہ تاریخ تک ٹیکس ریٹرن جمع کروانا بالکل مفت ہے۔"
+          },
+          {
+              "questionEn": "How do I check if my name is active on the FBR Active Taxpayer List?",
+              "questionUr": "یہ کیسے چیک کریں کہ میرا نام FBR کی ایکٹو ٹیکس پیئر لسٹ (ATL) میں شامل ہے؟",
+              "answerEn": "Send an SMS with 'ATL [Space] [13-digit CNIC without dashes]' to 9966, or check online on the FBR Online Verification Portal (e.fbr.gov.pk).",
+              "answerUr": "موبائل میسج میں ATL لکھ کر سپیس دیں اور بغیر ڈیش کے 13 ہندسوں کا شناختی کارڈ نمبر 9966 پر بھیج دیں۔"
+          },
+          {
+              "questionEn": "Can I become a tax filer if my annual income is below the taxable limit?",
+              "questionUr": "اگر میری سالانہ آمدن ٹیکس کی حد سے کم ہو تو کیا میں فائلر بن سکتا ہوں؟",
+              "answerEn": "Yes. Even if your annual income is below the taxable threshold (Rs. 600,000 for salaried individuals), you can file a zero-tax return and Wealth Statement to enjoy Active Filer rates on bank transfers, vehicles, and property.",
+              "answerUr": "جی ہاں، قابلِ ٹیکس حد سے کم آمدن والے افراد بھی زیرو ریٹرن جمع کروا کر ایکٹو فائلر بن سکتے ہیں۔"
+          },
+          {
+              "questionEn": "What is the official FBR helpline for IRIS login or password issues?",
+              "questionUr": "FBR IRIS لاگ ان یا پاس ورڈ کے مسائل کے لیے ہیلپ لائن نمبر کیا ہے؟",
+              "answerEn": "Call the FBR helpline at 051-111-772-772 (Mon–Fri, 9:00 AM to 5:00 PM) or email helpline@fbr.gov.pk.",
+              "answerUr": "FBR کی آفیشل ہیلپ لائن 051-111-772-772 پر کال کریں یا helpline@fbr.gov.pk پر ای میل کریں۔"
+          }
+      ],
+      "contentEn": "## Why Becoming an Active Filer Saves Lakhs in Withholding Taxes\n\nIn Pakistan, being a **Non-Filer** means paying double (or even triple) withholding tax every time you buy a car, register property, withdraw large cash from a bank, or receive mobile/internet top-up taxes. Registering on **FBR IRIS 2.0 (iris.fbr.gov.pk)** takes 15 minutes and is completely free—provided you file on time.\n\n### FBR Registration & ATL Cost Breakdown (2026)\n\n| Step / Tier | Official Portal / Rule | Cost (2026) |\n|---|---|---|\n| **NTN Registration** | [iris.fbr.gov.pk](https://iris.fbr.gov.pk/) | **Rs. 0 (Free)** |\n| **On-Time Tax Return (ATL)** | Form 114(1) + Form 116 Wealth Statement | **Rs. 0 (Free)** |\n| **Late-Return ATL Surcharge** | Section 182A (Individuals / AOP / Company) | **Rs. 25,000** / Rs. 50,000 / Rs. 100,000 |\n| **ATL Verification** | SMS **`ATL [CNIC]`** to **9966** or `e.fbr.gov.pk` | ~Rs. 2 + tax (SMS) |\n| **FBR Helpline** | **051-111-772-772** / `helpline@fbr.gov.pk` | Toll / Standard Call |\n\n### Important 2026 Update: Goodbye Rs. 1,000 Late Surcharge\n\nMany older blogs still claim you can file late and pay just Rs. 1,000 to appear on the Active Taxpayer List. Under the updated **Finance Act Section 182A** rules, the late-filing ATL surcharge for **individuals is now Rs. 25,000** (Rs. 50,000 for AOPs and Rs. 100,000 for companies). Filing your return *before* FBR's annual deadline is the only way to get on the ATL for free.\n\n### What Salaried Applicants Need Ready Before Logging Into IRIS\n\n1. **SIM Registered on Your Own CNIC:** IRIS sends separate SMS and email OTPs during registration.\n2. **Annual Salary Tax Certificate:** Collect this from your employer's HR/Accounts department showing total salary and tax already deducted under Section 149.\n3. **Bank & Vehicle Withholding Slips:** Check bank statements for June 30 closing balances and any token-tax / mobile tax certificates so your **Form 116 Wealth Statement** reconciles cleanly to zero.",
+      "contentUr": "## ٹیکس فائلر بننے کا مکمل طریقہ کار 2026\nایف بی آر کے تحت سالانہ گوشوارے جمع کروا کر فائلر کے فوائد حاصل کرنے کی تفصیلی معلومات۔",
+      "relatedSlugs": [
+          "/tax/income-tax-return-filing-guide",
+          "/tax/withholding-tax-rates-filers-non-filers",
+          "/tax/fbr-bank-account-tax-deduction",
+          "/tax/fbr-property-valuation-tables-explained-2026",
+          "/tax/fbr-pos-invoicing-prize-scheme"
+      ]
   },
     "income-tax-return-filing-guide": {
     "slug": "income-tax-return-filing-guide",
@@ -12458,70 +12461,109 @@ export const ARTICLES: Record<string, Article> = {
     ]
   },
   "unmarried-certificate-single-status-pakistan": {
-    "slug": "unmarried-certificate-single-status-pakistan",
-    "fullPath": "/family-registration/unmarried-certificate-single-status-pakistan",
-    "categoryId": "family-registration",
-    "titleEn": "Unmarried / Single Status Certificate Issuance in Pakistan",
-    "titleUr": "غیر شادی شدہ سرٹیفکیٹ (Single Status Certificate) حاصل کرنے کا طریقہ",
-    "metaDescriptionEn": "How to get an Unmarried Certificate (Single Status Certificate) in Pakistan for foreign marriages abroad from Union Council, Assistant Commissioner, and MOFA.",
-    "metaDescriptionUr": "بیرون ملک شادی کے لیے یونین کونسل، اسسٹنٹ کمشنر اور وزارت خارجہ سے غیر شادی شدہ (سنگل سٹیٹس) سرٹیفکیٹ بنوانے کا سرکاری طریقہ۔",
-    "directAnswerEn": "An Unmarried Certificate (also known as a Single Status or Bachelorhood Certificate) verifies that a Pakistani citizen is legally unmarried, divorced, or widowed. The certificate is issued by the local Union Council / Secretary on official letterhead, counter-verified by the Assistant Commissioner (AC), and attested by MOFA for citizens marrying abroad.",
-    "directAnswerUr": "غیر شادی شدہ سرٹیفکیٹ (Single Status Certificate) اس بات کی تصدیق کرتا ہے کہ شہری قانونی طور پر غیر شادی شدہ ہے۔ یہ سرٹیفکیٹ یونین کونسل جاری کرتی ہے، جس پر اسسٹنٹ کمشنر کی تصدیق اور وزارت خارجہ کی مہر لگوائی جاتی ہے۔",
-    "lastVerified": "August 28, 2026",
-    "officialSource": {
-      "name": "District Administration & Local Govt",
-      "url": "https://lgcd.punjab.gov.pk/"
-    },
-    "author": {
-      "name": "Syeda Fatima Zahra",
-      "role": "Social Welfare & BISP Verification Lead"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "Single Status Certificate Processing",
-        "serviceUr": "سنگل سٹیٹس سرٹیفکیٹ فیس",
-        "normal": "PKR 1,000 - 2,000",
-        "urgent": "2-4 Business Days",
-        "executive": "Union Council & AC Office",
-        "validity": "6 Months"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Affidavit of Celibacy",
-        "titleUr": "غیر شادی شدہ ہونے کا بیان حلفی",
-        "detailEn": "Submit sworn affidavit signed by parents/witnesses on PKR 100 e-Stamp.",
-        "detailUr": "والدین کی طرف سے بیان حلفی تیار کروائیں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "How long is a Single Status Certificate valid for foreign embassies?",
-        "questionUr": "سنگل سٹیٹس سرٹیفکیٹ کتنے عرصے کے لیے کارآمد ہوتا ہے؟",
-        "answerEn": "Most foreign embassies and marriage registries accept an Unmarried Certificate for up to 6 months from the date of MOFA attestation.",
-        "answerUr": "زیادہ تر غیر ملکی سفارتخانے 6 ماہ پرانا سرٹیفکیٹ قبول کرتے ہیں۔"
+      "slug": "unmarried-certificate-single-status-pakistan",
+      "fullPath": "/family-registration/unmarried-certificate-single-status-pakistan",
+      "categoryId": "family-registration",
+      "titleEn": "Unmarried / Single Status Certificate Pakistan 2026: UC & MOFA Guide",
+      "titleUr": "غیر شادی شدہ سرٹیفکیٹ (Single Status Certificate) حاصل کرنے کا طریقہ",
+      "metaDescriptionEn": "How to get an Unmarried (Single Status) Certificate in Pakistan from your Union Council & attest it via MOFA Apostille (Rs 3,000) or Embassy legalization.",
+      "metaDescriptionUr": "بیرون ملک شادی کے لیے یونین کونسل، اسسٹنٹ کمشنر اور وزارت خارجہ سے غیر شادی شدہ (سنگل سٹیٹس) سرٹیفکیٹ بنوانے کا سرکاری طریقہ۔",
+      "directAnswerEn": "To get an Unmarried (Single Status) Certificate in Pakistan, apply at your local Union Council, Cantonment Board, or CDA office with your CNIC, FRC, and affidavit of bachelorhood. For overseas marriage or visa use, attest it at MOFA—Rs. 3,000 per document for Apostille countries or Rs. 10 revenue stamp for standard attestation.",
+      "directAnswerUr": "غیر شادی شدہ سرٹیفکیٹ (Single Status Certificate) اس بات کی تصدیق کرتا ہے کہ شہری قانونی طور پر غیر شادی شدہ ہے۔ یہ سرٹیفکیٹ یونین کونسل جاری کرتی ہے، جس پر اسسٹنٹ کمشنر کی تصدیق اور وزارت خارجہ کی مہر لگوائی جاتی ہے۔",
+      "lastVerified": "December 17, 2026",
+      "officialSource": {
+          "name": "Ministry of Foreign Affairs (MOFA) Attestation",
+          "url": "https://mofa.gov.pk/"
       },
-      {
-        "questionEn": "Which official portal or helpline should citizens use for Unmarried / Single Status Certificate Issuance in Pakistan?",
-        "questionUr": "اس سروس کے لیے کون سا آفیشل پورٹل یا ہیلپ لائن استعمال کریں؟",
-        "answerEn": "Citizens should exclusively use verified government portals (such as NADRA, DGIP, FBR, or Provincial Government sites) or contact the official toll-free civic helplines cited in this article.",
-        "answerUr": "شہری صرف سرکاری پورٹلز اور منظور شدہ ہیلپ لائنز پر ہی رابطہ کریں۔"
+      "author": {
+          "name": "Syeda Fatima Zahra",
+          "role": "Social Welfare & BISP Verification Lead"
       },
-      {
-        "questionEn": "What essential documents are mandatory for verification?",
-        "questionUr": "تصدیق کے لیے کون سے ضروری کاغذات درکار ہیں؟",
-        "answerEn": "Mandatory documents typically include an original valid CNIC/Smart Card, proof of residence (utility bills/rent agreement), and biometric verification at the designated government facilitation center.",
-        "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
-      }
-    ],
-    "contentEn": "Guide on obtaining Unmarried / Single Status Certificate in Pakistan.",
-    "contentUr": "سنگل سٹیٹس سرٹیفکیٹ حاصل کرنے کا طریقہ۔",
-    "relatedSlugs": [
-      "/family-registration/marriage-certificate-union-council-apply",
-      "/overseas/pakistan-embassy-attestation-documents",
-      "/family-registration/divorce-registration-pakistan-online"
-    ]
+      "feeStructure": [
+          {
+              "serviceEn": "Union Council Single Status Certificate",
+              "serviceUr": "یونین کونسل کنوارہ پن سرٹیفکیٹ",
+              "normal": "Varies by UC / Cantt",
+              "urgent": "3–7 Working Days",
+              "executive": "Official UC Letterhead"
+          },
+          {
+              "serviceEn": "MOFA Apostille (Hague Countries)",
+              "serviceUr": "موفا اپوسٹیل تصدیق",
+              "normal": "Rs. 3,000 / Document",
+              "urgent": "Gerry's / Courier / MOFA",
+              "executive": "No Embassy Stamp Needed"
+          },
+          {
+              "serviceEn": "MOFA Standard Attestation",
+              "serviceUr": "موفا عام تصدیق",
+              "normal": "Nominal Revenue Stamp (Rs. 10)",
+              "urgent": "MOFA Islamabad / Camp Offices",
+              "executive": "For Non-Apostille Embassies"
+          }
+      ],
+      "steps": [
+          {
+              "stepNumber": 1,
+              "titleEn": "Prepare Affidavit & NADRA FRC",
+              "titleUr": "بیانِ حلفی اور نادرا FRC تیار کریں",
+              "detailEn": "Draft a Rs. 100/300 stamp-paper affidavit declaring your unmarried status signed by you and two witnesses, and print a fresh NADRA Family Registration Certificate (FRC).",
+              "detailUr": "اسٹامپ پیپر پر کنوارہ پن کا بیانِ حلفی (دو گواہوں سمیت) اور نادرا FRC تیار کریں۔"
+          },
+          {
+              "stepNumber": 2,
+              "titleEn": "Apply at Your Union Council / Cantt / CDA",
+              "titleUr": "یونین کونسل یا کینٹ بورڈ سے سرٹیفکیٹ لیں",
+              "detailEn": "Submit the affidavit, CNIC copy, parents' CNIC copies, and FRC to the Union Council Secretary, who verifies your NADRA marital status and issues the signed Unmarried Certificate.",
+              "detailUr": "تمام کاغذات یونین کونسل سیکرٹری کو جمع کروائیں جو تصدیق کے بعد سرکاری لیٹر ہیڈ پر سرٹیفکیٹ جاری کرے گا۔"
+          },
+          {
+              "stepNumber": 3,
+              "titleEn": "Get MOFA Apostille or Standard Attestation",
+              "titleUr": "وزارتِ خارجہ (MOFA) سے تصدیق کروائیں",
+              "detailEn": "For Hague Apostille countries (UK, Europe, USA, etc.), apply for MOFA Apostille (Rs. 3,000). For UAE, Saudi Arabia, or other non-Apostille states, get standard MOFA attestation before embassy legalization.",
+              "detailUr": "بیرون ملک استعمال کے لیے وزارتِ خارجہ (MOFA) سے اپوسٹیل (3,000 روپے) یا عام تصدیق کروائیں۔"
+          }
+      ],
+      "faqs": [
+          {
+              "questionEn": "Does NADRA directly issue an Unmarried / Single Status Certificate?",
+              "questionUr": "کیا نادرا براہِ راست ان میریڈ (کنوارہ پن) سرٹیفکیٹ جاری کرتا ہے؟",
+              "answerEn": "No. NADRA records your marital status on your CNIC and FRC, while the actual Unmarried / Single Status Certificate is issued on official letterhead by your local Union Council, Cantonment Board, or CDA office.",
+              "answerUr": "نہیں، نادرا صرف ریکارڈ میں سٹیٹس ظاہر کرتا ہے؛ باقاعدہ سرٹیفکیٹ مقامی یونین کونسل، کینٹ بورڈ یا سی ڈی اے جاری کرتا ہے۔"
+          },
+          {
+              "questionEn": "What is the MOFA fee for attesting an Unmarried Certificate in 2026?",
+              "questionUr": "2026 میں وزارتِ خارجہ (MOFA) سے سرٹیفکیٹ تصدیق کروانے کی فیس کتنی ہے؟",
+              "answerEn": "MOFA charges Rs. 3,000 per personal document for Hague Apostille attestation, while standard non-Apostille attestation uses a nominal Rs. 10 revenue stamp at MOFA offices.",
+              "answerUr": "اپوسٹیل تصدیق کی فیس 3,000 روپے فی دستاویز ہے جبکہ عام موفا تصدیق کے لیے 10 روپے کا ریونیو ٹکٹ درکار ہوتا ہے۔"
+          },
+          {
+              "questionEn": "What documents are needed at the Union Council for a Single Status Certificate?",
+              "questionUr": "یونین کونسل سے سنگل سٹیٹس سرٹیفکیٹ بنوانے کے لیے کون سے کاغذات چاہئیں؟",
+              "answerEn": "You need your original CNIC, parents' CNIC copies, a fresh NADRA FRC showing unmarried status, and a signed stamp-paper affidavit with two witnesses.",
+              "answerUr": "اصل شناختی کارڈ، والدین کے شناختی کارڈز، نادرا FRC اور دو گواہوں کے دستخط شدہ بیانِ حلفی درکار ہوتا ہے۔"
+          },
+          {
+              "questionEn": "How long is a Pakistani Unmarried Certificate valid abroad?",
+              "questionUr": "پاکستانی ان میریڈ سرٹیفکیٹ بیرون ملک کتنے عرصے کے لیے کارآمد ہوتا ہے؟",
+              "answerEn": "Most foreign embassies and marriage registrars (especially in Europe, UAE, and Turkey) require the Single Status Certificate to be issued and attested within the last 3 to 6 months.",
+              "answerUr": "زیادہ تر غیر ملکی سفارتخانے 3 سے 6 ماہ کے اندر جاری اور تصدیق شدہ سرٹیفکیٹ قبول کرتے ہیں۔"
+          },
+          {
+              "questionEn": "Can an overseas Pakistani apply for an Unmarried Certificate through a relative?",
+              "questionUr": "کیا بیرون ملک مقیم پاکستانی اپنے رشتہ دار کے ذریعے یہ سرٹیفکیٹ بنوا سکتے ہیں؟",
+              "answerEn": "Yes. Blood relatives can apply at the home Union Council using an authority letter, attested passport/NICOP copy, and FRC, then submit it to MOFA through courier or authorized representatives.",
+              "answerUr": "جی ہاں، قریبی رشتہ دار اتھارٹی لیٹر، پاسپورٹ/نائیکوپ کاپی اور FRC کے ساتھ یونین کونسل اور موفا سے عمل مکمل کروا سکتے ہیں۔"
+          }
+      ],
+      "contentEn": "## When You Need a Single Status Certificate in Pakistan\n\nIf you are planning to register a marriage abroad—in the **UAE, Saudi Arabia, UK, Germany, Turkey, or the USA**—or applying for a fiancé/spouse visa, foreign authorities will ask for an **Unmarried (Single Status) Certificate**. Unlike a birth or marriage certificate, **NADRA does not print this document directly**; it must be issued by your **Union Council (UC), Cantonment Board, or CDA** and then attested by the **Ministry of Foreign Affairs (MOFA)**.\n\n### Document & Attestation Cost Breakdown (2026)\n\n| Stage | Issuing Authority | Fee / Timeline |\n|---|---|---|\n| **1. Affidavit + FRC** | Notary / NADRA e-Sahulat | ~Rs. 100–300 stamp paper + Rs. 1,000 FRC |\n| **2. Single Status Certificate** | Union Council / Cantt / CDA | Varies by UC (~3–7 working days) |\n| **3a. MOFA Apostille** | MOFA (for Hague Convention states) | **Rs. 3,000** per document |\n| **3b. MOFA Standard Stamp** | MOFA (for UAE/KSA/Non-Apostille) | **Rs. 10** revenue stamp (+ embassy fee later) |\n\n### Apostille vs. Standard MOFA Attestation (Don't Pick the Wrong One)\n\n- **Apostille (Rs. 3,000):** Choose this if the destination country is a **Hague Apostille Convention** member (such as the UK, Germany, France, Italy, USA, or Turkey). Once MOFA issues the Apostille sticker, you **do not** need that country's embassy stamp.\n- **Standard MOFA Attestation:** Choose this for **Saudi Arabia, UAE, Qatar, Kuwait, or non-Apostille countries**, which still require foreign embassy legalization after MOFA stamps the certificate.\n\n### Practical Tip Before Leaving the Union Council\n\nAsk the Union Council Secretary to print your **name, father's name, and CNIC number** in English matching your **passport spelling character-for-character**—even a single missing middle name causes MOFA or foreign marriage offices to reject the certificate.",
+      "contentUr": "سنگل سٹیٹس سرٹیفکیٹ حاصل کرنے کا طریقہ۔",
+      "relatedSlugs": [
+          "/family-registration/marriage-certificate-union-council-apply",
+          "/overseas/pakistan-embassy-attestation-documents",
+          "/family-registration/divorce-registration-pakistan-online"
+      ]
   },
   "secp-company-registration-online-2026": {
     "slug": "secp-company-registration-online-2026",
@@ -19412,56 +19454,108 @@ export const ARTICLES: Record<string, Article> = {
     ]
   },
   "bills-sngpl-bill-check-online": {
-    "slug": "sngpl-bill-check-online",
-    "fullPath": "/bills/sngpl-bill-check-online",
-    "categoryId": "bills",
-    "titleEn": "SNGPL Sui Gas Duplicate Bill Online Check 2026",
-    "titleUr": "سوئی ناردرن گیس بل آن لائن چیک 2026",
-    "metaDescriptionEn": "Check and download your SNGPL Sui Northern gas duplicate bill online using your 11-digit consumer number.",
-    "metaDescriptionUr": "سوئی ناردرن گیس (SNGPL) کا ڈپلیکیٹ گیس بل 11 ہندسوں کے کنزیومر نمبر سے آن لائن چیک کریں۔",
-    "directAnswerEn": "To check your SNGPL bill: Enter your 11-digit consumer number on the SNGPL official billing portal to view, print, or pay your Sui gas bill online.",
-    "directAnswerUr": "سوئی گیس بل معلوم کرنے کے لیے 11 ہندسوں کا کنزیومر نمبر درج کر کے آن لائن بل دیکھیں۔",
-    "lastVerified": "August 28, 2026",
-    "officialSource": {
-      "name": "SNGPL Billing Portal",
-      "url": "https://www.sngpl.com.pk/"
-    },
-    "author": {
-      "name": "Editorial Team",
-      "role": "Utility Billing Desk"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "SNGPL Duplicate Bill",
-        "serviceUr": "ڈپلیکیٹ گیس بل",
-        "normal": "Free",
-        "urgent": "Instant",
-        "executive": "Online"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Enter 11-Digit Consumer Number",
-        "titleUr": "11 ہندسوں کا کنزیومر نمبر درج کریں",
-        "detailEn": "Type your consumer ID to fetch live gas bill.",
-        "detailUr": "اپنا کنزیومر نمبر درج کریں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "Where is the consumer number on SNGPL bill?",
-        "questionUr": "سوئی گیس بل پر کنزیومر نمبر کہاں ہوتا ہے؟",
-        "answerEn": "It is printed at the top center of the gas bill.",
-        "answerUr": "بل کے اوپری درمیانی حصے میں درج ہوتا ہے۔"
-      }
-    ],
-    "contentEn": "Online duplicate bill checking guide for Sui Northern Gas Pipelines Limited (SNGPL) consumers in Punjab and KPK.",
-    "contentUr": "پنجاب اور خیبر پختونخوا کے صارفین کے لیے سوئی ناردرن گیس بل چیک کرنے کا آسان طریقہ۔",
-    "relatedSlugs": [
-      "/bills/utility-bill-checker-2026",
-      "/bills/sui-gas-bill-check-online"
-    ]
+      "slug": "sngpl-bill-check-online",
+      "fullPath": "/bills/sngpl-bill-check-online",
+      "categoryId": "bills",
+      "titleEn": "SNGPL Bill Check Online 2026: Duplicate Sui Gas Bill & 1199 Helpline",
+      "titleUr": "سوئی ناردرن گیس بل آن لائن چیک 2026",
+      "metaDescriptionEn": "Check and download your SNGPL duplicate gas bill online using your 11-digit Consumer Number. Covers Punjab, KP & ICT, 1199 helpline, and JazzCash payment.",
+      "metaDescriptionUr": "سوئی ناردرن گیس (SNGPL) کا ڈپلیکیٹ گیس بل 11 ہندسوں کے کنزیومر نمبر سے آن لائن چیک کریں۔",
+      "directAnswerEn": "To check your SNGPL duplicate gas bill online, visit sngpl.com.pk, open the Consumer Bill section, and enter your 11-digit Consumer Number from the top-left of any old Sui Northern bill. You can pay via JazzCash, Easypaisa, or RAAST banking apps, and call 1199 for gas leaks or billing complaints.",
+      "directAnswerUr": "سوئی گیس بل معلوم کرنے کے لیے 11 ہندسوں کا کنزیومر نمبر درج کر کے آن لائن بل دیکھیں۔",
+      "lastVerified": "December 17, 2026",
+      "officialSource": {
+          "name": "SNGPL Official Portal",
+          "url": "https://www.sngpl.com.pk/"
+      },
+      "author": {
+          "name": "Editorial Team",
+          "role": "Utility Billing Desk"
+      },
+      "feeStructure": [
+          {
+              "serviceEn": "SNGPL Duplicate Gas Bill",
+              "serviceUr": "سوئی ناردرن ڈپلیکیٹ بل",
+              "normal": "sngpl.com.pk",
+              "urgent": "11-Digit Consumer No.",
+              "executive": "Free PDF Print"
+          },
+          {
+              "serviceEn": "Gas Emergency & Complaints",
+              "serviceUr": "گیس ایمرجنسی ہیلپ لائن",
+              "normal": "1199 (24/7 Toll-Free)",
+              "urgent": "Punjab, KP, ICT, AJK",
+              "executive": "Immediate Dispatch"
+          },
+          {
+              "serviceEn": "Digital Payment",
+              "serviceUr": "آن لائن ادائیگی",
+              "normal": "JazzCash / Easypaisa / Banks",
+              "urgent": "1Link / RAAST",
+              "executive": "Instant Clearance"
+          }
+      ],
+      "steps": [
+          {
+              "stepNumber": 1,
+              "titleEn": "Find Your 11-Digit Consumer Number",
+              "titleUr": "11 ہندسوں کا کنزیومر نمبر تلاش کریں",
+              "detailEn": "Check the top-left box of any previous SNGPL gas bill for your 11-digit Consumer Number (no spaces or dashes).",
+              "detailUr": "پرانے سوئی ناردرن بل کے اوپری بائیں کونے پر 11 ہندسوں کا کنزیومر نمبر دیکھیں۔"
+          },
+          {
+              "stepNumber": 2,
+              "titleEn": "Open SNGPL Web Bill Portal",
+              "titleUr": "SNGPL ویب پورٹل کھولیں",
+              "detailEn": "Visit sngpl.com.pk, navigate to View / Duplicate Bill, enter your 11-digit Consumer Number, solve captcha if prompted, and submit.",
+              "detailUr": "sngpl.com.pk پر جا کر View Bill میں اپنا 11 ہندسوں کا نمبر درج کریں۔"
+          },
+          {
+              "stepNumber": 3,
+              "titleEn": "Download PDF or Pay via App",
+              "titleUr": "PDF محفوظ کریں یا آن لائن ادا کریں",
+              "detailEn": "Print or save the duplicate PDF bill, or pay straight through JazzCash, Easypaisa, or any banking app under SNGPL.",
+              "detailUr": "بل کی کاپی محفوظ کریں یا جیز کیش/ایزی پیسہ سے ادا کریں۔"
+          }
+      ],
+      "faqs": [
+          {
+              "questionEn": "Which provinces and regions does SNGPL cover?",
+              "questionUr": "سوئی ناردرن (SNGPL) کن صوبوں اور شہروں کو گیس فراہم کرتا ہے؟",
+              "answerEn": "Sui Northern Gas Pipelines Limited (SNGPL) supplies natural gas across Punjab, Khyber Pakhtunkhwa (KP), Islamabad (ICT), and parts of Azad Kashmir (AJK).",
+              "answerUr": "سوئی ناردرن پنجاب، خیبر پختونخوا، اسلام آباد اور آزاد کشمیر کے علاقوں کو گیس فراہم کرتا ہے۔"
+          },
+          {
+              "questionEn": "Where is the 11-digit Consumer Number located on an SNGPL bill?",
+              "questionUr": "SNGPL بل پر 11 ہندسوں کا کنزیومر نمبر کہاں ہوتا ہے؟",
+              "answerEn": "It is printed in the top-left corner box of your monthly paper bill alongside your Meter Number and Billing Month.",
+              "answerUr": "یہ ماہانہ کاغذی بل کے اوپری بائیں کونے میں میٹر نمبر کے ساتھ لکھا ہوتا ہے۔"
+          },
+          {
+              "questionEn": "How do I pay my SNGPL gas bill online without visiting a bank?",
+              "questionUr": "بینک جائے بغیر سوئی گیس بل آن لائن کیسے ادا کریں؟",
+              "answerEn": "Open JazzCash, Easypaisa, or your bank mobile app, tap Gas Bills → SNGPL, enter your 11-digit Consumer Number, verify the payable amount, and pay via MPIN.",
+              "answerUr": "جیز کیش، ایزی پیسہ یا بینک ایپ میں SNGPL منتخب کر کے 11 ہندسوں کا کنزیومر نمبر درج کریں اور ادائیگی کریں۔"
+          },
+          {
+              "questionEn": "What is the SNGPL emergency helpline for gas leaks or low pressure?",
+              "questionUr": "گیس لیکج یا کم پریشر کی شکایت کے لیے SNGPL ہیلپ لائن کیا ہے؟",
+              "answerEn": "Dial 1199 immediately from any landline or mobile phone across Punjab, KP, and Islamabad—it operates 24/7.",
+              "answerUr": "پنجاب، کے پی اور اسلام آباد میں 24 گھنٹے ہیلپ لائن 1199 پر کال کریں۔"
+          },
+          {
+              "questionEn": "What happens if I pay my SNGPL bill after the due date?",
+              "questionUr": "مقررہ تاریخ کے بعد SNGPL بل جمع کروانے پر کتنا جرمانہ ہوتا ہے؟",
+              "answerEn": "Late payment triggers an automatic 10% Late Payment Surcharge (LPS) on current gas charges, reflected in the payable-after-due-date total.",
+              "answerUr": "مقررہ تاریخ کے بعد ادائیگی پر موجودہ گیس بل پر 10 فیصد لیٹ پیمنٹ سرچارج عائد ہوتا ہے۔"
+          }
+      ],
+      "contentEn": "## How to Check & Download Your SNGPL Gas Bill Online (2026)\n\nIf your monthly gas slip from **Sui Northern Gas Pipelines Limited (SNGPL)** never reached your gate—common in winter months across **Lahore, Rawalpindi, Islamabad, Faisalabad, Multan, Peshawar, and Abbottabad**—you can pull up an exact duplicate PDF at **sngpl.com.pk** using your **11-digit Consumer Number**.\n\n### SNGPL Service & Helpline Summary (2026)\n\n| Item | Verified SNGPL Details |\n|---|---|\n| **Official Website** | [sngpl.com.pk](https://www.sngpl.com.pk/) |\n| **Coverage Regions** | Punjab, Khyber Pakhtunkhwa (KP), Islamabad (ICT), AJK |\n| **Lookup Code** | **11-Digit Consumer Number** (top-left of old gas bill) |\n| **Emergency & Complaints** | **1199** (24/7 Toll-Free across SNGPL network) |\n| **Payment Channels** | JazzCash, Easypaisa, 1Link / RAAST Banking Apps, Bank Counters |\n\n### Finding Your 11-Digit Consumer Number\n\nPick up any older SNGPL bill and look at the **top-left box**:\n- **Consumer Number (11 digits):** Type all 11 digits with **no spaces or dashes** on `sngpl.com.pk`.\n- **Meter Number:** Printed right beside the Consumer Number—useful if you are calling **1199** to report a stuck or leaking meter.\n\n### Avoiding Winter Bill Shock & the 10% Late Surcharge\n\nDuring December–February when geysers and heaters push households into higher **Protected vs. Non-Protected gas slabs**, missing the due date adds a steep **10% Late Payment Surcharge** on current gas charges. Save your 11-digit Consumer Number inside **JazzCash, Easypaisa, or your bank's RAAST app** so you can check the exact rupee amount as soon as the bill generates and pay before the cutoff.",
+      "contentUr": "پنجاب اور خیبر پختونخوا کے صارفین کے لیے سوئی ناردرن گیس بل چیک کرنے کا آسان طریقہ۔",
+      "relatedSlugs": [
+          "/bills/utility-bill-checker-2026",
+          "/bills/sui-gas-bill-check-online"
+      ]
   },
   "jobs-beoe-protector-fee-calculator-2026": {
     "slug": "beoe-protector-fee-calculator-2026",
