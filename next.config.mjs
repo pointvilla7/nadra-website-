@@ -262,17 +262,17 @@ const nextConfig = {
       },
       {
         source: '/education/bise-rawalpindi-result-2026',
-        destination: '/education/9th-class-result-2026-rawalpindi-board',
+        destination: '/education/bise-rawalpindi-result',
         permanent: true,
       },
       {
         source: '/education/bise-faisalabad-result-2026',
-        destination: '/education/9th-class-result-2026-faisalabad-board',
+        destination: '/education/bise-faisalabad-result',
         permanent: true,
       },
       {
         source: '/education/fbise-federal-board-result-2026',
-        destination: '/education/9th-class-result-2026-federal-board',
+        destination: '/education/fbise-federal-board-result',
         permanent: true,
       },
       {
@@ -288,6 +288,122 @@ const nextConfig = {
       {
         source: '/mobile-pta/how-to-register-phone-pta-dvs-online',
         destination: '/mobile-pta/pta-mobile-registration-guide-2026',
+        permanent: true,
+      },
+      // 8. Task 10 BISE Evergreen Restructure
+      {
+        source: '/education/bise-result-check-2026',
+        destination: '/education/bise-result-check',
+        permanent: true,
+      },
+      {
+        source: '/education/bise-result-checker-2026',
+        destination: '/education/bise-result-check',
+        permanent: true,
+      },
+      {
+        source: '/education/9th-class-result-2026-lahore-board',
+        destination: '/education/bise-lahore-result',
+        permanent: true,
+      },
+      {
+        source: '/education/bise-lahore-result-2026',
+        destination: '/education/bise-lahore-result',
+        permanent: true,
+      },
+      {
+        source: '/education/9th-class-result-2026-faisalabad-board',
+        destination: '/education/bise-faisalabad-result',
+        permanent: true,
+      },
+      {
+        source: '/education/9th-class-result-2026-rawalpindi-board',
+        destination: '/education/bise-rawalpindi-result',
+        permanent: true,
+      },
+      {
+        source: '/education/9th-class-result-2026-sargodha-board',
+        destination: '/education/bise-sargodha-result',
+        permanent: true,
+      },
+      {
+        source: '/education/9th-class-result-2026-multan-board',
+        destination: '/education/bise-multan-result',
+        permanent: true,
+      },
+      {
+        source: '/education/9th-class-result-2026-sahiwal-board',
+        destination: '/education/bise-sahiwal-result',
+        permanent: true,
+      },
+      {
+        source: '/education/9th-class-result-2026-federal-board',
+        destination: '/education/fbise-federal-board-result',
+        permanent: true,
+      },
+      {
+        source: '/education/9th-class-result-2026-peshawar-board',
+        destination: '/education/bise-peshawar-result',
+        permanent: true,
+      },
+      {
+        source: '/education/9th-class-result-2026-abbottabad-board',
+        destination: '/education/bise-abbottabad-result',
+        permanent: true,
+      },
+      {
+        source: '/education/9th-class-result-2026-dikhan-board',
+        destination: '/education/bise-dikhan-result',
+        permanent: true,
+      },
+      {
+        source: '/education/9th-class-result-2026-hyderabad-board',
+        destination: '/education/bise-hyderabad-result',
+        permanent: true,
+      },
+      {
+        source: '/education/9th-class-result-2026-quetta-board',
+        destination: '/education/bbise-quetta-result',
+        permanent: true,
+      },
+      {
+        source: '/education/9th-class-result-2026-gujranwala-board',
+        destination: '/education/bise-result-check',
+        permanent: true,
+      },
+      {
+        source: '/education/9th-class-result-2026-bahawalpur-board',
+        destination: '/education/bise-result-check',
+        permanent: true,
+      },
+      {
+        source: '/education/9th-class-result-2026-ajk-mirpur-board',
+        destination: '/education/bise-result-check',
+        permanent: true,
+      },
+      {
+        source: '/education/9th-class-result-2026-kohat-bannu-board',
+        destination: '/education/bise-result-check',
+        permanent: true,
+      },
+      {
+        source: '/education/9th-class-result-2026-malakand-board',
+        destination: '/education/bise-result-check',
+        permanent: true,
+      },
+      {
+        source: '/education/9th-class-result-2026-sukkur-board',
+        destination: '/education/bise-result-check',
+        permanent: true,
+      },
+      {
+        source: '/education/9th-class-result-2026-larkana-board',
+        destination: '/education/bise-result-check',
+        permanent: true,
+      },
+      {
+        source: '/education/9th-class-result-2026-sindh-board-general',
+        destination: '/education/bise-result-check',
         permanent: true,
       },
       // 7. Task 6 Duplicate-Cluster Consolidation Merges

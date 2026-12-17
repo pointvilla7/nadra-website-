@@ -210,7 +210,7 @@ export const SearchBar: React.FC<SearchBarProps> = ({ isOpen, onClose }) => {
     const checkerItem: SearchableItem = {
       id: 'bise-result-checker-2026',
       slug: 'bise-result-checker-2026',
-      fullPath: '/education/bise-result-checker-2026',
+      fullPath: '/education/bise-result-check',
       titleEn: '9th Class Result 2026 & BISE Board Result Checker Online',
       titleUr: 'نہم کلاس رزلٹ 2026 اور تمام بورڈز رزلٹ چیکر',
       categoryNameEn: 'Education',

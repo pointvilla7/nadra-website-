@@ -1522,8 +1522,8 @@ export const ARTICLES: Record<string, Article> = {
     "contentEn": "Official rules governing BISE board examination paper recounting and mark adjustments.",
     "contentUr": "بورڈ امتحانات میں نمبرز کی ری کاؤنٹنگ کے قانونی قوانین۔",
     "relatedSlugs": [
-      "/education/bise-result-check-2026",
-      "/education/bise-lahore-result-2026",
+      "/education/bise-result-check",
+      "/education/bise-lahore-result",
       "/education/css-preparation-books",
       "/education/cm-punjab-tabeer-program-2026"
     ]
@@ -1597,7 +1597,7 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/education/hec-scholarship-pakistan",
       "/education/css-preparation-books",
-      "/education/bise-result-check-2026",
+      "/education/bise-result-check",
       "/education/cm-punjab-tabeer-program-2026",
       "/education/mdcat-result-medical-college-merit-admission-2026"
     ]
@@ -4484,194 +4484,6 @@ export const ARTICLES: Record<string, Article> = {
       "/passport/passport-delay-complaint-helpline"
     ]
   },
-  "bise-lahore-result-2026": {
-    "slug": "bise-lahore-result-2026",
-    "fullPath": "/education/bise-lahore-result-2026",
-    "categoryId": "education",
-    "titleEn": "BISE Lahore Board Result 2026 Online Check (Matric & Intermediate)",
-    "titleUr": "بی آئی ایس ای لاہور بورڈ رزلٹ 2026 آن لائن چیک (میٹرک و انٹر)",
-    "metaDescriptionEn": "Check BISE Lahore Board Class 9th, 10th (Matric), 11th (1st Year), and 12th (2nd Year / FSc) annual exam results 2026 by Roll Number, Name, or SMS to 800291.",
-    "metaDescriptionUr": "لاہور بورڈ 9ویں، 10ویں، 11ویں اور 12ویں کلاس کا رزلٹ آن لائن رول نمبر یا 800291 پر ایس ایم ایس سے چیک کریں۔",
-    "directAnswerEn": "To check BISE Lahore Board Result 2026 online, visit result.biselahore.com. Enter your 6-digit Roll Number and select your exam session. Alternatively, send your Roll Number via SMS to 800291.",
-    "directAnswerUr": "لاہور بورڈ رزلٹ 2026 آن لائن دیکھنے کے لیے result.biselahore.com پر جائیں، یا 800291 پر ایس ایم ایس کریں۔",
-    "lastVerified": "August 28, 2026",
-    "officialSource": {
-      "name": "BISE Lahore Official Result Portal",
-      "url": "https://result.biselahore.com/"
-    },
-    "author": {
-      "name": "Editorial Team",
-      "role": "Education Desk"
-    },
-    "faqs": [
-      {
-        "questionEn": "How can I check BISE results online by roll number?",
-        "questionUr": "بورڈ رزلٹ آن لائن رول نمبر سے کیسے چیک کریں؟",
-        "answerEn": "Visit official BISE web portal, select exam class (Matric/Inter), enter Roll Number, and click View Result or send SMS code.",
-        "answerUr": "سرکاری بورڈ ویب سائٹ پر رول نمبر درج کر کے آن لائن رزلٹ دیکھیں۔"
-      },
-      {
-        "questionEn": "What is the passing percentage for board exams in Pakistan?",
-        "questionUr": "پاکستان میں تعلیمی بورڈز میں پاسنگ مارکس کتنے ہیں؟",
-        "answerEn": "Minimum passing mark for BISE Matric & Intermediate board exams is 33% (being upgraded to 40% under new policies).",
-        "answerUr": "تعلیمی بورڈ کے امتحان میں کامیابی کے لیے کم از کم 33 فیصد نمبرز ضروری ہیں۔"
-      },
-      {
-        "questionEn": "How to apply for HEC degree attestation online?",
-        "questionUr": "ایچ ای سی ڈگری تصدیق کا آن لائن طریقہ کیا ہے؟",
-        "answerEn": "Create profile on eservices.hec.gov.pk, upload degree transcripts, pay fee via 1Link PSID, and schedule verification.",
-        "answerUr": "eservices.hec.gov.pk پر پروفائل بنا کر ڈگری اپلوڈ کریں اور فیس ادا کریں۔"
-      }
-    ],
-    "contentEn": "BISE Lahore conducts matriculation and intermediate board exams for Lahore, Kasur, Sheikhupura, and Nankana Sahib districts.\n\n> 💡 **ALL PAKISTAN RESULT TOOL**: \n> You can check results for all 25 Pakistani BISE boards on our [All Pakistan Board Result Checker](/education/bise-result-check-2026).\n\n### 📅 Expected 2026 Examination & Result Announcement Timetable\n*Official schedule based on Punjab Boards Committee of Chairmen (PBCC) and Federal Board (FBISE) annual academic calendars:*\n\n| Examination Class | Exam Session | Expected Result Announcement | Official Verification Mode |\n| :--- | :--- | :--- | :--- |\n| **Matric 10th Class (Annual 2026)** | March 2026 | **July 2026** (Expected) | Board Portal Online / SMS Service |\n| **Matric 9th Class (Annual 2026)** | March – April 2026 | **August 2026** (Expected) | Board Portal Online / SMS Service |\n| **Intermediate 12th Class (2nd Year)** | April – May 2026 | **September 2026** (Expected) | Board Portal Online / SMS Service |\n| **Intermediate 11th Class (1st Year)** | May – June 2026 | **October 2026** (Expected) | Board Portal Online / SMS Service |\n\n> ⚠️ *Note: Official result dates are formally notified via Board Chairman press releases 48–72 hours prior to online gazette publication. Timelines listed above reflect official annual estimates.*",
-    "contentUr": "لاہور بورڈ سالانہ امتحانات کے نتائج اپنی آفیشل ویب سائٹ پر جاری کرتا ہے۔",
-    "relatedSlugs": [
-      "/education/bise-result-check-2026",
-      "/education/punjab-university-admission-2026",
-      "/education/nust-admission-process",
-      "/education/cm-punjab-tabeer-program-2026",
-      "/education/mdcat-result-medical-college-merit-admission-2026",
-      "/education/hec-degree-attestation-process"
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Prepare Verified Supporting Documents",
-        "titleUr": "ضروری دستاویزات کی تیاری",
-        "detailEn": "Gather your original CNIC/Smart Card, active phone number, and recent verified municipal/utility documents.",
-        "detailUr": "شناختی کارڈ اور ضروری سرکاری دستاویزات تیار کریں۔"
-      },
-      {
-        "stepNumber": 2,
-        "titleEn": "Submit Application Online or at Facilitation Center",
-        "titleUr": "آن لائن پورٹل یا کاؤنٹر پر اندراج",
-        "detailEn": "Access the designated official government portal or obtain a token at the nearest authorized facilitation center.",
-        "detailUr": "ویب سائٹ پر اپلائی کریں یا قریبی خدمت مرکز تشریف لے جائیں۔"
-      },
-      {
-        "stepNumber": 3,
-        "titleEn": "Pay Prescribed Fee & Receive Tracking Confirmation",
-        "titleUr": "فیس ادائیگی اور ٹریکنگ نمبر حاصل کریں",
-        "detailEn": "Pay the statutory government fee via 1Link, mobile banking, or bank counter and track the status via SMS/portal.",
-        "detailUr": "سرکاری فیس جمع کروا کر ایس ایم ایس سے سٹیٹس چیک کریں۔"
-      }
-    ],
-    "feeStructure": [
-      {
-        "serviceEn": "Standard Public Processing",
-        "serviceUr": "معیاری پروسیسنگ",
-        "normal": "Standard Govt Rates",
-        "urgent": "Fast-Track Available",
-        "executive": "VIP Facilitation",
-        "validity": "Official Validity"
-      },
-      {
-        "serviceEn": "Online Portal Status Verification",
-        "serviceUr": "آن لائن سٹیٹس چیک",
-        "normal": "100% FREE",
-        "urgent": "Instant Digital Check",
-        "executive": "Live System Sync",
-        "validity": "Live"
-      }
-    ]
-  },
-  "bise-result-check-2026": {
-    "slug": "bise-result-check-2026",
-    "fullPath": "/education/bise-result-check-2026",
-    "categoryId": "education",
-    "titleEn": "All Pakistan BISE Board Results 2026: Check Matric & Inter Gazette Online",
-    "titleUr": "پاکستان تمام تعلیمی بورڈز رزلٹ 2026: میٹرک و انٹر آن لائن رزلٹ چیک کریں",
-    "metaDescriptionEn": "Unified result checker tool for all 25+ BISE educational boards in Pakistan. Check 9th, 10th (Matric), 11th, and 12th (Inter) annual exam results 2026 for Punjab, Sindh, KPK, Federal, and AJK.",
-    "metaDescriptionUr": "پاکستان کے تمام 25 تعلیمی بورڈز کا آن لائن رزلٹ پورٹل 2026۔ پنجاب، سندھ، کے پی کے، فیڈرل اور کے پی کے بورڈز کے میٹرک و انٹر رزلٹ رول نمبر یا ایس ایم ایس سے چیک کریں۔",
-    "directAnswerEn": "To check your 2026 annual board exam results for any BISE board in Pakistan, select your province and board in our Unified Result Checker above, enter your 6-digit Roll Number, and click 'Check Result on Official Board'. You will be redirected directly to your board's official gazette server safely.",
-    "directAnswerUr": "پاکستان کے کسی بھی تعلیمی بورڈ کا رزلٹ دیکھنے کے لیے اوپر دیے گئے پورٹل میں اپنا صوبہ، بورڈ اور رول نمبر منتخب کریں۔ رزلٹ براہِ راست آفیشل ویب سائٹ سے فوری کھل جائے گا۔",
-    "lastVerified": "September 9, 2026",
-    "officialSource": {
-      "name": "Inter Board Coordination Commission (IBCC)",
-      "url": "https://ibcc.edu.pk/"
-    },
-    "author": {
-      "name": "Editorial Team",
-      "role": "Education & Examination Board Desk"
-    },
-    "faqs": [
-      {
-        "questionEn": "How can I check BISE results online by roll number?",
-        "questionUr": "بورڈ رزلٹ آن لائن رول نمبر سے کیسے چیک کریں؟",
-        "answerEn": "Select your Province and BISE Board in our interactive tool above, type your Roll Number, and click 'Check Result'. Our redirect assistant will launch your official board's gazette portal in a new tab with zero delay.",
-        "answerUr": "اوپر موجود پورٹل میں اپنا صوبہ اور بورڈ منتخب کریں، رول نمبر لکھیں اور 'آن لائن رزلٹ' پر کلک کریں۔"
-      },
-      {
-        "questionEn": "What are the SMS codes for checking BISE board results in Pakistan?",
-        "questionUr": "پاکستان میں تعلیمی بورڈز کا رزلٹ ایس ایم ایس سے چیک کرنے کا طریقہ اور کوڈز کیا ہیں؟",
-        "answerEn": "Send your Roll Number to the official code: BISE Lahore (800291), BISE Rawalpindi (800296), BISE Multan (800293), BISE Faisalabad (800299), BISE Gujranwala (800299), BISE Sargodha (800290), BISE Bahawalpur (800298), BISE D.G. Khan (800295), BISE Sahiwal (800292), Sindh Boards (8583), KPK Boards (8333 / 9818), Federal Board (5050).",
-        "answerUr": "لاہور بورڈ 800291، راولپنڈی 800296، ملتان 800293، فیصل آباد 800299، سندھ بورڈز 8583، اور فیڈرل بورڈ 5050 پر ایس ایم ایس کے ذریعے رزلٹ چیک کیا جا سکتا ہے۔"
-      },
-      {
-        "questionEn": "How to apply for paper rechecking if my marks seem incorrect?",
-        "questionUr": "نمبرز کم آنے کی صورت میں پیپر ری چیکنگ کا طریقہ کیا ہے؟",
-        "answerEn": "Apply for rechecking on your board's official website within 15 days of result declaration. Rechecking involves re-counting marks, verifying un-marked answers, and ensuring proper tabulation.",
-        "answerUr": "رزلٹ کے اعلان کے 15 دن کے اندر آفیشل بورڈ پورٹل پر آن لائن ری چیکنگ کی درخواست جمع کروائیں۔"
-      },
-      {
-        "questionEn": "What should I do if I forgot or lost my board Roll Number?",
-        "questionUr": "رول نمبر بھول جانے کی صورت میں نام یا گزٹ سے رزلٹ کیسے دیکھیں؟",
-        "answerEn": "You can download the full PDF Official Gazette published on your board's website on result day and search for your school name or student candidate name.",
-        "answerUr": "امتحان کے دن آفیشل ویب سائٹ سے بورڈ کا مکمل پی ڈی ایف گزٹ ڈاؤن لوڈ کر کے اپنے نام سے تلاش کریں۔"
-      }
-    ],
-    "contentEn": "Every academic year, over 4 million students across Pakistan sit for secondary (Matric Part 1 & Part 2 / Class 9th & 10th) and higher secondary (Intermediate Part 1 & Part 2 / Class 11th & 12th) examinations conducted by the 25 primary Boards of Intermediate and Secondary Education (BISE).\n\nNavigating multiple outdated government servers during result day can be frustrating due to heavy server traffic. Our All-Pakistan BISE Result Assistant eliminates server congestion by connecting you directly to verified gazette endpoints for every province.\n\n---\n\n## All Pakistan BISE Education Board Results Portal 2026\n\nPakistan's examination system is organized provincially, supervised by the Inter Board Coordination Commission (IBCC). Each board manages affiliated public and private schools and colleges in its assigned administrative districts.\n\n### 1. BISE Lahore Result 2026 (9th, 10th & Inter)\nBISE Lahore is Punjab's largest educational board, serving students across Lahore, Kasur, Sheikhupura, and Nankana Sahib. The Matric annual result is traditionally declared in July/August, followed by the Intermediate (FSc Pre-Engineering, Pre-Medical, ICS, FA, and Commerce) results in September. Students can check their result at result.biselahore.com or by texting their 6-digit Roll Number to 800291.\n\n### 2. BISE Karachi Result 2026 (BSEK & BIEK)\nIn Karachi, secondary education is split into two specialized boards:\n- BSEK Karachi: Manages SSC Part 1 (Class 9th) and SSC Part 2 (Class 10th) exams. Results are published on bsek.edu.pk.\n- BIEK Karachi: Manages HSSC Part 1 (Class 11th) and HSSC Part 2 (Class 12th) exams across Science, General Science, Commerce, and Humanities. Results are hosted at biek.edu.pk.\n- Both Karachi boards support SMS verification via code 8583.\n\n### 3. BISE Multan Result 2026\nBISE Multan covers districts including Multan, Khanewal, Vehari, and Lodhran. Results for SSC and HSSC annual exams are accessible on bisemultan.edu.pk. Candidates can also verify marks by sending an SMS to 800293.\n\n### 4. BISE Rawalpindi Result 2026\nBISE Rawalpindi caters to Rawalpindi, Attock, Chakwal, and Jhelum districts. Candidates can query their marks card on biserawalpindi.edu.pk or text their roll number to 800296.\n\n### 5. BISE Faisalabad Result 2026\nBISE Faisalabad manages exams for Faisalabad, Jhang, Toba Tek Singh, and Chiniot. Official result lookup is hosted at bisefsd.edu.pk with SMS verification on 800299.\n\n### 6. BISE Peshawar Result 2026\nBISE Peshawar is Khyber Pakhtunkhwa's flagship education board, presiding over Peshawar, Charsadda, and Chitral. Results are released on bisep.edu.pk and via SMS code 8333.\n\n### 7. Federal Board Result 2026 (FBISE Islamabad)\nThe Federal Board of Intermediate and Secondary Education (FBISE) conducts exams for cantonment schools, overseas Pakistani institutions, and federal territory schools across Pakistan and international missions. FBISE offers direct roll number search and e-marksheets at fbise.edu.pk and SMS alerts on 5050.\n\n---\n\n## 9th & 10th Class Gazette Results 2026 Across Pakistan\n\nWhether you are checking SSC Part 1 (9th Class) or SSC Part 2 (10th Class Matric), board results follow strict evaluation procedures. Position holders are announced one day prior to public portal releases at official press ceremonies.\n\n---\n\n## How Paper Rechecking & Recounting Works\n\nIf your declared marks differ significantly from your expectation, every BISE board provides a formal Rechecking & Recounting Facility:\n1. Application Window: Must be submitted within 15 days of official result declaration.\n2. Scope of Rechecking: Under BISE regulations, rechecking covers recounting of total marks, verifying that all answer booklet pages are marked, and ensuring correct transfer of marks from answer sheets to the result ledger.\n3. Fee Structure: Nominal per-subject rechecking fee (typically PKR 1,000 to PKR 1,500 per paper) payable via bank challan.\n\n---\n\n> 🛡️ INDEPENDENT PLATFORM DISCLAIMER\n> Pakistan Info Hub is a free, independent civic information portal. We are not affiliated with any BISE board or the Ministry of Federal Education. All roll numbers are processed client-side without storing personal candidate data.\n\n### 📅 Expected 2026 Examination & Result Announcement Timetable\n*Official schedule based on Punjab Boards Committee of Chairmen (PBCC) and Federal Board (FBISE) annual academic calendars:*\n\n| Examination Class | Exam Session | Expected Result Announcement | Official Verification Mode |\n| :--- | :--- | :--- | :--- |\n| **Matric 10th Class (Annual 2026)** | March 2026 | **July 2026** (Expected) | Board Portal Online / SMS Service |\n| **Matric 9th Class (Annual 2026)** | March – April 2026 | **August 2026** (Expected) | Board Portal Online / SMS Service |\n| **Intermediate 12th Class (2nd Year)** | April – May 2026 | **September 2026** (Expected) | Board Portal Online / SMS Service |\n| **Intermediate 11th Class (1st Year)** | May – June 2026 | **October 2026** (Expected) | Board Portal Online / SMS Service |\n\n> ⚠️ *Note: Official result dates are formally notified via Board Chairman press releases 48–72 hours prior to online gazette publication. Timelines listed above reflect official annual estimates.*",
-    "contentUr": "پاکستان میں ہر سال 40 لاکھ سے زائد طلباء میٹرک (نویں و دسویں) اور انٹر میڈیٹ (گیارہویں و بارہویں) کے سالانہ امتحانات میں شرکت کرتے ہیں۔\n\nرزلٹ والے دن آفیشل سرورز پر شدید ٹریفک کی وجہ سے سائٹ ڈاؤن ہو جاتی ہے۔ ہمارے اس پورٹل کے ذریعے آپ بغیر کسی تاخیر کے اپنے بورڈ کی آفیشل رزلٹ ویب سائٹ تک رسائی حاصل کر سکتے ہیں۔\n\n---\n\n## تمام پاکستانی تعلیمی بورڈز کا رزلٹ پورٹل 2026\n\n### 1. بی آئی ایس ای لاہور رزلٹ 2026\nلاہور بورڈ پنجاب کا سب سے بڑا تعلیمی ادارہ ہے۔ رزلٹ biselahore.com پر دیکھ سکتے ہیں یا 800291 پر ایس ایم ایس کر سکتے ہیں۔\n\n### 2. کراچی میٹرک و انٹر بورڈ رزلٹ\nکراچی میں نویں اور دسویں کا رزلٹ BSEK (bsek.edu.pk) پر جبکہ انٹر کا رزلٹ BIEK (biek.edu.pk) پر جاری ہوتا ہے۔ ایس ایم ایس کوڈ 8583 ہے۔\n\n### 3. ملتان، راولپنڈی، فیصل آباد اور پشاور بورڈز\nان تمام بورڈز کے رزلٹ آفیشل لنکس اور ایس ایم ایس کوڈز پورٹل پر موجود ہیں۔",
-    "relatedSlugs": [
-      "/education/bise-lahore-result-2026",
-      "/education/punjab-university-admission-2026",
-      "/education/css-preparation-books",
-      "/education/mdcat-result-medical-college-merit-admission-2026",
-      "/education/hec-degree-attestation-process",
-      "/education/bise-paper-rechecking-procedure"
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Prepare Verified Supporting Documents",
-        "titleUr": "ضروری دستاویزات کی تیاری",
-        "detailEn": "Gather your original CNIC/Smart Card, active phone number, and recent verified municipal/utility documents.",
-        "detailUr": "شناختی کارڈ اور ضروری سرکاری دستاویزات تیار کریں۔"
-      },
-      {
-        "stepNumber": 2,
-        "titleEn": "Submit Application Online or at Facilitation Center",
-        "titleUr": "آن لائن پورٹل یا کاؤنٹر پر اندراج",
-        "detailEn": "Access the designated official government portal or obtain a token at the nearest authorized facilitation center.",
-        "detailUr": "ویب سائٹ پر اپلائی کریں یا قریبی خدمت مرکز تشریف لے جائیں۔"
-      },
-      {
-        "stepNumber": 3,
-        "titleEn": "Pay Prescribed Fee & Receive Tracking Confirmation",
-        "titleUr": "فیس ادائیگی اور ٹریکنگ نمبر حاصل کریں",
-        "detailEn": "Pay the statutory government fee via 1Link, mobile banking, or bank counter and track the status via SMS/portal.",
-        "detailUr": "سرکاری فیس جمع کروا کر ایس ایم ایس سے سٹیٹس چیک کریں۔"
-      }
-    ],
-    "feeStructure": [
-      {
-        "serviceEn": "Standard Public Processing",
-        "serviceUr": "معیاری پروسیسنگ",
-        "normal": "Standard Govt Rates",
-        "urgent": "Fast-Track Available",
-        "executive": "VIP Facilitation",
-        "validity": "Official Validity"
-      },
-      {
-        "serviceEn": "Online Portal Status Verification",
-        "serviceUr": "آن لائن سٹیٹس چیک",
-        "normal": "100% FREE",
-        "urgent": "Instant Digital Check",
-        "executive": "Live System Sync",
-        "validity": "Live"
-      }
-    ]
-  },
   "punjab-university-admission-2026": {
     "slug": "punjab-university-admission-2026",
     "fullPath": "/education/punjab-university-admission-2026",
@@ -4715,7 +4527,7 @@ export const ARTICLES: Record<string, Article> = {
     "contentUr": "پنجاب یونیورسٹی کے تمام شعبہ جات کے داخلہ فارم اور میرٹ کی تفصیل۔",
     "relatedSlugs": [
       "/education/hec-scholarship-pakistan",
-      "/education/bise-lahore-result-2026",
+      "/education/bise-lahore-result",
       "/education/nust-admission-process",
       "/education/hec-degree-attestation-process",
       "/education/bise-paper-rechecking-procedure"
@@ -4806,7 +4618,7 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/education/punjab-university-admission-2026",
       "/education/nust-admission-process",
-      "/education/9th-class-result-2026-rawalpindi-board",
+      "/education/bise-rawalpindi-result",
       "/education/bise-paper-rechecking-procedure"
     ],
     "steps": [
@@ -4893,9 +4705,9 @@ export const ARTICLES: Record<string, Article> = {
     "contentEn": "Step-by-step guidance for cracking NET (NUST Entry Test) for Software Engineering, BBA, and Biotech programs.",
     "contentUr": "نسٹ اسلام آباد کیمپس کے مختلف پروگرامز میں داخلہ حاصل کرنے کا مکمل فارمولا۔",
     "relatedSlugs": [
-      "/education/bise-lahore-result-2026",
+      "/education/bise-lahore-result",
       "/education/hec-scholarship-pakistan",
-      "/education/9th-class-result-2026-faisalabad-board"
+      "/education/bise-faisalabad-result"
     ],
     "steps": [
       {
@@ -15510,7 +15322,7 @@ export const ARTICLES: Record<string, Article> = {
     "contentEn": "Detailed reference on the IBCC 40% passing marks policy, phased rollout schedule, and the new 10-point grading system for Pakistani boards.",
     "contentUr": "آئی بی سی سی کی 40 فیصد پاسنگ مارکس پالیسی، مرحلہ وار نفاذ کا شیڈول اور پاکستانی بورڈز کے نئے گریڈنگ نظام کی مکمل تفصیل۔",
     "relatedSlugs": [
-      "/education/bise-result-checker-2026",
+      "/education/bise-result-check",
       "/jobs/roll-number-slip-checker-2026",
       "/jobs/nts-result-scorecard-checker-2026"
     ]
@@ -16169,53 +15981,6 @@ export const ARTICLES: Record<string, Article> = {
       "/certificates/domicile-certificate-apply-online"
     ]
   },
-  "bise-result-checker-2026": {
-    "slug": "bise-result-checker-2026",
-    "fullPath": "/education/bise-result-checker-2026",
-    "categoryId": "education",
-    "titleEn": "BISE Board Result Checker 2026 – Check Matric & Intermediate Results Online",
-    "titleUr": "تمام تعلیمی بورڈز رزلٹ چیکر 2026: میٹرک اور انٹرمیڈیٹ رزلٹ بذریعہ رول نمبر",
-    "metaDescriptionEn": "Check annual and supplementary exam results for all 30+ educational boards in Pakistan (Punjab, Sindh, KPK, Balochistan, AJK, FBISE). Search by roll number, name, or SMS.",
-    "metaDescriptionUr": "پاکستان کے تمام تعلیمی بورڈز (لاہور، کراچی، پشاور، فیڈرل بورڈ) کے میٹرک اور انٹرمیڈیٹ رزلٹ آن لائن چیک کریں۔",
-    "directAnswerEn": "Select your educational board (e.g., Lahore, Federal FBISE, Karachi, Peshawar), enter your roll number, and choose your class (9th, 10th, 11th, 12th) to view your official computerized marksheet instantly.",
-    "directAnswerUr": "اپنا متعلقہ تعلیمی بورڈ اور کلاس منتخب کریں اور رول نمبر درج کر کے مکمل رزلٹ کارڈ حاصل کریں۔",
-    "lastVerified": "September 9, 2026",
-    "officialSource": {
-      "name": "Inter Board Coordination Commission (IBCC)",
-      "url": "https://www.ibcc.edu.pk/"
-    },
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Select Board and Class",
-        "titleUr": "بورڈ اور کلاس منتخب کریں",
-        "detailEn": "Choose from Punjab, Sindh, KPK, Balochistan, AJK, or Federal Board.",
-        "detailUr": "اپنا تعلیمی بورڈ اور 9ویں، 10ویں، 11ویں یا 12ویں کلاس منتخب کریں۔"
-      },
-      {
-        "stepNumber": 2,
-        "titleEn": "Enter Roll Number",
-        "titleUr": "رول نمبر درج کریں",
-        "detailEn": "Type your examination roll number to display subject-wise marks and grades.",
-        "detailUr": "امتحانی رول نمبر لکھ کر مضامین کے نمبر اور گریڈز دیکھیں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "How do I check my BISE result by SMS?",
-        "questionUr": "ایس ایم ایس کے ذریعے بورڈ رزلٹ کیسے معلوم کریں؟",
-        "answerEn": "Send your roll number to your specific board SMS code (e.g., 800291 for Lahore, 5050 for FBISE).",
-        "answerUr": "اپنا رول نمبر متعلقہ بورڈ کے کوڈ (لاہور 800291، فیڈرل 5050) پر بھیجیں۔"
-      }
-    ],
-    "contentEn": "Unified multi-board examination result lookup tool for Matriculation and Intermediate students across Pakistan.",
-    "contentUr": "پاکستان کے تمام بورڈز کے نتائج اور مارکس شیٹ کی آن لائن دستیابی کی سہولت۔",
-    "relatedSlugs": [
-      "/education/bise-lahore-result-2026",
-      "/education/matric-40-percent-passing-marks-rule-2026",
-      "/education/university-merit-list-checker-2026"
-    ]
-  },
   "university-merit-list-checker-2026": {
     "slug": "university-merit-list-checker-2026",
     "fullPath": "/education/university-merit-list-checker-2026",
@@ -16258,7 +16023,7 @@ export const ARTICLES: Record<string, Article> = {
     "contentEn": "Comprehensive university admission merit list lookup and aggregate calculator for Pakistani students.",
     "contentUr": "پاکستانی جامعات کی میرٹ لسٹوں، داخلہ کٹ آف اور فیس سٹرکچر کی مکمل معلوماتی گائیڈ۔",
     "relatedSlugs": [
-      "/education/bise-result-checker-2026",
+      "/education/bise-result-check",
       "/education/hec-scholarship-status-2026",
       "/jobs/nts-result-scorecard-checker-2026"
     ]
@@ -16306,7 +16071,7 @@ export const ARTICLES: Record<string, Article> = {
     "contentUr": "ہائر ایجوکیشن کمیشن پاکستان کے تمام وظائف اور تعلیمی گرانٹس کی رہنمائی۔",
     "relatedSlugs": [
       "/education/university-merit-list-checker-2026",
-      "/education/bise-result-checker-2026",
+      "/education/bise-result-check",
       "/welfare/pmt-score-explained-bisp-eligibility-2026"
     ]
   },
@@ -16800,7 +16565,7 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/education/university-merit-list-checker-2026",
       "/education/university-entry-test-guide-nust-fast-comsats-2026",
-      "/education/bise-lahore-result-2026"
+      "/education/bise-lahore-result"
     ]
   },
   "bisp-kafaalat-vs-nashonuma-vs-taleemi-wazaif-explained-2026": {
@@ -19573,7 +19338,7 @@ export const ARTICLES: Record<string, Article> = {
     "contentUr": "میڈیکل اور ڈینٹل کالجز میں داخلے کے لیے پی ایم ڈی سی ایگریگیٹ فارمولا، صوبائی پورٹلز اور میرٹ لسٹ کے طریقہ کار کی مکمل رہنمائی۔",
     "relatedSlugs": [
       "/education/university-entry-test-guide-nust-fast-comsats-2026",
-      "/education/bise-result-checker-2026",
+      "/education/bise-result-check",
       "/education/hec-scholarship-pakistan"
     ]
   }

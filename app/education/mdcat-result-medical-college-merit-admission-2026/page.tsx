@@ -826,7 +826,7 @@ export default function MdcatResultMeritAdmissionPage() {
               </Link>
 
               <Link
-                href="/education/bise-result-checker-2026"
+                href="/education/bise-result-check"
                 className="p-4 rounded-xl bg-slate-800/80 hover:bg-slate-800 border border-slate-700 transition flex items-center justify-between group"
               >
                 <div>

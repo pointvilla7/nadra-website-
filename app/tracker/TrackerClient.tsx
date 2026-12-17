@@ -171,8 +171,8 @@ export default function UnifiedTrackerPage() {
       descEn: 'Search 9th, 10th (Matric), 11th, and 12th (Inter) annual exam results across all 25+ Pakistan boards.',
       descUr: 'پاکستان کے تمام 25 سے زائد تعلیمی بورڈز کے میٹرک اور انٹر کے نتائج اور گزٹ دیکھیں۔',
       descRoman: 'Pakistan ke tamaam 25+ educational boards ke Matric aur Inter results aur gazette check karein.',
-      internalLink: '/education/bise-result-check-2026',
-      externalLink: '/education/bise-result-check-2026',
+      internalLink: '/education/bise-result-check',
+      externalLink: '/education/bise-result-check',
     },
     {
       id: 'traffic',

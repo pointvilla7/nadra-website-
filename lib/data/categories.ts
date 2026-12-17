@@ -169,107 +169,107 @@ export const CATEGORIES: Category[] = [
       {
         "en": "9th Class Result 2026 Lahore Board",
         "ur": "لاہور بورڈ نہم کلاس رزلٹ 2026",
-        "slug": "/education/9th-class-result-2026-lahore-board"
+        "slug": "/education/bise-lahore-result"
       },
       {
         "en": "9th Class Result 2026 Faisalabad Board",
         "ur": "فیصل آباد بورڈ نہم کلاس رزلٹ 2026",
-        "slug": "/education/9th-class-result-2026-faisalabad-board"
+        "slug": "/education/bise-faisalabad-result"
       },
       {
         "en": "9th Class Result 2026 Rawalpindi Board",
         "ur": "راولپنڈی بورڈ نہم کلاس رزلٹ 2026",
-        "slug": "/education/9th-class-result-2026-rawalpindi-board"
+        "slug": "/education/bise-rawalpindi-result"
       },
       {
         "en": "9th Class Result 2026 Sargodha Board",
         "ur": "سرگودھا بورڈ نہم کلاس رزلٹ 2026",
-        "slug": "/education/9th-class-result-2026-sargodha-board"
+        "slug": "/education/bise-sargodha-result"
       },
       {
         "en": "9th Class Result 2026 Gujranwala Board",
         "ur": "گوجرانوالہ بورڈ نہم کلاس رزلٹ 2026",
-        "slug": "/education/9th-class-result-2026-gujranwala-board"
+        "slug": "/education/bise-result-check"
       },
       {
         "en": "9th Class Result 2026 Multan Board",
         "ur": "ملتان بورڈ نہم کلاس رزلٹ 2026",
-        "slug": "/education/9th-class-result-2026-multan-board"
+        "slug": "/education/bise-multan-result"
       },
       {
         "en": "9th Class Result 2026 Sahiwal Board",
         "ur": "ساہیوال بورڈ نہم کلاس رزلٹ 2026",
-        "slug": "/education/9th-class-result-2026-sahiwal-board"
+        "slug": "/education/bise-sahiwal-result"
       },
       {
         "en": "9th Class Result 2026 Bahawalpur Board",
         "ur": "بہاولپور بورڈ نہم کلاس رزلٹ 2026",
-        "slug": "/education/9th-class-result-2026-bahawalpur-board"
+        "slug": "/education/bise-result-check"
       },
       {
         "en": "9th Class Result 2026 Federal Board",
         "ur": "فیڈرل بورڈ نہم کلاس رزلٹ 2026",
-        "slug": "/education/9th-class-result-2026-federal-board"
+        "slug": "/education/fbise-federal-board-result"
       },
       {
         "en": "9th Class Result 2026 AJK Mirpur Board",
         "ur": "آزاد کشمیر میرپور بورڈ نہم رزلٹ 2026",
-        "slug": "/education/9th-class-result-2026-ajk-mirpur-board"
+        "slug": "/education/bise-result-check"
       },
       {
         "en": "9th Class Result 2026 Peshawar Board",
         "ur": "پشاور بورڈ نہم کلاس رزلٹ 2026",
-        "slug": "/education/9th-class-result-2026-peshawar-board"
+        "slug": "/education/bise-peshawar-result"
       },
       {
         "en": "9th Class Result 2026 Abbottabad Board",
         "ur": "ایبٹ آباد بورڈ نہم کلاس رزلٹ 2026",
-        "slug": "/education/9th-class-result-2026-abbottabad-board"
+        "slug": "/education/bise-abbottabad-result"
       },
       {
         "en": "9th Class Result 2026 Kohat & Bannu Board",
         "ur": "کوہاٹ و بنوں بورڈ نہم رزلٹ 2026",
-        "slug": "/education/9th-class-result-2026-kohat-bannu-board"
+        "slug": "/education/bise-result-check"
       },
       {
         "en": "9th Class Result 2026 Malakand Board",
         "ur": "مالاکنڈ بورڈ نہم کلاس رزلٹ 2026",
-        "slug": "/education/9th-class-result-2026-malakand-board"
+        "slug": "/education/bise-result-check"
       },
       {
         "en": "9th Class Result 2026 D.I. Khan Board",
         "ur": "ڈی آئی خان بورڈ نہم رزلٹ 2026",
-        "slug": "/education/9th-class-result-2026-dikhan-board"
+        "slug": "/education/bise-dikhan-result"
       },
       {
         "en": "9th Class Result 2026 Sindh All Boards",
         "ur": "سندھ بورڈز نہم کلاس رزلٹ 2026",
-        "slug": "/education/9th-class-result-2026-sindh-board-general"
+        "slug": "/education/bise-result-check"
       },
       {
         "en": "9th Class Result 2026 Hyderabad Board",
         "ur": "حیدرآباد بورڈ نہم کلاس رزلٹ 2026",
-        "slug": "/education/9th-class-result-2026-hyderabad-board"
+        "slug": "/education/bise-hyderabad-result"
       },
       {
         "en": "9th Class Result 2026 Sukkur Board",
         "ur": "سکھر بورڈ نہم کلاس رزلٹ 2026",
-        "slug": "/education/9th-class-result-2026-sukkur-board"
+        "slug": "/education/bise-result-check"
       },
       {
         "en": "9th Class Result 2026 Larkana Board",
         "ur": "لاڑکانہ بورڈ نہم کلاس رزلٹ 2026",
-        "slug": "/education/9th-class-result-2026-larkana-board"
+        "slug": "/education/bise-result-check"
       },
       {
         "en": "9th Class Result 2026 Quetta Board (Hamara Quetta)",
         "ur": "کوئٹہ بورڈ نہم رزلٹ 2026 (ہمارا کوئٹہ)",
-        "slug": "/education/9th-class-result-2026-quetta-board"
+        "slug": "/education/bbise-quetta-result"
       },
       {
         "en": "BISE Result Checker 2026 (All Boards)",
         "ur": "تمام بورڈز رزلٹ چیکر 2026",
-        "slug": "/education/bise-result-checker-2026"
+        "slug": "/education/bise-result-check"
       },
       {
         "en": "Matric 40% Passing Marks 2026",

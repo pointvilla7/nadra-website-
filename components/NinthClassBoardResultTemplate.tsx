@@ -85,7 +85,7 @@ export const NinthClassBoardResultTemplate: React.FC<NinthClassBoardResultTempla
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pakistaninfohub.com' },
           { '@type': 'ListItem', position: 2, name: 'Education', item: 'https://www.pakistaninfohub.com/education' },
-          { '@type': 'ListItem', position: 3, name: 'BISE Result Checker 2026', item: 'https://www.pakistaninfohub.com/education/bise-result-checker-2026' },
+          { '@type': 'ListItem', position: 3, name: 'BISE Result Checker 2026', item: 'https://www.pakistaninfohub.com/education/bise-result-check' },
           { '@type': 'ListItem', position: 4, name: `${board.nameEn} 9th Class Result 2026`, item: `https://www.pakistaninfohub.com/education/${board.slug}` },
         ],
       },
@@ -688,7 +688,7 @@ export const NinthClassBoardResultTemplate: React.FC<NinthClassBoardResultTempla
               Check 9th Class Result for Other Boards
             </h2>
             <Link
-              href="/education/bise-result-checker-2026"
+              href="/education/bise-result-check"
               className="text-xs font-bold text-doc-seal dark:text-amber-400 hover:underline font-mono"
             >
               All Boards Unified Checker &rarr;
