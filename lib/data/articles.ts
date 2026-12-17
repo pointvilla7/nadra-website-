@@ -147,7 +147,8 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/nadra/family-registration-certificate",
       "/nadra/succession-certificate-online",
-      "/nadra/pak-id-biometric-verification-fix"
+      "/nadra/pak-id-biometric-verification-fix",
+      "/nadra/executive-center-timings-fees"
     ]
   },
   "succession-certificate-online": {
@@ -232,7 +233,8 @@ export const ARTICLES: Record<string, Article> = {
     "contentUr": "عدالتی چکروں کے بغیر نادرا سے وراثت نامہ حاصل کرنے کی مکمل معلوماتی گائیڈ۔",
     "relatedSlugs": [
       "/nadra/death-cancellation-certificate",
-      "/nadra/family-registration-certificate"
+      "/nadra/family-registration-certificate",
+      "/nadra/executive-center-timings-fees"
     ]
   },
   "cnic-name-address-modification": {
@@ -311,7 +313,10 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/nadra/cnic-kaise-banaye",
       "/nadra/card-renewal-online",
-      "/nadra/nadra-tracking-id-check-online-2026"
+      "/nadra/nadra-tracking-id-check-online-2026",
+      "/nadra/executive-center-timings-fees",
+      "/nadra/succession-certificate-online",
+      "/nadra/nadra-jobs-careers-how-to-apply-2026"
     ]
   },
   "executive-center-timings-fees": {
@@ -376,7 +381,10 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/nadra/nadra-card-fee",
       "/nadra/cnic-kaise-banaye",
-      "/nadra/nicop-apply-online"
+      "/nadra/nicop-apply-online",
+      "/nadra/succession-certificate-online",
+      "/nadra/nadra-jobs-careers-how-to-apply-2026",
+      "/nadra/nims-vaccination-certificate-nadra-2026"
     ]
   },
   "pak-id-biometric-verification-fix": {
@@ -441,7 +449,11 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/nadra/card-renewal-online",
       "/nadra/nicop-apply-online",
-      "/nadra/b-form-kaise-banaye"
+      "/nadra/b-form-kaise-banaye",
+      "/nadra/succession-certificate-online",
+      "/nadra/nadra-jobs-careers-how-to-apply-2026",
+      "/nadra/nims-vaccination-certificate-nadra-2026",
+      "/nadra/cnic-vs-nicop-vs-poc-comparison"
     ]
   },
   "executive-fast-track-passport": {
@@ -514,7 +526,8 @@ export const ARTICLES: Record<string, Article> = {
       "/passport/fee-2026",
       "/passport/urgent-passport-fee-and-time-in-pakistan-2026",
       "/passport/fee-calculator",
-      "/passport/online-apply"
+      "/passport/online-apply",
+      "/passport/office-contact-directory"
     ]
   },
   "lost-passport-application-fee": {
@@ -593,7 +606,9 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/passport/lost-passport-abroad-reissuance-process-2026",
       "/passport/fee-2026",
-      "/passport/renewal-documents"
+      "/passport/renewal-documents",
+      "/passport/office-contact-directory",
+      "/passport/passport-delay-complaint-helpline"
     ]
   },
   "child-minor-passport-guide": {
@@ -665,7 +680,10 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/passport/fee-2026",
       "/passport/fee-calculator",
-      "/passport/renewal-documents"
+      "/passport/renewal-documents",
+      "/passport/office-contact-directory",
+      "/passport/passport-delay-complaint-helpline",
+      "/passport/executive-fast-track-passport"
     ]
   },
   "overseas-pakistani-passport-renewal": {
@@ -731,7 +749,10 @@ export const ARTICLES: Record<string, Article> = {
       "/overseas/overseas-nadra-passport-services-pak-id-online",
       "/passport/online-apply",
       "/nadra/nicop-apply-online",
-      "/passport/tracking-status"
+      "/passport/tracking-status",
+      "/passport/passport-delay-complaint-helpline",
+      "/passport/executive-fast-track-passport",
+      "/passport/child-minor-passport-guide"
     ]
   },
   "passport-delay-complaint-helpline": {
@@ -796,7 +817,9 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/passport/tracking-status",
       "/passport/office-contact-directory",
-      "/passport/child-minor-passport-guide"
+      "/passport/child-minor-passport-guide",
+      "/passport/executive-fast-track-passport",
+      "/passport/lost-passport-application-fee"
     ]
   },
   "iesco-bill-check-online": {
@@ -914,7 +937,8 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/bills/lesco-bill-check-online",
       "/bills/wapda-bill-complaint-number",
-      "/bills/pesco-bill-check-online"
+      "/bills/pesco-bill-check-online",
+      "/bills/winter-gas-load-shedding-schedule-sngpl-ssgc-2026-27"
     ]
   },
   "fesco-bill-check-online": {
@@ -1027,7 +1051,9 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/bills/lesco-bill-check-online",
       "/bills/gepco-bill-check-online",
-      "/bills/sui-gas-bill-check-online"
+      "/bills/sui-gas-bill-check-online",
+      "/bills/winter-gas-load-shedding-schedule-sngpl-ssgc-2026-27",
+      "/bills/electricity-bill-installment-guide"
     ]
   },
   "mepco-bill-check-online": {
@@ -1137,7 +1163,10 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/bills/lesco-bill-check-online",
       "/bills/wapda-bill-complaint-number",
-      "/bills/fesco-bill-check-online"
+      "/bills/fesco-bill-check-online",
+      "/bills/winter-gas-load-shedding-schedule-sngpl-ssgc-2026-27",
+      "/bills/electricity-bill-installment-guide",
+      "/bills/wasa-sahiwal-bill-check-online"
     ]
   },
   "ssgc-duplicate-bill-check": {
@@ -1233,7 +1262,10 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/bills/sui-gas-bill-check-online",
       "/bills/wapda-bill-complaint-number",
-      "/bills/qesco-bill-check-online"
+      "/bills/qesco-bill-check-online",
+      "/bills/electricity-bill-installment-guide",
+      "/bills/wasa-sahiwal-bill-check-online",
+      "/bills/wasa-multan-bill-check-online"
     ]
   },
   "electricity-bill-installment-guide": {
@@ -1330,136 +1362,10 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/bills/lesco-bill-check-online",
       "/bills/wapda-bill-complaint-number",
-      "/bills/ssgc-duplicate-bill-check"
-    ]
-  },
-  "bise-faisalabad-result-2026": {
-    "slug": "bise-faisalabad-result-2026",
-    "fullPath": "/education/bise-faisalabad-result-2026",
-    "categoryId": "education",
-    "titleEn": "BISE Faisalabad Board Result 2026: 9th, 10th, 11th & 12th Class",
-    "titleUr": "بورڈ آف انٹرمیڈیٹ اینڈ سیکنڈری ایجوکیشن فیصل آباد رزلٹ 2026",
-    "metaDescriptionEn": "BISE Faisalabad matric and FSc result check online by roll number and SMS 800299. Official gazette search for SSC & HSSC.",
-    "metaDescriptionUr": "بی آئی ایس ای فیصل آباد بورڈ 9ویں، 10ویں اور 12ویں جماعت کا رزلٹ آن لائن اور ایس ایم ایس 800299 پر دیکھیں۔",
-    "directAnswerEn": "Check BISE Faisalabad Board 9th, 10th, 11th, and 12th class results online by entering your Roll Number at bisefsd.edu.pk or send your Roll Number via SMS to 800299.",
-    "directAnswerUr": "فیصل آباد بورڈ کا رزلٹ دیکھنے کے لیے bisefsd.edu.pk پر رول نمبر درج کریں یا 800299 پر ایس ایم ایس بھیجیں۔",
-    "lastVerified": "August 28, 2026",
-    "officialSource": {
-      "name": "BISE Faisalabad Portal",
-      "url": "https://bisefsd.edu.pk/"
-    },
-    "author": {
-      "name": "Editorial Team",
-      "role": "Education Gazette Desk"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "Faisalabad Result Gazette",
-        "serviceUr": "فیصل آباد رزلٹ پرنٹ",
-        "normal": "FREE",
-        "urgent": "Instant Search",
-        "executive": "Official Site"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Enter Roll Number",
-        "titleUr": "رول نمبر درج کریں",
-        "detailEn": "Visit bisefsd.edu.pk, enter roll number, and download result card.",
-        "detailUr": "bisefsd.edu.pk پر رول نمبر درج کر کے رزلٹ کارڈ لیں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "What is BISE Faisalabad SMS result code?",
-        "questionUr": "فیصل آباد بورڈ کا رزلٹ ایس ایم ایس کوڈ کیا ہے؟",
-        "answerEn": "Send Roll Number to 800299.",
-        "answerUr": "اپنا رول نمبر 800299 پر ایس ایم ایس بھیجیں۔"
-      },
-      {
-        "questionEn": "Which official portal or helpline should citizens use for BISE Faisalabad Board Result 2026: 9th, 10th, 11th & 12th Class?",
-        "questionUr": "اس سروس کے لیے کون سا آفیشل پورٹل یا ہیلپ لائن استعمال کریں؟",
-        "answerEn": "Citizens should exclusively use verified government portals (such as NADRA, DGIP, FBR, or Provincial Government sites) or contact the official toll-free civic helplines cited in this article.",
-        "answerUr": "شہری صرف سرکاری پورٹلز اور منظور شدہ ہیلپ لائنز پر ہی رابطہ کریں۔"
-      },
-      {
-        "questionEn": "What essential documents are mandatory for verification?",
-        "questionUr": "تصدیق کے لیے کون سے ضروری کاغذات درکار ہیں؟",
-        "answerEn": "Mandatory documents typically include an original valid CNIC/Smart Card, proof of residence (utility bills/rent agreement), and biometric verification at the designated government facilitation center.",
-        "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
-      }
-    ],
-    "contentEn": "BISE Faisalabad SSC & HSSC board exam result gazette portal.\n\n### 📅 Expected 2026 Examination & Result Announcement Timetable\n*Official schedule based on Punjab Boards Committee of Chairmen (PBCC) and Federal Board (FBISE) annual academic calendars:*\n\n| Examination Class | Exam Session | Expected Result Announcement | Official Verification Mode |\n| :--- | :--- | :--- | :--- |\n| **Matric 10th Class (Annual 2026)** | March 2026 | **July 2026** (Expected) | Board Portal Online / SMS Service |\n| **Matric 9th Class (Annual 2026)** | March – April 2026 | **August 2026** (Expected) | Board Portal Online / SMS Service |\n| **Intermediate 12th Class (2nd Year)** | April – May 2026 | **September 2026** (Expected) | Board Portal Online / SMS Service |\n| **Intermediate 11th Class (1st Year)** | May – June 2026 | **October 2026** (Expected) | Board Portal Online / SMS Service |\n\n> ⚠️ *Note: Official result dates are formally notified via Board Chairman press releases 48–72 hours prior to online gazette publication. Timelines listed above reflect official annual estimates.*",
-    "contentUr": "فیصل آباد بورڈ میٹرک و انٹر رزلٹ کی مکمل تفصیل۔",
-    "relatedSlugs": [
-      "/education/bise-result-check-2026",
-      "/education/bise-lahore-result-2026"
-    ]
-  },
-  "fbise-federal-board-result-2026": {
-    "slug": "fbise-federal-board-result-2026",
-    "fullPath": "/education/fbise-federal-board-result-2026",
-    "categoryId": "education",
-    "titleEn": "FBISE Federal Board Result 2026: SSC & HSSC Check Online",
-    "titleUr": "فیڈرل بورڈ (FBISE) اسلام آباد رزلٹ آن لائن چیک 2026",
-    "metaDescriptionEn": "Check FBISE Federal Board Islamabad matric (SSC I & II) and FSc (HSSC I & II) result online by roll number, name, or SMS 5050.",
-    "metaDescriptionUr": "فیڈرل بورڈ اسلام آباد 9ویں، 10ویں اور ایف ایس سی کا رزلٹ آن لائن fbise.edu.pk اور ایس ایم ایس 5050 پر دیکھیں۔",
-    "directAnswerEn": "To check FBISE Federal Board Islamabad 9th, 10th, 11th, or 12th class results 2026 online, visit fbise.edu.pk/result-main.php and enter your Roll Number or Name. Alternatively, SMS your Roll Number format 'FB [RollNo]' to 5050.",
-    "directAnswerUr": "فیڈرل بورڈ کا رزلٹ آن لائن دیکھنے کے لیے fbise.edu.pk پر رول نمبر درج کریں یا FB کے ساتھ رول نمبر ملا کر 5050 پر ایس ایم ایس بھیجیں۔",
-    "lastVerified": "August 28, 2026",
-    "officialSource": {
-      "name": "FBISE Official Portal",
-      "url": "https://fbise.edu.pk/"
-    },
-    "author": {
-      "name": "Editorial Team",
-      "role": "Federal Education Desk"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "FBISE Result Check",
-        "serviceUr": "فیڈرل بورڈ آن لائن رزلٹ",
-        "normal": "FREE",
-        "urgent": "Instant View",
-        "executive": "Official Portal"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Enter Roll Number on FBISE Portal",
-        "titleUr": "فیڈرل بورڈ پورٹل پر رول نمبر درج کریں",
-        "detailEn": "Visit fbise.edu.pk, enter roll number to download Detailed Marks Certificate (DMC).",
-        "detailUr": "fbise.edu.pk پر رول نمبر درج کر کے رزلٹ کارڈ دیکھیں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "How to check FBISE result by SMS?",
-        "questionUr": "ایس ایم ایس کے ذریعے فیڈرل بورڈ کا رزلٹ کیسے دیکھیں؟",
-        "answerEn": "Format SMS as 'FB [RollNo]' and send to 5050.",
-        "answerUr": "FB لکھ کر سپیس دیں اور رول نمبر 5050 پر بھیجیں۔"
-      },
-      {
-        "questionEn": "Which official portal or helpline should citizens use for FBISE Federal Board Result 2026: SSC & HSSC Check Online?",
-        "questionUr": "اس سروس کے لیے کون سا آفیشل پورٹل یا ہیلپ لائن استعمال کریں؟",
-        "answerEn": "Citizens should exclusively use verified government portals (such as NADRA, DGIP, FBR, or Provincial Government sites) or contact the official toll-free civic helplines cited in this article.",
-        "answerUr": "شہری صرف سرکاری پورٹلز اور منظور شدہ ہیلپ لائنز پر ہی رابطہ کریں۔"
-      },
-      {
-        "questionEn": "What essential documents are mandatory for verification?",
-        "questionUr": "تصدیق کے لیے کون سے ضروری کاغذات درکار ہیں؟",
-        "answerEn": "Mandatory documents typically include an original valid CNIC/Smart Card, proof of residence (utility bills/rent agreement), and biometric verification at the designated government facilitation center.",
-        "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
-      }
-    ],
-    "contentEn": "FBISE Federal Board Islamabad matriculation and intermediate gazette result lookup.\n\n### 📅 Expected 2026 Examination & Result Announcement Timetable\n*Official schedule based on Punjab Boards Committee of Chairmen (PBCC) and Federal Board (FBISE) annual academic calendars:*\n\n| Examination Class | Exam Session | Expected Result Announcement | Official Verification Mode |\n| :--- | :--- | :--- | :--- |\n| **Matric 10th Class (Annual 2026)** | March 2026 | **July 2026** (Expected) | Board Portal Online / SMS Service |\n| **Matric 9th Class (Annual 2026)** | March – April 2026 | **August 2026** (Expected) | Board Portal Online / SMS Service |\n| **Intermediate 12th Class (2nd Year)** | April – May 2026 | **September 2026** (Expected) | Board Portal Online / SMS Service |\n| **Intermediate 11th Class (1st Year)** | May – June 2026 | **October 2026** (Expected) | Board Portal Online / SMS Service |\n\n> ⚠️ *Note: Official result dates are formally notified via Board Chairman press releases 48–72 hours prior to online gazette publication. Timelines listed above reflect official annual estimates.*",
-    "contentUr": "فیڈرل بورڈ اسلام آباد کے آن لائن رزلٹ اور ڈی ایم سی کی مکمل معلومات۔",
-    "relatedSlugs": [
-      "/education/bise-result-check-2026",
-      "/education/bise-lahore-result-2026",
-      "/education/hec-degree-attestation-process"
+      "/bills/ssgc-duplicate-bill-check",
+      "/bills/wasa-sahiwal-bill-check-online",
+      "/bills/wasa-multan-bill-check-online",
+      "/bills/wasa-gujranwala-bill-check-online"
     ]
   },
   "bise-paper-rechecking-procedure": {
@@ -1524,7 +1430,8 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/education/bise-result-check-2026",
       "/education/bise-lahore-result-2026",
-      "/education/css-preparation-books"
+      "/education/css-preparation-books",
+      "/education/cm-punjab-tabeer-program-2026"
     ]
   },
   "hec-degree-attestation-process": {
@@ -1596,7 +1503,9 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/education/hec-scholarship-pakistan",
       "/education/css-preparation-books",
-      "/education/bise-result-check-2026"
+      "/education/bise-result-check-2026",
+      "/education/cm-punjab-tabeer-program-2026",
+      "/education/mdcat-result-medical-college-merit-admission-2026"
     ]
   },
   "fpsc-online-apply-procedure": {
@@ -1729,7 +1638,8 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/jobs/latest-govt-jobs-pakistan",
       "/jobs/ppsc-jobs-2026",
-      "/jobs/kppsc-jobs-apply-online"
+      "/jobs/kppsc-jobs-apply-online",
+      "/jobs/bps-salary-calculator-2026"
     ]
   },
   "spsc-jobs-apply-online": {
@@ -1809,7 +1719,9 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/jobs/latest-govt-jobs-pakistan",
       "/jobs/ppsc-jobs-2026",
-      "/jobs/kppsc-jobs-apply-online"
+      "/jobs/kppsc-jobs-apply-online",
+      "/jobs/bps-salary-calculator-2026",
+      "/jobs/nts-jobs-today"
     ]
   },
   "kppsc-jobs-apply-online": {
@@ -1882,7 +1794,10 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/jobs/latest-govt-jobs-pakistan",
       "/jobs/ppsc-jobs-2026",
-      "/jobs/nts-result-scorecard-checker-2026"
+      "/jobs/nts-result-scorecard-checker-2026",
+      "/jobs/bps-salary-calculator-2026",
+      "/jobs/nts-jobs-today",
+      "/jobs/join-pak-army-online-registration"
     ]
   },
   "join-pak-army-online-registration": {
@@ -1977,7 +1892,8 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/jobs/latest-govt-jobs-pakistan",
       "/jobs/ppsc-jobs-2026",
-      "/jobs/punjab-health-department-jobs"
+      "/jobs/punjab-health-department-jobs",
+      "/jobs/nts-jobs-today"
     ]
   },
   "punjab-health-department-jobs": {
@@ -2065,7 +1981,8 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/jobs/latest-govt-jobs-pakistan",
       "/jobs/ppsc-jobs-2026",
-      "/jobs/join-pak-army-online-registration"
+      "/jobs/join-pak-army-online-registration",
+      "/jobs/spsc-jobs-apply-online"
     ]
   },
   "punjab-green-tractor-scheme-2026": {
@@ -2202,7 +2119,8 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/loans/apni-chhat-apna-ghar",
       "/loans/pm-youth-loan-scheme",
-      "/loans/emi-calculator-2026"
+      "/loans/emi-calculator-2026",
+      "/loans/cm-punjab-e-taxi-scheme-eligibility-apply-2026"
     ]
   },
   "sbp-asaan-mobile-account-guide": {
@@ -2311,7 +2229,9 @@ export const ARTICLES: Record<string, Article> = {
     "contentUr": "## اسٹیٹ بینک آسان موبائل اکاؤنٹ (*2262#)\nاسٹیٹ بینک کی جانب سے پاکستان کے تمام شہریوں کو مالیاتی نظام میں شامل کرنے کے لیے آسان موبائل اکاؤنٹ شروع کیا گیا ہے۔\n\nصرف *2262# ملا کر سیکنڈز میں کسی بھی بینک میں فری اکاؤنٹ کھولا جا سکتا ہے۔",
     "relatedSlugs": [
       "/loans/asaan-karobar-scheme",
-      "/loans/pm-youth-loan-scheme"
+      "/loans/pm-youth-loan-scheme",
+      "/loans/cm-punjab-e-taxi-scheme-eligibility-apply-2026",
+      "/loans/mera-ghar-mera-ashiana"
     ]
   },
   "akhuwat-interest-free-loan-application": {
@@ -2442,7 +2362,9 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/loans/asaan-karobar-scheme",
       "/loans/apni-chhat-apna-ghar",
-      "/loans/emi-calculator-2026"
+      "/loans/emi-calculator-2026",
+      "/loans/cm-punjab-e-taxi-scheme-eligibility-apply-2026",
+      "/loans/mera-ghar-mera-ashiana"
     ]
   },
   "hbfc-ghar-pakistan-housing-loan": {
@@ -2552,7 +2474,8 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/loans/apni-chhat-apna-ghar",
       "/loans/mera-ghar-mera-ashiana",
-      "/loans/pm-youth-loan-scheme"
+      "/loans/pm-youth-loan-scheme",
+      "/loans/akhuwat-interest-free-loan-application"
     ]
   },
   "benazir-nashonuma-program-guide": {
@@ -2624,7 +2547,8 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/welfare/bisp-eligibility-check-by-cnic",
       "/welfare/taleemi-wazaif",
-      "/welfare/laptop-scheme-registration"
+      "/welfare/laptop-scheme-registration",
+      "/welfare/kisan-card-punjab-apply-online"
     ]
   },
   "punjab-himmat-card-registration": {
@@ -2689,7 +2613,9 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/welfare/bisp-eligibility-check-by-cnic",
       "/welfare/sehat-card-eligibility-check",
-      "/welfare/bisp-nser-survey-center-locations"
+      "/welfare/bisp-nser-survey-center-locations",
+      "/welfare/kisan-card-punjab-apply-online",
+      "/welfare/taleemi-wazaif"
     ]
   },
   "kisan-card-punjab-apply-online": {
@@ -2754,7 +2680,9 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/loans/punjab-green-tractor-scheme-2026",
       "/welfare/bisp-eligibility-check-by-cnic",
-      "/welfare/pser-survey-registration"
+      "/welfare/pser-survey-registration",
+      "/welfare/taleemi-wazaif",
+      "/welfare/ramzan-relief-package"
     ]
   },
   "bisp-nser-survey-center-locations": {
@@ -2818,7 +2746,11 @@ export const ARTICLES: Record<string, Article> = {
     "contentUr": "بی آئی ایس پی ڈائنامک سروے دفاتر کی لوکیشنز اور ان پرسن بائیو میٹرک۔",
     "relatedSlugs": [
       "/welfare/pser-survey-registration",
-      "/welfare/bisp-eligibility-check-by-cnic"
+      "/welfare/bisp-eligibility-check-by-cnic",
+      "/welfare/kisan-card-punjab-apply-online",
+      "/welfare/taleemi-wazaif",
+      "/welfare/ramzan-relief-package",
+      "/welfare/benazir-nashonuma-program-guide"
     ]
   },
   "islamabad-traffic-police-echallan": {
@@ -3032,7 +2964,9 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/traffic/driving-license-guide",
       "/traffic/token-tax-check",
-      "/traffic/vehicle-verification-online-2026"
+      "/traffic/vehicle-verification-online-2026",
+      "/traffic/e-challan-check-by-cnic",
+      "/traffic/vehicle-registration-transfer"
     ]
   },
   "m-tag-motorway-registration-one-network": {
@@ -3135,7 +3069,10 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/traffic/token-tax-check",
       "/traffic/e-challan-check-online",
-      "/traffic/sindh-driving-license-online-apply"
+      "/traffic/sindh-driving-license-online-apply",
+      "/traffic/e-challan-check-by-cnic",
+      "/traffic/vehicle-registration-transfer",
+      "/traffic/arms-license-renewal-punjab-online-2026"
     ]
   },
   "kpk-excise-vehicle-verification": {
@@ -3260,7 +3197,10 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/traffic/token-tax-calculator-2026",
       "/traffic/vehicle-verification-online-2026",
-      "/traffic/driving-license-online-apply-renewal-dlims-2026"
+      "/traffic/driving-license-online-apply-renewal-dlims-2026",
+      "/traffic/vehicle-registration-transfer",
+      "/traffic/arms-license-renewal-punjab-online-2026",
+      "/traffic/islamabad-traffic-police-echallan"
     ]
   },
   "cnic-kaise-banaye": {
@@ -3386,7 +3326,10 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/nadra/nadra-card-fee",
       "/nadra/nadra-tracking-id-check-online-2026",
-      "/nadra/b-form-kaise-banaye"
+      "/nadra/b-form-kaise-banaye",
+      "/nadra/nims-vaccination-certificate-nadra-2026",
+      "/nadra/cnic-vs-nicop-vs-poc-comparison",
+      "/nadra/death-cancellation-certificate"
     ]
   },
   "b-form-kaise-banaye": {
@@ -3498,7 +3441,10 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/nadra/cnic-kaise-banaye",
       "/nadra/family-registration-certificate",
-      "/nadra/nadra-card-fee"
+      "/nadra/nadra-card-fee",
+      "/nadra/cnic-vs-nicop-vs-poc-comparison",
+      "/nadra/death-cancellation-certificate",
+      "/nadra/cnic-name-address-modification"
     ]
   },
   "nadra-card-fee": {
@@ -3632,7 +3578,9 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/nadra/cnic-kaise-banaye",
       "/nadra/nadra-tracking-id-check-online-2026",
-      "/nadra/b-form-kaise-banaye"
+      "/nadra/b-form-kaise-banaye",
+      "/nadra/death-cancellation-certificate",
+      "/nadra/cnic-name-address-modification"
     ]
   },
   "tracking-id": {
@@ -3718,7 +3666,8 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/nadra/cnic-kaise-banaye",
       "/nadra/card-renewal-online",
-      "/nadra/nadra-card-fee"
+      "/nadra/nadra-card-fee",
+      "/nadra/cnic-name-address-modification"
     ]
   },
   "card-renewal-online": {
@@ -4175,7 +4124,9 @@ export const ARTICLES: Record<string, Article> = {
       "/passport/urgent-passport-fee-and-time-in-pakistan-2026",
       "/passport/passport-new-rules-2026-cashless-epassport",
       "/passport/online-apply",
-      "/passport/renewal-documents"
+      "/passport/renewal-documents",
+      "/passport/child-minor-passport-guide",
+      "/passport/lost-passport-application-fee"
     ]
   },
   "online-apply": {
@@ -4275,7 +4226,8 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/passport/fee-2026",
       "/passport/tracking-status",
-      "/passport/renewal-documents"
+      "/passport/renewal-documents",
+      "/passport/lost-passport-application-fee"
     ]
   },
   "tracking-status": {
@@ -4531,7 +4483,10 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/education/bise-result-check-2026",
       "/education/punjab-university-admission-2026",
-      "/education/nust-admission-process"
+      "/education/nust-admission-process",
+      "/education/cm-punjab-tabeer-program-2026",
+      "/education/mdcat-result-medical-college-merit-admission-2026",
+      "/education/hec-degree-attestation-process"
     ],
     "steps": [
       {
@@ -4625,7 +4580,10 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/education/bise-lahore-result-2026",
       "/education/punjab-university-admission-2026",
-      "/education/css-preparation-books"
+      "/education/css-preparation-books",
+      "/education/mdcat-result-medical-college-merit-admission-2026",
+      "/education/hec-degree-attestation-process",
+      "/education/bise-paper-rechecking-procedure"
     ],
     "steps": [
       {
@@ -4713,7 +4671,9 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/education/hec-scholarship-pakistan",
       "/education/bise-lahore-result-2026",
-      "/education/nust-admission-process"
+      "/education/nust-admission-process",
+      "/education/hec-degree-attestation-process",
+      "/education/bise-paper-rechecking-procedure"
     ],
     "steps": [
       {
@@ -4801,7 +4761,8 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/education/punjab-university-admission-2026",
       "/education/nust-admission-process",
-      "/education/9th-class-result-2026-rawalpindi-board"
+      "/education/9th-class-result-2026-rawalpindi-board",
+      "/education/bise-paper-rechecking-procedure"
     ],
     "steps": [
       {
@@ -4889,7 +4850,7 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/education/bise-lahore-result-2026",
       "/education/hec-scholarship-pakistan",
-      "/education/bise-faisalabad-result-2026"
+      "/education/9th-class-result-2026-faisalabad-board"
     ],
     "steps": [
       {
@@ -5162,7 +5123,10 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/bills/fesco-bill-check-online",
       "/bills/gepco-bill-check-online",
-      "/bills/sui-gas-bill-check-online"
+      "/bills/sui-gas-bill-check-online",
+      "/bills/wasa-multan-bill-check-online",
+      "/bills/wasa-gujranwala-bill-check-online",
+      "/bills/lesco-vs-fesco-bill-comparison"
     ]
   },
   "k-electric-duplicate-bill": {
@@ -5275,7 +5239,10 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/bills/lesco-bill-check-online",
       "/bills/sui-gas-bill-check-online",
-      "/bills/wapda-bill-complaint-number"
+      "/bills/wapda-bill-complaint-number",
+      "/bills/wasa-gujranwala-bill-check-online",
+      "/bills/lesco-vs-fesco-bill-comparison",
+      "/bills/gb-electric-bill-guide"
     ]
   },
   "sui-gas-bill-check-online": {
@@ -5394,7 +5361,10 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/bills/ssgc-duplicate-bill-check",
       "/bills/lesco-bill-check-online",
-      "/bills/fesco-bill-check-online"
+      "/bills/fesco-bill-check-online",
+      "/bills/lesco-vs-fesco-bill-comparison",
+      "/bills/gb-electric-bill-guide",
+      "/bills/tesco-bill-check-online"
     ]
   },
   "wapda-bill-complaint-number": {
@@ -5441,7 +5411,10 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/bills/lesco-bill-check-online",
       "/bills/k-electric-duplicate-bill",
-      "/bills/qesco-bill-check-online"
+      "/bills/qesco-bill-check-online",
+      "/bills/gb-electric-bill-guide",
+      "/bills/tesco-bill-check-online",
+      "/bills/hesco-bill-check-online"
     ],
     "feeStructure": [
       {
@@ -5537,7 +5510,10 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/jobs/ppsc-jobs-2026",
       "/jobs/nts-jobs-today",
-      "/jobs/nts-result-scorecard-checker-2026"
+      "/jobs/nts-result-scorecard-checker-2026",
+      "/jobs/join-pak-army-online-registration",
+      "/jobs/punjab-health-department-jobs",
+      "/jobs/spsc-jobs-apply-online"
     ],
     "feeStructure": [
       {
@@ -5625,7 +5601,9 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/jobs/latest-govt-jobs-pakistan",
       "/jobs/nts-jobs-today",
-      "/jobs/fpsc-online-apply-procedure"
+      "/jobs/fpsc-online-apply-procedure",
+      "/jobs/punjab-health-department-jobs",
+      "/jobs/spsc-jobs-apply-online"
     ],
     "feeStructure": [
       {
@@ -5910,7 +5888,10 @@ export const ARTICLES: Record<string, Article> = {
       "/property/apni-zameen-apna-ghar-punjab-free-plot-scheme-2026",
       "/loans/pm-youth-loan-scheme",
       "/loans/mera-ghar-mera-ashiana",
-      "/loans/kamyab-jawan-program"
+      "/loans/kamyab-jawan-program",
+      "/loans/akhuwat-interest-free-loan-application",
+      "/loans/hbfc-ghar-pakistan-housing-loan",
+      "/loans/sbp-asaan-mobile-account-guide"
     ]
   },
   "kamyab-jawan-program": {
@@ -5991,7 +5972,11 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/loans/pm-youth-loan-scheme",
       "/loans/asaan-karobar-scheme",
-      "/loans/punjab-green-tractor-scheme-2026"
+      "/loans/punjab-green-tractor-scheme-2026",
+      "/loans/akhuwat-interest-free-loan-application",
+      "/loans/hbfc-ghar-pakistan-housing-loan",
+      "/loans/sbp-asaan-mobile-account-guide",
+      "/loans/kamyab-jawan-pm-youth-loan-current-status-2026"
     ],
     "steps": [
       {
@@ -6081,7 +6066,10 @@ export const ARTICLES: Record<string, Article> = {
     "contentUr": "## میرا گھر میرا آشیانہ ہاؤسنگ سکیم 2026\nکم آمدن والے خاندانوں کو اپنی ذاتی چھت فراہم کرنے کے لیے پنجاب حکومت کی ایک مستند سکیم جس میں تمام بنیادی سہولیات سے آراستہ سستے گھر فراہم کیے جاتے ہیں۔",
     "relatedSlugs": [
       "/loans/apni-chhat-apna-ghar",
-      "/loans/pm-youth-loan-scheme"
+      "/loans/pm-youth-loan-scheme",
+      "/loans/hbfc-ghar-pakistan-housing-loan",
+      "/loans/sbp-asaan-mobile-account-guide",
+      "/loans/kamyab-jawan-pm-youth-loan-current-status-2026"
     ],
     "feeStructure": [
       {
@@ -6169,7 +6157,8 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/loans/kamyab-jawan-program",
       "/loans/pm-youth-loan-scheme",
-      "/loans/loan-application-status-tracker-2026"
+      "/loans/loan-application-status-tracker-2026",
+      "/loans/kamyab-jawan-pm-youth-loan-current-status-2026"
     ],
     "feeStructure": [
       {
@@ -6433,7 +6422,10 @@ export const ARTICLES: Record<string, Article> = {
       "/welfare/bisp-payment-check",
       "/welfare/8171-portal-guide",
       "/welfare/benazir-taleemi-wazaif-check-online-registration-2026",
-      "/welfare/bisp-kafaalat-vs-nashonuma-vs-taleemi-wazaif-explained-2026"
+      "/welfare/bisp-kafaalat-vs-nashonuma-vs-taleemi-wazaif-explained-2026",
+      "/welfare/ramzan-relief-package",
+      "/welfare/benazir-nashonuma-program-guide",
+      "/welfare/ehsaas-rashan-riayat-program-8123-2026"
     ].filter((s) => s !== "/welfare/bisp-eligibility-check-by-cnic")
   },
   "8171-portal-guide": {
@@ -6546,7 +6538,10 @@ export const ARTICLES: Record<string, Article> = {
       "/welfare/bisp-payment-check",
       "/welfare/8171-portal-guide",
       "/welfare/benazir-taleemi-wazaif-check-online-registration-2026",
-      "/welfare/bisp-kafaalat-vs-nashonuma-vs-taleemi-wazaif-explained-2026"
+      "/welfare/bisp-kafaalat-vs-nashonuma-vs-taleemi-wazaif-explained-2026",
+      "/welfare/benazir-nashonuma-program-guide",
+      "/welfare/ehsaas-rashan-riayat-program-8123-2026",
+      "/welfare/ehsaas-program-guide"
     ].filter((s) => s !== "/welfare/8171-portal-guide")
   },
   "bisp-how-to-register": {
@@ -6659,7 +6654,9 @@ export const ARTICLES: Record<string, Article> = {
       "/welfare/bisp-payment-check",
       "/welfare/8171-portal-guide",
       "/welfare/benazir-taleemi-wazaif-check-online-registration-2026",
-      "/welfare/bisp-kafaalat-vs-nashonuma-vs-taleemi-wazaif-explained-2026"
+      "/welfare/bisp-kafaalat-vs-nashonuma-vs-taleemi-wazaif-explained-2026",
+      "/welfare/ehsaas-rashan-riayat-program-8123-2026",
+      "/welfare/ehsaas-program-guide"
     ].filter((s) => s !== "/welfare/bisp-how-to-register")
   },
   "bisp-payment-check": {
@@ -6772,7 +6769,8 @@ export const ARTICLES: Record<string, Article> = {
       "/welfare/bisp-payment-check",
       "/welfare/8171-portal-guide",
       "/welfare/benazir-taleemi-wazaif-check-online-registration-2026",
-      "/welfare/bisp-kafaalat-vs-nashonuma-vs-taleemi-wazaif-explained-2026"
+      "/welfare/bisp-kafaalat-vs-nashonuma-vs-taleemi-wazaif-explained-2026",
+      "/welfare/ehsaas-program-guide"
     ].filter((s) => s !== "/welfare/bisp-payment-check")
   },
   "taleemi-wazaif": {
@@ -7515,7 +7513,9 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/traffic/token-tax-calculator-2026",
       "/traffic/vehicle-verification-online-2026",
-      "/traffic/driving-license-guide"
+      "/traffic/driving-license-guide",
+      "/traffic/arms-license-renewal-punjab-online-2026",
+      "/traffic/islamabad-traffic-police-echallan"
     ]
   },
   "e-challan-check-by-cnic": {
@@ -7562,7 +7562,8 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/traffic/e-challan-check-online",
       "/traffic/vehicle-registration-transfer",
-      "/traffic/token-tax-calculator-2026"
+      "/traffic/token-tax-calculator-2026",
+      "/traffic/islamabad-traffic-police-echallan"
     ],
     "feeStructure": [
       {
@@ -8085,7 +8086,10 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/bills/lesco-bill-check-online",
       "/bills/fesco-bill-check-online",
-      "/bills/pesco-bill-check-online"
+      "/bills/pesco-bill-check-online",
+      "/bills/tesco-bill-check-online",
+      "/bills/hesco-bill-check-online",
+      "/bills/wasa-rawalpindi-bill-check-online"
     ]
   },
   "hesco-bill-check-online": {
@@ -8198,7 +8202,9 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/bills/sepco-bill-check-online",
       "/bills/k-electric-duplicate-bill",
-      "/bills/wapda-bill-complaint-number"
+      "/bills/wapda-bill-complaint-number",
+      "/bills/wasa-rawalpindi-bill-check-online",
+      "/bills/ajk-electric-bill-check-online"
     ]
   },
   "sepco-bill-check-online": {
@@ -8304,7 +8310,9 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/bills/hesco-bill-check-online",
       "/bills/mepco-bill-check-online",
-      "/bills/karachi-water-board-bill-guide-2026"
+      "/bills/karachi-water-board-bill-guide-2026",
+      "/bills/wasa-rawalpindi-bill-check-online",
+      "/bills/ajk-electric-bill-check-online"
     ]
   },
   "pesco-bill-check-online": {
@@ -8417,7 +8425,9 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/bills/tesco-bill-check-online",
       "/bills/hazeco-bill-check-online",
-      "/bills/wssp-peshawar-water-bill-guide"
+      "/bills/wssp-peshawar-water-bill-guide",
+      "/bills/ajk-electric-bill-check-online",
+      "/bills/sepco-bill-check-online"
     ]
   },
   "qesco-bill-check-online": {
@@ -8523,7 +8533,9 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/bills/mepco-bill-check-online",
       "/bills/hesco-bill-check-online",
-      "/bills/k-electric-duplicate-bill"
+      "/bills/k-electric-duplicate-bill",
+      "/bills/sepco-bill-check-online",
+      "/bills/hazeco-bill-check-online"
     ]
   },
   "tesco-bill-check-online": {
@@ -8622,7 +8634,9 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/bills/pesco-bill-check-online",
       "/bills/wapda-bill-complaint-number",
-      "/bills/wssp-peshawar-water-bill-guide"
+      "/bills/wssp-peshawar-water-bill-guide",
+      "/bills/sepco-bill-check-online",
+      "/bills/hazeco-bill-check-online"
     ]
   },
   "hazeco-bill-check-online": {
@@ -10806,7 +10820,8 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/tax/fbr-filer-status-check-cnic",
       "/tax/income-tax-return-filing-guide",
-      "/tax/fbr-pos-invoicing-prize-scheme"
+      "/tax/fbr-pos-invoicing-prize-scheme",
+      "/tax/fbr-property-valuation-tables-explained-2026"
     ]
   },
   "fbr-filer-status-check-cnic": {
@@ -10931,7 +10946,9 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/tax/how-to-become-tax-filer-pakistan-2026",
       "/tax/income-tax-calculator-salaried-2026",
-      "/tax/fbr-active-taxpayer-status-helper-2026"
+      "/tax/fbr-active-taxpayer-status-helper-2026",
+      "/tax/fbr-property-valuation-tables-explained-2026",
+      "/tax/fbr-pos-invoicing-prize-scheme"
     ]
   },
   "how-to-become-tax-filer-pakistan-2026": {
@@ -11026,7 +11043,9 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/tax/income-tax-return-filing-guide",
       "/tax/withholding-tax-rates-filers-non-filers",
-      "/tax/fbr-bank-account-tax-deduction"
+      "/tax/fbr-bank-account-tax-deduction",
+      "/tax/fbr-property-valuation-tables-explained-2026",
+      "/tax/fbr-pos-invoicing-prize-scheme"
     ]
   },
     "income-tax-return-filing-guide": {
@@ -11134,7 +11153,9 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/tax/how-to-become-tax-filer-pakistan-2026",
       "/tax/withholding-tax-rates-filers-non-filers",
-      "/tax/fbr-active-taxpayer-atl-check-sim-block-2026"
+      "/tax/fbr-active-taxpayer-atl-check-sim-block-2026",
+      "/tax/fbr-pos-invoicing-prize-scheme",
+      "/tax/fbr-bank-account-tax-deduction"
     ]
   },
   "withholding-tax-rates-filers-non-filers": {
@@ -11311,7 +11332,8 @@ export const ARTICLES: Record<string, Article> = {
       "/overseas/overseas-nadra-passport-services-pak-id-online",
       "/overseas/nicop-mandatory-entry-rules-2026",
       "/overseas/nicop-fee-usa-uk-saudi-uae-2026",
-      "/overseas/poc-card-pakistan-apply-online"
+      "/overseas/poc-card-pakistan-apply-online",
+      "/overseas/pakistan-evisa-foreign-visitors-guide-2026"
     ]
   },
   "poc-card-pakistan-apply-online": {
@@ -11400,7 +11422,9 @@ export const ARTICLES: Record<string, Article> = {
       "/overseas/overseas-nadra-passport-services-pak-id-online",
       "/nadra/cnic-vs-nicop-vs-poc-comparison",
       "/overseas/nicop-renewal-from-abroad",
-      "/overseas/overseas-pakistani-bank-account-nrp"
+      "/overseas/overseas-pakistani-bank-account-nrp",
+      "/overseas/pakistan-evisa-foreign-visitors-guide-2026",
+      "/overseas/power-of-attorney-attestation-overseas"
     ]
   },
   "intiqal-registration-online-punjab": {
@@ -11524,7 +11548,8 @@ export const ARTICLES: Record<string, Article> = {
       "/property/stamp-duty-challan-32a-online-payment",
       "/property/property-mutation-check-by-cnic",
       "/property/registry-vs-intiqal-difference",
-      "/property/patwari-record-online-check"
+      "/property/patwari-record-online-check",
+      "/property/housing-society-noc-verification"
     ]
   },
   "property-mutation-check-by-cnic": {
@@ -11590,7 +11615,8 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/property/intiqal-registration-online-punjab",
       "/property/patwari-record-online-check",
-      "/property/stamp-duty-challan-32a-online-payment"
+      "/property/stamp-duty-challan-32a-online-payment",
+      "/property/housing-society-noc-verification"
     ]
   },
   "patwari-record-online-check": {
@@ -11655,7 +11681,9 @@ export const ARTICLES: Record<string, Article> = {
     "contentUr": "کمپیوٹرائزڈ فرد ملکیت حاصل کرنے کی معلومات۔",
     "relatedSlugs": [
       "/property/intiqal-registration-online-punjab",
-      "/property/registry-vs-intiqal-difference"
+      "/property/registry-vs-intiqal-difference",
+      "/property/housing-society-noc-verification",
+      "/property/stamp-duty-challan-32a-online-payment"
     ]
   },
   "property-tax-calculator-pakistan-2026": {
@@ -11729,7 +11757,8 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/property/intiqal-registration-online-punjab",
       "/traffic/token-tax-calculator-2026",
-      "/property/property-mutation-check-by-cnic"
+      "/property/property-mutation-check-by-cnic",
+      "/property/stamp-duty-challan-32a-online-payment"
     ]
   },
   "registry-vs-intiqal-difference": {
@@ -12064,7 +12093,8 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/family-registration/marriage-certificate-union-council-apply",
       "/nadra/family-registration-certificate",
-      "/family-registration/unmarried-certificate-single-status-pakistan"
+      "/family-registration/unmarried-certificate-single-status-pakistan",
+      "/family-registration/nikah-nama-english-translation-attestation"
     ]
   },
   "marriage-certificate-union-council-apply": {
@@ -12173,7 +12203,9 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/family-registration/nikah-nama-registration-process-pakistan",
       "/family-registration/nikah-nama-vs-marriage-certificate-mrc-2026",
-      "/nadra/cnic-name-address-modification"
+      "/nadra/cnic-name-address-modification",
+      "/family-registration/nikah-nama-english-translation-attestation",
+      "/family-registration/child-adoption-legal-procedure-pakistan"
     ]
   },
   "divorce-registration-pakistan-online": {
@@ -12253,7 +12285,10 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/family-registration/nikah-nama-registration-process-pakistan",
       "/family-registration/unmarried-certificate-single-status-pakistan",
-      "/family-registration/marriage-certificate-union-council-apply"
+      "/family-registration/marriage-certificate-union-council-apply",
+      "/family-registration/nikah-nama-english-translation-attestation",
+      "/family-registration/child-adoption-legal-procedure-pakistan",
+      "/family-registration/punjab-child-marriage-restraint-ordinance-2026-explained"
     ]
   },
   "nikah-nama-english-translation-attestation": {
@@ -12319,7 +12354,10 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/family-registration/nikah-nama-registration-process-pakistan",
       "/overseas/pakistan-embassy-attestation-documents",
-      "/family-registration/marriage-certificate-union-council-apply"
+      "/family-registration/marriage-certificate-union-council-apply",
+      "/family-registration/child-adoption-legal-procedure-pakistan",
+      "/family-registration/punjab-child-marriage-restraint-ordinance-2026-explained",
+      "/family-registration/unmarried-certificate-single-status-pakistan"
     ]
   },
   "child-adoption-legal-procedure-pakistan": {
@@ -12385,7 +12423,9 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/nadra/b-form-kaise-banaye",
       "/nadra/family-registration-certificate",
-      "/family-registration/divorce-registration-pakistan-online"
+      "/family-registration/divorce-registration-pakistan-online",
+      "/family-registration/punjab-child-marriage-restraint-ordinance-2026-explained",
+      "/family-registration/unmarried-certificate-single-status-pakistan"
     ]
   },
   "unmarried-certificate-single-status-pakistan": {
@@ -12450,7 +12490,8 @@ export const ARTICLES: Record<string, Article> = {
     "contentUr": "سنگل سٹیٹس سرٹیفکیٹ حاصل کرنے کا طریقہ۔",
     "relatedSlugs": [
       "/family-registration/marriage-certificate-union-council-apply",
-      "/overseas/pakistan-embassy-attestation-documents"
+      "/overseas/pakistan-embassy-attestation-documents",
+      "/family-registration/divorce-registration-pakistan-online"
     ]
   },
   "secp-company-registration-online-2026": {
@@ -12567,7 +12608,8 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/business/company-name-availability-checker-2026",
       "/business/trademark-registration-pakistan-ipo-guide-2026",
-      "/business/pseb-freelancer-registration-tax-benefits-2026"
+      "/business/pseb-freelancer-registration-tax-benefits-2026",
+      "/business/pseb-freelancer-it-company-registration"
     ]
   },
   "trademark-registration-pakistan-ipo-guide-2026": {
@@ -12664,7 +12706,9 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/business/secp-company-registration-online-2026",
       "/business/pseb-freelancer-registration-tax-benefits-2026",
-      "/business/sole-proprietorship-ntn-registration"
+      "/business/sole-proprietorship-ntn-registration",
+      "/business/pseb-freelancer-it-company-registration",
+      "/business/import-export-license-weboc-registration"
     ]
   },
   "sole-proprietorship-ntn-registration": {
@@ -12729,7 +12773,9 @@ export const ARTICLES: Record<string, Article> = {
     "contentUr": "سول پروپرائیٹر شپ کاروبار رجسٹر کرنے کی رہنمائی۔",
     "relatedSlugs": [
       "/tax/ntn-registration-online-pakistan",
-      "/business/trade-license-application-guide"
+      "/business/trade-license-application-guide",
+      "/business/pseb-freelancer-it-company-registration",
+      "/business/import-export-license-weboc-registration"
     ]
   },
   "how-to-register-small-business-pakistan": {
@@ -12794,7 +12840,8 @@ export const ARTICLES: Record<string, Article> = {
     "contentUr": "پاکستان میں چھوٹے کاروبار کی قانونی رجسٹریشن کا طریقہ۔",
     "relatedSlugs": [
       "/loans/pm-youth-loan-scheme",
-      "/business/secp-company-registration-online-2026"
+      "/business/secp-company-registration-online-2026",
+      "/business/import-export-license-weboc-registration"
     ]
   },
   "trade-license-application-guide": {
@@ -13123,7 +13170,9 @@ export const ARTICLES: Record<string, Article> = {
     "contentUr": "کمپیوٹرائزڈ پیدائش سرٹیفکیٹ حاصل کرنے کا طریقہ۔",
     "relatedSlugs": [
       "/nadra/b-form-kaise-banaye",
-      "/certificates/domicile-certificate-apply-online"
+      "/certificates/domicile-certificate-apply-online",
+      "/certificates/character-certificate-union-council",
+      "/certificates/death-certificate-registration-process-2026"
     ]
   },
   "prc-permanent-residence-certificate-pakistan": {
@@ -13189,7 +13238,8 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/certificates/domicile-certificate-apply-online",
       "/certificates/character-certificate-union-council",
-      "/certificates/birth-certificate-union-council-online"
+      "/certificates/birth-certificate-union-council-online",
+      "/certificates/death-certificate-registration-process-2026"
     ]
   },
   "death-certificate-registration-process": {
@@ -13255,7 +13305,8 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/nadra/death-cancellation-certificate",
       "/certificates/succession-certificate-nadra-legal-heirs",
-      "/certificates/prc-permanent-residence-certificate-pakistan"
+      "/certificates/prc-permanent-residence-certificate-pakistan",
+      "/certificates/death-certificate-registration-process-2026"
     ]
   },
   "character-certificate-union-council": {
@@ -13531,7 +13582,8 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/hajj-umrah/hajj-balloting-result-check-online",
       "/hajj-umrah/umrah-visa-apply-from-pakistan-steps",
-      "/hajj-umrah/hajj-mandatory-vaccination-medical-fitness"
+      "/hajj-umrah/hajj-mandatory-vaccination-medical-fitness",
+      "/hajj-umrah/ramzan-sehri-iftar-timings-2026"
     ]
   },
   "umrah-visa-apply-from-pakistan-steps": {
@@ -13624,7 +13676,9 @@ export const ARTICLES: Record<string, Article> = {
     "contentUr": "## پاکستانی عازمین کے لیے عمرہ ویزا گائیڈ 1448 ہجری (2026)\nپاکستانی عازمین کے لیے سعودی وزارت حج و عمرہ کے نئے قوانین کے تحت ویزا حاصل کرنے کا طریقہ کار۔\n\n> ⚠️ **اہم ترین تبدیلی: ویزا پر داخلے کی میعاد اب صرف 30 دن ہے (لاگو 31 مئی 2026)**:\n> **ویزا جاری ہونے کے بعد 30 دنوں کے اندر سعودی عرب پہنچنا لازمی ہے۔**\n> اگر آپ ویزا کے اجرا کے بعد 30 دن کے اندر سفر نہیں کرتے تو ویزا کینسل ہو جائے گا۔ تاہم سعودی عرب پہنچنے کے بعد قیام کی مدت 90 دن تک ہو سکتی ہے۔\n\n### ضروری معلومات\n1۔ مجاز ٹریول ایجنٹ کے ذریعے نسک سسٹم پر اپلائی کریں۔\n2۔ پاسپورٹ کی میعاد کم از کم 6 ماہ ہونا ضروری ہے۔\n3۔ عمرہ اور ریاض الجنہ کی زیارت کے لیے 'نسک' (Nusuk) موبائل ایپ سے پرمٹ لینا لازمی ہے۔",
     "relatedSlugs": [
       "/hajj-umrah/hajj-registration-portal-pakistan-2026",
-      "/hajj-umrah/umrah-package-government-vs-private"
+      "/hajj-umrah/umrah-package-government-vs-private",
+      "/hajj-umrah/ramzan-sehri-iftar-timings-2026",
+      "/hajj-umrah/zamzam-water-and-baggage-rules-pia"
     ]
   },
   "hajj-balloting-result-check-online": {
@@ -13690,7 +13744,9 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/hajj-umrah/hajj-registration-portal-pakistan-2026",
       "/hajj-umrah/hajj-mandatory-vaccination-medical-fitness",
-      "/hajj-umrah/umrah-package-government-vs-private"
+      "/hajj-umrah/umrah-package-government-vs-private",
+      "/hajj-umrah/ramzan-sehri-iftar-timings-2026",
+      "/hajj-umrah/zamzam-water-and-baggage-rules-pia"
     ]
   },
   "umrah-package-government-vs-private": {
@@ -14012,7 +14068,8 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/health/sehat-card-hospital-list-near-me",
       "/health/sehat-card-treatment-limit-2026",
-      "/health/how-to-apply-for-sehat-sahulat-card"
+      "/health/how-to-apply-for-sehat-sahulat-card",
+      "/health/sehat-card-hospital-list-lahore-2026"
     ]
   },
   "sehat-card-hospital-list-near-me": {
@@ -14078,7 +14135,8 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/health/sehat-card-eligibility-check-by-cnic",
       "/health/sehat-card-treatment-limit-2026",
-      "/health/medical-board-disability-certificate-pakistan"
+      "/health/medical-board-disability-certificate-pakistan",
+      "/health/sehat-card-hospital-list-lahore-2026"
     ]
   },
   "sehat-card-treatment-limit-2026": {
@@ -14143,7 +14201,10 @@ export const ARTICLES: Record<string, Article> = {
     "contentUr": "صحت کارڈ پر مفت سرجری اور علاج کی مکمل تفصیل۔",
     "relatedSlugs": [
       "/health/sehat-card-eligibility-check-by-cnic",
-      "/health/how-to-apply-for-sehat-sahulat-card"
+      "/health/how-to-apply-for-sehat-sahulat-card",
+      "/health/sehat-card-hospital-list-lahore-2026",
+      "/health/medical-board-disability-certificate-pakistan",
+      "/health/polio-yellow-fever-vaccine-certificate-travel"
     ]
   },
   "how-to-apply-for-sehat-sahulat-card": {
@@ -14209,7 +14270,9 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/nadra/family-registration-certificate",
       "/health/sehat-card-eligibility-check-by-cnic",
-      "/health/sehat-card-hospital-list-near-me"
+      "/health/sehat-card-hospital-list-near-me",
+      "/health/medical-board-disability-certificate-pakistan",
+      "/health/polio-yellow-fever-vaccine-certificate-travel"
     ]
   },
   "medical-board-disability-certificate-pakistan": {
@@ -14282,7 +14345,8 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/welfare/punjab-himmat-card-registration",
       "/nadra/cnic-kaise-banaye",
-      "/health/sehat-card-eligibility-check-by-cnic"
+      "/health/sehat-card-eligibility-check-by-cnic",
+      "/health/polio-yellow-fever-vaccine-certificate-travel"
     ]
   },
   "polio-yellow-fever-vaccine-certificate-travel": {
@@ -14429,7 +14493,8 @@ export const ARTICLES: Record<string, Article> = {
       "/legal/police-khidmat-markaz-services-guide-2026",
       "/certificates/police-character-certificate-online-apply-2026",
       "/legal/how-to-check-fir-status-online",
-      "/legal/power-of-attorney-property-registration"
+      "/legal/power-of-attorney-property-registration",
+      "/legal/suthra-punjab-anti-littering-squad-fines-explained-2026"
     ]
   },
   "police-khidmat-markaz-services-guide-2026": {
@@ -14520,7 +14585,9 @@ export const ARTICLES: Record<string, Article> = {
       "/legal/crime-control-department-ccd-punjab-explained-2026",
       "/certificates/police-character-certificate-online-apply-2026",
       "/legal/tenant-police-verification-online-2026",
-      "/legal/how-to-get-fir-copy-online-pakistan-2026"
+      "/legal/how-to-get-fir-copy-online-pakistan-2026",
+      "/legal/suthra-punjab-anti-littering-squad-fines-explained-2026",
+      "/legal/women-protection-domestic-violence-helplines-pakistan-2026"
     ]
   },
   "crime-control-department-ccd-punjab-explained-2026": {
@@ -14602,7 +14669,9 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/legal/police-khidmat-markaz-services-guide-2026",
       "/legal/how-to-get-fir-copy-online-pakistan-2026",
-      "/legal/online-fir-registration-punjab-police"
+      "/legal/online-fir-registration-punjab-police",
+      "/legal/suthra-punjab-anti-littering-squad-fines-explained-2026",
+      "/legal/women-protection-domestic-violence-helplines-pakistan-2026"
     ]
   },
   "how-to-check-fir-status-online": {
@@ -14674,7 +14743,10 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/legal/how-to-get-fir-copy-online-pakistan-2026",
       "/legal/online-fir-registration-punjab-police",
-      "/legal/punjab-khidmat-markaz-police-services"
+      "/legal/punjab-khidmat-markaz-police-services",
+      "/legal/women-protection-domestic-violence-helplines-pakistan-2026",
+      "/legal/crime-control-department-ccd-punjab-explained-2026",
+      "/legal/legal-heir-certificate-nadra-court"
     ]
   },
   "legal-heir-certificate-nadra-court": {
@@ -14740,7 +14812,8 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/certificates/succession-certificate-nadra-legal-heirs",
       "/nadra/family-registration-certificate",
-      "/legal/power-of-attorney-property-registration"
+      "/legal/power-of-attorney-property-registration",
+      "/legal/crime-control-department-ccd-punjab-explained-2026"
     ]
   },
   "power-of-attorney-property-registration": {
@@ -14806,7 +14879,9 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/property/registry-vs-intiqal-difference",
       "/overseas/power-of-attorney-attestation-overseas",
-      "/legal/how-to-check-fir-status-online"
+      "/legal/how-to-check-fir-status-online",
+      "/legal/crime-control-department-ccd-punjab-explained-2026",
+      "/legal/legal-heir-certificate-nadra-court"
     ]
   },
   "punjab-khidmat-markaz-police-services": {
@@ -14872,7 +14947,9 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/certificates/police-character-certificate-online-apply-2026",
       "/traffic/driving-license-guide",
-      "/legal/online-fir-registration-punjab-police"
+      "/legal/online-fir-registration-punjab-police",
+      "/legal/legal-heir-certificate-nadra-court",
+      "/legal/power-of-attorney-property-registration"
     ]
   },
   "flood-alert-pakistan-ndma-pdma": {
@@ -14938,7 +15015,8 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/alerts/monsoon-warning-pdma-updates",
       "/alerts/emergency-helpline-numbers-pakistan",
-      "/alerts/earthquake-emergency-safety-guidelines-pakistan"
+      "/alerts/earthquake-emergency-safety-guidelines-pakistan",
+      "/alerts/ndma-disaster-relief-compensation-registration"
     ]
   },
   "monsoon-warning-pdma-updates": {
@@ -15003,7 +15081,9 @@ export const ARTICLES: Record<string, Article> = {
     "contentUr": "مون سون بارشوں اور ہنگامی احتیاطی تدابیر کی معلومات۔",
     "relatedSlugs": [
       "/alerts/flood-alert-pakistan-ndma-pdma",
-      "/alerts/emergency-helpline-numbers-pakistan"
+      "/alerts/emergency-helpline-numbers-pakistan",
+      "/alerts/ndma-disaster-relief-compensation-registration",
+      "/alerts/subscribe"
     ]
   },
   "ndma-disaster-relief-compensation-registration": {
@@ -15077,7 +15157,9 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/welfare/bisp-eligibility-check-by-cnic",
       "/alerts/flood-alert-pakistan-ndma-pdma",
-      "/alerts/emergency-helpline-numbers-pakistan"
+      "/alerts/emergency-helpline-numbers-pakistan",
+      "/alerts/subscribe",
+      "/alerts/manage"
     ]
   },
   "emergency-helpline-numbers-pakistan": {
@@ -15143,7 +15225,11 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/alerts/flood-alert-pakistan-ndma-pdma",
       "/traffic/m-tag-motorway-registration-one-network",
-      "/alerts/monsoon-warning-pdma-updates"
+      "/alerts/monsoon-warning-pdma-updates",
+      "/alerts/ndma-disaster-relief-compensation-registration",
+      "/alerts/subscribe",
+      "/alerts/manage",
+      "/alerts/smog-air-quality-aqi-advisory-punjab"
     ]
   },
   "smog-air-quality-aqi-advisory-punjab": {
@@ -15223,7 +15309,9 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/alerts/emergency-helpline-numbers-pakistan",
       "/education/cm-punjab-e-bike-scheme-2026-eligibility-apply",
-      "/traffic/e-challan-check-online"
+      "/traffic/e-challan-check-online",
+      "/alerts/manage",
+      "/alerts/earthquake-emergency-safety-guidelines-pakistan"
     ]
   },
   "earthquake-emergency-safety-guidelines-pakistan": {
@@ -15288,7 +15376,8 @@ export const ARTICLES: Record<string, Article> = {
     "contentUr": "زلزلے کی صورت میں حفاظتی تدابیر اور سیزمک الرٹس۔",
     "relatedSlugs": [
       "/alerts/emergency-helpline-numbers-pakistan",
-      "/alerts/flood-alert-pakistan-ndma-pdma"
+      "/alerts/flood-alert-pakistan-ndma-pdma",
+      "/alerts/smog-air-quality-aqi-advisory-punjab"
     ]
   },
   "fbr-pos-invoicing-prize-scheme": {
@@ -15486,7 +15575,10 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/overseas/overseas-nadra-passport-services-pak-id-online",
       "/education/hec-degree-attestation-process",
-      "/overseas/nicop-renewal-from-abroad"
+      "/overseas/nicop-renewal-from-abroad",
+      "/overseas/pakistan-evisa-foreign-visitors-guide-2026",
+      "/overseas/power-of-attorney-attestation-overseas",
+      "/overseas/overseas-pakistani-bank-account-nrp"
     ]
   },
   "overseas-pakistani-bank-account-nrp": {
@@ -15552,7 +15644,8 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/overseas/nicop-renewal-from-abroad",
       "/tax/fbr-filer-status-check-cnic",
-      "/overseas/overseas-pakistanis-foundation-opf-schemes"
+      "/overseas/overseas-pakistanis-foundation-opf-schemes",
+      "/overseas/power-of-attorney-attestation-overseas"
     ]
   },
   "nicop-fee-usa-uk-saudi-uae-2026": {
@@ -15626,7 +15719,8 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/overseas/overseas-nadra-passport-services-pak-id-online",
       "/overseas/nicop-renewal-from-abroad",
-      "/overseas/overseas-pakistanis-foundation-opf-schemes"
+      "/overseas/overseas-pakistanis-foundation-opf-schemes",
+      "/overseas/overseas-pakistani-bank-account-nrp"
     ]
   },
   "overseas-pakistanis-foundation-opf-schemes": {
@@ -15692,7 +15786,8 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/overseas/nicop-renewal-from-abroad",
       "/passport/overseas-pakistani-passport-renewal",
-      "/overseas/nicop-fee-usa-uk-saudi-uae-2026"
+      "/overseas/nicop-fee-usa-uk-saudi-uae-2026",
+      "/overseas/overseas-pakistani-bank-account-nrp"
     ]
   },
   "power-of-attorney-attestation-overseas": {
@@ -16460,7 +16555,9 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/family-registration/nikah-nama-registration-process-pakistan",
       "/nadra/b-form-frc-status-check",
-      "/legal/succession-certificate-legal-heir-nadra-2026"
+      "/legal/succession-certificate-legal-heir-nadra-2026",
+      "/family-registration/unmarried-certificate-single-status-pakistan",
+      "/family-registration/divorce-registration-pakistan-online"
     ]
   },
   "sehat-card-active-status-by-province-2026": {
@@ -16594,7 +16691,9 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/alerts/flood-alert-pakistan-ndma-pdma",
       "/alerts/emergency-helpline-numbers-pakistan",
-      "/alerts/monsoon-warning-pdma-updates"
+      "/alerts/monsoon-warning-pdma-updates",
+      "/alerts/smog-air-quality-aqi-advisory-punjab",
+      "/alerts/earthquake-emergency-safety-guidelines-pakistan"
     ]
   },
   "fbr-active-taxpayer-status-helper-2026": {
@@ -16923,7 +17022,8 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/nadra/b-form-frc-status-check",
       "/certificates/death-certificate-registration-process",
-      "/property/punjab-land-record-fard-verifier-2026"
+      "/property/punjab-land-record-fard-verifier-2026",
+      "/legal/power-of-attorney-property-registration"
     ]
   },
   "bise-result-checker-2026": {
@@ -17471,7 +17571,8 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/alerts/ndma-flood-earthquake-sms-alert-setup-2026",
       "/alerts/flood-alert-pakistan-ndma-pdma",
-      "/certificates/police-character-certificate-online-apply-2026"
+      "/certificates/police-character-certificate-online-apply-2026",
+      "/alerts/earthquake-emergency-safety-guidelines-pakistan"
     ]
   },
   "beoe-protector-registration-overseas-employment-2026": {
@@ -19963,7 +20064,9 @@ export const ARTICLES: Record<string, Article> = {
     "contentUr": "پاکستان میں ڈیجیٹل بینک اکاؤنٹ اور آسان اکاؤنٹ کھولنے کا مکمل طریقہ کار۔",
     "relatedSlugs": [
       "/finance/pakistan-iban-number-check-validator-2026",
-      "/tax/income-tax-calculator-salaried-2026"
+      "/tax/income-tax-calculator-salaried-2026",
+      "/finance/raast-instant-payment-system-pakistan-2026",
+      "/finance/currency-exchange-rate-pakistan-open-market-interbank-2026"
     ]
   },
   "finance-pakistan-iban-number-check-validator-2026": {
@@ -20022,7 +20125,9 @@ export const ARTICLES: Record<string, Article> = {
     "contentUr": "پاکستانی بینکوں کے 24 ہندسوں کے آئی بی اے این کی آن لائن جانچ اور تصدیق کا ٹول۔",
     "relatedSlugs": [
       "/finance/how-to-open-bank-account-online-pakistan-2026",
-      "/tax/income-tax-calculator-salaried-2026"
+      "/tax/income-tax-calculator-salaried-2026",
+      "/finance/raast-instant-payment-system-pakistan-2026",
+      "/finance/currency-exchange-rate-pakistan-open-market-interbank-2026"
     ]
   },
   "fbr-jobs-careers-how-to-apply-2026": {
@@ -21949,7 +22054,8 @@ export const ARTICLES: Record<string, Article> = {
       "/finance/pakistan-iban-number-check-validator-2026",
       "/tax/foreign-remittance-tax-pakistan-overseas-2026",
       "/welfare/benazir-taleemi-wazaif-check-online-registration-2026",
-      "/finance/how-to-open-bank-account-online-pakistan-2026"
+      "/finance/how-to-open-bank-account-online-pakistan-2026",
+      "/finance/currency-exchange-rate-pakistan-open-market-interbank-2026"
     ]
   },
   "hajj-umrah-ramzan-sehri-iftar-timings-2026": {

@@ -26,6 +26,18 @@ const nextConfig = {
 
   async redirects() {
     return [
+      // 0. Direct 1-hop apex redirect for retired URL (avoids 2-hop apex -> www -> target chain)
+      {
+        source: '/tax/how-to-file-income-tax-return-salaried-iris-2026',
+        has: [
+          {
+            type: 'host',
+            value: 'pakistaninfohub.com',
+          },
+        ],
+        destination: 'https://www.pakistaninfohub.com/tax/income-tax-return-filing-guide',
+        permanent: true,
+      },
       // 1. Apex domain to www canonical redirect
       {
         source: '/:path*',
@@ -216,6 +228,11 @@ const nextConfig = {
         destination: '/bills/k-electric-duplicate-bill',
         permanent: true,
       },
+      {
+        source: '/utility-bill-checker-2026',
+        destination: '/bills/utility-bill-checker-2026',
+        permanent: true,
+      },
       // 5. GSC 404 & Duplicate URL Resolution Redirects
       {
         source: '/property/property-tax-challan-online',
@@ -246,6 +263,16 @@ const nextConfig = {
       {
         source: '/education/bise-rawalpindi-result-2026',
         destination: '/education/9th-class-result-2026-rawalpindi-board',
+        permanent: true,
+      },
+      {
+        source: '/education/bise-faisalabad-result-2026',
+        destination: '/education/9th-class-result-2026-faisalabad-board',
+        permanent: true,
+      },
+      {
+        source: '/education/fbise-federal-board-result-2026',
+        destination: '/education/9th-class-result-2026-federal-board',
         permanent: true,
       },
       {
