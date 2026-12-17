@@ -27,7 +27,7 @@ export default function DisclaimerPage() {
 
         <p className="text-sm text-amber-100 leading-relaxed font-medium">
           {t(
-            'PakistanInfoHub.com is an independent information portal. It is NOT affiliated with, authorized by, endorsed by, or in any way officially connected to the Government of Pakistan, National Database and Registration Authority (NADRA), Directorate General of Immigration & Passports (DGIP), WAPDA, or any provincial Education Board.',
+            'PakistanInfoHub.com is an independent information portal. It is NOT affiliated with, authorized by, endorsed by, or in any way officially connected to the Government of Pakistan, National Database and Registration Authority (NADRA), Directorate General of Immigration & Passports (DGIP), Federal Board of Revenue (FBR), Benazir Income Support Programme (BISP), WAPDA, or any provincial Education Board.',
             'پاکستان انفو ہب ایک خود مختار نجی پورٹل ہے۔ یہ نادرا، پاسپورٹ یا کسی بھی سرکاری ادارے کی آفیشل ویب سائٹ نہیں ہے۔'
           )}
         </p>
@@ -63,6 +63,20 @@ export default function DisclaimerPage() {
               <span>Directorate General of Passports:</span>
               <a href="https://dgip.gov.pk/" target="_blank" rel="noopener noreferrer" className="text-emerald-600 underline flex items-center gap-1">
                 dgip.gov.pk <ExternalLink className="w-3 h-3" />
+              </a>
+            </li>
+            <li className="flex items-center gap-2">
+              <CheckCircle className="w-4 h-4 text-emerald-500" />
+              <span>Federal Board of Revenue (FBR):</span>
+              <a href="https://fbr.gov.pk/" target="_blank" rel="noopener noreferrer" className="text-emerald-600 underline flex items-center gap-1">
+                fbr.gov.pk <ExternalLink className="w-3 h-3" />
+              </a>
+            </li>
+            <li className="flex items-center gap-2">
+              <CheckCircle className="w-4 h-4 text-emerald-500" />
+              <span>Benazir Income Support Programme (BISP):</span>
+              <a href="https://bisp.gov.pk/" target="_blank" rel="noopener noreferrer" className="text-emerald-600 underline flex items-center gap-1">
+                bisp.gov.pk <ExternalLink className="w-3 h-3" />
               </a>
             </li>
             <li className="flex items-center gap-2">

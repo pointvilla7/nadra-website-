@@ -8,10 +8,18 @@ import { Breadcrumbs } from '@/components/Breadcrumbs';
 export default function ContactPage() {
   const { t } = useLanguage();
   const [submitted, setSubmitted] = useState(false);
+  const [name, setName] = useState('');
+  const [email, setEmail] = useState('');
+  const [message, setMessage] = useState('');
   const breadcrumbs = [{ nameEn: 'Contact Us', nameUr: 'رابطہ فارم' }];
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
+    const subject = encodeURIComponent(`PakistanInfoHub Inquiry from ${name}`);
+    const body = encodeURIComponent(`Name: ${name}\nReply Email: ${email}\n\nMessage:\n${message}`);
+    if (typeof window !== 'undefined') {
+      window.location.href = `mailto:pakistaninfohub1@gmail.com?subject=${subject}&body=${body}`;
+    }
     setSubmitted(true);
   };
 
@@ -66,6 +74,8 @@ export default function ContactPage() {
               <input
                 type="text"
                 required
+                value={name}
+                onChange={(e) => setName(e.target.value)}
                 className="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-sm focus:outline-none focus:border-emerald-500"
               />
             </div>
@@ -77,6 +87,8 @@ export default function ContactPage() {
               <input
                 type="email"
                 required
+                value={email}
+                onChange={(e) => setEmail(e.target.value)}
                 className="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-sm focus:outline-none focus:border-emerald-500"
               />
             </div>
@@ -88,6 +100,8 @@ export default function ContactPage() {
               <textarea
                 rows={4}
                 required
+                value={message}
+                onChange={(e) => setMessage(e.target.value)}
                 className="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-sm focus:outline-none focus:border-emerald-500"
               />
             </div>
