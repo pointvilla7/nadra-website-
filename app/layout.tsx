@@ -1,6 +1,5 @@
 import type { Metadata, Viewport } from 'next';
 import Script from 'next/script';
-import { Analytics } from '@vercel/analytics/next';
 import './globals.css';
 import { ClientLayout } from '@/components/ClientLayout';
 import { GoogleAnalytics } from '@/components/GoogleAnalytics';
@@ -116,7 +115,6 @@ export default function RootLayout({
       </head>
       <body>
         <ClientLayout>{children}</ClientLayout>
-        <Analytics />
         <GoogleAnalytics />
         <Script
           type="module"
