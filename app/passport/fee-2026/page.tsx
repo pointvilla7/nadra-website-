@@ -4,11 +4,11 @@ import { ArticleLayout } from '@/components/ArticleLayout';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: "Pakistan Passport Fee Structure 2026 (Normal, Urgent & e-Passport Rates)",
-  description: "Official Pakistani Passport Fee 2026 table for 36-page, 72-page, 100-page booklets (5 and 10 years validity). Includes e-Passport and fast-track processing rates.",
+  title: "Pakistan e-Passport Fee 2026: Normal & Urgent DGIP Rates",
+  description: "Official DGIP e-Passport fees (Dec 2026): 36-page 5-year Rs 9,000 Normal / Rs 15,000 Urgent. MRP discontinued Oct 2026. Check 10-year & 72-page rates.",
   openGraph: {
-    title: "Pakistan Passport Fee Structure 2026 (Normal, Urgent & e-Passport Rates)",
-    description: "Official Pakistani Passport Fee 2026 table for 36-page, 72-page, 100-page booklets (5 and 10 years validity). Includes e-Passport and fast-track processing rates.",
+    title: "Pakistan e-Passport Fee 2026: Normal & Urgent DGIP Rates",
+    description: "Official DGIP e-Passport fees (Dec 2026): 36-page 5-year Rs 9,000 Normal / Rs 15,000 Urgent. MRP discontinued Oct 2026.",
     images: [{ url: 'https://www.pakistaninfohub.com/og-default.jpg', width: 1200, height: 630 }],
     url: 'https://www.pakistaninfohub.com/passport/fee-2026',
   },

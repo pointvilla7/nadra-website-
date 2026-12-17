@@ -20,9 +20,9 @@ import { useLanguage } from '@/lib/context/LanguageContext';
 import { InteractiveToolBadge } from '@/components/InteractiveToolBadge';
 
 export type ApplicantAge = 'adult' | 'minor';
-export type PassportCategory = 'mrp36' | 'mrp72' | 'mrp100' | 'epassport36';
+export type PassportCategory = 'epassport36' | 'epassport72';
 export type PassportValidity = 5 | 10;
-export type DeliveryTier = 'normal' | 'urgent' | 'fasttrack';
+export type DeliveryTier = 'normal' | 'urgent';
 
 interface PassportFeeCalculatorProps {
   compact?: boolean;
@@ -38,64 +38,35 @@ export const PassportFeeCalculator: React.FC<PassportFeeCalculatorProps> = ({
   const { t } = useLanguage();
 
   const [ageGroup, setAgeGroup] = useState<ApplicantAge>('adult');
-  const [category, setCategory] = useState<PassportCategory>('mrp36');
+  const [category, setCategory] = useState<PassportCategory>('epassport36');
   const [validity, setValidity] = useState<PassportValidity>(5);
   const [delivery, setDelivery] = useState<DeliveryTier>('normal');
 
   // If ageGroup is minor and validity was 10, auto-switch to 5
   const effectiveValidity: PassportValidity = ageGroup === 'minor' ? 5 : validity;
 
-  // Rate Matrix from official 2026 DGIP Schedule
+  // Rate Matrix from official DGIP Ordinary e-Passport Schedule (verified Dec 2026 on dgip.gov.pk/passport/ordinary-passport.php)
   const getCalculation = (): { fee: number; timelineEn: string; timelineUr: string } => {
-    // e-Passport 36 Pages
     if (category === 'epassport36') {
       if (effectiveValidity === 5) {
-        if (delivery === 'normal') return { fee: 9000, timelineEn: '15 Working Days', timelineUr: '15 کام کے دن' };
-        if (delivery === 'urgent') return { fee: 15000, timelineEn: '7 Working Days', timelineUr: '7 کام کے دن' };
-        return { fee: 20000, timelineEn: '2 Working Days (Fast Track)', timelineUr: '2 کام کے دن (فاسٹ ٹریک)' };
-      } else {
-        if (delivery === 'normal') return { fee: 13500, timelineEn: '15 Working Days', timelineUr: '15 کام کے دن' };
-        if (delivery === 'urgent') return { fee: 22500, timelineEn: '7 Working Days', timelineUr: '7 کام کے دن' };
-        return { fee: 27000, timelineEn: '2 Working Days (Fast Track)', timelineUr: '2 کام کے دن (فاسٹ ٹریک)' };
+        return delivery === 'normal'
+          ? { fee: 9000, timelineEn: '14 Working Days', timelineUr: '14 کام کے دن' }
+          : { fee: 15000, timelineEn: '5 Working Days', timelineUr: '5 کام کے دن' };
       }
+      return delivery === 'normal'
+        ? { fee: 13500, timelineEn: '14 Working Days', timelineUr: '14 کام کے دن' }
+        : { fee: 22500, timelineEn: '5 Working Days', timelineUr: '5 کام کے دن' };
     }
 
-    // Standard MRP 36 Pages
-    if (category === 'mrp36') {
-      if (effectiveValidity === 5) {
-        if (delivery === 'normal') return { fee: 4500, timelineEn: '21–30 Working Days', timelineUr: '21 تا 30 کام کے دن' };
-        if (delivery === 'urgent') return { fee: 7500, timelineEn: '5–7 Working Days', timelineUr: '5 تا 7 کام کے دن' };
-        return { fee: 12500, timelineEn: '2 Working Days (Fast Track)', timelineUr: '2 کام کے دن (فاسٹ ٹریک)' };
-      } else {
-        if (delivery === 'normal') return { fee: 6700, timelineEn: '21–30 Working Days', timelineUr: '21 تا 30 کام کے دن' };
-        if (delivery === 'urgent') return { fee: 11200, timelineEn: '5–7 Working Days', timelineUr: '5 تا 7 کام کے دن' };
-        return { fee: 16200, timelineEn: '2 Working Days (Fast Track)', timelineUr: '2 کام کے دن (فاسٹ ٹریک)' };
-      }
-    }
-
-    // Standard MRP 72 Pages
-    if (category === 'mrp72') {
-      if (effectiveValidity === 5) {
-        if (delivery === 'normal') return { fee: 8200, timelineEn: '21–30 Working Days', timelineUr: '21 تا 30 کام کے دن' };
-        if (delivery === 'urgent') return { fee: 13500, timelineEn: '5–7 Working Days', timelineUr: '5 تا 7 کام کے دن' };
-        return { fee: 18500, timelineEn: '2 Working Days (Fast Track)', timelineUr: '2 کام کے دن (فاسٹ ٹریک)' };
-      } else {
-        if (delivery === 'normal') return { fee: 12400, timelineEn: '21–30 Working Days', timelineUr: '21 تا 30 کام کے دن' };
-        if (delivery === 'urgent') return { fee: 20200, timelineEn: '5–7 Working Days', timelineUr: '5 تا 7 کام کے دن' };
-        return { fee: 25200, timelineEn: '2 Working Days (Fast Track)', timelineUr: '2 کام کے دن (فاسٹ ٹریک)' };
-      }
-    }
-
-    // Standard MRP 100 Pages
+    // e-Passport 72 Pages
     if (effectiveValidity === 5) {
-      if (delivery === 'normal') return { fee: 9000, timelineEn: '21–30 Working Days', timelineUr: '21 تا 30 کام کے دن' };
-      if (delivery === 'urgent') return { fee: 18000, timelineEn: '5–7 Working Days', timelineUr: '5 تا 7 کام کے دن' };
-      return { fee: 23000, timelineEn: '2 Working Days (Fast Track)', timelineUr: '2 کام کے دن (فاسٹ ٹریک)' };
-    } else {
-      if (delivery === 'normal') return { fee: 13500, timelineEn: '21–30 Working Days', timelineUr: '21 تا 30 کام کے دن' };
-      if (delivery === 'urgent') return { fee: 27000, timelineEn: '5–7 Working Days', timelineUr: '5 تا 7 کام کے دن' };
-      return { fee: 32000, timelineEn: '2 Working Days (Fast Track)', timelineUr: '2 کام کے دن (فاسٹ ٹریک)' };
+      return delivery === 'normal'
+        ? { fee: 16500, timelineEn: '14 Working Days', timelineUr: '14 کام کے دن' }
+        : { fee: 27000, timelineEn: '5 Working Days', timelineUr: '5 کام کے دن' };
     }
+    return delivery === 'normal'
+      ? { fee: 24750, timelineEn: '14 Working Days', timelineUr: '14 کام کے دن' }
+      : { fee: 40500, timelineEn: '5 Working Days', timelineUr: '5 کام کے دن' };
   };
 
   const { fee, timelineEn, timelineUr } = getCalculation();
@@ -129,8 +100,8 @@ export const PassportFeeCalculator: React.FC<PassportFeeCalculatorProps> = ({
               </h2>
               <p className="text-xs text-slate-300 mt-1 font-sans">
                 {t(
-                  'Calculate exact fee for MRP, e-Passport, minors & adults with delivery timelines',
-                  'عام پاسپورٹ، ای پاسپورٹ، بچوں اور بڑوں کے لیے فیس کا فوری اور خودکار حساب'
+                  'Official DGIP e-Passport fees (MRP discontinued Oct 2026)',
+                  'ای پاسپورٹ کی سرکاری فیس کا فوری حساب (پرانا ایم آر پی اکتوبر 2026 سے بند)'
                 )}
               </p>
             </div>
@@ -231,66 +202,36 @@ export const PassportFeeCalculator: React.FC<PassportFeeCalculatorProps> = ({
           <div
             role="radiogroup"
             aria-label={t('Passport Category', 'پاسپورٹ کی قسم')}
-            className="grid grid-cols-2 sm:grid-cols-4 gap-2"
+            className="grid grid-cols-2 gap-2.5"
           >
-            <button
-              type="button"
-              role="radio"
-              aria-checked={category === 'mrp36'}
-              onClick={() => setCategory('mrp36')}
-              className={`p-2.5 rounded-xl border text-center flex flex-col items-center justify-center transition-all min-h-[54px] focus:outline-none focus-visible:ring-2 focus-visible:ring-doc-seal ${
-                category === 'mrp36'
-                  ? 'bg-doc-ink text-white border-doc-brass shadow-md ring-1 ring-doc-brass'
-                  : 'bg-doc-paper/60 dark:bg-slate-800/80 text-slate-800 dark:text-slate-200 border-slate-300 dark:border-slate-700 hover:border-doc-brass'
-              }`}
-            >
-              <span className="font-bold text-xs sm:text-sm">36 Pages</span>
-              <span className="text-[10px] opacity-80 mt-0.5">Standard MRP</span>
-            </button>
-
-            <button
-              type="button"
-              role="radio"
-              aria-checked={category === 'mrp72'}
-              onClick={() => setCategory('mrp72')}
-              className={`p-2.5 rounded-xl border text-center flex flex-col items-center justify-center transition-all min-h-[54px] focus:outline-none focus-visible:ring-2 focus-visible:ring-doc-seal ${
-                category === 'mrp72'
-                  ? 'bg-doc-ink text-white border-doc-brass shadow-md ring-1 ring-doc-brass'
-                  : 'bg-doc-paper/60 dark:bg-slate-800/80 text-slate-800 dark:text-slate-200 border-slate-300 dark:border-slate-700 hover:border-doc-brass'
-              }`}
-            >
-              <span className="font-bold text-xs sm:text-sm">72 Pages</span>
-              <span className="text-[10px] opacity-80 mt-0.5">Frequent</span>
-            </button>
-
-            <button
-              type="button"
-              role="radio"
-              aria-checked={category === 'mrp100'}
-              onClick={() => setCategory('mrp100')}
-              className={`p-2.5 rounded-xl border text-center flex flex-col items-center justify-center transition-all min-h-[54px] focus:outline-none focus-visible:ring-2 focus-visible:ring-doc-seal ${
-                category === 'mrp100'
-                  ? 'bg-doc-ink text-white border-doc-brass shadow-md ring-1 ring-doc-brass'
-                  : 'bg-doc-paper/60 dark:bg-slate-800/80 text-slate-800 dark:text-slate-200 border-slate-300 dark:border-slate-700 hover:border-doc-brass'
-              }`}
-            >
-              <span className="font-bold text-xs sm:text-sm">100 Pages</span>
-              <span className="text-[10px] opacity-80 mt-0.5">Jumbo MRP</span>
-            </button>
-
             <button
               type="button"
               role="radio"
               aria-checked={category === 'epassport36'}
               onClick={() => setCategory('epassport36')}
-              className={`p-2.5 rounded-xl border text-center flex flex-col items-center justify-center transition-all min-h-[54px] focus:outline-none focus-visible:ring-2 focus-visible:ring-doc-seal ${
+              className={`p-3 rounded-xl border text-center flex flex-col items-center justify-center transition-all min-h-[54px] focus:outline-none focus-visible:ring-2 focus-visible:ring-doc-seal ${
                 category === 'epassport36'
-                  ? 'bg-doc-seal text-white border-doc-seal shadow-md'
+                  ? 'bg-doc-ink text-white border-doc-brass shadow-md ring-1 ring-doc-brass'
                   : 'bg-doc-paper/60 dark:bg-slate-800/80 text-slate-800 dark:text-slate-200 border-slate-300 dark:border-slate-700 hover:border-doc-brass'
               }`}
             >
-              <span className="font-bold text-xs sm:text-sm">e-Passport</span>
-              <span className="text-[10px] opacity-80 mt-0.5">Chip 36 Pgs</span>
+              <span className="font-bold text-xs sm:text-sm">36 Pages e-Passport</span>
+              <span className="text-[10px] opacity-80 mt-0.5">{t('Standard Chip Booklet', 'معیاری چپ والا پاسپورٹ')}</span>
+            </button>
+
+            <button
+              type="button"
+              role="radio"
+              aria-checked={category === 'epassport72'}
+              onClick={() => setCategory('epassport72')}
+              className={`p-3 rounded-xl border text-center flex flex-col items-center justify-center transition-all min-h-[54px] focus:outline-none focus-visible:ring-2 focus-visible:ring-doc-seal ${
+                category === 'epassport72'
+                  ? 'bg-doc-ink text-white border-doc-brass shadow-md ring-1 ring-doc-brass'
+                  : 'bg-doc-paper/60 dark:bg-slate-800/80 text-slate-800 dark:text-slate-200 border-slate-300 dark:border-slate-700 hover:border-doc-brass'
+              }`}
+            >
+              <span className="font-bold text-xs sm:text-sm">72 Pages e-Passport</span>
+              <span className="text-[10px] opacity-80 mt-0.5">{t('Frequent Travelers', 'زیادہ سفر کرنے والوں کے لیے')}</span>
             </button>
           </div>
         </div>
@@ -369,21 +310,21 @@ export const PassportFeeCalculator: React.FC<PassportFeeCalculatorProps> = ({
           <div
             role="radiogroup"
             aria-label={t('Delivery Tier', 'ڈیلیوری کی رفتار')}
-            className="grid grid-cols-3 gap-2"
+            className="grid grid-cols-2 gap-2.5"
           >
             <button
               type="button"
               role="radio"
               aria-checked={delivery === 'normal'}
               onClick={() => setDelivery('normal')}
-              className={`py-3 px-2 rounded-xl border text-center flex flex-col items-center justify-center transition-all min-h-[54px] focus:outline-none focus-visible:ring-2 focus-visible:ring-doc-seal ${
+              className={`py-3 px-3 rounded-xl border text-center flex flex-col items-center justify-center transition-all min-h-[54px] focus:outline-none focus-visible:ring-2 focus-visible:ring-doc-seal ${
                 delivery === 'normal'
                   ? 'bg-doc-seal text-white border-doc-seal shadow-md'
                   : 'bg-doc-paper/60 dark:bg-slate-800/80 text-slate-800 dark:text-slate-200 border-slate-300 dark:border-slate-700 hover:border-doc-brass'
               }`}
             >
               <span className="font-bold text-xs sm:text-sm">{t('Normal', 'نارمل')}</span>
-              <span className="text-[10px] opacity-85 mt-0.5 font-mono">21–30 Days</span>
+              <span className="text-[10px] opacity-85 mt-0.5 font-mono">14 Working Days</span>
             </button>
 
             <button
@@ -391,29 +332,14 @@ export const PassportFeeCalculator: React.FC<PassportFeeCalculatorProps> = ({
               role="radio"
               aria-checked={delivery === 'urgent'}
               onClick={() => setDelivery('urgent')}
-              className={`py-3 px-2 rounded-xl border text-center flex flex-col items-center justify-center transition-all min-h-[54px] focus:outline-none focus-visible:ring-2 focus-visible:ring-doc-seal ${
+              className={`py-3 px-3 rounded-xl border text-center flex flex-col items-center justify-center transition-all min-h-[54px] focus:outline-none focus-visible:ring-2 focus-visible:ring-doc-seal ${
                 delivery === 'urgent'
                   ? 'bg-doc-seal text-white border-doc-seal shadow-md'
                   : 'bg-doc-paper/60 dark:bg-slate-800/80 text-slate-800 dark:text-slate-200 border-slate-300 dark:border-slate-700 hover:border-doc-brass'
               }`}
             >
               <span className="font-bold text-xs sm:text-sm">{t('Urgent', 'ارجنٹ')}</span>
-              <span className="text-[10px] opacity-85 mt-0.5 font-mono">5–7 Days</span>
-            </button>
-
-            <button
-              type="button"
-              role="radio"
-              aria-checked={delivery === 'fasttrack'}
-              onClick={() => setDelivery('fasttrack')}
-              className={`py-3 px-2 rounded-xl border text-center flex flex-col items-center justify-center transition-all min-h-[54px] focus:outline-none focus-visible:ring-2 focus-visible:ring-doc-seal ${
-                delivery === 'fasttrack'
-                  ? 'bg-doc-seal text-white border-doc-seal shadow-md'
-                  : 'bg-doc-paper/60 dark:bg-slate-800/80 text-slate-800 dark:text-slate-200 border-slate-300 dark:border-slate-700 hover:border-doc-brass'
-              }`}
-            >
-              <span className="font-bold text-xs sm:text-sm">{t('Fast Track', 'فاسٹ ٹریک')}</span>
-              <span className="text-[10px] opacity-85 mt-0.5 font-mono">2 Days</span>
+              <span className="text-[10px] opacity-85 mt-0.5 font-mono">5 Working Days</span>
             </button>
           </div>
         </div>
@@ -474,13 +400,35 @@ export const PassportFeeCalculator: React.FC<PassportFeeCalculatorProps> = ({
           </Link>
         </div>
 
+        {/* Discontinued MRP & Fast Track Note */}
+        <div className="rounded-xl bg-amber-50/80 dark:bg-amber-950/30 border border-amber-300/60 dark:border-amber-700/40 p-3.5 text-[11px] text-amber-950 dark:text-amber-200 space-y-1.5 leading-relaxed font-sans">
+          <p className="font-bold">
+            {t(
+              'Old MRP Fees (Discontinued Oct 2026):',
+              'پرانے ایم آر پی پاسپورٹ فیس (اکتوبر 2026 سے بند):'
+            )}
+          </p>
+          <p>
+            {t(
+              'DGIP stopped issuing Machine-Readable Passports (MRPs) in October 2026 (cutoff Oct 23, 2026). Legacy 36-page 5-year MRP fees (PKR 4,500 Normal / PKR 7,500 Urgent / PKR 12,500 Fast Track) are no longer open for new applications. Existing MRPs remain valid until expiry.',
+              'ڈی جی آئی پی نے اکتوبر 2026 میں پرانے ایم آر پی پاسپورٹ بند کر دیے ہیں۔ پرانی 36 صفحات 5 سالہ فیس (4,500 نارمل / 7,500 ارجنٹ / 12,500 فاسٹ ٹریک) اب نئی درخواستوں پر لاگو نہیں ہوتی۔ موجودہ ایم آر پی اپنی میعاد ختم ہونے تک کارآمد رہیں گے۔'
+            )}
+          </p>
+          <p className="text-[10px] opacity-90">
+            {t(
+              'Note: DGIP’s published e-Passport fee table lists Normal (14 working days) and Urgent (5 working days) only. Overseas applicants pay in local currency per their Pakistani Mission schedule.',
+              'نوٹ: ڈی جی آئی پی کے ای پاسپورٹ شیڈول میں صرف نارمل (14 دن) اور ارجنٹ (5 دن) درج ہیں۔ بیرون ملک پاکستانی متعلقہ مشن کی مقامی کرنسی کے مطابق فیس ادا کرتے ہیں۔'
+            )}
+          </p>
+        </div>
+
         {/* Official One-Line Disclaimer */}
         <div className="pt-3 border-t border-slate-200 dark:border-slate-800 text-[11px] text-slate-500 dark:text-slate-400 flex items-start gap-1.5 leading-relaxed font-sans">
           <AlertCircle className="w-4 h-4 text-doc-brass shrink-0 mt-0.5" />
           <p>
             {t(
-              'Fees are based on DGIP’s published rate card and may change — confirm at tracking.dgip.gov.pk before payment.',
-              'فیسیں ڈائریکٹوریٹ جنرل آف پاسپورٹس کے شائع کردہ ریٹ کارڈ پر مبنی ہیں۔ ادائیگی سے پہلے tracking.dgip.gov.pk پر تصدیق کریں۔'
+              'Fees are verified against DGIP’s official Ordinary e-Passport schedule (dgip.gov.pk, Dec 2026). Confirm on dgip.gov.pk/passport/ordinary-passport.php before payment.',
+              'فیسیں ڈی جی آئی پی کے سرکاری ای پاسپورٹ شیڈول (دسمبر 2026) کے مطابق ہیں۔ ادائیگی سے پہلے dgip.gov.pk پر تصدیق کریں۔'
             )}
           </p>
         </div>

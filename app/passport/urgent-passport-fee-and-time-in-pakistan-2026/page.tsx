@@ -29,9 +29,9 @@ import {
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'Urgent Passport Fee and Time in Pakistan 2026: Official Rates & Delivery Timelines',
+  title: 'Urgent e-Passport Fee & Time Pakistan 2026 (DGIP)',
   description:
-    'Complete guide to urgent passport fee and time in Pakistan for 2026. Official DGIP fee tables for 36/72/100 pages, MRP vs e-Passport rates, 5-day official vs 10–15 day real-world delivery times, and cashless PSID payment.',
+    'Official DGIP urgent e-Passport fees (Dec 2026): 36-page 5-year Rs 15,000 (5 working days). MRP ended Oct 2026. Compare 10-year, 72-page & real delivery times.',
   keywords: [
     'urgent passport fee and time in pakistan',
     'urgent passport fee and time',
@@ -44,10 +44,10 @@ export const metadata: Metadata = {
     'urgent passport renewal',
     'pakistan urgent passport fee',
   ],
-  openGraph: {
-    title: 'Urgent Passport Fee and Time in Pakistan 2026: Official Rates & Delivery Timelines',
+    openGraph: {
+    title: 'Urgent e-Passport Fee & Time Pakistan 2026 (DGIP)',
     description:
-      'Verified 2026 DGIP fee structure for urgent MRP and e-Passports, official 5-working-day timeline vs real-world delivery backlogs, and step-by-step application instructions.',
+      'Verified Dec 2026 DGIP e-Passport urgent fees (Rs 15,000 for 36-page 5-year), 5-working-day target vs real-world delivery times, and Oct 2026 MRP cutoff.',
     url: 'https://www.pakistaninfohub.com/passport/urgent-passport-fee-and-time-in-pakistan-2026',
   },
   alternates: {
@@ -79,7 +79,7 @@ const jsonLd = {
       author: { '@type': 'Organization', name: 'Pakistan Info Hub', url: 'https://www.pakistaninfohub.com' },
       publisher: { '@type': 'Organization', name: 'Pakistan Info Hub', url: 'https://www.pakistaninfohub.com' },
       datePublished: '2026-09-04',
-      dateModified: '2026-09-04',
+      dateModified: '2026-12-17',
       mainEntityOfPage: 'https://www.pakistaninfohub.com/passport/urgent-passport-fee-and-time-in-pakistan-2026',
     },
     {
@@ -133,7 +133,7 @@ const jsonLd = {
           name: 'How much extra does urgent cost compared to normal?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'For a standard 36-page 5-year Machine Readable Passport, urgent costs PKR 7,500 compared to PKR 4,500 for normal (an extra PKR 3,000). For a 10-year 36-page passport, urgent costs PKR 11,200 compared to PKR 6,700 for normal (an extra PKR 4,500).',
+            text: 'For a 36-page 5-year e-Passport (verified Dec 2026 on dgip.gov.pk), urgent costs PKR 15,000 compared to PKR 9,000 for normal (an extra PKR 6,000). For a 10-year 36-page e-Passport, urgent costs PKR 22,500 compared to PKR 13,500 for normal. Old MRP fees (Rs 4,500 / 7,500) ended in October 2026.',
           },
         },
         {
@@ -271,13 +271,23 @@ export default function UrgentPassportFeeAndTimePage() {
           </p>
         </header>
 
-        {/* Direct Answer Box (57 words - strictly within 40-60 words requirement) */}
+        {/* Direct Answer Box (55 words) */}
         <DirectAnswerBox
-          topicTitleEn="What is the Urgent Passport Fee and Delivery Time in Pakistan?"
-          topicTitleUr="پاکستان میں ارجنٹ پاسپورٹ کی فیس اور ڈیلیوری کا وقت کیا ہے؟"
-          answerEn="The urgent passport fee in Pakistan starts at PKR 7,500 for a 36-page, 5-year Machine Readable Passport (MRP) and PKR 11,200 for 10-year validity. While the Directorate General of Immigration & Passports (DGIP) officially specifies 5 working days for urgent delivery, real-world backlogs frequently stretch delivery to 10–15 days. Never book irreversible travel on the minimum timeline."
-          answerUr="پاکستان میں 36 صفحات والے 5 سالہ ارجنٹ پاسپورٹ کی فیس 7,500 روپے اور 10 سالہ پاسپورٹ کی فیس 11,200 روپے ہے۔ اگرچہ محکمہ پاسپورٹ (DGIP) کے مطابق ارجنٹ پاسپورٹ کا سرکاری وقت 5 کام کے دن ہے، لیکن عملی طور پر رش اور پرنٹنگ کی وجہ سے ڈیلیوری میں 10 سے 15 دن لگ سکتے ہیں۔"
+          topicTitleEn="What is the Urgent e-Passport Fee and Delivery Time in Pakistan?"
+          topicTitleUr="پاکستان میں ارجنٹ ای پاسپورٹ کی فیس اور ڈیلیوری کا وقت کیا ہے؟"
+          answerEn="Since October 2026, DGIP issues e-Passports only (old Rs 4,500/7,500 MRP fees ended). Verified December 2026 on dgip.gov.pk, a 36-page 5-year urgent e-Passport costs PKR 15,000 (PKR 22,500 for 10 years), with an official 5-working-day target that often stretches to 10–15 days during peak demand."
+          answerUr="اکتوبر 2026 سے ڈی جی آئی پی صرف ای پاسپورٹ جاری کر رہا ہے (پرانی ایم آر پی فیس 4,500/7,500 بند ہو چکی ہے)۔ دسمبر 2026 کے سرکاری شیڈول کے مطابق 36 صفحات 5 سالہ ارجنٹ ای پاسپورٹ کی فیس 15,000 روپے (10 سال کے لیے 22,500 روپے) ہے اور سرکاری وقت 5 کام کے دن ہے۔"
         />
+
+        {/* Dated What Changed Box */}
+        <div className="p-4 sm:p-5 rounded-2xl bg-amber-50 dark:bg-amber-950/30 border border-amber-500/30 text-xs sm:text-sm text-slate-800 dark:text-slate-200 space-y-1.5 font-sans">
+          <p className="font-bold text-amber-950 dark:text-amber-200">
+            What Changed (October 2026 Cut-Off):
+          </p>
+          <p>
+            DGIP discontinued traditional Machine-Readable Passports (MRPs) in October 2026 (firm cutoff <strong>October 23, 2026</strong>; initial reports cited October 15). All new and renewal applications are now <strong>e-Passport only</strong>. <strong>Applied before the cut-off?</strong> Pre-cutoff MRP files proceed under that receipt, and existing valid MRPs stay valid until expiry. Overseas fees are charged in local currency by each Pakistani Mission (<a href="https://dgip.gov.pk/contactus/offices.php" target="_blank" rel="noopener noreferrer" className="underline font-semibold">DGIP Foreign Missions</a>).
+          </p>
+        </div>
 
         {/* Section 1: Urgent Passport Fee in Pakistan */}
         <section className="space-y-4">
@@ -306,11 +316,11 @@ export default function UrgentPassportFeeAndTimePage() {
             </Link>
           </div>
 
-          {/* Table 1: Standard Machine Readable Passport (MRP) Urgent Rates */}
+          {/* Table 1: Official DGIP e-Passport Normal & Urgent Rates (MRP Discontinued Oct 2026) */}
           <div className="space-y-2">
             <h3 className="font-serif font-bold text-base text-doc-ink dark:text-white flex items-center gap-2">
               <FileText className="w-4 h-4 text-doc-brass" />
-              1. Urgent Machine Readable Passport (MRP) Tariffs & Delivery Schedule
+              1. Official e-Passport Urgent &amp; Normal Tariffs (DGIP, Dec 2026)
             </h3>
 
             <div className="table-scroll-wrapper rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden">
@@ -320,70 +330,50 @@ export default function UrgentPassportFeeAndTimePage() {
                     <tr>
                       <th className="px-4 py-3 text-left">Booklet Size</th>
                       <th className="px-4 py-3 text-left">Validity</th>
-                      <th className="px-4 py-3 text-left bg-doc-brass/20 text-doc-brass">Urgent Fee (PKR)</th>
-                      <th className="px-4 py-3 text-left">Official Target Time</th>
-                      <th className="px-4 py-3 text-left">Real-World Delivery Window</th>
+                      <th className="px-4 py-3 text-left">Normal Fee (14 Days)</th>
+                      <th className="px-4 py-3 text-left bg-doc-brass/20 text-doc-brass">Urgent Fee (5 Days)</th>
+                      <th className="px-4 py-3 text-left">Real-World Urgent Window</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100 dark:divide-slate-800">
                     <tr className="bg-white dark:bg-slate-900 hover:bg-slate-50 dark:hover:bg-slate-800/50 transition">
                       <td className="px-4 py-3 font-serif font-bold text-doc-ink dark:text-white text-sm" rowSpan={2}>
-                        36 Pages
+                        36 Pages e-Passport
                       </td>
                       <td className="px-4 py-3 text-xs font-mono text-slate-600 dark:text-slate-300">5 Years</td>
+                      <td className="px-4 py-3 font-mono text-xs text-slate-700 dark:text-slate-300">PKR 9,000</td>
                       <td className="px-4 py-3 font-mono font-bold text-amber-800 dark:text-amber-300 bg-amber-50/50 dark:bg-amber-950/20">
-                        PKR 7,500
+                        PKR 15,000
                       </td>
-                      <td className="px-4 py-3 text-xs font-mono text-slate-700 dark:text-slate-300">5 Working Days</td>
                       <td className="px-4 py-3 text-xs font-mono text-amber-700 dark:text-amber-400 font-bold">10–15 Calendar Days</td>
                     </tr>
                     <tr className="bg-white dark:bg-slate-900 hover:bg-slate-50 dark:hover:bg-slate-800/50 transition">
                       <td className="px-4 py-3 text-xs font-mono text-slate-600 dark:text-slate-300">10 Years</td>
+                      <td className="px-4 py-3 font-mono text-xs text-slate-700 dark:text-slate-300">PKR 13,500</td>
                       <td className="px-4 py-3 font-mono font-bold text-amber-800 dark:text-amber-300 bg-amber-50/50 dark:bg-amber-950/20">
-                        PKR 11,200
+                        PKR 22,500
                       </td>
-                      <td className="px-4 py-3 text-xs font-mono text-slate-700 dark:text-slate-300">5 Working Days</td>
                       <td className="px-4 py-3 text-xs font-mono text-amber-700 dark:text-amber-400 font-bold">10–15 Calendar Days</td>
                     </tr>
 
                     <tr className="bg-slate-50/60 dark:bg-slate-800/40 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
                       <td className="px-4 py-3 font-serif font-bold text-doc-ink dark:text-white text-sm" rowSpan={2}>
-                        72 Pages
+                        72 Pages e-Passport
                       </td>
                       <td className="px-4 py-3 text-xs font-mono text-slate-600 dark:text-slate-300">5 Years</td>
-                      <td className="px-4 py-3 font-mono font-bold text-amber-800 dark:text-amber-300 bg-amber-50/50 dark:bg-amber-950/20">
-                        PKR 13,500
-                      </td>
-                      <td className="px-4 py-3 text-xs font-mono text-slate-700 dark:text-slate-300">5 Working Days</td>
-                      <td className="px-4 py-3 text-xs font-mono text-amber-700 dark:text-amber-400 font-bold">12–16 Calendar Days</td>
-                    </tr>
-                    <tr className="bg-slate-50/60 dark:bg-slate-800/40 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
-                      <td className="px-4 py-3 text-xs font-mono text-slate-600 dark:text-slate-300">10 Years</td>
-                      <td className="px-4 py-3 font-mono font-bold text-amber-800 dark:text-amber-300 bg-amber-50/50 dark:bg-amber-950/20">
-                        PKR 20,200
-                      </td>
-                      <td className="px-4 py-3 text-xs font-mono text-slate-700 dark:text-slate-300">5 Working Days</td>
-                      <td className="px-4 py-3 text-xs font-mono text-amber-700 dark:text-amber-400 font-bold">12–16 Calendar Days</td>
-                    </tr>
-
-                    <tr className="bg-white dark:bg-slate-900 hover:bg-slate-50 dark:hover:bg-slate-800/50 transition">
-                      <td className="px-4 py-3 font-serif font-bold text-doc-ink dark:text-white text-sm" rowSpan={2}>
-                        100 Pages
-                      </td>
-                      <td className="px-4 py-3 text-xs font-mono text-slate-600 dark:text-slate-300">5 Years</td>
-                      <td className="px-4 py-3 font-mono font-bold text-amber-800 dark:text-amber-300 bg-amber-50/50 dark:bg-amber-950/20">
-                        PKR 18,000
-                      </td>
-                      <td className="px-4 py-3 text-xs font-mono text-slate-700 dark:text-slate-300">5 Working Days</td>
-                      <td className="px-4 py-3 text-xs font-mono text-amber-700 dark:text-amber-400 font-bold">14–18 Calendar Days</td>
-                    </tr>
-                    <tr className="bg-white dark:bg-slate-900 hover:bg-slate-50 dark:hover:bg-slate-800/50 transition">
-                      <td className="px-4 py-3 text-xs font-mono text-slate-600 dark:text-slate-300">10 Years</td>
+                      <td className="px-4 py-3 font-mono text-xs text-slate-700 dark:text-slate-300">PKR 16,500</td>
                       <td className="px-4 py-3 font-mono font-bold text-amber-800 dark:text-amber-300 bg-amber-50/50 dark:bg-amber-950/20">
                         PKR 27,000
                       </td>
-                      <td className="px-4 py-3 text-xs font-mono text-slate-700 dark:text-slate-300">5 Working Days</td>
-                      <td className="px-4 py-3 text-xs font-mono text-amber-700 dark:text-amber-400 font-bold">14–18 Calendar Days</td>
+                      <td className="px-4 py-3 text-xs font-mono text-amber-700 dark:text-amber-400 font-bold">10–15 Calendar Days</td>
+                    </tr>
+                    <tr className="bg-slate-50/60 dark:bg-slate-800/40 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+                      <td className="px-4 py-3 text-xs font-mono text-slate-600 dark:text-slate-300">10 Years</td>
+                      <td className="px-4 py-3 font-mono text-xs text-slate-700 dark:text-slate-300">PKR 24,750</td>
+                      <td className="px-4 py-3 font-mono font-bold text-amber-800 dark:text-amber-300 bg-amber-50/50 dark:bg-amber-950/20">
+                        PKR 40,500
+                      </td>
+                      <td className="px-4 py-3 text-xs font-mono text-amber-700 dark:text-amber-400 font-bold">10–15 Calendar Days</td>
                     </tr>
                   </tbody>
                 </table>
@@ -459,14 +449,10 @@ export default function UrgentPassportFeeAndTimePage() {
           {/* Explanation of Fee Conflict across third-party sites */}
           <div className="p-4 rounded-xl bg-slate-100 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 text-xs text-slate-600 dark:text-slate-300 space-y-1 font-sans">
             <p className="font-bold text-slate-800 dark:text-slate-200">
-              Why Do Third-Party Websites Quote Conflicting Urgent Fees?
+              Why Do Some Websites Still Quote Rs. 4,500 / Rs. 7,500 / Rs. 12,500?
             </p>
             <p>
-              Many unofficial blogs still display obsolete fee figures from 2021–2023 (e.g. quoting PKR 5,000 for 36-page urgent MRP).
-              The federal government revised passport tariffs under a statutory DGIP notification, establishing the <strong>PKR 7,500</strong> base
-              for 36-page 5-year urgent MRP. Furthermore, some sites confuse standard MRP with e-Passports, which add an electronic contactless
-              chip and cost exactly PKR 15,000 for 5-year urgent. Always check the exact fee on the official <em>Passport Fee Asaan</em> app
-              before payment.
+              Those were old Machine-Readable Passport (MRP) rates. In October 2026 (cutoff October 23, 2026), DGIP ended MRP issuance and switched all new applications to e-Passport only (36-page 5-year: <strong>PKR 9,000</strong> Normal / <strong>PKR 15,000</strong> Urgent). On <code>dgip.gov.pk/passport/ordinary-passport.php</code>, Fast Track is currently commented out; while one newspaper reported Rs. 22,000 for Fast Track e-Passport, confirm availability and fee at your Regional Passport Office before paying.
             </p>
           </div>
         </section>
@@ -559,7 +545,7 @@ export default function UrgentPassportFeeAndTimePage() {
                       30 to 60+ Days (Severe Backlogs)
                     </td>
                     <td className="px-4 py-3 font-mono text-xs text-slate-700 dark:text-slate-300">
-                      PKR 4,500
+                      PKR 9,000 (e-Passport)
                     </td>
                     <td className="px-4 py-3 text-xs text-slate-600 dark:text-slate-300">
                       All RPOs &amp; District Counters
@@ -577,7 +563,7 @@ export default function UrgentPassportFeeAndTimePage() {
                       10 to 15 Working Days
                     </td>
                     <td className="px-4 py-3 font-mono text-xs font-bold text-amber-900 dark:text-amber-200">
-                      PKR 7,500
+                      PKR 15,000 (e-Passport)
                     </td>
                     <td className="px-4 py-3 text-xs text-slate-600 dark:text-slate-300">
                       All RPOs &amp; Executive Mega Centres
@@ -586,16 +572,16 @@ export default function UrgentPassportFeeAndTimePage() {
 
                   <tr className="bg-purple-50/40 dark:bg-purple-950/20 hover:bg-purple-100/40 dark:hover:bg-purple-900/30 transition">
                     <td className="px-4 py-3 font-serif font-bold text-purple-900 dark:text-purple-200 text-sm">
-                      Fast Track (VIP)
+                      Fast Track
                     </td>
                     <td className="px-4 py-3 font-mono text-xs text-purple-800 dark:text-purple-300">
                       02 Working Days
                     </td>
                     <td className="px-4 py-3 font-mono text-xs font-bold text-emerald-700 dark:text-emerald-400">
-                      2 to 4 Working Days (Prioritized)
+                      Confirm at RPO
                     </td>
                     <td className="px-4 py-3 font-mono text-xs font-bold text-purple-900 dark:text-purple-200">
-                      PKR 12,500
+                      Not in DGIP e-Passport table
                     </td>
                     <td className="px-4 py-3 text-xs text-slate-600 dark:text-slate-300">
                       47 Designated Executive Offices Only
@@ -801,7 +787,7 @@ export default function UrgentPassportFeeAndTimePage() {
             {[
               {
                 q: 'How much extra does urgent cost compared to normal?',
-                a: 'For a standard 36-page 5-year Machine Readable Passport, urgent costs PKR 7,500 compared to PKR 4,500 for normal (an extra PKR 3,000). For a 10-year 36-page passport, urgent costs PKR 11,200 compared to PKR 6,700 for normal (an extra PKR 4,500).',
+                a: 'For a 36-page 5-year e-Passport (verified Dec 2026 on dgip.gov.pk), urgent costs PKR 15,000 compared to PKR 9,000 for normal (an extra PKR 6,000). For a 10-year 36-page e-Passport, urgent costs PKR 22,500 compared to PKR 13,500 for normal. Old MRP fees (Rs 4,500 / 7,500) ended in October 2026.',
               },
               {
                 q: 'Is 5 working days guaranteed for urgent passports?',

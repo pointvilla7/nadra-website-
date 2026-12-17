@@ -72,7 +72,7 @@ const jsonLd = {
       author: { '@type': 'Organization', name: 'Pakistan Info Hub', url: 'https://www.pakistaninfohub.com' },
       publisher: { '@type': 'Organization', name: 'Pakistan Info Hub', url: 'https://www.pakistaninfohub.com' },
       datePublished: '2026-08-20',
-      dateModified: '2026-08-21',
+      dateModified: '2026-12-17',
       mainEntityOfPage: 'https://www.pakistaninfohub.com/passport/passport-new-rules-2026-cashless-epassport',
     },
     {
@@ -99,7 +99,7 @@ const jsonLd = {
           name: 'Do I need to replace my existing Machine Readable Passport (MRP) immediately with an e-passport?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'No forced replacement is required. While Pakistan is progressively transitioning all new issuances to electronic biometric e-passports (with embedded NFC microchips), all existing Machine Readable Passports (MRPs) remain 100% valid until their respective expiration date.',
+            text: 'No forced replacement is required. In October 2026 (cutoff October 23, 2026), DGIP discontinued new MRP applications and switched all new and renewal issuances to e-Passport only (PKR 9,000 Normal / PKR 15,000 Urgent for 36-page 5-year). However, all existing valid MRPs remain 100% valid until their printed expiry date.',
           },
         },
         {
@@ -299,10 +299,11 @@ export default function PassportNewRules2026Page() {
           </div>
           <div className="prose prose-slate dark:prose-invert max-w-none text-slate-600 dark:text-slate-300 leading-relaxed text-sm sm:text-base space-y-3 font-sans">
             <p>
-              Pakistan has approved the full transition to <strong>biometric electronic passports (e-Passports)</strong>,
-              which incorporate an ICAO-compliant contactless microchip embedded with facial recognition biometrics and
-              fingerprint data. This advancement significantly enhances passport security and accelerates automated
-              e-Gate clearance at international airports.
+              In October 2026 (nationwide cutoff <strong>October 23, 2026</strong>; initial reports cited October 15),
+              DGIP completed the transition to <strong>biometric electronic passports (e-Passports)</strong> and stopped
+              accepting new Machine-Readable Passport (MRP) applications. All new and renewal passports now cost{' '}
+              <strong>PKR 9,000 Normal</strong> (14 working days) or <strong>PKR 15,000 Urgent</strong> (5 working days)
+              for 36-page 5-year booklets.
             </p>
           </div>
 

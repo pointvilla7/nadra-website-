@@ -14,7 +14,7 @@ import {
 } from 'lucide-react';
 import { useLanguage } from '@/lib/context/LanguageContext';
 
-export type DocCategory = 'cnic' | 'nicop_a' | 'nicop_b' | 'frc' | 'mrp_36' | 'epassport_36';
+export type DocCategory = 'cnic' | 'nicop_a' | 'nicop_b' | 'frc' | 'epassport_36' | 'epassport_72';
 export type ProcessingTier = 'normal' | 'urgent' | 'executive';
 
 interface FeeResult {
@@ -124,54 +124,54 @@ export const CivicDocumentFeeCalculator: React.FC = () => {
           portalUrl: 'https://id.nadra.gov.pk/',
         };
 
-      case 'mrp_36':
-        if (tier === 'normal')
-          return {
-            feePkr: 4500,
-            deliveryDays: '21–30 Working Days',
-            deliveryDaysUr: '21 تا 30 کام کے دن',
-            sourceAuthority: 'DGIP Official Fee Schedule 2026',
-            portalUrl: 'https://onlinemrp.dgip.gov.pk/',
-          };
-        if (tier === 'urgent')
-          return {
-            feePkr: 7500,
-            deliveryDays: '5–7 Working Days',
-            deliveryDaysUr: '5 تا 7 کام کے دن',
-            sourceAuthority: 'DGIP Official Fee Schedule 2026',
-            portalUrl: 'https://onlinemrp.dgip.gov.pk/',
-          };
-        return {
-          feePkr: 12500,
-          deliveryDays: '2 Working Days (Fast Track)',
-          deliveryDaysUr: '2 کام کے دن (فاسٹ ٹریک)',
-          sourceAuthority: 'DGIP Official Fee Schedule 2026',
-          portalUrl: 'https://onlinemrp.dgip.gov.pk/',
-        };
-
       case 'epassport_36':
         if (tier === 'normal')
           return {
             feePkr: 9000,
-            deliveryDays: '15 Working Days',
-            deliveryDaysUr: '15 کام کے دن',
-            sourceAuthority: 'DGIP Cashless e-Passport 2026',
-            portalUrl: 'https://onlinemrp.dgip.gov.pk/',
+            deliveryDays: '14 Working Days',
+            deliveryDaysUr: '14 کام کے دن',
+            sourceAuthority: 'DGIP Ordinary e-Passport Schedule (Dec 2026)',
+            portalUrl: 'https://dgip.gov.pk/passport/ordinary-passport.php',
           };
         if (tier === 'urgent')
           return {
             feePkr: 15000,
-            deliveryDays: '7 Working Days',
-            deliveryDaysUr: '7 کام کے دن',
-            sourceAuthority: 'DGIP Cashless e-Passport 2026',
-            portalUrl: 'https://onlinemrp.dgip.gov.pk/',
+            deliveryDays: '5 Working Days',
+            deliveryDaysUr: '5 کام کے دن',
+            sourceAuthority: 'DGIP Ordinary e-Passport Schedule (Dec 2026)',
+            portalUrl: 'https://dgip.gov.pk/passport/ordinary-passport.php',
           };
         return {
-          feePkr: 20000,
-          deliveryDays: '2 Working Days (Executive Fast Track)',
-          deliveryDaysUr: '2 کام کے دن (ایگزیکٹو فاسٹ ٹریک)',
-          sourceAuthority: 'DGIP Cashless e-Passport 2026',
-          portalUrl: 'https://onlinemrp.dgip.gov.pk/',
+          feePkr: 'Confirm at RPO (Not in DGIP e-Passport table)',
+          deliveryDays: 'Fast Track tier not listed on DGIP e-Passport schedule',
+          deliveryDaysUr: 'فاسٹ ٹریک فیس ڈی جی آئی پی ای پاسپورٹ جدول میں درج نہیں — RPO سے تصدیق کریں',
+          sourceAuthority: 'DGIP Ordinary e-Passport Schedule (Dec 2026)',
+          portalUrl: 'https://dgip.gov.pk/passport/ordinary-passport.php',
+        };
+
+      case 'epassport_72':
+        if (tier === 'normal')
+          return {
+            feePkr: 16500,
+            deliveryDays: '14 Working Days',
+            deliveryDaysUr: '14 کام کے دن',
+            sourceAuthority: 'DGIP Ordinary e-Passport Schedule (Dec 2026)',
+            portalUrl: 'https://dgip.gov.pk/passport/ordinary-passport.php',
+          };
+        if (tier === 'urgent')
+          return {
+            feePkr: 27000,
+            deliveryDays: '5 Working Days',
+            deliveryDaysUr: '5 کام کے دن',
+            sourceAuthority: 'DGIP Ordinary e-Passport Schedule (Dec 2026)',
+            portalUrl: 'https://dgip.gov.pk/passport/ordinary-passport.php',
+          };
+        return {
+          feePkr: 'Confirm at RPO (Not in DGIP e-Passport table)',
+          deliveryDays: 'Fast Track tier not listed on DGIP e-Passport schedule',
+          deliveryDaysUr: 'فاسٹ ٹریک فیس ڈی جی آئی پی ای پاسپورٹ جدول میں درج نہیں — RPO سے تصدیق کریں',
+          sourceAuthority: 'DGIP Ordinary e-Passport Schedule (Dec 2026)',
+          portalUrl: 'https://dgip.gov.pk/passport/ordinary-passport.php',
         };
     }
   };
@@ -236,8 +236,8 @@ export const CivicDocumentFeeCalculator: React.FC = () => {
             <option value="nicop_a">{t('NICOP Zone A (Europe, US, Canada, UK, Gulf)', 'نائیکوپ زون اے (یورپ، خلیجی ممالک)')}</option>
             <option value="nicop_b">{t('NICOP Zone B (Other International Countries)', 'نائیکوپ زون بی (دیگر ممالک)')}</option>
             <option value="frc">{t('Family Registration Certificate (FRC)', 'فیملی رجسٹریشن سرٹیفکیٹ (ایف آر سی)')}</option>
-            <option value="mrp_36">{t('Machine Readable Passport MRP (36 Pages - 5 Yrs)', 'مشین ریڈ ایبل پاسپورٹ (36 صفحات)')}</option>
-            <option value="epassport_36">{t('e-Passport Chip Based 2026 (36 Pages - 5 Yrs)', 'نیا ای پاسپورٹ 2026 (36 صفحات)')}</option>
+            <option value="epassport_36">{t('e-Passport 2026 (36 Pages - 5 Yrs)', 'ای پاسپورٹ 2026 (36 صفحات - 5 سال)')}</option>
+            <option value="epassport_72">{t('e-Passport 2026 (72 Pages - 5 Yrs)', 'ای پاسپورٹ 2026 (72 صفحات - 5 سال)')}</option>
           </select>
         </div>
 

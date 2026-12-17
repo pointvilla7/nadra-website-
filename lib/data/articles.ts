@@ -447,16 +447,16 @@ export const ARTICLES: Record<string, Article> = {
     "slug": "executive-fast-track-passport",
     "fullPath": "/passport/executive-fast-track-passport",
     "categoryId": "passport",
-    "titleEn": "Pakistani Executive Fast Track Passport 24-Hour Delivery Guide 2026",
-    "titleUr": "پاکستان 24 گھنٹے ایگزیکٹو فاسٹ ٹریک پاسپورٹ گائیڈ 2026",
-    "metaDescriptionEn": "Get a Pakistani passport in 24 hours via DGIP Fast Track counters in Islamabad, Lahore, Karachi & Rawalpindi. Fee table, fast track counters, and rules.",
-    "metaDescriptionUr": "24 گھنٹے میں پاکستان فاسٹ ٹریک پاسپورٹ حاصل کرنے کا طریقہ۔ اسلام آباد، لاہور اور کراچی کاؤنٹر فیس شیڈول۔",
-    "directAnswerEn": "DGIP Fast Track Passport service delivers printed passports within 24 hours (2 working days). Available at Executive Regional Passport Offices in Islamabad, Lahore, Karachi, Rawalpindi, and Peshawar. Fast Track fee is PKR 20,000 for 5-Year e-Passport and PKR 12,500 for 36-Page MRP.",
-    "directAnswerUr": "فاسٹ ٹریک پاسپورٹ سروس کے تحت 24 سے 48 گھنٹوں میں پاسپورٹ مل جاتا ہے۔ ای پاسپورٹ فاسٹ ٹریک فیس 20,000 روپے اور ایم آر پی فیس 12,500 روپے ہے۔",
-    "lastVerified": "August 28, 2026",
+    "titleEn": "Fast Track Passport Pakistan 2026: e-Passport Status & Fees",
+    "titleUr": "پاکستان فاسٹ ٹریک پاسپورٹ 2026: ای پاسپورٹ سٹیٹس اور فیس",
+    "metaDescriptionEn": "Is Fast Track available for e-Passports in Dec 2026? Check DGIP official Urgent (Rs 15,000, 5 days) vs Fast Track status and Oct 2026 MRP cutoff.",
+    "metaDescriptionUr": "دسمبر 2026 میں ای پاسپورٹ کے لیے فاسٹ ٹریک سروس کی صورتحال، ڈی جی آئی پی ارجنٹ فیس (15,000 روپے، 5 ورکنگ ڈیز) اور اکتوبر 2026 ایم آر پی بندش کی تفصیل۔",
+    "directAnswerEn": "As of December 2026, DGIP issues e-Passports only (MRP ended October 2026). On dgip.gov.pk/passport/ordinary-passport.php, only Normal (Rs 9,000, 14 working days) and Urgent (Rs 15,000, 5 working days) e-Passport fees are listed; Fast Track is commented out. One newspaper reported Rs 22,000 for Fast Track e-Passport—confirm at your RPO.",
+    "directAnswerUr": "دسمبر 2026 میں ڈی جی آئی پی صرف ای پاسپورٹ جاری کر رہا ہے۔ آفیشل ویب سائٹ dgip.gov.pk پر ای پاسپورٹ کے لیے صرف نارمل (9,000 روپے، 14 دن) اور ارجنٹ (15,000 روپے، 5 دن) درج ہیں۔ فاسٹ ٹریک فیس آفیشل جدول میں شامل نہیں، لہٰذا ادائیگی سے پہلے پاسپورٹ آفس سے تصدیق کریں۔",
+    "lastVerified": "December 17, 2026",
     "officialSource": {
-      "name": "DGIP Passport Division",
-      "url": "https://fee.dgip.gov.pk/"
+      "name": "Directorate General of Immigration & Passports (DGIP)",
+      "url": "https://dgip.gov.pk/passport/ordinary-passport.php"
     },
     "author": {
       "name": "Editorial Team",
@@ -464,71 +464,72 @@ export const ARTICLES: Record<string, Article> = {
     },
     "feeStructure": [
       {
-        "serviceEn": "36-Page MRP Fast Track (5 Yrs)",
-        "serviceUr": "36 صفحے فاسٹ ٹریک پاسپورٹ",
-        "normal": "PKR 12,500",
-        "urgent": "2 Working Days",
-        "executive": "24-Hour Counter"
+        "serviceEn": "e-Passport 36 Pages (5 Years)",
+        "serviceUr": "ای پاسپورٹ 36 صفحات (5 سال)",
+        "normal": "PKR 9,000 (14 Working Days)",
+        "urgent": "PKR 15,000 (5 Working Days)",
+        "executive": "Not in DGIP table (confirm at RPO)"
       },
       {
-        "serviceEn": "5-Year e-Passport Fast Track",
-        "serviceUr": "ای پاسپورٹ فاسٹ ٹریک (5 سال)",
-        "normal": "PKR 20,000",
-        "urgent": "2 Working Days",
-        "executive": "24-Hour Counter"
+        "serviceEn": "e-Passport 36 Pages (10 Years)",
+        "serviceUr": "ای پاسپورٹ 36 صفحات (10 سال)",
+        "normal": "PKR 13,500 (14 Working Days)",
+        "urgent": "PKR 22,500 (5 Working Days)",
+        "executive": "Not in DGIP table (confirm at RPO)"
       }
     ],
     "steps": [
       {
         "stepNumber": 1,
-        "titleEn": "Generate Fast Track PSID on Passport App",
-        "titleUr": "پاسپورٹ آسان ایپ پر فاسٹ ٹریک PSID بنائیں",
-        "detailEn": "Select Fast Track delivery tier in Passport Fee Asan Mobile App.",
-        "detailUr": "پاسپورٹ فیس آسان ایپ میں فاسٹ ٹریک منتخب کر کے فیس ادا کریں۔"
+        "titleEn": "Check Urgent vs Fast Track Availability at Your RPO",
+        "titleUr": "اپنے پاسپورٹ آفس میں ارجنٹ یا فاسٹ ٹریک کی تصدیق کریں",
+        "detailEn": "Before paying, check dgip.gov.pk or ask your Regional Passport Office whether Urgent (5 working days, PKR 15,000 for 36-page 5-year) is the fastest active tier for e-Passports.",
+        "detailUr": "فیس ادا کرنے سے پہلے dgip.gov.pk یا متعلقہ پاسپورٹ آفس سے تصدیق کریں کہ ای پاسپورٹ کے لیے ارجنٹ (5 دن، 15,000 روپے) یا فاسٹ ٹریک دستیاب ہے۔"
       }
     ],
     "faqs": [
       {
-        "questionEn": "Can I get a passport printed on the same day in an emergency?",
-        "questionUr": "کیا ہنگامی صورت میں اسی دن پاسپورٹ مل سکتا ہے؟",
-        "answerEn": "Yes, Fast Track counter applicants in Islamabad and Lahore can collect passport within 24 hours.",
-        "answerUr": "جی ہاں! اسلام آباد اور لاہور ایگزیکٹو کاؤنٹر سے 24 گھنٹے میں پاسپورٹ پرنٹ ہو کر مل جاتا ہے۔"
+        "questionEn": "Does the old Rs. 12,500 Fast Track MRP fee still apply?",
+        "questionUr": "کیا 12,500 روپے والا پرانا فاسٹ ٹریک ایم آر پی ابھی موجود ہے؟",
+        "answerEn": "No. DGIP discontinued Machine-Readable Passports (MRPs) in October 2026 (cutoff October 23, 2026; initial reports cited October 15). Old Rs. 12,500 MRP Fast Track applications are closed. Pre-cutoff applications and valid MRPs remain valid until expiry.",
+        "answerUr": "نہیں۔ اکتوبر 2026 سے پرانے ایم آر پی پاسپورٹ بند ہو چکے ہیں۔ پرانی 12,500 روپے والی فاسٹ ٹریک فیس اب نئی درخواستوں پر لاگو نہیں ہوتی۔"
       },
       {
-        "questionEn": "Which official portal or helpline should citizens use for Pakistani Executive Fast Track Passport 24-Hour Delivery Guide 2026?",
-        "questionUr": "اس سروس کے لیے کون سا آفیشل پورٹل یا ہیلپ لائن استعمال کریں؟",
-        "answerEn": "Citizens should exclusively use verified government portals (such as NADRA, DGIP, FBR, or Provincial Government sites) or contact the official toll-free civic helplines cited in this article.",
-        "answerUr": "شہری صرف سرکاری پورٹلز اور منظور شدہ ہیلپ لائنز پر ہی رابطہ کریں۔"
+        "questionEn": "Is Fast Track e-Passport available for Rs. 22,000?",
+        "questionUr": "کیا ای پاسپورٹ فاسٹ ٹریک کی فیس 22,000 روپے ہے؟",
+        "answerEn": "Figures vary and are not confirmed on DGIP’s official fee table. On dgip.gov.pk/passport/ordinary-passport.php (verified December 2026), the Fast Track row is commented out and only Normal (PKR 9,000) and Urgent (PKR 15,000) are published. One newspaper reported Rs. 22,000, so confirm on dgip.gov.pk or at your RPO counter before paying.",
+        "answerUr": "یہ رقم سرکاری جدول میں تصدیق شدہ نہیں ہے۔ dgip.gov.pk پر ای پاسپورٹ کے لیے صرف نارمل (9,000) اور ارجنٹ (15,000) درج ہیں۔ ادائیگی سے پہلے RPO کاؤنٹر سے تصدیق کریں۔"
       },
       {
-        "questionEn": "What essential documents are mandatory for verification?",
-        "questionUr": "تصدیق کے لیے کون سے ضروری کاغذات درکار ہیں؟",
-        "answerEn": "Mandatory documents typically include an original valid CNIC/Smart Card, proof of residence (utility bills/rent agreement), and biometric verification at the designated government facilitation center.",
-        "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
+        "questionEn": "What documents are required at the Urgent counter?",
+        "questionUr": "ارجنٹ کاؤنٹر پر کون سے کاغذات درکار ہوتے ہیں؟",
+        "answerEn": "Bring your original Smart CNIC + photocopy, paid 17-digit PSID receipt (rasid), and previous passport (for renewal). Never hand cash or CNIC to touts.",
+        "answerUr": "اصل سمارٹ شناختی کارڈ، فوٹو کاپی، ادا شدہ 17 ہندسوں کی PSID رسید اور پرانا پاسپورٹ ساتھ لائیں۔ ایجنٹوں کو نقد رقم ہرگز نہ دیں۔"
       }
     ],
-    "contentEn": "Detailed instructions for obtaining urgent emergency 24-hour delivery passport in Pakistan.",
-    "contentUr": "ہنگامی سفر کے لیے 24 گھنٹے میں فاسٹ ٹریک پاسپورٹ حاصل کرنے کا طریقہ۔",
+    "contentEn": "> **What Changed (October 2026 Cut-Off):** DGIP stopped issuing traditional MRPs in October 2026 (firm cutoff **October 23, 2026**; initial reports cited October 15). **Applied before the cut-off?** Pending pre-cutoff MRP files and existing valid MRPs remain valid until expiry.\n\n## Is Fast Track Active for e-Passports in December 2026?\nOn the official **DGIP Ordinary Passport** page (`dgip.gov.pk/passport/ordinary-passport.php`, verified **December 2026**), the Fast Track row is commented out and only **Normal (14 working days, PKR 9,000)** and **Urgent (5 working days, PKR 15,000)** are published for 36-page 5-year e-Passports. While one newspaper report cited Rs. 22,000 for Fast Track e-Passport, DGIP has not published that rate in its official fee table—confirm at your Regional Passport Office before paying.\n\n> **Scam Warning:** Never pay extra cash to agents promising \"24-hour Fast Track\" without an official 1Bill PSID from `fee.dgip.gov.pk`. Overseas fees are charged in local currency by each Pakistani Mission ([DGIP Foreign Missions](https://dgip.gov.pk/contactus/offices.php)).\n\n### Related Guides\n- [Official e-Passport Fee Schedule 2026](/passport/fee-2026)\n- [Urgent Passport Fee & Time](/passport/urgent-passport-fee-and-time-in-pakistan-2026)\n- [e-Passport Fee Calculator](/passport/fee-calculator)",
+    "contentUr": "اکتوبر 2026 سے پرانے ایم آر پی پاسپورٹ بند ہو چکے ہیں۔ ڈی جی آئی پی کے آفیشل شیڈول میں فی الحال صرف نارمل (9,000 روپے، 14 دن) اور ارجنٹ (15,000 روپے، 5 دن) درج ہیں۔ کسی بھی ایجنٹ کو اضافی نقد رقم نہ دیں۔",
     "relatedSlugs": [
       "/passport/fee-2026",
-      "/passport/online-apply",
-      "/passport/tracking-status"
+      "/passport/urgent-passport-fee-and-time-in-pakistan-2026",
+      "/passport/fee-calculator",
+      "/passport/online-apply"
     ]
   },
   "lost-passport-application-fee": {
     "slug": "lost-passport-application-fee",
     "fullPath": "/passport/lost-passport-application-fee",
     "categoryId": "passport",
-    "titleEn": "Lost Pakistani Passport Replacement Guide & Penalty Fees 2026",
-    "titleUr": "گم شدہ پاسپورٹ کی دوبارہ منتقلی اور جرمانہ فیس گائیڈ 2026",
-    "metaDescriptionEn": "How to replace a lost or stolen Pakistani passport. Police report (FIR) requirements, 1st loss (double fee), 2nd loss (4x fee), and DGIP approval.",
-    "metaDescriptionUr": "گم شدہ پاسپورٹ کی جگہ نیا پاسپورٹ بنوانے کا طریقہ۔ پولیس رپورٹ، پہلی بار گم ہونے پر دگنی فیس اور دوسری بار 4 گنا فیس کا قانون۔",
-    "directAnswerEn": "If your Pakistani passport is lost or stolen, report it to the nearest Police Station to get a computerized FIR copy. For 1st time loss, DGIP charges Double Fee. For 2nd time loss, Quadruple (4x) Fee applies. For 3rd time loss, clearance from DGIP Headquarters Islamabad is mandatory.",
-    "directAnswerUr": "پاسپورٹ گم ہونے پر پہلی بار دگنی فیس اور دوسری بار 4 گنا فیس ادا کرنا پڑتی ہے۔ قریبی تھانے سے ایف آئی آر کی کاپی لانا لازمی ہے۔",
-    "lastVerified": "September 9, 2026",
+    "titleEn": "Lost Pakistani Passport Replacement & Penalty Fees 2026",
+    "titleUr": "گم شدہ پاسپورٹ کی دوبارہ درخواست اور جرمانہ فیس گائیڈ 2026",
+    "metaDescriptionEn": "Replace a lost Pakistani e-Passport (Dec 2026): Police FIR, 1st loss (2x fee: Rs 18,000 Normal / Rs 30,000 Urgent), 2nd loss (4x fee), and DGIP rules.",
+    "metaDescriptionUr": "گم شدہ پاکستانی ای پاسپورٹ کی جگہ نیا پاسپورٹ بنوانے کا طریقہ۔ پولیس ایف آئی آر، پہلی بار گم ہونے پر دگنی فیس (18,000 نارمل) اور دوسری بار 4 گنا فیس۔",
+    "directAnswerEn": "If your Pakistani passport is lost or stolen, file a police report (FIR) first. Under DGIP rules (dgip.gov.pk, December 2026), 1st-time loss carries Double (2x) e-Passport fee (PKR 18,000 Normal / PKR 30,000 Urgent for 36-page 5-year) and 2nd-time loss carries Quadruple (4x) fee (PKR 36,000 Normal / PKR 60,000 Urgent).",
+    "directAnswerUr": "پاسپورٹ گم ہونے پر پہلے پولیس ایف آئی آر کروائیں۔ ڈی جی آئی پی قواعد (دسمبر 2026) کے مطابق پہلی بار گم ہونے پر دگنی ای پاسپورٹ فیس (36 صفحات 5 سالہ: 18,000 نارمل / 30,000 ارجنٹ) اور دوسری بار 4 گنا فیس لاگو ہوتی ہے۔",
+    "lastVerified": "December 17, 2026",
     "officialSource": {
-      "name": "DGIP Lost Passport Directorate",
-      "url": "https://dgip.gov.pk/"
+      "name": "Directorate General of Immigration & Passports (DGIP)",
+      "url": "https://dgip.gov.pk/passport/ordinary-passport.php"
     },
     "author": {
       "name": "Editorial Team",
@@ -536,18 +537,18 @@ export const ARTICLES: Record<string, Article> = {
     },
     "feeStructure": [
       {
-        "serviceEn": "First Time Loss (36 Pages 5 Yrs)",
-        "serviceUr": "پہلی بار گم ہونے پر (دگنی فیس)",
-        "normal": "PKR 9,000",
-        "urgent": "PKR 15,000",
-        "executive": "PKR 25,000"
-      },
-      {
-        "serviceEn": "Second Time Loss (36 Pages 5 Yrs)",
-        "serviceUr": "دوسری بار گم ہونے پر (4 گنا فیس)",
+        "serviceEn": "First-Time Loss (2x e-Passport 36 Pgs 5 Yrs)",
+        "serviceUr": "پہلی بار گم ہونے پر (دگنی فیس - 36 صفحات 5 سال)",
         "normal": "PKR 18,000",
         "urgent": "PKR 30,000",
-        "executive": "PKR 50,000"
+        "executive": "Confirm at RPO"
+      },
+      {
+        "serviceEn": "Second-Time Loss (4x e-Passport 36 Pgs 5 Yrs)",
+        "serviceUr": "دوسری بار گم ہونے پر (4 گنا فیس - 36 صفحات 5 سال)",
+        "normal": "PKR 36,000",
+        "urgent": "PKR 60,000",
+        "executive": "Confirm at RPO"
       }
     ],
     "steps": [
@@ -555,52 +556,59 @@ export const ARTICLES: Record<string, Article> = {
         "stepNumber": 1,
         "titleEn": "File Police Report (FIR)",
         "titleUr": "پولیس تھانے میں رپٹ / ایف آئی آر درج کروائیں",
-        "detailEn": "Obtain computerized Police Report mentioning lost passport number.",
-        "detailUr": "گم شدہ پاسپورٹ نمبر کے ساتھ تھانے سے ایف آئی آر پرنٹ لیں۔"
+        "detailEn": "Obtain a computerized Police Report / FIR mentioning your lost passport number and CNIC.",
+        "detailUr": "گم شدہ پاسپورٹ نمبر کے ساتھ تھانے سے ایف آئی آر کی کاپی لیں۔"
+      },
+      {
+        "stepNumber": 2,
+        "titleEn": "Pay Applicable 2x or 4x e-Passport Fee via PSID",
+        "titleUr": "PSID کے ذریعے دگنی یا 4 گنا ای پاسپورٹ فیس ادا کریں",
+        "detailEn": "Generate a 17-digit PSID on fee.dgip.gov.pk for the e-Passport category (MRP ended Oct 2026) and visit the RPO with original CNIC and FIR.",
+        "detailUr": "fee.dgip.gov.pk سے ای پاسپورٹ کی دگنی/4 گنا فیس کا PSID بنا کر ادا کریں اور اصل شناختی کارڈ و ایف آئی آر لے کر آفس جائیں۔"
       }
     ],
     "faqs": [
       {
         "questionEn": "Can I renew a lost passport online?",
         "questionUr": "کیا گم شدہ پاسپورٹ آن لائن رینیو ہو سکتا ہے؟",
-        "answerEn": "No. First-time lost passport applications REQUIRE physical visit to Passport Office for Police FIR verification.",
-        "answerUr": "نہیں! گم شدہ پاسپورٹ کے لیے پاسپورٹ آفس جانا لازمی ہے۔"
+        "answerEn": "No. Lost passport replacement requires in-person Police FIR verification at a Regional Passport Office (or Pakistani Mission abroad).",
+        "answerUr": "نہیں، گم شدہ پاسپورٹ کے لیے پولیس ایف آئی آر کی تصدیق کے لیے پاسپورٹ آفس جانا لازمی ہے۔"
       },
       {
-        "questionEn": "Which official portal or helpline should citizens use for Lost Pakistani Passport Replacement Guide & Penalty Fees 2026?",
-        "questionUr": "اس سروس کے لیے کون سا آفیشل پورٹل یا ہیلپ لائن استعمال کریں؟",
-        "answerEn": "Citizens should exclusively use verified government portals (such as NADRA, DGIP, FBR, or Provincial Government sites) or contact the official toll-free civic helplines cited in this article.",
-        "answerUr": "شہری صرف سرکاری پورٹلز اور منظور شدہ ہیلپ لائنز پر ہی رابطہ کریں۔"
+        "questionEn": "Why did the lost passport double fee change from Rs. 9,000 to Rs. 18,000?",
+        "questionUr": "گم شدہ پاسپورٹ کی دگنی فیس 9,000 سے بڑھ کر 18,000 روپے کیوں ہو گئی؟",
+        "answerEn": "Because DGIP discontinued traditional MRPs in October 2026 (cutoff Oct 23, 2026) and switched all new/replacement passports to e-Passport (base 36-page 5-year Normal fee Rs. 9,000, so 2x = Rs. 18,000; Urgent base Rs. 15,000, so 2x = Rs. 30,000). Pre-cutoff MRP applications remain valid under their submitted receipt.",
+        "answerUr": "کیونکہ اکتوبر 2026 سے تمام پاسپورٹ ای پاسپورٹ پر منتقل ہو گئے ہیں (بنیادی نارمل فیس 9,000 روپے، لہٰذا دگنی فیس 18,000 روپے اور ارجنٹ دگنی 30,000 روپے ہے)۔"
       },
       {
-        "questionEn": "What essential documents are mandatory for verification?",
-        "questionUr": "تصدیق کے لیے کون سے ضروری کاغذات درکار ہیں؟",
-        "answerEn": "Mandatory documents typically include an original valid CNIC/Smart Card, proof of residence (utility bills/rent agreement), and biometric verification at the designated government facilitation center.",
-        "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
+        "questionEn": "What if I lose my passport abroad?",
+        "questionUr": "اگر بیرون ملک پاسپورٹ گم ہو جائے تو کیا کریں؟",
+        "answerEn": "Report to local police and contact your nearest Pakistani Mission (dgip.gov.pk/contactus/offices.php). Missions charge fees in local currency and can issue an Emergency Travel Document (ETD) for returning to Pakistan.",
+        "answerUr": "مقامی پولیس کو رپورٹ کریں اور قریبی پاکستانی سفارتخانے سے رابطہ کریں۔ بیرون ملک فیس مقامی کرنسی میں وصول کی جاتی ہے۔"
       }
     ],
-    "contentEn": "Official DGIP regulations regarding duplicate passport issuance after theft or loss.",
-    "contentUr": "پاسپورٹ چوری یا گمیدگی کی صورت میں قانونی کارروائی اور دگنی فیس کا قانون۔",
+    "contentEn": "> **What Changed (October 2026 Cut-Off):** All replacement passports are now issued as **e-Passports** (MRP ended October 23, 2026; initial reports cited October 15). If you applied before the cut-off, your pending MRP file continues under that receipt.\n\n## Official Lost Passport Penalty Fees (December 2026)\nPer **DGIP Ordinary Passport Rules** (`dgip.gov.pk/passport/ordinary-passport.php`, verified **December 2026**):\n- **1st-time loss (Double Fee):** **PKR 18,000** Normal / **PKR 30,000** Urgent (for 36-page 5-year e-Passport).\n- **2nd-time loss (Quadruple / 4x Fee):** **PKR 36,000** Normal / **PKR 60,000** Urgent (for 36-page 5-year e-Passport).\n- **3rd-time loss:** Referred to DGIP Headquarters Islamabad (or Mission referral for employed overseas Pakistanis).\n\n> **Scam Warning:** Never pay touts to \"skip\" FIR verification. Generate your 1Bill PSID yourself on `fee.dgip.gov.pk`.\n\n### Related Guides\n- [Lost Passport Abroad Process](/passport/lost-passport-abroad-reissuance-process-2026) | [e-Passport Fee Schedule](/passport/fee-2026) | [Renewal Documents](/passport/renewal-documents)",
+    "contentUr": "پاسپورٹ گم ہونے پر پولیس ایف آئی آر کے ساتھ پاسپورٹ آفس جانا لازمی ہے۔ اکتوبر 2026 سے نئے پاسپورٹ صرف ای پاسپورٹ جاری ہوتے ہیں، لہٰذا پہلی بار گم ہونے پر دگنی فیس (18,000 نارمل / 30,000 ارجنٹ) لاگو ہوتی ہے۔",
     "relatedSlugs": [
-      "/passport/renewal-documents",
+      "/passport/lost-passport-abroad-reissuance-process-2026",
       "/passport/fee-2026",
-      "/passport/executive-fast-track-passport"
+      "/passport/renewal-documents"
     ]
   },
   "child-minor-passport-guide": {
     "slug": "child-minor-passport-guide",
     "fullPath": "/passport/child-minor-passport-guide",
     "categoryId": "passport",
-    "titleEn": "Pakistani Child & Minor Passport Guide 2026 (Under 15 Years)",
-    "titleUr": "بچوں اور نابالغوں کا پاسپورٹ بنوانے کا مکمل طریقہ 2026",
-    "metaDescriptionEn": "Apply for minor passport in Pakistan for newborn babies & children under 15. Mandatory B-Form/CRC, father & mother CNIC, 5-year maximum validity rule.",
-    "metaDescriptionUr": "15 سال سے کم عمر بچوں اور شیر خوار بچوں کا پاسپورٹ بنوانے کی فیس، نادرا بی فارم اور والدین کے شناختی کارڈ کی شرائط۔",
-    "directAnswerEn": "Children under 15 years of age are issued Machine Readable Passports (MRP) valid for a maximum of 5 years (10-year validity is prohibited for minors under 15). Both parents' original Smart CNICs and child's original NADRA B-Form (CRC) are required. Normal fee is PKR 4,500.",
-    "directAnswerUr": "15 سال سے کم عمر بچوں کو صرف 5 سالہ پاسپورٹ جاری کیا جاتا ہے۔ نادرا بی فارم اور والدین کے اصل شناختی کارڈ ساتھ لانا لازمی ہے۔ فیس 4,500 روپے ہے۔",
-    "lastVerified": "August 28, 2026",
+    "titleEn": "Pakistani Child & Minor Passport Guide 2026 (Under 18)",
+    "titleUr": "بچوں اور نابالغوں کا پاسپورٹ بنوانے کا طریقہ 2026",
+    "metaDescriptionEn": "Apply for a minor e-Passport in Pakistan (Dec 2026): 5-year validity only, B-Form/CRC, parents CNIC, and Rs 9,000 Normal / Rs 15,000 Urgent fee.",
+    "metaDescriptionUr": "بچوں کا ای پاسپورٹ بنوانے کا طریقہ (دسمبر 2026)۔ نادرا بی فارم، والدین کے شناختی کارڈ، صرف 5 سالہ میعاد اور 9,000 نارمل / 15,000 ارجنٹ فیس۔",
+    "directAnswerEn": "As of December 2026, children and minors under 18 are issued 5-year chip-embedded e-Passports only (10-year validity is not allowed). Both parents’ original Smart CNICs and the child’s original NADRA B-Form (CRC) are mandatory. A 36-page 5-year e-Passport costs PKR 9,000 (Normal) or PKR 15,000 (Urgent).",
+    "directAnswerUr": "دسمبر 2026 کے قواعد کے مطابق 18 سال سے کم عمر بچوں کو صرف 5 سالہ ای پاسپورٹ جاری کیا جاتا ہے۔ نادرا بی فارم (CRC) اور والدین کے اصل شناختی کارڈ لازمی ہیں۔ 36 صفحات کی نارمل فیس 9,000 روپے اور ارجنٹ 15,000 روپے ہے۔",
+    "lastVerified": "December 17, 2026",
     "officialSource": {
-      "name": "DGIP Minor Passport Branch",
-      "url": "https://dgip.gov.pk/"
+      "name": "Directorate General of Immigration & Passports (DGIP)",
+      "url": "https://dgip.gov.pk/passport/ordinary-passport.php"
     },
     "author": {
       "name": "Editorial Team",
@@ -608,46 +616,54 @@ export const ARTICLES: Record<string, Article> = {
     },
     "feeStructure": [
       {
-        "serviceEn": "Minor Passport (36 Pages 5 Yrs)",
-        "serviceUr": "بچوں کا پاسپورٹ (5 سال میعاد)",
-        "normal": "PKR 4,500",
-        "urgent": "PKR 7,500",
-        "executive": "PKR 12,500"
+        "serviceEn": "Minor e-Passport (36 Pages, 5 Yrs)",
+        "serviceUr": "بچوں کا ای پاسپورٹ (36 صفحات، 5 سال)",
+        "normal": "PKR 9,000 (14 Working Days)",
+        "urgent": "PKR 15,000 (5 Working Days)",
+        "executive": "Not in DGIP table (confirm at RPO)"
+      },
+      {
+        "serviceEn": "Minor e-Passport (72 Pages, 5 Yrs)",
+        "serviceUr": "بچوں کا ای پاسپورٹ (72 صفحات، 5 سال)",
+        "normal": "PKR 16,500 (14 Working Days)",
+        "urgent": "PKR 27,000 (5 Working Days)",
+        "executive": "Not in DGIP table (confirm at RPO)"
       }
     ],
     "steps": [
       {
         "stepNumber": 1,
-        "titleEn": "Bring Original NADRA B-Form & Parents CNIC",
+        "titleEn": "Bring Original NADRA B-Form (CRC) & Parents CNICs",
         "titleUr": "اصل بی فارم اور والدین کے شناختی کارڈ لائیں",
-        "detailEn": "Child must be present at passport office along with father or mother.",
-        "detailUr": "بچے کو والدین میں سے کسی ایک کے ساتھ پاسپورٹ آفس لائیں۔"
+        "detailEn": "The child must visit the Regional Passport Office in person with either parent, bringing the original B-Form (CRC), both parents’ original CNICs + copies, and the paid 17-digit PSID receipt.",
+        "detailUr": "بچے کو والد یا والدہ میں سے کسی ایک کے ساتھ اصل بی فارم، دونوں والدین کے اصل شناختی کارڈ اور ادا شدہ PSID رسید کے ساتھ پاسپورٹ آفس لائیں۔"
       }
     ],
     "faqs": [
       {
-        "questionEn": "Can a child under 15 get a 10-year valid passport?",
-        "questionUr": "کیا 15 سال سے کم بچے کا 10 سالہ پاسپورٹ بن سکتا ہے؟",
-        "answerEn": "No. According to DGIP rules, minors under 15 are legally restricted to 5-year validity passports.",
-        "answerUr": "نہیں! 15 سال سے کم عمر بچوں کے لیے 10 سالہ پاسپورٹ بنوانا ممنوع ہے۔"
+        "questionEn": "How much is a child’s passport fee in Pakistan in December 2026?",
+        "questionUr": "دسمبر 2026 میں بچوں کے پاسپورٹ کی فیس کتنی ہے؟",
+        "answerEn": "Because DGIP discontinued MRPs in October 2026 (cutoff Oct 23, 2026), children’s passports now use the 5-year e-Passport fee: PKR 9,000 (Normal, 14 working days) or PKR 15,000 (Urgent, 5 working days) for 36 pages. Existing valid child MRPs remain valid until expiry.",
+        "answerUr": "اکتوبر 2026 سے ایم آر پی بند ہونے کے بعد بچوں کا پاسپورٹ بھی ای پاسپورٹ فیس پر بنتا ہے: 36 صفحات 5 سال کے لیے 9,000 روپے (نارمل) یا 15,000 روپے (ارجنٹ)۔"
       },
       {
-        "questionEn": "Which official portal or helpline should citizens use for Pakistani Child & Minor Passport Guide 2026 (Under 15 Years)?",
-        "questionUr": "اس سروس کے لیے کون سا آفیشل پورٹل یا ہیلپ لائن استعمال کریں؟",
-        "answerEn": "Citizens should exclusively use verified government portals (such as NADRA, DGIP, FBR, or Provincial Government sites) or contact the official toll-free civic helplines cited in this article.",
-        "answerUr": "شہری صرف سرکاری پورٹلز اور منظور شدہ ہیلپ لائنز پر ہی رابطہ کریں۔"
+        "questionEn": "Can a minor get a 10-year valid passport?",
+        "questionUr": "کیا نابالغ بچے کا 10 سالہ پاسپورٹ بن سکتا ہے؟",
+        "answerEn": "No. Under DGIP rules, minors under 18 are strictly restricted to 5-year validity passports.",
+        "answerUr": "نہیں، 18 سال سے کم عمر بچوں کو صرف 5 سالہ پاسپورٹ جاری کیا جاتا ہے۔"
       },
       {
-        "questionEn": "What essential documents are mandatory for verification?",
-        "questionUr": "تصدیق کے لیے کون سے ضروری کاغذات درکار ہیں؟",
-        "answerEn": "Mandatory documents typically include an original valid CNIC/Smart Card, proof of residence (utility bills/rent agreement), and biometric verification at the designated government facilitation center.",
-        "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
+        "questionEn": "What if the parents are divorced or separated?",
+        "questionUr": "اگر والدین میں طلاق یا علیحدگی ہو تو کیا کاغذات چاہئیں؟",
+        "answerEn": "Per DGIP’s Passport Rules 2021 (dgip.gov.pk/passport/ordinary-passport.php), bring court custody papers and explicit permission from the other parent (physical presence or attested non-judicial stamp paper).",
+        "answerUr": "ڈی جی آئی پی رولز 2021 کے مطابق عدالتی کسٹڈی کے کاغذات اور دوسرے والد/والدہ کی تحریری اجازت (یا حاضری) لازمی ہے۔"
       }
     ],
-    "contentEn": "Full documentation requirements for newborn and minor passport processing in Pakistan.",
-    "contentUr": "بچوں کے پاسپورٹ کے لیے والدین کے بیانات اور تصدیقی فارم کا گائیڈ۔",
+    "contentEn": "> **What Changed (October 2026 Cut-Off):** Traditional Rs. 4,500 MRP child passports ended in October 2026 (cutoff **October 23, 2026**; initial reports cited October 15). All new minor applications now receive a 5-year **e-Passport** (PKR 9,000 Normal / PKR 15,000 Urgent for 36 pages). Existing child MRPs stay valid until expiry.\n\n## What Documents Does the Counter Ask For?\n- Child’s original NADRA **Child Registration Certificate (CRC / B-Form)** + copy.\n- **Both parents’ original Smart CNICs** + photocopies (at least one parent must accompany the child).\n- Paid **17-digit 1Bill PSID** receipt from `fee.dgip.gov.pk`.\n- If parents are divorced/separated: court custody order + other parent’s physical presence or attested stamp-paper consent (Passport Rules 2021).\n\n> **Scam Warning:** Never hand cash or your family’s CNICs/B-Form to agents outside the office. Pay via 1Bill PSID yourself.\n\n### Related Guides\n- [Official e-Passport Fee Schedule](/passport/fee-2026) | [e-Passport Fee Calculator](/passport/fee-calculator) | [Renewal Documents](/passport/renewal-documents)",
+    "contentUr": "اکتوبر 2026 سے بچوں کا پاسپورٹ بھی ای پاسپورٹ جاری ہوتا ہے جس کی 36 صفحات 5 سالہ فیس 9,000 روپے (نارمل) اور 15,000 روپے (ارجنٹ) ہے۔ اصل بی فارم اور والدین کے شناختی کارڈ ساتھ لائیں۔",
     "relatedSlugs": [
       "/passport/fee-2026",
+      "/passport/fee-calculator",
       "/passport/renewal-documents"
     ]
   },
@@ -4043,16 +4059,16 @@ export const ARTICLES: Record<string, Article> = {
     "slug": "fee-2026",
     "fullPath": "/passport/fee-2026",
     "categoryId": "passport",
-    "titleEn": "Pakistan Passport Fee Structure 2026: Normal, Urgent & e-Passport Rates",
-    "titleUr": "پاکستان پاسپورٹ فیس شیڈول 2026: نارمل، ارجنٹ اور ای پاسپورٹ فیس",
-    "metaDescriptionEn": "Official 2026 Pakistani Passport fee table for 36, 72, and 100 pages (5 & 10 years validity). Includes e-Passport rates, 1Bill online payment charges, and Fast Track delivery.",
-    "metaDescriptionUr": "ڈائریکٹوریٹ آف پاسپورٹ کی سرکاری فیس لسٹ 2026۔ 36، 72، 100 صفحات، ای پاسپورٹ، 1Bill آن لائن چارجز اور فاسٹ ٹریک ہوم ڈلیوری کی مکمل تفصیل۔",
-    "directAnswerEn": "As of 2026, standard 36-page Machine Readable Passport (5-year validity) fee is PKR 4,500 for Normal delivery and PKR 7,500 for Urgent delivery. A 10-year 36-page passport costs PKR 6,700 (Normal) and PKR 11,200 (Urgent). Chip-embedded e-Passport fees start at PKR 9,000. Fees are paid via a 17-digit PSID on the Passport Fee Asaan app (with a nominal PKR 10-30 1Bill bank digital processing charge) or at National Bank of Pakistan (NBP) counters.",
-    "directAnswerUr": "سال 2026 میں 36 صفحات والے 5 سالہ پاسپورٹ کی نارمل فیس 4,500 روپے اور ارجنٹ 7,500 روپے ہے۔ 10 سالہ پاسپورٹ کی نارمل فیس 6,700 اور ارجنٹ 11,200 روپے ہے۔ ای پاسپورٹ فیس 9,000 روپے سے شروع ہوتی ہے۔ فیس پاسپورٹ فیس آسان ایپ سے 17 ہندسوں کے PSID پر ادا کی جا سکتی ہے جس پر بینک کے 10 تا 30 روپے ڈیجیٹل چارجز لاگو ہوتے ہیں۔",
-    "lastVerified": "September 6, 2026",
+    "titleEn": "Pakistan e-Passport Fee 2026: Normal & Urgent DGIP Rates",
+    "titleUr": "پاکستان ای پاسپورٹ فیس شیڈول 2026: نارمل اور ارجنٹ ریٹس",
+    "metaDescriptionEn": "Official DGIP e-Passport fees (Dec 2026): 36-page 5-year Rs 9,000 Normal / Rs 15,000 Urgent. MRP discontinued Oct 2026. Check 10-year & 72-page rates.",
+    "metaDescriptionUr": "ڈی جی آئی پی کا تازہ ترین ای پاسپورٹ فیس شیڈول (دسمبر 2026)۔ 36 اور 72 صفحات، 5 اور 10 سالہ میعاد، ون بل PSID ادائیگی اور پرانے ایم آر پی کی بندش۔",
+    "directAnswerEn": "As of December 2026, the Directorate General of Immigration & Passports (DGIP — محکمہ امیگریشن و پاسپورٹس) issues e-Passports only. A 36-page 5-year e-Passport costs PKR 9,000 (Normal, 14 working days) and PKR 15,000 (Urgent, 5 working days). Old Machine-Readable Passport (MRP) fees of PKR 4,500 / 7,500 / 12,500 ended in October 2026.",
+    "directAnswerUr": "دسمبر 2026 تک محکمہ امیگریشن و پاسپورٹس (DGIP) صرف ای پاسپورٹ جاری کر رہا ہے۔ 36 صفحات 5 سالہ ای پاسپورٹ کی نارمل فیس 9,000 روپے (14 ورکنگ ڈیز) اور ارجنٹ فیس 15,000 روپے (5 ورکنگ ڈیز) ہے۔ پرانی ایم آر پی فیس (4,500 / 7,500 / 12,500 روپے) اکتوبر 2026 میں بند ہو چکی ہے۔",
+    "lastVerified": "December 17, 2026",
     "officialSource": {
       "name": "Directorate General of Immigration & Passports (DGIP)",
-      "url": "https://dgip.gov.pk/"
+      "url": "https://dgip.gov.pk/passport/ordinary-passport.php"
     },
     "author": {
       "name": "Editorial Team",
@@ -4060,67 +4076,32 @@ export const ARTICLES: Record<string, Article> = {
     },
     "feeStructure": [
       {
-        "serviceEn": "36 Pages (5 Years Validity)",
-        "serviceUr": "36 صفحات (5 سال میعاد)",
-        "normal": "PKR 4,500 (21 Days)",
-        "urgent": "PKR 7,500 (7 Days)",
-        "executive": "PKR 12,500 (Fast Track 2 Days)"
-      },
-      {
-        "serviceEn": "36 Pages (10 Years Validity)",
-        "serviceUr": "36 صفحات (10 سال میعاد)",
-        "normal": "PKR 6,700 (21 Days)",
-        "urgent": "PKR 11,200 (7 Days)",
-        "executive": "PKR 16,200 (Fast Track 2 Days)"
-      },
-      {
-        "serviceEn": "72 Pages (5 Years Validity)",
-        "serviceUr": "72 صفحات (5 سال میعاد)",
-        "normal": "PKR 8,200 (21 Days)",
-        "urgent": "PKR 13,500 (7 Days)",
-        "executive": "PKR 18,500 (Fast Track 2 Days)"
-      },
-      {
-        "serviceEn": "72 Pages (10 Years Validity)",
-        "serviceUr": "72 صفحات (10 سال میعاد)",
-        "normal": "PKR 12,400 (21 Days)",
-        "urgent": "PKR 20,200 (7 Days)",
-        "executive": "PKR 25,200 (Fast Track 2 Days)"
-      },
-      {
-        "serviceEn": "100 Pages (5 Years Validity)",
-        "serviceUr": "100 صفحات (5 سال میعاد)",
-        "normal": "PKR 9,000 (21 Days)",
-        "urgent": "PKR 18,000 (7 Days)",
-        "executive": "PKR 23,000 (Fast Track 2 Days)"
-      },
-      {
-        "serviceEn": "100 Pages (10 Years Validity)",
-        "serviceUr": "100 صفحات (10 سال میعاد)",
-        "normal": "PKR 13,500 (21 Days)",
-        "urgent": "PKR 27,000 (7 Days)",
-        "executive": "PKR 32,000 (Fast Track 2 Days)"
-      },
-      {
         "serviceEn": "e-Passport 36 Pages (5 Years)",
-        "serviceUr": "ای پاسپورٹ 36 صفحات (5 سال)",
-        "normal": "PKR 9,000",
-        "urgent": "PKR 15,000",
-        "executive": "PKR 20,000 (Fast Track)"
+        "serviceUr": "ای پاسپورٹ 36 صفحات (5 سال میعاد)",
+        "normal": "PKR 9,000 (14 Working Days)",
+        "urgent": "PKR 15,000 (5 Working Days)",
+        "executive": "Not in DGIP table (confirm at RPO)"
       },
       {
         "serviceEn": "e-Passport 36 Pages (10 Years)",
-        "serviceUr": "ای پاسپورٹ 36 صفحات (10 سال)",
-        "normal": "PKR 13,500",
-        "urgent": "PKR 22,500",
-        "executive": "PKR 27,000 (Fast Track)"
+        "serviceUr": "ای پاسپورٹ 36 صفحات (10 سال میعاد)",
+        "normal": "PKR 13,500 (14 Working Days)",
+        "urgent": "PKR 22,500 (5 Working Days)",
+        "executive": "Not in DGIP table (confirm at RPO)"
+      },
+      {
+        "serviceEn": "e-Passport 72 Pages (5 Years)",
+        "serviceUr": "ای پاسپورٹ 72 صفحات (5 سال میعاد)",
+        "normal": "PKR 16,500 (14 Working Days)",
+        "urgent": "PKR 27,000 (5 Working Days)",
+        "executive": "Not in DGIP table (confirm at RPO)"
       },
       {
         "serviceEn": "e-Passport 72 Pages (10 Years)",
-        "serviceUr": "ای پاسپورٹ 72 صفحات (10 سال)",
-        "normal": "PKR 24,750",
-        "urgent": "PKR 40,500",
-        "executive": "N/A (No Fast Track)"
+        "serviceUr": "ای پاسپورٹ 72 صفحات (10 سال میعاد)",
+        "normal": "PKR 24,750 (14 Working Days)",
+        "urgent": "PKR 40,500 (5 Working Days)",
+        "executive": "Not in DGIP table (confirm at RPO)"
       }
     ],
     "steps": [
@@ -4128,62 +4109,70 @@ export const ARTICLES: Record<string, Article> = {
         "stepNumber": 1,
         "titleEn": "Generate 17-Digit PSID on Passport Fee Asaan App",
         "titleUr": "پاسپورٹ فیس آسان ایپ سے PSID حاصل کریں",
-        "detailEn": "Download the official 'Passport Fee Asaan' app or visit fee.dgip.gov.pk. Select passport category (MRP / e-Passport), booklet size, validity, and generate your 17-digit PSID code.",
-        "detailUr": "پاسپورٹ فیس آسان ایپ کھول کر پاسپورٹ کی قسم، صفحات اور میعاد منتخب کر کے 17 ہندسوں کا PSID چالان بنائیں۔"
+        "detailEn": "Open the official Passport Fee Asaan app or fee.dgip.gov.pk. Choose e-Passport, select 36 or 72 pages, pick 5 or 10 years validity, and select Normal or Urgent to generate your 17-digit PSID challan.",
+        "detailUr": "پاسپورٹ فیس آسان ایپ یا fee.dgip.gov.pk کھول کر ای پاسپورٹ، صفحات، میعاد اور نارمل یا ارجنٹ منتخب کر کے 17 ہندسوں کا PSID چالان بنائیں۔"
       },
       {
         "stepNumber": 2,
         "titleEn": "Pay Digitally via 1Bill / Online Banking / NBP",
         "titleUr": "آن لائن بینکنگ، ایزی پیسہ یا این بی پی کاؤنٹر سے ادا کریں",
-        "detailEn": "Pay using any banking app (EasyPaisa, JazzCash, HBL, Meezan, etc.) under 1Bill (a nominal PKR 10-30 digital fee applies) or pay cash at National Bank of Pakistan (NBP).",
-        "detailUr": "کسی بھی بینک ایپ سے 1Bill کے ذریعے یا نیشنل بینک کے کاؤنٹر پر فیس جمع کروائیں۔"
+        "detailEn": "Pay the PSID via any 1Link banking app (HBL, Meezan, JazzCash, EasyPaisa) under 1Bill Invoice/Govt Payments (banks charge ~PKR 10–30 processing fee), or deposit at an NBP counter.",
+        "detailUr": "کسی بھی بینک ایپ یا جاز کیش/ایزی پیسہ سے 1Bill کے ذریعے یا نیشنل بینک کے کاؤنٹر پر فیس جمع کروائیں۔"
       },
       {
         "stepNumber": 3,
-        "titleEn": "Visit Regional Passport Office (RPO) / Executive Center",
+        "titleEn": "Visit Regional Passport Office (RPO) With Documents",
         "titleUr": "پاسپورٹ آفس جا کر بائیو میٹرک اور تصویر مکمل کریں",
-        "detailEn": "Bring original CNIC/NICOP and paid fee receipt. Complete token issuance, biometric finger scanning, photo capture, and interview.",
-        "detailUr": "اصل شناختی کارڈ اور فیس رسید کے ساتھ پاسپورٹ آفس جائیں اور تصویر و فنگر پرنٹ کا عمل مکمل کریں۔"
+        "detailEn": "Bring your original CNIC/CRC (B-Form for minors), photocopy, paid PSID receipt (rasid), and old passport (if renewing). At the counter, staff verify the PSID, take biometrics and photo, and issue a token.",
+        "detailUr": "اصل شناختی کارڈ/ب فارم، فوٹو کاپی، فیس رسید اور پرانا پاسپورٹ لے کر پاسپورٹ آفس جائیں اور بائیومیٹرک مکمل کروائیں۔"
       },
       {
         "stepNumber": 4,
-        "titleEn": "Track Printing & Home Delivery",
+        "titleEn": "Track Printing & Collection",
         "titleUr": "آن لائن یا ایس ایم ایس 9988 سے ٹریک کریں",
-        "detailEn": "Track your passport processing stage at tracking.dgip.gov.pk or text your 11-digit Tracking Token to 9988.",
+        "detailEn": "Check progress using your tracking token at tracking.dgip.gov.pk or SMS your token number to 9988.",
         "detailUr": "ویب سائٹ tracking.dgip.gov.pk یا 9988 پر ٹوکن نمبر ایس ایم ایس کر کے پاسپورٹ ٹریک کریں۔"
       }
     ],
     "faqs": [
       {
-        "questionEn": "Are there extra digital charges when paying passport fee online via 1Bill?",
-        "questionUr": "کیا 1Bill کے ذریعے آن لائن پاسپورٹ فیس ادا کرنے پر اضافی چارجز ہوتے ہیں؟",
-        "answerEn": "Yes, standard banking 1Bill / 1Link digital transaction convenience fees range between PKR 10 to PKR 30 depending on your bank or microfinance wallet (EasyPaisa/JazzCash). This is a third-party banking surcharge and not a DGIP government fee.",
-        "answerUr": "جی ہاں، بینکنگ ایپس اور ایزی پیسہ/جاز کیش پر 1Bill ٹرانزیکشن فیس کی مد میں 10 تا 30 روپے اضافی بینک چارجز لگتے ہیں جو بینک کے اپنے سسٹم چارجز ہوتے ہیں۔"
+        "questionEn": "Can I still apply for the Rs. 4,500 Machine-Readable Passport (MRP)?",
+        "questionUr": "کیا اب بھی 4,500 روپے والا پرانا ایم آر پی پاسپورٹ بنوایا جا سکتا ہے؟",
+        "answerEn": "No. DGIP discontinued traditional MRPs in October 2026 (nationwide cutoff October 23, 2026; initial reports cited October 15). All new and renewal applications are now e-Passport only. Existing valid MRPs remain valid until their printed expiry date.",
+        "answerUr": "نہیں۔ ڈی جی آئی پی نے اکتوبر 2026 میں پرانے ایم آر پی پاسپورٹ بند کر دیے ہیں۔ اب تمام نئی درخواستیں صرف ای پاسپورٹ پر ہوتی ہیں۔ پرانے کارآمد ایم آر پی اپنی میعاد ختم ہونے تک چلتے رہیں گے۔"
       },
       {
-        "questionEn": "What is the difference between MRP and e-Passport in Pakistan?",
-        "questionUr": "مشین ریڈ ایبل پاسپورٹ (MRP) اور ای پاسپورٹ میں کیا بنیادی فرق ہے؟",
-        "answerEn": "The Machine Readable Passport (MRP) contains an optical MRZ strip at the bottom of the data page. The chip-embedded e-Passport contains a secure biometric RFID microchip in the cover embedded with the holder's digital facial image and fingerprints, enabling fast-track electronic e-Gates at international airports worldwide.",
-        "answerUr": "ایم آر پی پاسپورٹ میں صرف آپٹیکل کوڈ ہوتا ہے جبکہ جدید ای پاسپورٹ میں الیکٹرانک بائیومیٹرک چپ لگی ہوتی ہے جس میں چہرے اور فنگر پرنٹ کا محفوظ ریکارڈ ہوتا ہے جس سے دنیا بھر کے ایئرپورٹس پر ای گیٹس سے فوری امیگریشن ممکن ہوتی ہے۔"
+        "questionEn": "What is the 36-page 5-year e-Passport fee in Pakistan?",
+        "questionUr": "36 صفحات کے 5 سالہ ای پاسپورٹ کی فیس کتنی ہے؟",
+        "answerEn": "According to DGIP’s official Ordinary e-Passport schedule (verified December 2026), a 36-page 5-year e-Passport costs PKR 9,000 for Normal (14 working days) and PKR 15,000 for Urgent (5 working days).",
+        "answerUr": "ڈی جی آئی پی کے سرکاری شیڈول (دسمبر 2026) کے مطابق 36 صفحات 5 سالہ ای پاسپورٹ کی نارمل فیس 9,000 روپے (14 ورکنگ ڈیز) اور ارجنٹ فیس 15,000 روپے (5 ورکنگ ڈیز) ہے۔"
       },
       {
-        "questionEn": "How long is a Pakistani passport fee PSID valid after generation?",
-        "questionUr": "پاسپورٹ فیس کا PSID چالان بننے کے بعد کتنے دنوں تک کارآمد رہتا ہے؟",
-        "answerEn": "A generated PSID remains valid for 90 days. If you do not pay within this period, simply generate a fresh PSID on the Passport Fee Asaan app. Once paid, the bank transaction receipt remains valid for 1 year for submission at the Passport Office.",
-        "answerUr": "جنریٹ شدہ PSID نمبر 90 دنوں تک کارآمد رہتا ہے۔ اگر فیس جمع ہو جائے تو وہ چالان رسید پورے 1 سال تک پاسپورٹ آفس میں جمع کروائی جا سکتی ہے۔"
+        "questionEn": "Does Fast Track e-Passport cost Rs. 22,000?",
+        "questionUr": "کیا فاسٹ ٹریک ای پاسپورٹ کی فیس 22,000 روپے ہے؟",
+        "answerEn": "DGIP’s official Ordinary e-Passport fee table on dgip.gov.pk currently lists Normal and Urgent tiers only (the Fast Track row is disabled/commented out on the ordinary passport page). While one newspaper reported a Rs. 22,000 Fast Track e-Passport fee, confirm availability and exact charges directly with your Regional Passport Office or dgip.gov.pk before paying.",
+        "answerUr": "ڈی جی آئی پی کی ویب سائٹ پر ای پاسپورٹ فیس جدول میں فی الحال صرف نارمل اور ارجنٹ درج ہیں۔ اگرچہ ایک اخباری رپورٹ میں 22,000 روپے کا ذکر آیا ہے، ادائیگی سے پہلے اپنے قریبی پاسپورٹ آفس یا dgip.gov.pk سے تصدیق ضرور کریں۔"
       },
       {
-        "questionEn": "Can I upgrade from Normal to Urgent after submitting my passport application?",
-        "questionUr": "کیا پاسپورٹ آفس میں فائل جمع کروانے کے بعد نارمل کو ارجنٹ میں تبدیل کروایا جا سکتا ہے؟",
-        "answerEn": "Yes. If your application is pending in printing queues and you require urgent travel, visit your Regional Passport Office. The officer will calculate the fee differential (PKR 3,000 difference for 36 pages) and issue a supplementary payment voucher to expedite your file.",
-        "answerUr": "جی ہاں! پاسپورٹ آفس جا کر نارمل اور ارجنٹ کا درمیانی فرق (3,000 روپے اضافی چالان) جمع کروا کر فائل کو ارجنٹ کیٹیگری میں تبدیل کروایا جا سکتا ہے۔"
+        "questionEn": "What if I applied for an MRP before the October 2026 cut-off?",
+        "questionUr": "جنہوں نے اکتوبر 2026 کی آخری تاریخ سے پہلے ایم آر پی اپلائی کیا تھا ان کا کیا ہوگا؟",
+        "answerEn": "If you submitted and paid for an MRP application before the October 23, 2026 cutoff, your file is processed under that submitted receipt, and any valid MRP already in your hand remains legal until its expiry date.",
+        "answerUr": "اگر آپ نے 23 اکتوبر 2026 کی حتمی تاریخ سے پہلے ایم آر پی درخواست جمع کروا دی تھی تو آپ کی پرانی رسید کارآمد رہے گی، اور جاری شدہ ایم آر پی میعاد ختم ہونے تک استعمال کیا جا سکتا ہے۔"
+      },
+      {
+        "questionEn": "How much do overseas Pakistanis pay for an e-Passport?",
+        "questionUr": "بیرون ملک مقیم پاکستانیوں کے لیے ای پاسپورٹ کی فیس کتنی ہے؟",
+        "answerEn": "Overseas passport fees are charged in local currency by each Pakistani diplomatic mission abroad (and vary by country/zone). Check your local mission’s fee schedule on dgip.gov.pk/contactus/offices.php or mofa.gov.pk/overseas-missions before applying.",
+        "answerUr": "بیرون ملک پاکستانیوں سے فیس ہر ملک کے پاکستانی سفارتخانے کی مقامی کرنسی کے مطابق وصول کی جاتی ہے۔ اپلائی کرنے سے پہلے dgip.gov.pk یا mofa.gov.pk پر متعلقہ مشن کا فیس شیڈول چیک کریں۔"
       }
     ],
-    "contentEn": "## Directorate General of Immigration & Passports: 2026 Official Fee Schedule\nThe **Directorate General of Immigration and Passports (DGIP)**, under the Ministry of Interior, issues Machine Readable Passports (MRP) and chip-embedded biometric e-Passports to citizens across Pakistan and through foreign missions abroad.\n\n---\n\n## Complete 2026 Passport Fee Schedule (All Categories)\n\n| Passport Category & Booklet Size | Validity Period | Normal Delivery (21 Days) | Urgent Delivery (7 Days) | Fast Track (2 Days) |\n| :--- | :--- | :--- | :--- | :--- |\n| **36 Pages (Standard)** | **5 Years** | **PKR 4,500** | **PKR 7,500** | **PKR 12,500** |\n| **36 Pages (Standard)** | **10 Years** | **PKR 6,700** | **PKR 11,200** | **PKR 16,200** |\n| **72 Pages (Frequent Traveler)** | **5 Years** | **PKR 8,200** | **PKR 13,500** | **PKR 18,500** |\n| **72 Pages (Frequent Traveler)** | **10 Years** | **PKR 12,400** | **PKR 20,200** | **PKR 25,200** |\n| **100 Pages (Business Traveler)** | **5 Years** | **PKR 9,000** | **PKR 18,000** | **PKR 23,000** |\n| **100 Pages (Business Traveler)** | **10 Years** | **PKR 13,500** | **PKR 27,000** | **PKR 32,000** |\n| **e-Passport 36 Pages** | **5 Years** | **PKR 9,000** | **PKR 15,000** | **PKR 20,000** |\n| **e-Passport 36 Pages** | **10 Years** | **PKR 13,500** | **PKR 22,500** | **PKR 27,000** |\n| **e-Passport 72 Pages** | **5 Years** | **PKR 16,500** | **PKR 27,000** | **N/A (No Fast Track)** |\n| **e-Passport 72 Pages** | **10 Years** | **PKR 24,750** | **PKR 40,500** | **N/A (No Fast Track)** |\n\n> 💡 **Understanding Top-End Figures (Rs. 27,000 / Rs. 32,000 vs Rs. 40,500)**: Under official DGIP schedules, the top-tier fee for a standard Machine Readable Passport (MRP) is **PKR 27,000** (100 Pages, 10 Years, Urgent) or **PKR 32,000** (Fast Track). The higher **PKR 40,500** fee applies strictly to the 72-page, 10-year **biometric e-Passport** under the Urgent category (Fast Track is not offered for e-Passports).\n\n*Note: An additional third-party 1Bill digital processing fee of PKR 10 to PKR 30 is levied by commercial banks and fintech apps (EasyPaisa/JazzCash) during electronic settlement.*\n\n---\n\n## Digital Fee Payment Process via Passport Fee Asaan App\n1. Download **Passport Fee Asaan** from Google Play Store or Apple App Store, or visit `fee.dgip.gov.pk`.\n2. Choose **Passport Application Type**: Regular MRP or Biometric e-Passport.\n3. Select **Delivery Priority**: Normal, Urgent, or Fast Track.\n4. Select **Page Count** (36, 72, or 100) and **Validity** (5 or 10 Years).\n5. Enter your 13-digit CNIC, mobile number, and email to generate a **17-Digit PSID**.\n6. Pay via your mobile banking app under **1Bill Invoice/Payment**, or deposit cash at any **National Bank of Pakistan (NBP)** branch.\n7. Print or screenshot the computerized transaction receipt to show at the Regional Passport Office token counter.",
-    "contentUr": "## پاکستان پاسپورٹ فیس شیڈول 2026 (آفیشل ریٹس)\nڈائریکٹوریٹ آف امیگریشن اینڈ پاسپورٹس کا تازہ ترین فیس شیڈول برائے مشین ریڈ ایبل اور ای پاسپورٹ۔\n\n### 2026 سرکاری فیس چارٹ\n- **36 صفحات (5 سال)**: نارمل 4,500 روپے | ارجنٹ 7,500 روپے | فاسٹ ٹریک 12,500 روپے\n- **36 صفحات (10 سال)**: نارمل 6,700 روپے | ارجنٹ 11,200 روپے | فاسٹ ٹریک 16,200 روپے\n- **72 صفحات (5 سال)**: نارمل 8,200 روپے | ارجنٹ 13,500 روپے | فاسٹ ٹریک 18,500 روپے\n- **72 صفحات (10 سال)**: نارمل 12,400 روپے | ارجنٹ 20,200 روپے | فاسٹ ٹریک 25,200 روپے\n- **100 صفحات (10 سال)**: نارمل 13,500 روپے | ارجنٹ 27,000 روپے | فاسٹ ٹریک 32,000 روپے\n- **ای پاسپورٹ (10 سال 36 صفحات)**: نارمل 13,500 روپے | ارجنٹ 22,500 روپے\n- **ای پاسپورٹ (10 سال 72 صفحات)**: نارمل 24,750 روپے | ارجنٹ 40,500 روپے\n\n*نوٹ: 1Bill اور آن لائن بینکنگ سے فیس ادائیگی پر 10 تا 30 روپے بینک چارجز لاگو ہوتے ہیں۔*",
+    "contentEn": "> **What Changed (October 2026 Cut-Off):** The **Directorate General of Immigration & Passports (DGIP — محکمہ امیگریشن و پاسپورٹس)** stopped issuing traditional Machine-Readable Passports (MRPs) in October 2026 and switched all new and renewal applications to **e-Passport only**. While initial reports cited October 15, 2026, DGIP’s e-Passport page was updated on **October 23, 2026**, which nationwide and mission reports cite as the firm cut-off (after the last MRP window on October 22). **Applied before the cut-off?** Pre-cutoff MRP applications and existing valid MRPs remain valid until their printed expiry date.\n\n---\n\n## What Are the Official DGIP e-Passport Fees in December 2026?\nAccording to the official Ordinary Passport schedule on `dgip.gov.pk/passport/ordinary-passport.php` (verified **December 2026**), every new inland passport application now uses the biometric chip-embedded **e-Passport** fee structure:\n\n- **36 Pages (5 Years):** **PKR 9,000** for Normal (14 working days) and **PKR 15,000** for Urgent (5 working days) — *Source: DGIP Ordinary Passport Schedule, Dec 2026*.\n- **36 Pages (10 Years):** **PKR 13,500** for Normal (14 working days) and **PKR 22,500** for Urgent (5 working days) — *Source: DGIP Ordinary Passport Schedule, Dec 2026*.\n- **72 Pages (5 Years):** **PKR 16,500** for Normal (14 working days) and **PKR 27,000** for Urgent (5 working days) — *Source: DGIP Ordinary Passport Schedule, Dec 2026*.\n- **72 Pages (10 Years):** **PKR 24,750** for Normal (14 working days) and **PKR 40,500** for Urgent (5 working days) — *Source: DGIP Ordinary Passport Schedule, Dec 2026*.\n\n| Item (Booklet & Validity) | Normal Fee (14 Working Days) | Urgent Fee (5 Working Days) | Source | Verified Date |\n| :--- | :--- | :--- | :--- | :--- |\n| **e-Passport 36 Pages (5 Years)** | **PKR 9,000** | **PKR 15,000** | `dgip.gov.pk` | Dec 2026 |\n| **e-Passport 36 Pages (10 Years)** | **PKR 13,500** | **PKR 22,500** | `dgip.gov.pk` | Dec 2026 |\n| **e-Passport 72 Pages (5 Years)** | **PKR 16,500** | **PKR 27,000** | `dgip.gov.pk` | Dec 2026 |\n| **e-Passport 72 Pages (10 Years)** | **PKR 24,750** | **PKR 40,500** | `dgip.gov.pk` | Dec 2026 |\n\n> **Fast Track Tier Note:** On `dgip.gov.pk/passport/ordinary-passport.php`, the Fast Track row is currently commented out and no Fast Track fee is listed in the official e-Passport fee table. Although one newspaper report mentioned a Rs. 22,000 Fast Track e-Passport fee, figures vary and it is not confirmed on DGIP’s published rate card — check directly with your Regional Passport Office (RPO) or `dgip.gov.pk` before paying.\n\n---\n\n## What Happened to the Old Rs. 4,500 / Rs. 7,500 MRP Fees?\nOld Machine-Readable Passport (MRP) rates — **PKR 4,500** (Normal), **PKR 7,500** (Urgent), and **PKR 12,500** (Fast Track) for 36-page 5-year booklets — **are discontinued** and cannot be selected for new applications anymore. If a bank counter or app still shows old MRP labels, do not generate a Rs. 4,500 challan; the passport counter will reject it and ask you to pay the difference or generate a new e-Passport PSID.\n\n### Worked Example at the Passport Counter\nSuppose Bilal in Lahore wants to renew his expired 5-year 36-page passport under **Urgent** processing. He opens **Passport Fee Asaan** (`fee.dgip.gov.pk`), selects **e-Passport → 36 Pages → 5 Years → Urgent**, and gets a 17-digit **PSID** for **PKR 15,000** (plus ~PKR 10–30 1Bill bank charge). At the RPO counter, the officer asks for: (1) original CNIC + copy, (2) old expired passport, and (3) paid 1Bill/NBP fee *rasid*. Common mistake to avoid: bringing a challan paid under the wrong CNIC or old Rs. 7,500 MRP rate — PSIDs are CNIC-locked.\n\n---\n\n## How Are Overseas e-Passport Fees Charged?\nIf you are applying from abroad at a Pakistani Embassy or Consulate, fees are **charged in local currency** by each mission (for example, USD, GBP, EUR, or SAR depending on the host country) rather than PKR. Always check your mission’s official schedule via [DGIP Foreign Missions](https://dgip.gov.pk/contactus/offices.php) or [MOFA Overseas Missions](https://www.mofa.gov.pk/overseas-missions), or renew online at [onlinemrp.dgip.gov.pk](https://onlinemrp.dgip.gov.pk/).\n\n> **Scam Warning:** Never pay cash to agents or touts outside passport offices, and never enter your CNIC or phone number on unofficial websites. Always generate your 17-digit 1Bill PSID yourself at `fee.dgip.gov.pk` or the official Passport Fee Asaan app.\n\n### Official Sources & Related Guides\n- Official Fee Table: [DGIP Ordinary e-Passport Schedule](https://dgip.gov.pk/passport/ordinary-passport.php) (Verified Dec 2026)\n- Official e-Passport Portal: [DGIP e-Passport Info](https://dgip.gov.pk/eServices/epassport.php) (Last modified Oct 23, 2026)\n- Overseas Mission Directory: [DGIP Foreign Missions](https://dgip.gov.pk/contactus/offices.php)\n- Related: [Passport Fee Calculator](/passport/fee-calculator) | [Urgent Passport Fee & Time](/passport/urgent-passport-fee-and-time-in-pakistan-2026) | [e-Passport New Rules 2026](/passport/passport-new-rules-2026-cashless-epassport)",
+    "contentUr": "## پاکستان ای پاسپورٹ فیس شیڈول 2026 (دسمبر 2026 کی تصدیق شدہ تفصیل)\nمحکمہ امیگریشن و پاسپورٹس (DGIP) نے اکتوبر 2026 (حتمی تاریخ 23 اکتوبر 2026) سے پرانے ایم آر پی پاسپورٹ بند کر دیے ہیں اور اب تمام نئی اور رینیول درخواستیں صرف ای پاسپورٹ پر وصول کی جاتی ہیں۔\n\n### سرکاری ای پاسپورٹ فیس چارٹ (دسمبر 2026)\n- **36 صفحات (5 سال)**: نارمل **9,000 روپے** (14 ورکنگ ڈیز) | ارجنٹ **15,000 روپے** (5 ورکنگ ڈیز)\n- **36 صفحات (10 سال)**: نارمل **13,500 روپے** | ارجنٹ **22,500 روپے**\n- **72 صفحات (5 سال)**: نارمل **16,500 روپے** | ارجنٹ **27,000 روپے**\n- **72 صفحات (10 سال)**: نارمل **24,750 روپے** | ارجنٹ **40,500 روپے**\n\n*نوٹ: پرانی ایم آر پی فیس (4,500 / 7,500 / 12,500 روپے) اب نئی درخواستوں کے لیے بند ہے۔ جن کا پرانا ایم آر پی کارآمد ہے یا جنہوں نے کٹ آف سے پہلے اپلائی کیا تھا ان کا پاسپورٹ میعاد ختم ہونے تک چلتا رہے گا۔ بیرون ملک مقیم پاکستانی اپنے متعلقہ سفارتخانے کی مقامی کرنسی میں فیس ادا کرتے ہیں۔*",
     "relatedSlugs": [
+      "/passport/fee-calculator",
+      "/passport/urgent-passport-fee-and-time-in-pakistan-2026",
+      "/passport/passport-new-rules-2026-cashless-epassport",
       "/passport/online-apply",
-      "/passport/tracking-status",
       "/passport/renewal-documents"
     ]
   },
@@ -4197,7 +4186,7 @@ export const ARTICLES: Record<string, Article> = {
     "metaDescriptionUr": "ڈی جی آئی پی پورٹل سے آن لائن پاسپورٹ رینیول اور ای پاسپورٹ اپلائی کرنے کا مکمل طریقہ۔ فوٹو سائز، فیس پی ایس آئی ڈی اور بائیو میٹرک فارم۔",
     "directAnswerEn": "To apply for passport renewal online in Pakistan or abroad, visit onlinemrp.dgip.gov.pk. Register an account, choose \"Renewal\", upload a white-background photograph and scanned Smart CNIC, generate 17-digit PSID fee voucher, upload the fingerprint form, and submit for home delivery.",
     "directAnswerUr": "آن لائن پاسپورٹ رینیو کرنے کے لیے onlinemrp.dgip.gov.pk پر جا کر اکاؤنٹ بنائیں۔ رینیول منتخب کریں، شناختی کارڈ کا سکین اور تصویر اپلوڈ کریں اور آن لائن فیس جمع کروائیں۔",
-    "lastVerified": "August 28, 2026",
+    "lastVerified": "December 17, 2026",
     "officialSource": {
       "name": "DGIP Online Passport Portal",
       "url": "https://onlinemrp.dgip.gov.pk/"
@@ -4208,18 +4197,18 @@ export const ARTICLES: Record<string, Article> = {
     },
     "feeStructure": [
       {
-        "serviceEn": "36 Pages (5 Years Renewal)",
-        "serviceUr": "36 صفحات (5 سالہ تجدید)",
-        "normal": "PKR 4,500",
-        "urgent": "PKR 7,500",
-        "executive": "PKR 12,500"
+        "serviceEn": "e-Passport 36 Pages (5 Years Renewal)",
+        "serviceUr": "ای پاسپورٹ 36 صفحات (5 سالہ تجدید)",
+        "normal": "PKR 9,000",
+        "urgent": "PKR 15,000",
+        "executive": "Not in DGIP table"
       },
       {
-        "serviceEn": "36 Pages (10 Years Renewal)",
-        "serviceUr": "36 صفحات (10 سالہ تجدید)",
-        "normal": "PKR 6,700",
-        "urgent": "PKR 11,200",
-        "executive": "PKR 16,200"
+        "serviceEn": "e-Passport 36 Pages (10 Years Renewal)",
+        "serviceUr": "ای پاسپورٹ 36 صفحات (10 سالہ تجدید)",
+        "normal": "PKR 13,500",
+        "urgent": "PKR 22,500",
+        "executive": "Not in DGIP table"
       }
     ],
     "steps": [
@@ -4370,16 +4359,16 @@ export const ARTICLES: Record<string, Article> = {
     "slug": "renewal-documents",
     "fullPath": "/passport/renewal-documents",
     "categoryId": "passport",
-    "titleEn": "Required Documents for Passport Renewal in Pakistan (2026 Checklist)",
+    "titleEn": "Required Documents for Passport Renewal in Pakistan (2026)",
     "titleUr": "پاسپورٹ کی تجدید کے لیے ضروری کاغذات 2026 (چیک لسٹ)",
-    "metaDescriptionEn": "Complete document checklist for adult and minor passport renewal in Pakistan. Original CNIC, previous passport copy, fee deposit receipt, and NOC requirements.",
-    "metaDescriptionUr": "بالغ اور بچوں کے پاسپورٹ رینیول کے لیے درکار کاغذات۔ اصل شناختی کارڈ، پرانا پاسپورٹ، فیس چالان اور این او سی۔",
-    "directAnswerEn": "To renew a Pakistani passport, adult applicants need: Original valid Smart CNIC/NICOP + 2 photocopies, original previous passport + photocopy of first 2 pages, and official bank fee receipt (17-digit PSID). Minors require original NADRA B-Form and parents' Smart CNICs.",
-    "directAnswerUr": "پاسپورٹ رینیو کروانے کے لیے اصل سمارٹ شناختی کارڈ کی کاپی، پرانا پاسپورٹ، اور فیس چالان کی رسید ساتھ لائیں۔",
-    "lastVerified": "August 28, 2026",
+    "metaDescriptionEn": "Checklist for adult & minor e-Passport renewal in Pakistan (Dec 2026): original CNIC, old passport, 17-digit PSID receipt (Rs 9,000 Normal / Rs 15,000 Urgent), NOC.",
+    "metaDescriptionUr": "بالغ اور بچوں کے ای پاسپورٹ رینیول کے لیے درکار کاغذات۔ اصل شناختی کارڈ، پرانا پاسپورٹ، 9,000/15,000 روپے PSID فیس چالان اور این او سی۔",
+    "directAnswerEn": "To renew a Pakistani passport (now e-Passport only since October 2026), adults need: original valid Smart CNIC/NICOP + 2 copies, original old passport + copy of first 2 pages, and paid 17-digit PSID receipt (PKR 9,000 Normal / PKR 15,000 Urgent for 36-page 5-year). Minors need B-Form and parents’ CNICs.",
+    "directAnswerUr": "پاسپورٹ رینیو کروانے کے لیے اصل سمارٹ شناختی کارڈ، پرانا پاسپورٹ اور ادا شدہ PSID فیس رسید (36 صفحات 5 سالہ ای پاسپورٹ: 9,000 نارمل / 15,000 ارجنٹ) ساتھ لائیں۔",
+    "lastVerified": "December 17, 2026",
     "officialSource": {
-      "name": "DGIP Document Guidelines",
-      "url": "https://dgip.gov.pk/"
+      "name": "Directorate General of Immigration & Passports (DGIP)",
+      "url": "https://dgip.gov.pk/passport/ordinary-passport.php"
     },
     "author": {
       "name": "Editorial Team",
@@ -4387,20 +4376,20 @@ export const ARTICLES: Record<string, Article> = {
     },
     "feeStructure": [
       {
-        "serviceEn": "36-Page 5-Year Renewal Fee",
-        "serviceUr": "36 صفحات 5 سالہ فیس",
-        "normal": "PKR 4,500",
-        "urgent": "PKR 7,500",
-        "executive": "PKR 12,500"
+        "serviceEn": "e-Passport 36-Page 5-Year Renewal",
+        "serviceUr": "ای پاسپورٹ 36 صفحات 5 سالہ رینیول",
+        "normal": "PKR 9,000 (14 Working Days)",
+        "urgent": "PKR 15,000 (5 Working Days)",
+        "executive": "Not in DGIP table (confirm at RPO)"
       }
     ],
     "steps": [
       {
         "stepNumber": 1,
-        "titleEn": "Prepare Original Smart CNIC & Copies",
-        "titleUr": "اصل شناختی کارڈ اور کاپیاں",
-        "detailEn": "Ensure CNIC is valid and active in NADRA records.",
-        "detailUr": "اصل سمارٹ شناختی کارڈ پاس رکھیں۔"
+        "titleEn": "Prepare Original Smart CNIC, Old Passport & Paid PSID",
+        "titleUr": "اصل شناختی کارڈ، پرانا پاسپورٹ اور PSID رسید تیار رکھیں",
+        "detailEn": "Ensure your CNIC is valid in NADRA records and pay the e-Passport PSID (PKR 9,000 Normal / PKR 15,000 Urgent for 36-page 5-year) before visiting.",
+        "detailUr": "یقینی بنائیں کہ شناختی کارڈ کارآمد ہے اور فیس آسان ایپ سے ای پاسپورٹ PSID ادا کر لیا ہے۔"
       }
     ],
     "faqs": [
@@ -4411,22 +4400,23 @@ export const ARTICLES: Record<string, Article> = {
         "answerUr": "جی ہاں، سرکاری ملازمین کے لیے محکمہ کا این او سی (NOC) لازمی ہے۔"
       },
       {
-        "questionEn": "Which official portal or helpline should citizens use for Required Documents for Passport Renewal in Pakistan (2026 Checklist)?",
-        "questionUr": "اس سروس کے لیے کون سا آفیشل پورٹل یا ہیلپ لائن استعمال کریں؟",
-        "answerEn": "Citizens should exclusively use verified government portals (such as NADRA, DGIP, FBR, or Provincial Government sites) or contact the official toll-free civic helplines cited in this article.",
-        "answerUr": "شہری صرف سرکاری پورٹلز اور منظور شدہ ہیلپ لائنز پر ہی رابطہ کریں۔"
+        "questionEn": "Can I renew my old MRP as another MRP?",
+        "questionUr": "کیا میرا پرانا ایم آر پی دوبارہ ایم آر پی میں رینیو ہو سکتا ہے؟",
+        "answerEn": "No. DGIP discontinued MRP issuance in October 2026 (cutoff Oct 23, 2026). All renewals are issued as biometric e-Passports. Your existing MRP remains valid until its expiry date.",
+        "answerUr": "نہیں، اکتوبر 2026 سے تمام رینیول صرف ای پاسپورٹ پر ہوتے ہیں۔ پرانا ایم آر پی میعاد ختم ہونے تک چلتا رہے گا۔"
       },
       {
-        "questionEn": "What essential documents are mandatory for verification?",
-        "questionUr": "تصدیق کے لیے کون سے ضروری کاغذات درکار ہیں؟",
-        "answerEn": "Mandatory documents typically include an original valid CNIC/Smart Card, proof of residence (utility bills/rent agreement), and biometric verification at the designated government facilitation center.",
-        "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
+        "questionEn": "What do overseas Pakistanis pay for renewal?",
+        "questionUr": "بیرون ملک مقیم پاکستانی رینیول کی فیس کیسے ادا کرتے ہیں؟",
+        "answerEn": "Overseas fees are charged in local currency by each Pakistani Mission (check dgip.gov.pk/contactus/offices.php) or paid online via onlinemrp.dgip.gov.pk.",
+        "answerUr": "بیرون ملک فیس متعلقہ سفارتخانے کی مقامی کرنسی میں یا onlinemrp.dgip.gov.pk پر آن لائن ادا کی جاتی ہے۔"
       }
     ],
-    "contentEn": "Ensure you take all original valid documents and clean photocopies when visiting the Regional Passport Office.\n\n## Document Checklist for Adults (18+)\n- Original Valid Smart CNIC + 2 Photocopies.\n- Original Previous Passport + Photocopy of pages 1 and 2.\n- 17-Digit PSID Paid Fee Receipt.\n\nDetails verified on [DGIP Official Website](https://dgip.gov.pk/).",
-    "contentUr": "پاسپورٹ دفتر جانے سے قبل تمام اصل کاغذات اور فوٹو کاپیاں ترتیب سے ساتھ لائیں۔",
+    "contentEn": "> **What Changed (October 2026 Cut-Off):** All passport renewals are now **e-Passport only** (PKR 9,000 Normal / PKR 15,000 Urgent for 36-page 5-year; old Rs. 4,500 / 7,500 MRP fees ended October 23, 2026).\n\n## Document Checklist for Adults (18+)\n- Original Valid Smart CNIC + 2 Photocopies.\n- Original Previous Passport + Photocopy of pages 1 and 2.\n- Paid **17-Digit PSID** Fee Receipt from `fee.dgip.gov.pk`.\n- NOC (if government/armed forces employee).\n\n> **Scam Warning:** Never pay cash to touts outside passport offices. Generate your PSID yourself at `fee.dgip.gov.pk`.\n\n### Related Guides\n- [e-Passport Fee Schedule 2026](/passport/fee-2026) | [e-Passport Fee Calculator](/passport/fee-calculator) | [Online Passport Apply](/passport/online-apply)",
+    "contentUr": "پاسپورٹ دفتر جانے سے قبل اصل شناختی کارڈ، پرانا پاسپورٹ اور ای پاسپورٹ PSID رسید (9,000 نارمل / 15,000 ارجنٹ) ساتھ لائیں۔",
     "relatedSlugs": [
       "/passport/fee-2026",
+      "/passport/fee-calculator",
       "/passport/online-apply"
     ]
   },
@@ -15720,83 +15710,83 @@ export const ARTICLES: Record<string, Article> = {
     "slug": "passport-new-rules-2026-cashless-epassport",
     "fullPath": "/passport/passport-new-rules-2026-cashless-epassport",
     "categoryId": "passport",
-    "titleEn": "Passport New Rules 2026: Cashless QR Payment, E-Passport & Mandatory NICOP Entry",
-    "titleUr": "پاسپورٹ نئے قواعد 2026: کیش لیس کیو آر پیمنٹ، ای پاسپورٹ اور نائیکوپ ٹریول شرائط",
-    "metaDescriptionEn": "Complete guide to Pakistan Passport rules in 2026: 100% cashless QR code payments via JazzCash/EasyPaisa (effective July 1, 2026), 14-day normal delivery, e-passport transition, MRP validity, and urgent mandatory NICOP entry rules for overseas Pakistanis.",
-    "metaDescriptionUr": "پاسپورٹ کے نئے قواعد 2026: یکم جولائی سے کیش کاؤنٹرز کا خاتمہ، جاز کیش/ایزی پیسہ سے کیو آر فیس ادائیگی، 14 دن میں ڈلیوری اور تارکین وطن کے لیے نائیکوپ کے لازمی قوانین۔",
-    "directAnswerEn": "Starting July 1, 2026, all passport offices in Pakistan are 100% cashless (fees paid via QR code on mobile apps like JazzCash/EasyPaisa). Normal passport delivery is reduced to 14 days. Overseas Pakistanis traveling on foreign passports MUST hold a valid, unexpired NICOP for visa-free entry; expired cards will result in denied airline boarding.",
-    "directAnswerUr": "یکم جولائی 2026 سے تمام پاسپورٹ دفاتر کیش لیس ہو چکے ہیں اور فیس کیو آر کوڈ کے ذریعے جاز کیش/ایزی پیسہ سے ادا ہوتی ہے۔ نارمل پاسپورٹ کی مدت 14 دن کر دی گئی ہے۔ غیر ملکی پاسپورٹ رکھنے والے پاکستانیوں کے لیے بغیر ویزا داخلے کے لیے کارآمد نائیکوپ (NICOP) لازمی ہے، زائد المیعاد کارڈ پر فلائٹ میں سوار نہیں ہونے دیا جائے گا۔",
-    "lastVerified": "September 9, 2026",
+    "titleEn": "Passport New Rules 2026: Cashless QR, e-Passport Only & NICOP",
+    "titleUr": "پاسپورٹ نئے قواعد 2026: کیش لیس کیو آر، صرف ای پاسپورٹ اور نائیکوپ",
+    "metaDescriptionEn": "Pakistan Passport rules (Dec 2026): MRP discontinued Oct 2026 (e-Passport only, Rs 9,000 Normal / Rs 15,000 Urgent), cashless 1Bill QR payments, and NICOP rules.",
+    "metaDescriptionUr": "پاسپورٹ کے نئے قواعد (دسمبر 2026): اکتوبر 2026 سے صرف ای پاسپورٹ (9,000 نارمل / 15,000 ارجنٹ)، کیش لیس کیو آر فیس ادائیگی اور نائیکوپ شرائط۔",
+    "directAnswerEn": "As of December 2026, DGIP enforces cashless 1Bill QR/PSID payments and issues e-Passports only (MRP discontinued October 23, 2026; initial reports cited October 15). A 36-page 5-year e-Passport costs PKR 9,000 Normal (14 working days) and PKR 15,000 Urgent (5 working days). Existing MRPs stay valid until expiry.",
+    "directAnswerUr": "دسمبر 2026 کے قواعد کے تحت پاسپورٹ دفاتر میں کیش لیس 1Bill QR ادائیگی لازمی ہے اور اکتوبر 2026 سے صرف ای پاسپورٹ جاری ہو رہے ہیں (36 صفحات 5 سال: 9,000 نارمل / 15,000 ارجنٹ)۔ پرانے کارآمد ایم آر پی میعاد ختم ہونے تک چلتے رہیں گے۔",
+    "lastVerified": "December 17, 2026",
     "officialSource": {
-      "name": "Directorate General of Immigration & Passports (DGI&P)",
-      "url": "https://dgip.gov.pk/"
+      "name": "Directorate General of Immigration & Passports (DGIP)",
+      "url": "https://dgip.gov.pk/passport/ordinary-passport.php"
     },
     "feeStructure": [
       {
-        "serviceEn": "Normal 36 Pages (5 Years)",
-        "serviceUr": "نارمل 36 صفحات (5 سال)",
-        "normal": "PKR 4,500",
-        "urgent": "PKR 7,500",
-        "executive": "PKR 12,500"
-      },
-      {
-        "serviceEn": "Normal 36 Pages (10 Years)",
-        "serviceUr": "نارمل 36 صفحات (10 سال)",
-        "normal": "PKR 6,700",
-        "urgent": "PKR 11,200",
-        "executive": "PKR 16,200"
-      },
-      {
-        "serviceEn": "E-Passport 36 Pages (5 Years)",
+        "serviceEn": "e-Passport 36 Pages (5 Years)",
         "serviceUr": "ای پاسپورٹ 36 صفحات (5 سال)",
-        "normal": "PKR 9,000",
-        "urgent": "PKR 15,000",
-        "executive": "PKR 20,000"
+        "normal": "PKR 9,000 (14 Working Days)",
+        "urgent": "PKR 15,000 (5 Working Days)",
+        "executive": "Not in DGIP table (confirm at RPO)"
+      },
+      {
+        "serviceEn": "e-Passport 36 Pages (10 Years)",
+        "serviceUr": "ای پاسپورٹ 36 صفحات (10 سال)",
+        "normal": "PKR 13,500 (14 Working Days)",
+        "urgent": "PKR 22,500 (5 Working Days)",
+        "executive": "Not in DGIP table (confirm at RPO)"
+      },
+      {
+        "serviceEn": "e-Passport 72 Pages (5 Years)",
+        "serviceUr": "ای پاسپورٹ 72 صفحات (5 سال)",
+        "normal": "PKR 16,500 (14 Working Days)",
+        "urgent": "PKR 27,000 (5 Working Days)",
+        "executive": "Not in DGIP table (confirm at RPO)"
+      },
+      {
+        "serviceEn": "e-Passport 72 Pages (10 Years)",
+        "serviceUr": "ای پاسپورٹ 72 صفحات (10 سال)",
+        "normal": "PKR 24,750 (14 Working Days)",
+        "urgent": "PKR 40,500 (5 Working Days)",
+        "executive": "Not in DGIP table (confirm at RPO)"
       }
     ],
     "steps": [
       {
         "stepNumber": 1,
-        "titleEn": "Generate Token & QR Code",
-        "titleUr": "ٹوکن اور کیو آر کوڈ حاصل کریں",
-        "detailEn": "Collect your application token at the passport office with the dynamic 1-Bill QR code printed on it.",
-        "detailUr": "پاسپورٹ دفتر سے ٹوکن حاصل کریں جس پر 1-بل کیو آر کوڈ موجود ہوتا ہے۔"
+        "titleEn": "Generate Token & 1Bill PSID / QR Code",
+        "titleUr": "ٹوکن اور 1Bill PSID / کیو آر کوڈ حاصل کریں",
+        "detailEn": "Generate your 17-digit PSID via fee.dgip.gov.pk or Passport Fee Asaan app (or scan the QR code at the counter).",
+        "detailUr": "fee.dgip.gov.pk یا پاسپورٹ فیس آسان ایپ سے 17 ہندسوں کا PSID بنائیں۔"
       },
       {
         "stepNumber": 2,
-        "titleEn": "Digital QR Payment via Mobile App",
+        "titleEn": "Pay Digitally via Banking App / Wallet",
         "titleUr": "موبائل ایپ سے ڈیجیٹل ادائیگی",
-        "detailEn": "Scan the token QR code using JazzCash, EasyPaisa, or any 1-Link mobile banking app to settle fees instantly.",
-        "detailUr": "جاز کیش، ایزی پیسہ یا بینک ایپ کے ذریعے کیو آر کوڈ اسکین کر کے فیس فوری ادا کریں۔"
-      },
-      {
-        "stepNumber": 3,
-        "titleEn": "Data Entry & Biometrics",
-        "titleUr": "ڈیٹا انٹری اور بائیو میٹرک",
-        "detailEn": "Proceed to photograph, fingerprint scanning, and data verification counters.",
-        "detailUr": "تصویر، فنگر پرنٹس اور بائیو میٹرک کاؤنٹر پر عمل مکمل کریں۔"
+        "detailEn": "Pay via JazzCash, EasyPaisa, or any 1Link bank app under 1Bill before biometric capture.",
+        "detailUr": "جاز کیش، ایزی پیسہ یا بینک ایپ کے ذریعے 1Bill فیس فوری ادا کریں۔"
       }
     ],
     "faqs": [
       {
-        "questionEn": "Can I pay passport fees in cash in 2026?",
-        "questionUr": "کیا اب نقد کیش کے ذریعے فیس دی جا سکتی ہے؟",
-        "answerEn": "No. All passport offices are 100% cashless as of July 1, 2026. Fees must be paid via QR code or online PSID.",
-        "answerUr": "نہیں، یکم جولائی 2026 سے تمام کاؤنٹرز کیش لیس ہو چکے ہیں۔ فیس صرف کیو آر کوڈ یا آن لائن ایپ سے ادا ہوگی۔"
+        "questionEn": "Are old Rs. 4,500 MRP passports still issued?",
+        "questionUr": "کیا 4,500 روپے والا پرانا ایم آر پی ابھی جاری ہو رہا ہے؟",
+        "answerEn": "No. DGIP discontinued MRP issuance in October 2026 (cutoff October 23, 2026; initial reports cited October 15). Existing MRPs remain valid until expiry.",
+        "answerUr": "نہیں۔ اکتوبر 2026 سے نئے ایم آر پی بند ہو چکے ہیں، اب صرف ای پاسپورٹ جاری ہوتے ہیں۔ پرانے کارآمد ایم آر پی میعاد ختم ہونے تک چلتے رہیں گے۔"
       },
       {
-        "questionEn": "Can overseas Pakistanis with expired NICOP travel visa-free?",
-        "questionUr": "کیا ایکسپائرڈ نائیکوپ پر ویزا فری پاکستان جا سکتے ہیں؟",
-        "answerEn": "No. Airlines strictly deny boarding to foreign passport holders without a valid, unexpired NICOP or valid Pakistani visa.",
-        "answerUr": "نہیں، ائیرلائنز ایکسپائرڈ نائیکوپ پر سوار ہونے کی اجازت نہیں دیتیں۔ کارآمد نائیکوپ یا ویزا ہونا لازمی ہے۔"
+        "questionEn": "What are the current e-Passport fees?",
+        "questionUr": "موجودہ ای پاسپورٹ فیس کتنی ہے؟",
+        "answerEn": "For 36 pages (5 years): PKR 9,000 Normal (14 working days) and PKR 15,000 Urgent (5 working days). For 36 pages (10 years): PKR 13,500 Normal / PKR 22,500 Urgent.",
+        "answerUr": "36 صفحات 5 سال کے لیے نارمل 9,000 روپے (14 دن) اور ارجنٹ 15,000 روپے (5 دن) ہے۔ 10 سال کے لیے نارمل 13,500 اور ارجنٹ 22,500 روپے ہے۔"
       }
     ],
-    "contentEn": "Comprehensive guide on Pakistan passport cashless payments, e-passports, 14-day delivery, and mandatory NICOP travel rules for overseas Pakistanis.",
-    "contentUr": "پاسپورٹ کیش لیس فیس، ای پاسپورٹ، 14 دن ڈلیوری اور اوورسیز پاکستانیوں کے لیے نائیکوپ کے نئے سفری قواعد کی مکمل تفصیل۔",
+    "contentEn": "> **What Changed (October 2026 Cut-Off):** DGIP stopped issuing MRPs in October 2026 (cutoff **October 23, 2026**; initial reports cited October 15). All new applications are **e-Passport only**. Existing MRPs remain valid until expiry.\n\nDetails verified on [DGIP Ordinary Passport Schedule](https://dgip.gov.pk/passport/ordinary-passport.php) (December 2026).",
+    "contentUr": "دسمبر 2026 کے قواعد کے تحت پاسپورٹ دفاتر میں کیش لیس ادائیگی لازمی ہے اور اکتوبر 2026 سے صرف ای پاسپورٹ جاری ہو رہے ہیں۔",
     "relatedSlugs": [
+      "/passport/fee-2026",
       "/passport/fee-calculator",
-      "/passport/tracking-status",
-      "/overseas/nicop-renewal-from-abroad"
+      "/passport/urgent-passport-fee-and-time-in-pakistan-2026"
     ]
   },
   "net-metering-net-billing-change-2026": {
@@ -19671,16 +19661,16 @@ export const ARTICLES: Record<string, Article> = {
     "slug": "fee-calculator",
     "fullPath": "/passport/fee-calculator",
     "categoryId": "passport",
-    "titleEn": "Pakistan Passport Fee Calculator 2026 (Normal / Urgent / Fast Track)",
-    "titleUr": "پاسپورٹ فیس کیلکولیٹر 2026",
-    "metaDescriptionEn": "Calculate official passport fees for 36, 72, and 100 pages across 5-year and 10-year validity in Pakistan.",
-    "metaDescriptionUr": "پاکستان میں تمام صفحات اور میعاد کے پاسپورٹ کی سرکاری فیس معلوم کریں۔",
-    "directAnswerEn": "36-page 5-year passport is Rs. 4,500 (Normal) / Rs. 7,500 (Urgent) / Rs. 12,500 (Fast Track). 10-year is Rs. 6,700 (Normal) / Rs. 11,200 (Urgent) / Rs. 16,200 (Fast Track).",
-    "directAnswerUr": "36 صفحات 5 سالہ پاسپورٹ فیس 4,500 روپے (نارمل) اور 7,500 روپے (ارجنٹ) ہے۔",
-    "lastVerified": "September 9, 2026",
+    "titleEn": "Pakistan e-Passport Fee Calculator 2026 (DGIP Rates)",
+    "titleUr": "پاکستان ای پاسپورٹ فیس کیلکولیٹر 2026",
+    "metaDescriptionEn": "Calculate official DGIP e-Passport fees for 36 and 72 pages across 5-year and 10-year validity (Normal & Urgent) in Pakistan.",
+    "metaDescriptionUr": "پاکستان میں 36 اور 72 صفحات اور 5 یا 10 سالہ ای پاسپورٹ کی سرکاری فیس معلوم کریں۔",
+    "directAnswerEn": "36-page 5-year e-Passport costs PKR 9,000 (Normal, 14 working days) and PKR 15,000 (Urgent, 5 working days). 10-year 36-page costs PKR 13,500 (Normal) and PKR 22,500 (Urgent). Old MRP rates (Rs. 4,500 / 7,500 / 12,500) ended in October 2026.",
+    "directAnswerUr": "36 صفحات 5 سالہ ای پاسپورٹ فیس 9,000 روپے (نارمل) اور 15,000 روپے (ارجنٹ) ہے۔ پرانی ایم آر پی فیس اکتوبر 2026 میں بند ہو چکی ہے۔",
+    "lastVerified": "December 17, 2026",
     "officialSource": {
-      "name": "DGIP",
-      "url": "https://dgip.gov.pk/"
+      "name": "Directorate General of Immigration & Passports (DGIP)",
+      "url": "https://dgip.gov.pk/passport/ordinary-passport.php"
     },
     "author": {
       "name": "Editorial Team",
@@ -19688,35 +19678,36 @@ export const ARTICLES: Record<string, Article> = {
     },
     "feeStructure": [
       {
-        "serviceEn": "Passport Fee Calculation",
-        "serviceUr": "فیس کیلکولیشن",
-        "normal": "Rs. 4,500",
-        "urgent": "Rs. 7,500",
-        "executive": "Rs. 12,500"
+        "serviceEn": "e-Passport 36 Pages (5 Years)",
+        "serviceUr": "ای پاسپورٹ 36 صفحات (5 سال)",
+        "normal": "PKR 9,000",
+        "urgent": "PKR 15,000",
+        "executive": "Not in DGIP table"
       }
     ],
     "steps": [
       {
         "stepNumber": 1,
-        "titleEn": "Select Booklet Size",
-        "titleUr": "صفحات منتخب کریں",
-        "detailEn": "Choose 36, 72, or 100 pages.",
-        "detailUr": "صفحات کی تعداد منتخب کریں۔"
+        "titleEn": "Select Booklet Size & Validity",
+        "titleUr": "صفحات اور میعاد منتخب کریں",
+        "detailEn": "Choose 36 or 72 pages and 5 or 10 years validity (minors under 18 get 5 years only).",
+        "detailUr": "36 یا 72 صفحات اور 5 یا 10 سال کی میعاد منتخب کریں۔"
       }
     ],
     "faqs": [
       {
-        "questionEn": "What is 5-year urgent passport fee?",
-        "questionUr": "5 سالہ ارجنٹ پاسپورٹ فیس کتنی ہے؟",
-        "answerEn": "PKR 7,500 for 36 pages.",
-        "answerUr": "36 صفحات کی فیس 7,500 روپے ہے۔"
+        "questionEn": "What is the 5-year urgent e-Passport fee?",
+        "questionUr": "5 سالہ ارجنٹ ای پاسپورٹ فیس کتنی ہے؟",
+        "answerEn": "PKR 15,000 for 36 pages (5 working days) and PKR 27,000 for 72 pages per DGIP schedule (December 2026).",
+        "answerUr": "36 صفحات کی ارجنٹ فیس 15,000 روپے اور 72 صفحات کی 27,000 روپے ہے۔"
       }
     ],
-    "contentEn": "Official DGIP passport fee calculator for all Pakistani passport categories.",
-    "contentUr": "ڈائریکٹوریٹ جنرل آف امیگریشن اینڈ پاسپورٹس کا مصدقہ فیس کیلکولیٹر۔",
+    "contentEn": "Official DGIP e-Passport fee calculator for 36 and 72 page Pakistani e-Passports (MRP discontinued October 2026).",
+    "contentUr": "ڈائریکٹوریٹ جنرل آف امیگریشن اینڈ پاسپورٹس کا مصدقہ ای پاسپورٹ فیس کیلکولیٹر۔",
     "relatedSlugs": [
       "/passport/fee-2026",
-      "/passport/tracking-status"
+      "/passport/tracking-status",
+      "/passport/urgent-passport-fee-and-time-in-pakistan-2026"
     ]
   },
   "tax-income-tax-calculator-salaried-2026-tool": {
