@@ -1,3 +1,5 @@
+import fs from 'fs';
+import path from 'path';
 import { MetadataRoute } from 'next';
 import { ARTICLES } from '@/lib/data/articles';
 import { CATEGORIES } from '@/lib/data/categories';
@@ -138,6 +140,33 @@ export default function sitemap(): MetadataRoute.Sitemap {
   for (const page of [...staticPages, ...categoryPages, ...authorPages, ...articlePages]) {
     if (isValidContentUrl(page.url) && !sitemapMap.has(page.url)) {
       sitemapMap.set(page.url, page);
+    }
+  }
+
+  // Build-time guard: throw if any sitemap URL matches a redirect source in next.config.mjs
+  try {
+    const cfgPath = path.join(process.cwd(), 'next.config.mjs');
+    if (fs.existsSync(cfgPath)) {
+      const cfg = fs.readFileSync(cfgPath, 'utf8');
+      const redirectSources = new Set<string>();
+      const sourceRe = /source:\s*['"]([^'"]+)['"]/g;
+      let m: RegExpExecArray | null;
+      while ((m = sourceRe.exec(cfg)) !== null) {
+        if (!m[1].includes(':') && !m[1].includes('*')) {
+          redirectSources.add(m[1]);
+        }
+      }
+      const urls = Array.from(sitemapMap.keys());
+      for (let i = 0; i < urls.length; i++) {
+        const pathname = new URL(urls[i]).pathname;
+        if (redirectSources.has(pathname)) {
+          throw new Error(`Sitemap build guard failed: ${pathname} is a redirect source in next.config.mjs`);
+        }
+      }
+    }
+  } catch (err) {
+    if (err instanceof Error && err.message.startsWith('Sitemap build guard failed:')) {
+      throw err;
     }
   }
 
