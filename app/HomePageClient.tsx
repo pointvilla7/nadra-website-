@@ -19,6 +19,7 @@ import {
 } from 'lucide-react';
 import dynamic from 'next/dynamic';
 import { CATEGORIES } from '@/lib/data/categories';
+import { getCategoryGuideCount } from '@/lib/data/siteRegistry';
 import { TRENDING_HOMEPAGE_ARTICLES } from '@/lib/data/homepageGuides';
 import { useLanguage } from '@/lib/context/LanguageContext';
 import { CategoryCard } from '@/components/CategoryCard';
@@ -66,10 +67,10 @@ export default function HomePage() {
           </div>
           <div>
             <h4 className="text-xs sm:text-sm font-serif font-bold text-[#0B1120] dark:text-white">
-              {t('Gazette Verified', 'مصدقہ معلومات')}
+              {t('Official Sources Cited', 'آفیشل ذرائع')}
             </h4>
             <p className="text-[11px] sm:text-xs text-[#475569] dark:text-slate-400 font-sans line-clamp-1">
-              {t('Official govt sources', 'سرکاری گزٹ کے مطابق')}
+              {t('Direct govt portal links', 'سرکاری ویب سائٹس کے لنکس')}
             </p>
           </div>
         </div>
@@ -80,10 +81,10 @@ export default function HomePage() {
           </div>
           <div>
             <h4 className="text-xs sm:text-sm font-serif font-bold text-[#0B1120] dark:text-white">
-              {t('Fresh 2026 Data', 'تازہ ترین 2026')}
+              {t('Updated Dec 2026', 'دسمبر 2026 اپڈیٹ')}
             </h4>
             <p className="text-[11px] sm:text-xs text-[#475569] dark:text-slate-400 font-sans line-clamp-1">
-              {t('Verified September 2026', 'ستمبر 2026 اپڈیٹ')}
+              {t('Verified December 2026', 'دسمبر 2026 اپڈیٹ')}
             </p>
           </div>
         </div>
@@ -318,7 +319,11 @@ export default function HomePage() {
           {/* Carousel container on mobile, Grid on tablet/desktop */}
           <div className="flex sm:grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6 overflow-x-auto sm:overflow-x-visible pb-4 pt-1 -mx-4 sm:mx-0 px-4 sm:px-0 snap-x snap-mandatory scrollbar-none">
             {CATEGORIES.map((category) => (
-              <CategoryCard key={category.id} category={category} />
+              <CategoryCard
+                key={category.id}
+                category={category}
+                articleCount={getCategoryGuideCount(category.id)}
+              />
             ))}
           </div>
         </section>

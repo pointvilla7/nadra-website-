@@ -206,7 +206,7 @@ export const CategoryCard: React.FC<CategoryCardProps> = ({ category, articleCou
           <div className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full border border-[#0F9D6D] text-[#0F9D6D] text-xs font-mono font-bold tracking-tight bg-transparent">
             <CheckCircle2 className="w-3.5 h-3.5 shrink-0" />
             <span>
-              {articleCount}+ {t('GUIDES', 'گائیڈز')}
+              {articleCount} {t(articleCount === 1 ? 'GUIDE' : 'GUIDES', 'گائیڈز')}
             </span>
           </div>
         </div>

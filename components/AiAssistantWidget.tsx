@@ -209,7 +209,7 @@ export const AiAssistantWidget: React.FC = () => {
                 </h3>
                 <span className="text-[10px] font-mono text-doc-brass/90 flex items-center gap-1 mt-1">
                   <ShieldCheck className="w-3 h-3 text-emerald-400" />
-                  <span>Rule-Based Gazette Verified</span>
+                  <span>Rule-Based Portal Helper</span>
                 </span>
               </div>
             </div>

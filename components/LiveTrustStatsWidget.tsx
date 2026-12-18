@@ -4,12 +4,13 @@ import React from 'react';
 import { Users, FileCheck, Layers, RefreshCw, ShieldCheck, CheckCircle2 } from 'lucide-react';
 import { useLanguage } from '@/lib/context/LanguageContext';
 import { CATEGORIES } from '@/lib/data/categories';
+import { TOTAL_LIVE_GUIDES } from '@/lib/data/siteRegistry';
 import { TRUST_CONFIG } from '@/lib/data/trust';
 
 export const LiveTrustStatsWidget: React.FC = () => {
   const { t } = useLanguage();
 
-  const totalGuidesCount = 285;
+  const totalGuidesCount = TOTAL_LIVE_GUIDES;
   const totalCategoriesCount = CATEGORIES.length || 21;
 
   return (
@@ -90,7 +91,7 @@ export const LiveTrustStatsWidget: React.FC = () => {
           </div>
           <div>
             <div className="text-lg sm:text-xl font-mono font-extrabold text-slate-900 dark:text-white leading-none">
-              September 2026
+              December 2026
             </div>
             <p className="text-[11px] text-slate-500 dark:text-slate-400 font-sans mt-1">
               {t('Latest Sitewide Audit', 'تازہ ترین آڈٹ تاریخ')}

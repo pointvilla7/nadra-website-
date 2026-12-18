@@ -63,7 +63,7 @@ export default function MobilePtaHubPage() {
       titleEn: 'PTA Mobile Registration 2026: Complete Online Guide & DVS Portal',
       descEn: 'Official procedural walkthrough for registering personal imported handsets via DIRBS: Generating 17-digit PSID vouchers, 1Link banking payment, and comparing Passport vs CNIC tariff categories.',
       badge: 'Primary Process',
-      date: 'Updated September 2026',
+      date: 'Updated December 2026',
     },
     {
       slug: 'pta-mobile-tax-check-online',
@@ -71,7 +71,7 @@ export default function MobilePtaHubPage() {
       titleEn: 'PTA Mobile Tax Check Online 2026: Calculator & iPhone Duty Rates',
       descEn: 'Statutory Customs duty brackets, sales tax schedules, and regulatory duties based on C&F device dollar value for iPhones, Samsung, and flagship smartphones.',
       badge: 'Tax & Tariffs',
-      date: 'Updated September 2026',
+      date: 'Updated December 2026',
     },
     {
       slug: 'pta-mobile-imei-check',
@@ -79,7 +79,7 @@ export default function MobilePtaHubPage() {
       titleEn: 'PTA Mobile IMEI Check: How to Check if Mobile is PTA Approved Online (8484)',
       descEn: 'Verification protocols for 15-digit IMEI status using free 8484 SMS or dirbs.pta.gov.pk to identify Compliant, Non-Compliant, or Blocked counterfeit devices before purchase.',
       badge: 'Device Security',
-      date: 'Updated September 2026',
+      date: 'Updated December 2026',
     },
     {
       slug: 'sim-information-system-guide',
@@ -87,7 +87,7 @@ export default function MobilePtaHubPage() {
       titleEn: 'PTA SIM Information System Guide – *8888#, 668 & Biometric Limits',
       descEn: 'Consumer legal guide to biometric SIM limits: Maximum 5 voice SIMs and 3 broadband data connections per CNIC, checking active numbers via cnic.sims.pk, and blocking unauthorized connections.',
       badge: 'Identity Protection',
-      date: 'Updated September 2026',
+      date: 'Updated December 2026',
     },
     {
       slug: 'overseas-temporary-registration-120-days-2026',
@@ -95,7 +95,7 @@ export default function MobilePtaHubPage() {
       titleEn: '120-Day Temporary PTA Mobile Registration 2026 – Overseas & Tourists',
       descEn: 'Statutory duty exemption framework for overseas Pakistanis and foreign tourists visiting Pakistan: Activating cellular service without customs payment for up to 120 days per visit.',
       badge: 'Exemption Scheme',
-      date: 'Updated September 2026',
+      date: 'Updated December 2026',
     },
   ];
 

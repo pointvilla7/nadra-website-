@@ -4,7 +4,7 @@ import React, { useState } from 'react';
 import Link from 'next/link';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { CATEGORIES } from '@/lib/data/categories';
-import { ARTICLES } from '@/lib/data/articles';
+import { TOTAL_LIVE_GUIDES, getGuidesByCategory } from '@/lib/data/siteRegistry';
 import { useLanguage } from '@/lib/context/LanguageContext';
 import { Search, Compass, ChevronRight, Link2, BookOpen } from 'lucide-react';
 
@@ -35,8 +35,8 @@ export const SitemapClient: React.FC = () => {
           </h1>
           <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
             {t(
-              `Browse through all ${CATEGORIES.length} civic service categories and access over 200+ verified guides, interactive status trackers, and duplicate bill utility checkers.`,
-              `تمام ${CATEGORIES.length} کیٹیگریز اور 200 سے زائد تصدیق شدہ گائیڈز، چالان و شناختی کارڈ ٹریکرز اور بل چیکنگ ٹولز تک آسان رسائی حاصل کریں۔`
+              `Browse through all ${CATEGORIES.length} civic service categories and access ${TOTAL_LIVE_GUIDES} canonical guides, interactive status trackers, and duplicate bill utility checkers.`,
+              `تمام ${CATEGORIES.length} کیٹیگریز اور ${TOTAL_LIVE_GUIDES} تصدیق شدہ گائیڈز، چالان و شناختی کارڈ ٹریکرز اور بل چیکنگ ٹولز تک آسان رسائی حاصل کریں۔`
             )}
           </p>
 
@@ -57,9 +57,7 @@ export const SitemapClient: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 pt-4">
           {CATEGORIES.map((cat) => {
             // Find articles under this category
-            const categoryArticles = Object.values(ARTICLES).filter(
-              (art) => art.categoryId === cat.id
-            );
+            const categoryArticles = getGuidesByCategory(cat.id);
 
             // Filter articles if search query is active
             const filteredArticles = categoryArticles.filter(
@@ -133,12 +131,12 @@ export const SitemapClient: React.FC = () => {
             <div>
               <p className="text-white font-bold">{t('PUBLIC RECORD VERIFICATION DIRECTORY', 'شہری دستاویزات معلوماتی نقشہ')}</p>
               <p className="text-[10px] text-slate-400 font-sans mt-0.5">
-                {t('All directories are audited daily and match 2026 governmental regulations.', 'تمام لنکس روزانہ آڈٹ ہوتے ہیں اور سرکاری قوانین کے مطابق ہیں۔')}
+                {t('Public service directory updated December 2026. Verify latest fees and dates on official department portals.', 'شہری سروسز ڈائریکٹری دسمبر 2026 میں اپڈیٹ کی گئی۔ تازہ ترین فیس اور تاریخوں کی تصدیق متعلقہ سرکاری پورٹل سے کریں۔')}
               </p>
             </div>
           </div>
           <span className="px-3.5 py-1.5 rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 font-bold shrink-0">
-            {Object.keys(ARTICLES).length} {t('VERIFIED PORTALS ACTIVE', 'تصدیق شدہ لنکس فعال')}
+            {TOTAL_LIVE_GUIDES} {t('CANONICAL GUIDES ACTIVE', 'فعال گائیڈز')}
           </span>
         </div>
 

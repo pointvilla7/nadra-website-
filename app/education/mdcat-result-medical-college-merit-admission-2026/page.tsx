@@ -32,7 +32,7 @@ import {
 export const metadata: Metadata = {
   title: 'MDCAT Result 2026 & Medical College Merit Admission: PMDC Aggregate Formula & Portals',
   description:
-    'Comprehensive verified guide to MDCAT 2026 results, official PM&DC 50-40-10 aggregate formula with worked examples, centralized provincial medical college admission portals (UHS, DUHS, KMU, BUMHS, SZABMU), and document verification.',
+    'Verified guide to MDCAT 2026 results, official PM&DC 50-40-10 aggregate formula with worked examples, centralized provincial medical college admission portals (UHS, DUHS, KMU, BUMHS, SZABMU), and document verification.',
   keywords: [
     'mdcat result 2026',
     'medical college merit admission 2026',
@@ -133,10 +133,10 @@ const jsonLd = {
       mainEntity: [
         {
           '@type': 'Question',
-          name: 'When will MDCAT 2026 results be announced?',
+          name: 'Where can I check my MDCAT 2026 result and apply for MBBS/BDS merit lists?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'The MDCAT 2026 examination is scheduled for Sunday, September 20, 2026 (rescheduled by PM&DC). Official results are typically compiled and announced within 7 to 10 days of the test date, making early October 2026 the expected result window.',
+            text: 'The MDCAT 2026 examination concluded in September 2026. Official scorecards are issued via the PM&DC portal (mdcat.pmdc.pk) and provincial conducting universities, while MBBS/BDS merit lists and admissions are handled by UHS (Punjab), KMU (KP), DUHS/LUMHS (Sindh), BUMHS (Balochistan), and SZABMU (Federal).',
           },
         },
         {

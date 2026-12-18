@@ -5288,8 +5288,8 @@ export const ARTICLES: Record<string, Article> = {
     "slug": "latest-govt-jobs-pakistan",
     "fullPath": "/jobs/latest-govt-jobs-pakistan",
     "categoryId": "jobs",
-    "titleEn": "Latest Govt Jobs in Pakistan September 2026: Federal & Provincial Vacancies",
-    "titleUr": "پاکستان میں نئی سرکاری نوکریاں ستمبر 2026: وفاقی و صوبائی شعبہ جات",
+    "titleEn": "Latest Govt Jobs in Pakistan (2026): Federal & Provincial Vacancies",
+    "titleUr": "پاکستان میں نئی سرکاری نوکریاں 2026: وفاقی و صوبائی شعبہ جات",
     "metaDescriptionEn": "Verified directory of federal and provincial government job vacancies in Pakistan. Education department, Pakistan Army, Police, Health, Railways, and Banks.",
     "metaDescriptionUr": "حکومت پاکستان کے مختلف محکموں (تعلیم، پولیس، ہیلتھ، ریلوے اور بینکس) میں نئی جاری ہونے والی سرکاری نوکریوں کا پورٹل۔",
     "directAnswerEn": "To find verified latest government jobs in Pakistan across Federal, Punjab, Sindh, KPK, and Balochistan in 2026, browse the Pakistan Info Hub Jobs Portal or the National Job Portal at njp.gov.pk. Apply directly with zero agent fees through official commission portals (FPSC, PPSC, SPSC, KPPSC).",
@@ -18924,9 +18924,9 @@ export const ARTICLES: Record<string, Article> = {
     "slug": "cm-punjab-e-bike-scheme-2026-eligibility-apply",
     "fullPath": "/education/cm-punjab-e-bike-scheme-2026-eligibility-apply",
     "categoryId": "education",
-    "titleEn": "CM Punjab E-Bike Scheme 2026: 125,000+ Bikes, Zero Down Payment & Online Apply",
-    "titleUr": "وزیراعلیٰ پنجاب ای بائیک سکیم 2026: 125,000 بائیکس، ڈاؤن پیمنٹ ختم اور آن لائن اپلائی",
-    "metaDescriptionEn": "Official verified guide to Chief Minister Punjab E-Bike Scheme 2026: Online apply open at bikes.punjab.gov.pk, 125,000+ electric bikes for school, college & university students, zero down payment (eliminated by CM Maryam Nawaz), PKR 3,028/mo installment plan & pink bikes for girls.",
+    "titleEn": "CM Punjab E-Bike Scheme 2026: Zero Down Payment & Online Apply",
+    "titleUr": "وزیراعلیٰ پنجاب ای بائیک سکیم 2026: ڈاؤن پیمنٹ ختم اور آن لائن اپلائی",
+    "metaDescriptionEn": "Guide to Chief Minister Punjab E-Bike Scheme 2026 at bikes.punjab.gov.pk: student eligibility, zero down payment policy, PKR 3,028/mo installment plan, and pink bikes for girls.",
     "metaDescriptionUr": "وزیراعلیٰ پنجاب الیکٹرک بائیک سکیم bikes.punjab.gov.pk پر درخواستیں لائیو۔ 125,000 بائیکس، ڈاؤن پیمنٹ مکمل ختم اور 3,028 روپے ماہانہ قسط کی مصدقہ گائیڈ۔",
     "directAnswerEn": "Online applications are OPEN NOW on bikes.punjab.gov.pk (opened Friday, 4 September 2026; last date 4 October 2026). The Punjab Government has expanded the distribution to 125,000+ electric bikes across 33,000+ schools, colleges, and universities. CM Maryam Nawaz explicitly rejected proposals requiring students to make any upfront payment or charges beyond monthly installments. Total bike cost is PKR 199,000, with PKR 90,000 government subsidy, PKR 0 down payment, and the remaining PKR 109,000 repaid over 36 months at PKR 3,028/month. The government covers 100% of interest, markup, and insurance. A valid driving license or DLIMS learner permit is mandatory.",
     "directAnswerUr": "وزیراعلیٰ پنجاب الیکٹرک بائیک سکیم کے تحت bikes.punjab.gov.pk پر درخواستیں لائیو ہیں (آخری تاریخ 4 اکتوبر 2026)۔ صوبے کے 33,000 سے زائد سکولوں، کالجوں اور یونیورسٹیوں کے طلبہ کے لیے 125,000 ای بائیکس مختص ہیں۔ وزیراعلیٰ مریم نواز نے ایڈوانس ڈاؤن پیمنٹ اور اضافی چارجز یکسر مسترد کر دیے ہیں۔ حکومت 90 ہزار روپے سبسڈی اور مکمل سود ادا کر رہی ہے، جبکہ ڈاؤن پیمنٹ صفر اور ماہانہ قسط صرف 3,028 روپے (36 ماہ) ہے۔ ڈرائیونگ لائسنس یا لرنر پرمٹ لازمی ہے۔",
@@ -19801,7 +19801,7 @@ export const ARTICLES: Record<string, Article> = {
     "metaDescriptionUr": "وزیراعلیٰ پنجاب ای ٹیکسی سکیم 2026: باضابطہ پورٹل سٹیٹس، 5 سالہ بلا سود اقساط، خواتین کے لیے 60 فیصد سبسڈی، جعلی ویب سائٹس سے بچاؤ اور اہلیت کی مکمل گائیڈ۔",
     "directAnswerEn": "The CM Punjab E-Taxi Scheme is an interest-free (0% markup) financing initiative over 5 years for commercial electric taxis with a 50% government down-payment subsidy for men and 60% for women. Phase 1 registration is currently closed. Monitor e-taxi.punjab.gov.pk for Phase 2 opening; do not trust unverified third-party domains like ebiz.punjab-govt.pk.",
     "directAnswerUr": "وزیراعلیٰ پنجاب ای ٹیکسی سکیم کے تحت 5 سالہ بلاسود اقساط پر الیکٹرک ٹیکسیاں دی جا رہی ہیں جن میں 50 فیصد (مرد) اور 60 فیصد (خواتین) ڈاؤن پیمنٹ حکومت دیتی ہے۔ پہلا مرحلہ مکمل ہو چکا ہے۔ فیز 2 کے لیے e-taxi.punjab.gov.pk پر نظر رکھیں۔",
-    "lastVerified": "September 2026",
+    "lastVerified": "December 2026",
     "officialSource": {
       "name": "Punjab Transport Department / PITB",
       "url": "https://e-taxi.punjab.gov.pk"
@@ -19906,7 +19906,7 @@ export const ARTICLES: Record<string, Article> = {
     "metaDescriptionUr": "وزیراعلیٰ پنجاب تعبیر پروگرام (PSDF): 18 تا 35 سال کے نوجوانوں کے لیے مفت ٹیکنیکل ٹریننگ، ماہانہ وظیفہ، پرواز کارڈ اور سعودی عرب و خلیجی ممالک میں باوقار روزگار۔",
     "directAnswerEn": "The CM Punjab Tabeer Program, operated by the Punjab Skills Development Fund (PSDF) under Hunarmand Naujawan, provides 100% free technical training, monthly student stipends, international trade certifications, and direct legal job placement in GCC countries (Saudi Arabia, UAE, Qatar). Apply online at psdf.org.pk.",
     "directAnswerUr": "تعبیر پروگرام پنجاب سکلز ڈویلپمنٹ فنڈ (PSDF) کا ایک باضابطہ منصوبہ ہے جس میں مفت فنی تربیت، ماہانہ وظیفہ، عالمی سرٹیفکیٹ اور خلیجی ممالک میں قانونی روزگار دیا جاتا ہے۔ آن لائن درخواست psdf.org.pk پر دیں۔",
-    "lastVerified": "September 2026",
+    "lastVerified": "December 2026",
     "officialSource": {
       "name": "Punjab Skills Development Fund (PSDF)",
       "url": "https://www.psdf.org.pk"

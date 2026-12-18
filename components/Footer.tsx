@@ -230,7 +230,7 @@ export const Footer: React.FC = () => {
           <div className="flex items-center gap-4 font-mono text-[11px]">
             <span className="flex items-center gap-1 text-doc-brass">
               <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-              <span>{t('ALL SYSTEMS NOMINAL', 'تمام سروسز فعال')}</span>
+              <span>{t('UPDATED DECEMBER 2026', 'دسمبر 2026 اپڈیٹ')}</span>
             </span>
             <Link href="/sitemap" className="hover:text-white transition">
               HTML SITEMAP

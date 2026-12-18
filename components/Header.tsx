@@ -10,6 +10,7 @@ import {
 } from 'lucide-react';
 import { useLanguage, Language, FontSize } from '@/lib/context/LanguageContext';
 import { CATEGORIES } from '@/lib/data/categories';
+import { TOTAL_LIVE_GUIDES } from '@/lib/data/siteRegistry';
 
 function getCategoryIcon(name: string, className = 'w-3.5 h-3.5') {
   switch (name) {
@@ -101,9 +102,9 @@ export const Header: React.FC<HeaderProps> = ({ onOpenSearch }) => {
             <ShieldCheck className="w-3.5 h-3.5 text-doc-brass shrink-0" />
             <span className="truncate">
               {t(
-                'Pakistan Official Services Information Portal • Updated September 2026',
-                'پاکستان آفیشل پورٹل معلومات و رہنمائی • ستمبر 2026',
-                'Pakistan Official Services Information Portal • Updated September 2026'
+                'Pakistan Official Services Information Portal • Updated December 2026',
+                'پاکستان آفیشل پورٹل معلومات و رہنمائی • دسمبر 2026',
+                'Pakistan Official Services Information Portal • Updated December 2026'
               )}
             </span>
           </div>
@@ -378,7 +379,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenSearch }) => {
                       onClick={() => setDropdownOpen(false)}
                       className="font-bold text-doc-brass hover:text-amber-600 dark:hover:text-amber-300 flex items-center gap-1 group/link"
                     >
-                      <span>{t('View Complete Sitemap (260+ Guides)', 'مکمل سائٹ میپ دیکھیں')}</span>
+                      <span>{t(`View Complete Sitemap (${TOTAL_LIVE_GUIDES} Guides)`, 'مکمل سائٹ میپ دیکھیں')}</span>
                       <ArrowRight className="w-3.5 h-3.5 rtl:rotate-180 transition-transform group-hover/link:translate-x-0.5" />
                     </Link>
                   </div>

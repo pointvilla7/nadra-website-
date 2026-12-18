@@ -16,7 +16,7 @@ export interface MediaMention {
 
 export const TRUST_CONFIG = {
   activeYear: '2026',
-  auditDate: 'September 2026',
+  auditDate: 'December 2026',
   accuracyStandard: 'Official Sources Cited; Last-Verified Date Shown',
 };
 

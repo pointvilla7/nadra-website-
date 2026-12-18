@@ -1,6 +1,6 @@
 import React from 'react';
 import { CATEGORIES } from '@/lib/data/categories';
-import { ARTICLES } from '@/lib/data/articles';
+import { getGuidesByCategory } from '@/lib/data/siteRegistry';
 import { CategoryPillNav } from '@/components/CategoryPillNav';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { SchemaInjector } from '@/components/SchemaInjector';
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
 
 export default function AgricultureCategoryPage() {
   const category = CATEGORIES.find((c) => c.slug === 'agriculture') || CATEGORIES[0];
-  const articles = Object.values(ARTICLES).filter((a) => a.categoryId === 'agriculture');
+  const articles = getGuidesByCategory('agriculture');
 
   return (
     <>

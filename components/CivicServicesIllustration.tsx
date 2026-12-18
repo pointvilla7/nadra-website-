@@ -224,7 +224,7 @@ export const CivicServicesIllustration: React.FC<{ className?: string }> = ({ cl
             OFFICIAL SOURCES CITED
           </text>
           <text x="42" y="30" fill="#D4A017" fontSize="7" fontFamily="sans-serif" fontWeight="500">
-            Updated September 2026
+            Updated December 2026
           </text>
         </g>
 

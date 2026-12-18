@@ -82,8 +82,8 @@ export const RecentlyUpdatedGuides: React.FC = () => {
           </h2>
           <p className="text-sm text-slate-600 dark:text-slate-400 font-sans mt-1">
             {t(
-              'Official procedural guides and fee charts verified against official government gazettes and regulatory directives for 2026.',
-              'سرکاری گزٹ اور حکومتی نوٹیفیکیشنز کے مطابق 2026 کے تصدیق شدہ فیس شیڈول اور طریقہ کار۔'
+              'Procedural guides and fee schedules based on published official portals — verify latest figures on the respective department site.',
+              'سرکاری پورٹلز اور نوٹیفیکیشنز پر مبنی فیس شیڈول اور طریقہ کار — تازہ ترین معلومات متعلقہ ویب سائٹ سے تصدیق کریں۔'
             )}
           </p>
         </div>

@@ -646,7 +646,7 @@ export const ArticleLayout: React.FC<ArticleLayoutProps> = ({ article }) => {
             <h2 className="text-xl sm:text-2xl font-serif font-extrabold text-doc-ink dark:text-white border-l-4 border-doc-seal pl-3.5 tracking-tight">
               {t('Detailed Guide & Verified Procedures', 'تفصیلی معلومات اور ہدایات')}
             </h2>
-            <VerifiedBadge variant="card" textEn="GAZETTE VERIFIED" textUr="گزٹ مصدقہ" />
+            <VerifiedBadge variant="card" textEn="SOURCES CITED" textUr="ذرائع درج ہیں" />
           </div>
           <div className="max-w-none text-slate-800 dark:text-slate-200">
             <MarkdownContent content={t(article.contentEn, article.contentUr)} />
