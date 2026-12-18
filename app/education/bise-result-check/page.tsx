@@ -6,6 +6,7 @@ import { DirectAnswerBox } from '@/components/DirectAnswerBox';
 import { VerifiedBadge } from '@/components/VerifiedBadge';
 import { InteractiveToolBadge } from '@/components/InteractiveToolBadge';
 import { AdPlacementZone } from '@/components/AdPlacementZone';
+import { WhatsAppChannelCTA } from '@/components/WhatsAppChannelCTA';
 import { FAQAccordionVisual } from '@/components/visuals/FAQAccordionVisual';
 import { BISE_BOARDS } from '@/lib/data/biseBoards';
 import {
@@ -281,6 +282,8 @@ export default function BiseResultCheckHubPage() {
           subtitleUr="ایس ایم ایس کوڈز، پاسنگ مارکس اور ری چیکنگ کے سوالات"
           items={HUB_FAQS}
         />
+
+        <WhatsAppChannelCTA />
 
         <footer className="text-xs text-slate-500 border-t border-slate-200 dark:border-slate-800 pt-6 flex items-start gap-2">
           <ShieldCheck className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />

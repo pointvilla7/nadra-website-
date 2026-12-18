@@ -32,6 +32,7 @@ import { StepByStepWizard } from '@/components/StepByStepWizard';
 import { ArticleFeedbackWidget } from '@/components/ArticleFeedbackWidget';
 import { AlertSubscriptionModal } from '@/components/AlertSubscriptionModal';
 import { PdfChecklistGenerator } from '@/components/PdfChecklistGenerator';
+import { WhatsAppChannelCTA } from '@/components/WhatsAppChannelCTA';
 import dynamic from 'next/dynamic';
 import { PrivacyTrustBanner } from '@/components/PrivacyTrustBanner';
 import { TextToSpeechButton } from '@/components/TextToSpeechButton';
@@ -662,6 +663,8 @@ export const ArticleLayout: React.FC<ArticleLayoutProps> = ({ article }) => {
         author={getAuthorForCategory(article.categoryId)}
         lastVerifiedDate={article.lastVerified}
       />
+
+      <WhatsAppChannelCTA />
 
       {/* Privacy & Safety Guarantee */}
       <PrivacyTrustBanner />

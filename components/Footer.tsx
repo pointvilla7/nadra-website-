@@ -66,6 +66,17 @@ export const Footer: React.FC = () => {
                   pakistaninfohub1@gmail.com
                 </a>
               </div>
+              <div className="pt-1">
+                <a
+                  href="https://whatsapp.com/channel/0029Vb8Cqwa9Gv7VIhHg4s3q"
+                  target="_blank"
+                  rel="noopener noreferrer nofollow"
+                  className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-[#128C7E]/20 hover:bg-[#128C7E]/30 border border-[#25D366]/40 text-emerald-300 hover:text-white transition text-xs font-sans font-semibold"
+                >
+                  <span className="w-2 h-2 rounded-full bg-[#25D366] shrink-0" />
+                  <span>Join WhatsApp Channel</span>
+                </a>
+              </div>
             </div>
           </div>
 

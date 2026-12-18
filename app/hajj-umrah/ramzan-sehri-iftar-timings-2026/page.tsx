@@ -5,6 +5,7 @@ import { DirectAnswerBox } from '@/components/DirectAnswerBox';
 import { VerifiedBadge } from '@/components/VerifiedBadge';
 import { InteractiveToolBadge } from '@/components/InteractiveToolBadge';
 import { AdPlacementZone } from '@/components/AdPlacementZone';
+import { WhatsAppChannelCTA } from '@/components/WhatsAppChannelCTA';
 import {
   HelpCircle,
   ExternalLink,
@@ -353,6 +354,8 @@ export default function RamzanTimingsPage() {
                 </div>
               </div>
             </section>
+
+            <WhatsAppChannelCTA />
 
             {/* FAQ Accordion Section */}
             <section className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-8 border border-slate-200 dark:border-slate-800 shadow-sm">

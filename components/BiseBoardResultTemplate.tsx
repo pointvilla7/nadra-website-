@@ -7,6 +7,7 @@ import { DirectAnswerBox } from '@/components/DirectAnswerBox';
 import { VerifiedBadge } from '@/components/VerifiedBadge';
 import { InteractiveToolBadge } from '@/components/InteractiveToolBadge';
 import { AdPlacementZone } from '@/components/AdPlacementZone';
+import { WhatsAppChannelCTA } from '@/components/WhatsAppChannelCTA';
 import { FAQAccordionVisual } from '@/components/visuals/FAQAccordionVisual';
 import {
   GraduationCap,
@@ -363,6 +364,8 @@ export const BiseBoardResultTemplate: React.FC<{ board: BiseBoardConfig }> = ({ 
           subtitleUr="ایس ایم ایس، گزٹ، ری چیکنگ اور ضمنی امتحانات سے متعلق تصدیق شدہ جوابات"
           items={board.faqs}
         />
+
+        <WhatsAppChannelCTA />
 
         <footer className="text-xs text-slate-500 font-sans space-y-2 border-t border-slate-200 dark:border-slate-800 pt-6">
           <p className="text-[11px] text-slate-600 dark:text-slate-400">

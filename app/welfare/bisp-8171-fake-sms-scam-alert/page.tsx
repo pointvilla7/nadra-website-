@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { DirectAnswerBox } from '@/components/DirectAnswerBox';
 import { AdPlacementZone } from '@/components/AdPlacementZone';
+import { WhatsAppChannelCTA } from '@/components/WhatsAppChannelCTA';
 import {
   ShieldAlert,
   CheckCircle2,
@@ -247,6 +248,8 @@ export default function BispFakeSmsScamAlertPage() {
             ))}
           </div>
         </section>
+
+        <WhatsAppChannelCTA />
 
         {/* Sources & Disclaimer */}
         <section className="border-t border-slate-200 dark:border-slate-800 pt-6 text-xs text-slate-500 space-y-2 font-sans">
