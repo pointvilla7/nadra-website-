@@ -267,6 +267,37 @@ export default function UtilityBillCheckerPage() {
           </div>
         </section>
 
+        {/* Regional DISCOs & City WASA Portals */}
+        <section className="doc-card p-6 rounded-2xl border border-slate-200 dark:border-slate-800 space-y-4">
+          <h2 className="font-serif font-bold text-xl text-doc-ink dark:text-white">
+            Regional DISCOs (HAZECO, SEPCO, TESCO) &amp; City Water (WASA) Portals
+          </h2>
+          <p className="text-sm text-slate-600 dark:text-slate-300 font-sans leading-relaxed">
+            In addition to major distribution companies, citizens in Hazara, upper Sindh, merged KP districts, and Punjab WASA jurisdictions can check duplicate bills through their official regional portals:
+          </p>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs font-sans">
+            <div className="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-700 space-y-1.5">
+              <p className="font-bold text-doc-ink dark:text-white">Regional Electricity DISCOs (PITC 14-Digit Reference)</p>
+              <ul className="space-y-1 text-slate-600 dark:text-slate-300 list-disc pl-4">
+                <li><strong>HAZECO (Hazara):</strong> Abbottabad, Mansehra, Haripur, Battagram, Kohistan — <span className="font-mono">bill.pitc.com.pk/hazecobill</span> (Helpline 118)</li>
+                <li><strong>SEPCO (Sukkur):</strong> Sukkur, Larkana, Shikarpur, Jacobabad, Khairpur, Ghotki — <span className="font-mono">bill.pitc.com.pk/sepcobill</span> (Helpline 118)</li>
+                <li><strong>TESCO (Tribal Areas):</strong> Khyber, Mohmand, Bajaur, Kurram, Orakzai, Waziristan — <span className="font-mono">bill.pitc.com.pk/tescobill</span> (Helpline 118)</li>
+              </ul>
+            </div>
+            <div className="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-700 space-y-1.5">
+              <p className="font-bold text-doc-ink dark:text-white">City Water &amp; Sanitation Agencies (WASA)</p>
+              <ul className="space-y-1 text-slate-600 dark:text-slate-300 list-disc pl-4">
+                <li><strong>WASA Rawalpindi:</strong> <span className="font-mono">wasarwp.gop.pk</span> (Complaint Helpline 1334)</li>
+                <li><strong>WASA Multan:</strong> <span className="font-mono">wasamultan.gop.pk</span> (Complaint Helpline 1334)</li>
+                <li><strong>WASA Gujranwala:</strong> <span className="font-mono">wasagujranwala.gop.pk</span> (Complaint Helpline 1334)</li>
+              </ul>
+            </div>
+          </div>
+          <div className="p-3.5 rounded-xl bg-amber-50 dark:bg-amber-950/30 border border-amber-300/60 text-xs text-amber-900 dark:text-amber-200">
+            <strong>Look-Alike Site Warning:</strong> Always verify you are on an official <span className="font-mono">.gov.pk</span>, <span className="font-mono">.gop.pk</span>, or <span className="font-mono">bill.pitc.com.pk</span> domain before downloading a duplicate bill. Never pay utility bills to personal mobile wallet numbers.
+          </div>
+        </section>
+
         {/* FAQ Section */}
         <section className="space-y-4">
           <h2 className="font-serif font-bold text-2xl text-doc-ink dark:text-white flex items-center gap-2">

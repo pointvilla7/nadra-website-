@@ -527,6 +527,15 @@ const nextConfig = {
         destination: '/nadra/nicop-fee-calculator',
         permanent: true,
       },
+          // Bills category consolidation (thin stubs folded into utility-bill-checker-2026 & wapda-complaint-status-tracker-2026)
+      { source: '/bills/hazeco-bill-check-online', destination: '/bills/utility-bill-checker-2026', permanent: true },
+      { source: '/bills/sepco-bill-check-online', destination: '/bills/utility-bill-checker-2026', permanent: true },
+      { source: '/bills/tesco-bill-check-online', destination: '/bills/utility-bill-checker-2026', permanent: true },
+      { source: '/bills/wasa-gujranwala-bill-check-online', destination: '/bills/utility-bill-checker-2026', permanent: true },
+      { source: '/bills/wasa-multan-bill-check-online', destination: '/bills/utility-bill-checker-2026', permanent: true },
+      { source: '/bills/wasa-rawalpindi-bill-check-online', destination: '/bills/utility-bill-checker-2026', permanent: true },
+      { source: '/bills/lesco-vs-fesco-bill-comparison', destination: '/bills/utility-bill-checker-2026', permanent: true },
+      { source: '/bills/wapda-bill-complaint-number', destination: '/bills/wapda-complaint-status-tracker-2026', permanent: true },
     ];
   },
 
