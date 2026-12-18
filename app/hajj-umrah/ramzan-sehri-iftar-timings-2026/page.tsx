@@ -27,9 +27,9 @@ import {
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'Ramzan Sehri & Iftar Timings 2026 Pakistan: City Wise Calendar | Pakistan Info Hub',
+  title: 'Ramzan 2027 Pakistan: Expected Start Date, Sehri/Iftar & Office Timings',
   description:
-    'Check today’s Sehri end time & Iftar time for Lahore, Karachi, Islamabad, Rawalpindi, Peshawar, Quetta, Faisalabad & all Pakistani cities. Includes full 30-day Ramadan 2026 calendar, Karachi juristic method calculations, and Ruet-e-Hilal moon sighting updates.',
+    'Expected Ramzan 2027 start date in Pakistan (Feb 8–9, 2027), city-wise Sehri & Iftar timings for Lahore, Karachi, Islamabad, Peshawar, Faisalabad, and Quetta, plus typical govt office and bank hours.',
   keywords: [
     'ramzan sehri and iftar timings 2026',
     'ramadan calendar 2026 pakistan',
@@ -42,9 +42,9 @@ export const metadata: Metadata = {
     'ramadan moon sighting 2026 pakistan',
   ],
   openGraph: {
-    title: 'Ramzan Sehri & Iftar Timings 2026 Pakistan (City Wise Schedule)',
+    title: 'Ramzan 2027 Pakistan: Expected Start Date & City-Wise Sehri/Iftar Timings',
     description:
-      'Live daily Sehri & Iftar timings for 30+ Pakistani cities with complete 30-day Ramadan 2026 timetable, Karachi calculation method, and mosque buffer guidelines.',
+      'Expected February 2027 Ramzan start date in Pakistan, live city-wise Sehri & Iftar calculator, and typical Ramadan office/bank hours.',
     url: 'https://www.pakistaninfohub.com/hajj-umrah/ramzan-sehri-iftar-timings-2026',
   },
   alternates: { canonical: 'https://www.pakistaninfohub.com/hajj-umrah/ramzan-sehri-iftar-timings-2026' },
@@ -67,9 +67,9 @@ const FAQS_LIST = [
       'In Pakistan, prayer times are standardly calculated using the University of Islamic Sciences, Karachi convention (18° Fajr angle, 18° Isha angle, Hanafi juristic method). Sehri end corresponds to astronomical Fajr dawn, while Iftar corresponds to Maghrib sunset.',
   },
   {
-    question: 'When will Ramadan 2026 start in Pakistan?',
+    question: 'When is Ramzan 2027 expected to start in Pakistan?',
     answer:
-      'Ramadan 2026 in Pakistan is expected to begin on Wednesday, 18 February 2026 or Thursday, 19 February 2026. The exact start date is subject to the official moon-sighting announcement by the Central Ruet-e-Hilal Committee on the 29th of Shaban 1447.',
+      'Ramzan 2027 (1448 AH) in Pakistan is expected to start on Monday, February 8, 2027 or Tuesday, February 9, 2027, subject to crescent moon sighting by the Central Ruet-e-Hilal Committee on the evening of February 7, 2027.',
   },
   {
     question: 'Why do local mosque Azaan times differ by 1 to 2 minutes from online schedules?',
@@ -117,13 +117,13 @@ const jsonLd = {
     },
     {
       '@type': 'Article',
-      headline: 'Ramzan Sehri & Iftar Timings 2026 Pakistan: Complete City Wise Schedule & Guide',
+      headline: 'Ramzan 2027 Pakistan: Expected Start Date, Sehri/Iftar Timings & Office Hours',
       description:
-        'Detailed public guide to Ramadan 2026 prayer times across Pakistan, explaining Karachi calculation conventions, Ruet-e-Hilal moon-sighting uncertainty, local mosque buffers, and essential fasting duas.',
+        'Public guide to expected Ramzan 2027 start dates in Pakistan, city-wise Sehri and Iftar calculation conventions, and typical government/bank hours.',
       author: { '@type': 'Organization', name: 'Pakistan Info Hub', url: 'https://www.pakistaninfohub.com' },
       publisher: { '@type': 'Organization', name: 'Pakistan Info Hub', url: 'https://www.pakistaninfohub.com' },
       datePublished: '2026-09-29',
-      dateModified: '2026-09-29',
+      dateModified: '2026-12-18',
       mainEntityOfPage: 'https://www.pakistaninfohub.com/hajj-umrah/ramzan-sehri-iftar-timings-2026',
     },
     {
@@ -166,20 +166,55 @@ export default function RamzanTimingsPage() {
             </div>
 
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-slate-900 dark:text-white">
-              Ramzan Sehri &amp; Iftar Timings 2026 Pakistan
+              Ramzan 2027 Pakistan: Expected Start, Sehri/Iftar &amp; Office Timings
             </h1>
             <p className="mt-3 text-base sm:text-lg text-slate-600 dark:text-slate-300 max-w-3xl leading-relaxed">
-              Find today&apos;s exact Sehri end time (Fajr) and Iftar time (Maghrib) for Lahore, Karachi, Islamabad, Rawalpindi, Peshawar, Quetta, Faisalabad, and 30+ Pakistani cities with complete 30-day Ramadan 2026 timetables.
+              Ramzan 2027 (1448 AH) is expected in Pakistan on February 8 or 9, 2027 (subject to Ruet-e-Hilal moon sighting). Check city-wise Sehri &amp; Iftar timings for Lahore, Karachi, Islamabad, Faisalabad, Peshawar, and Quetta, plus typical government and bank hours.
             </p>
           </div>
 
           {/* Direct Answer Box */}
           <DirectAnswerBox
-            topicTitleEn="Ramzan Sehri & Iftar Timings 2026 in Pakistan"
-            topicTitleUr="پاکستان میں رمضان سحری و افطار اوقات 2026"
-            answerEn="Ramadan 2026 in Pakistan is expected to begin on February 18–19, 2026, confirmed by the Ruet-e-Hilal Committee moon sighting. Sehri end time equals astronomical Fajr, while Iftar equals Maghrib sunset. Calculated using the University of Islamic Sciences, Karachi convention (18° Fajr/Isha). Local mosques add a 1–2 minute safety buffer."
-            answerUr="پاکستان میں رمضان 2026 کا آغاز 18 یا 19 فروری کو رویت ہلال کمیٹی کے چاند کی تصدیق کے بعد ہوگا۔ سحری کا وقت فجر کی اذان تک اور افطار کا وقت مغرب کے غروب آفتاب پر ہوتا ہے جو جامعہ کراچی کے شرعی اصول (18 ڈگری) کے تحت تیار کیا گیا ہے۔"
+            topicTitleEn="Ramzan 2027 Expected Start & Sehri/Iftar Timings in Pakistan"
+            topicTitleUr="پاکستان میں رمضان 2027 متوقع آغاز، سحری و افطار اور دفتری اوقات"
+            answerEn="Ramzan 2027 (1448 AH) in Pakistan is tentatively expected to begin on Monday, February 8 or Tuesday, February 9, 2027, subject to the Central Ruet-e-Hilal Committee moon sighting on February 7. Sehri ends at Fajr and Iftar begins at Maghrib under the Karachi 18° method, with typical govt offices operating 9:00 AM–3:00 PM."
+            answerUr="پاکستان میں رمضان 2027 (1448 ہجری) کا متوقع آغاز 8 یا 9 فروری 2027 کو مرکزی رویت ہلال کمیٹی کے چاند کی تصدیق سے مشروط ہے۔ سرکاری دفاتر میں عموماً اوقات صبح 9 سے سہ پہر 3 بجے (جمعہ 1 بجے) ہوتے ہیں۔"
           />
+
+          {/* Ramzan 2027 Expected Dates & Typical Office/Bank Hours */}
+          <section className="my-6 bg-white dark:bg-slate-900 rounded-2xl p-5 sm:p-6 border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
+            <h2 className="text-lg sm:text-xl font-bold text-slate-900 dark:text-white">
+              Ramzan 2027 Expected Start Date &amp; Typical Office / Bank Timings
+            </h2>
+            <div className="overflow-x-auto">
+              <table className="w-full text-left border-collapse text-xs sm:text-sm font-sans">
+                <thead>
+                  <tr className="bg-slate-100 dark:bg-slate-800/80 border-b border-slate-200 dark:border-slate-700">
+                    <th className="p-2.5 font-bold">Item</th>
+                    <th className="p-2.5 font-bold">Details (Tentative / Standard)</th>
+                    <th className="p-2.5 font-bold">Status</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-slate-200 dark:divide-slate-800 text-slate-700 dark:text-slate-300">
+                  <tr>
+                    <td className="p-2.5 font-semibold">Expected 1st Roza (1448 AH)</td>
+                    <td className="p-2.5">Mon, Feb 8 or Tue, Feb 9, 2027</td>
+                    <td className="p-2.5">Tentative (Ruet-e-Hilal Committee on Feb 7, 2027)</td>
+                  </tr>
+                  <tr>
+                    <td className="p-2.5 font-semibold">Federal &amp; Provincial Offices</td>
+                    <td className="p-2.5">Mon–Thu: 9:00 AM – 3:00 PM | Fri: 9:00 AM – 1:00 PM</td>
+                    <td className="p-2.5">Typical (subject to Establishment Division circular)</td>
+                  </tr>
+                  <tr>
+                    <td className="p-2.5 font-semibold">Commercial Banks (Public Dealing)</td>
+                    <td className="p-2.5">Mon–Thu: 9:00 AM – 2:00 PM | Fri: 9:00 AM – 12:30 PM</td>
+                    <td className="p-2.5">Typical (subject to SBP Ramadan circular)</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
 
           {/* Main Interactive Tool Component */}
           <RamzanTimingsCalculator />

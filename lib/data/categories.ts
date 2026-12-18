@@ -167,6 +167,16 @@ export const CATEGORIES: Category[] = [
     "badgeText": "text-amber-800 dark:text-amber-300",
     "popularSearches": [
       {
+        "en": "Winter Vacations 2026–27 Pakistan",
+        "ur": "موسم سرما کی تعطیلات 2026-27",
+        "slug": "/education/winter-vacations-pakistan"
+      },
+      {
+        "en": "Matric & Inter Exams 2027 Schedule",
+        "ur": "میٹرک و انٹر امتحانات 2027 شیڈول",
+        "slug": "/education/matric-inter-exam-schedule"
+      },
+      {
         "en": "9th Class Result 2026 Lahore Board",
         "ur": "لاہور بورڈ نہم کلاس رزلٹ 2026",
         "slug": "/education/bise-lahore-result"
@@ -604,6 +614,11 @@ export const CATEGORIES: Category[] = [
         "en": "PSER Survey Status 2026",
         "ur": "پی ایس ای آر سروے چیکر 2026",
         "slug": "/welfare/pser-survey-status-checker-2026"
+      },
+      {
+        "en": "BISP 8171 Fake SMS & Scam Alert",
+        "ur": "بی آئی ایس پی 8171 جعلی میسجز الرٹ",
+        "slug": "/welfare/bisp-8171-fake-sms-scam-alert"
       },
       {
         "en": "BISP 8171 CNIC Check",

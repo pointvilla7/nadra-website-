@@ -40,17 +40,17 @@ export const SUPPORTED_CURRENCIES: CurrencyOption[] = [
   { code: 'PKR', nameEn: 'Pakistani Rupee', nameUr: 'پاکستانی روپیہ', symbol: '₨', flag: '🇵🇰' },
 ];
 
-// Fallback baseline rates against USD (updated reference)
+// Fallback baseline rates against USD (mid-December 2026 SBP reference)
 const FALLBACK_USD_RATES: Record<string, number> = {
   USD: 1.0,
-  PKR: 277.59,
-  EUR: 0.8622,
-  GBP: 0.7395,
+  PKR: 276.18,
+  EUR: 0.9327,
+  GBP: 0.7832,
   SAR: 3.75,
   AED: 3.6725,
-  CAD: 1.3863,
-  AUD: 1.3976,
-  CNY: 6.7156,
+  CAD: 1.42,
+  AUD: 1.56,
+  CNY: 7.26,
   KWD: 0.308,
   QAR: 3.64,
   OMR: 0.3845,

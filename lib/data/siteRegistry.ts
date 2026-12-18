@@ -18,6 +18,33 @@ export interface RegistryGuide {
  */
 export const STANDALONE_GUIDES: RegistryGuide[] = [
   {
+    "slug": "winter-vacations-pakistan",
+    "fullPath": "/education/winter-vacations-pakistan",
+    "categoryId": "education",
+    "titleEn": "Winter Vacations 2026–27 in Pakistan: Punjab, Sindh, KP & Islamabad Schedule",
+    "titleUr": "موسم سرما کی تعطیلات 2026-27 شیڈول",
+    "lastVerified": "December 2026",
+    "isStandalone": true
+  },
+  {
+    "slug": "matric-inter-exam-schedule",
+    "fullPath": "/education/matric-inter-exam-schedule",
+    "categoryId": "education",
+    "titleEn": "Matric & Inter Annual Exams 2027 Admission Schedule & Date Sheet Guide",
+    "titleUr": "میٹرک و انٹر سالانہ امتحانات 2027 شیڈول",
+    "lastVerified": "December 2026",
+    "isStandalone": true
+  },
+  {
+    "slug": "bisp-8171-fake-sms-scam-alert",
+    "fullPath": "/welfare/bisp-8171-fake-sms-scam-alert",
+    "categoryId": "welfare",
+    "titleEn": "BISP 8171 Fake SMS & Scam Alert: How to Verify Real Messages",
+    "titleUr": "بی آئی ایس پی 8171 جعلی میسجز سے بچاؤ گائیڈ",
+    "lastVerified": "December 2026",
+    "isStandalone": true
+  },
+  {
     "slug": "pta-sim-check-how-many-sims-on-cnic-2026",
     "fullPath": "/nadra/pta-sim-check-how-many-sims-on-cnic-2026",
     "categoryId": "nadra",
