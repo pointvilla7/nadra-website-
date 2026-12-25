@@ -425,7 +425,7 @@ export default function OverseasPakIdTransitionPage() {
               <strong>Overseas Fees:</strong> Passport and NADRA fees from abroad are charged in{' '}
               <strong>local or zone currency</strong> (USD, GBP, EUR, SAR, AED, etc.) according to each Pakistani
               Mission’s schedule—not in PKR. If you are applying inside Pakistan, check our{' '}
-              <Link href="/passport/fee-2026" className="underline font-semibold text-doc-seal dark:text-red-400">
+              <Link href="/passport/fee-calculator" className="underline font-semibold text-doc-seal dark:text-red-400">
                 official e-Passport Fee Schedule (PKR 9,000 Normal / PKR 15,000 Urgent for 36-page 5-year)
               </Link>{' '}
               or the <Link href="/nadra/nicop-fee-calculator" className="underline font-semibold text-doc-seal dark:text-red-400">NICOP Zone Fee Chart</Link>.
@@ -487,7 +487,7 @@ export default function OverseasPakIdTransitionPage() {
                 <span><strong>Overseas Passport Renewal</strong><br /><span className="text-slate-400">Online portal &amp; mission rules</span></span>
                 <ArrowRight className="w-4 h-4 text-doc-brass shrink-0" />
               </Link>
-              <Link href="/passport/fee-2026" className="p-4 rounded-xl bg-slate-800/80 hover:bg-slate-800 border border-slate-700 flex items-center justify-between">
+              <Link href="/passport/fee-calculator" className="p-4 rounded-xl bg-slate-800/80 hover:bg-slate-800 border border-slate-700 flex items-center justify-between">
                 <span><strong>e-Passport Fee Schedule 2026</strong><br /><span className="text-slate-400">Official DGIP rates &amp; PSID</span></span>
                 <ArrowRight className="w-4 h-4 text-doc-brass shrink-0" />
               </Link>

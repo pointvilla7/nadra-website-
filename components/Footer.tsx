@@ -163,7 +163,7 @@ export const Footer: React.FC = () => {
                 </Link>
               </li>
               <li>
-                <Link href="/passport/fee-2026" className="hover:text-doc-brass transition flex items-center gap-1.5">
+                <Link href="/passport/fee-calculator" className="hover:text-doc-brass transition flex items-center gap-1.5">
                   <span className="w-1.5 h-1.5 rounded-full bg-doc-brass/60 shrink-0" />
                   <span>{t('Passport Fee Schedule', 'پاسپورٹ فیس شیڈول')}</span>
                 </Link>

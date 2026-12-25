@@ -45,13 +45,13 @@ const TOPICAL_BRIDGES: Record<string, string[]> = {
     '/bills/utility-bill-checker-2026',
   ],
   jobs: [
-    '/education/hec-scholarship-status-2026',
+    '/education/hec-scholarship-pakistan',
     '/nadra/cnic-kaise-banaye',
     '/certificates/domicile-certificate-apply-online',
     '/tax/how-to-become-tax-filer-pakistan-2026',
   ],
   education: [
-    '/welfare/laptop-scheme-registration',
+    '/education/pm-laptop-scheme-2026-eligibility-status-check',
     '/jobs/fpsc-online-apply-procedure',
     '/certificates/domicile-certificate-apply-online',
     '/nadra/b-form-frc-status-check',
@@ -94,7 +94,7 @@ const TOPICAL_BRIDGES: Record<string, string[]> = {
   ],
   certificates: [
     '/nadra/cnic-kaise-banaye',
-    '/education/hec-scholarship-status-2026',
+    '/education/hec-scholarship-pakistan',
     '/certificates/police-character-certificate-online-apply-2026',
     '/family-registration/marriage-certificate-union-council-apply',
   ],

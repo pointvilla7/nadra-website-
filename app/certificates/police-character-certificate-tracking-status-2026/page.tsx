@@ -499,7 +499,7 @@ export default function PoliceCharacterCertificateTrackingStatusPage() {
           explicitSlugs={[
             '/certificates/police-character-certificate-online-apply-2026',
             '/legal/how-to-check-fir-status-online',
-            '/legal/how-to-get-fir-copy-online-pakistan-2026',
+            '/legal/how-to-check-fir-status-online',
           ]}
           titleEn="Next Steps: Related Police & Legal Clearances"
           titleUr="اگلے ضروری مراحل: متعلقہ پولیس و قانونی تصدیقات"

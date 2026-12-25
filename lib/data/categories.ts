@@ -22,7 +22,7 @@ export const CATEGORIES: Category[] = [
     "nameUr": "نادرا سروسز",
     "taglineEn": "CNIC, B-Form, NICOP & Family Certificates",
     "taglineUr": "شناختی کارڈ، بی فارم، نائیکوپ اور فیملی سرٹیفکیٹ",
-    "descriptionEn": "Complete official step-by-step guides for NADRA identity cards, online renewal, fee structures, application tracking, and family certificates.",
+    "descriptionEn": "Whether you are applying for your first Smart CNIC at 18, renewing an expiring card through the Pak ID mobile app, or registering a newborn on a Child Registration Certificate (B-Form), knowing the exact NADRA requirements before visiting a Registration Center saves hours in line. This hub brings together verified NADRA fee schedules (Normal, Urgent, and Executive), Family Registration Certificate (FRC) steps, Succession Facilitation Unit rules, and Death Cancellation procedures. You will also find guidance on tracking your application via SMS 8400, avoiding unofficial agent fees, and handling overseas NICOP or POC transitions to Pak ID starting January 2027. Every guide lists the original documents the counter asks for, official nadra.gov.pk links, and practical troubleshooting for biometric or name-mismatch holds.",
     "descriptionUr": "نادرا شناختی کارڈ، آن لائن تجدید، فیس کی تفصیلات، ٹریکنگ اور فیملی سرٹیفکیٹ کی مکمل اور آسان ترین معلوماتی رہنمائی۔",
     "iconName": "CreditCard",
     "accentColor": "#A02334",
@@ -108,7 +108,7 @@ export const CATEGORIES: Category[] = [
     "nameUr": "پاسپورٹ اور ٹریول",
     "taglineEn": "Official Fees, Online Apply & Office Contacts",
     "taglineUr": "پاسپورٹ فیس، آن لائن اپلائی اور رابطہ ڈائریکٹری",
-    "descriptionEn": "Verified guides for Directorate General of Immigration & Passports: fee tables 2026, e-Passport applications, renewal documents, and office directory.",
+    "descriptionEn": "Applying for or renewing a Pakistani passport changed significantly in October 2026 when the Directorate General of Immigration & Passports (DGIP) ended new Machine-Readable Passport (MRP) issuance and moved applications to e-Passport only. Here you can calculate exact 36-page and 72-page fees for 5-year and 10-year validity, compare Normal and Urgent processing timelines, and generate your cashless 1Bill PSID challan before visiting a Regional Passport Office. We also cover minor/child passport rules (strictly 5-year validity under 18), lost passport FIR penalties (2x and 4x fees), overseas renewal at embassies, and how to escalate delayed applications through DGIP's helpline (051-111-344-777). Check each guide for verified official DGIP links and counter checklists.",
     "descriptionUr": "پاکستان پاسپورٹ کی فیس 2026، ای پاسپورٹ آن لائن اپلائی، تجدید کے ضروری کاغذات اور پاسپورٹ دفاتر کا مکمل پتہ و فون نمبر۔",
     "iconName": "Plane",
     "accentColor": "#1B2A4A",
@@ -143,7 +143,7 @@ export const CATEGORIES: Category[] = [
       {
         "en": "Passport Fee 2026",
         "ur": "پاسپورٹ فیس 2026",
-        "slug": "/passport/fee-2026"
+        "slug": "/passport/fee-calculator"
       },
       {
         "en": "e-Passport Online Apply",
@@ -159,7 +159,7 @@ export const CATEGORIES: Category[] = [
     "nameUr": "تعلیم اور رزلٹ",
     "taglineEn": "Board Results, Admissions & Scholarships",
     "taglineUr": "بورڈ رزلٹ، یونیورسٹی ایڈمیشن اور سکالرشپس",
-    "descriptionEn": "BISE board exam result portals, public university admission deadlines, HEC national scholarships, NUST entry test guides, and CSS preparation.",
+    "descriptionEn": "From checking 9th, 10th, 11th, and 12th class BISE board results across Punjab, Federal, KP, Sindh, and Balochistan to preparing for 2027 Matric and Inter annual exam deadlines, this Education hub organizes Pakistan's academic procedures in one place. Students and parents can verify official board portals, SMS shortcodes, and the 40% passing marks rule, plus follow step-by-step instructions for paper rechecking within the 15-day window. You will also find province-wise 2026–27 school winter vacation dates, HEC blockchain degree attestation via eservices.hec.gov.pk, IBCC equivalence requirements, MDCAT merit aggregate formulas, and PM Laptop Scheme eligibility checks. Every guide links directly to official .edu.pk and .gov.pk portals.",
     "descriptionUr": "تمام تعلیمی بورڈز کے آن لائن نتائج، یونیورسٹی داخلے، ایچ ای سی سکالرشپس، نسٹ داخلہ اور سی ایس ایس امتحان کی مکمل تیاری۔",
     "iconName": "GraduationCap",
     "accentColor": "#B08D57",
@@ -289,7 +289,7 @@ export const CATEGORIES: Category[] = [
       {
         "en": "HEC Blockchain Degree Attestation 2026",
         "ur": "ایچ ای سی بلاک چین ڈگری تصدیق 2026",
-        "slug": "/education/hec-degree-attestation-new-blockchain-system-2026"
+        "slug": "/education/hec-degree-attestation-process"
       },
       {
         "en": "MDCAT Result & Merit Admission 2026",
@@ -330,7 +330,7 @@ export const CATEGORIES: Category[] = [
     "nameUr": "یوٹیلیٹی بلز",
     "taglineEn": "LESCO, K-Electric, Sui Gas & Complaints",
     "taglineUr": "لیسکو، کے الیکٹرک، سوئی گیس بلز اور شکایات",
-    "descriptionEn": "Instant duplicate bill download tools for LESCO, K-Electric, Sui Gas (SNGPL/SSGC), plus official WAPDA electricity complaint numbers.",
+    "descriptionEn": "Missing paper utility bills or sudden tariff jumps can quickly lead to a 10% Late Payment Surcharge if you miss the bank due date. This Utility Bills hub gives consumers direct access to duplicate bill portals for major electricity DISCOs—including LESCO, FESCO, MEPCO, IESCO, GEPCO, PESCO, HESCO, QESCO, and K-Electric—alongside SNGPL (11-digit Consumer Number) and SSGC (10-digit Customer Number) gas portals. Learn exactly where to locate your 14-digit Reference Number, how to pay safely via JazzCash, Easypaisa, or RAAST, and how to spot look-alike scam websites. We also cover confirmed 2026–27 winter gas load-shedding slots, net-metering rules, city water (WASA/KW&SC) bills, and toll-free helplines (118 for electricity, 1199 for gas).",
     "descriptionUr": "لیسکو، کے الیکٹرک اور سوئی گیس کا آن لائن ڈپلیکیٹ بل دیکھیں اور ڈاؤن لوڈ کریں۔ واٹ ڈا ہیلپ لائن نمبرز اور شکایات در ج کروائیں۔",
     "iconName": "FileText",
     "accentColor": "#B08D57",
@@ -431,7 +431,7 @@ export const CATEGORIES: Category[] = [
     "nameUr": "نوکریاں اور ملازمتیں",
     "taglineEn": "Latest Federal & Provincial Govt Vacancies",
     "taglineUr": "سرکاری نوکریاں، پی پی ایس سی اور این ٹی ایس",
-    "descriptionEn": "Official announcements for Federal & Provincial government vacancies in Pakistan, PPSC upcoming tests, and verified NTS job alerts.",
+    "descriptionEn": "Fake testing agencies and WhatsApp job advertisements frequently target graduates in Pakistan by asking for Easypaisa or JazzCash processing fees. This Jobs & Career hub directs applicants exclusively to verified federal and provincial public-sector portals, including FPSC (fpsc.gov.pk), PPSC, SPSC, KPPSC, BPSC, the National Job Portal (njp.gov.pk), and authorized testing services like NTS. Each guide explains how to verify job advertisements, pay official challan fees strictly through 1Link or Treasury Challan, check roll number slips and scorecards, and review syllabus and past-paper patterns for competitive exams without falling for recruitment middlemen.",
     "descriptionUr": "وفاقی اور صوبائی حکومت کی نئی ملازمتیں، پنجاب پبلک سروس کمیشن (PPSC) اور این ٹی ایس ٹیسٹس کے مصدقہ اشتہارات۔",
     "iconName": "Briefcase",
     "accentColor": "#A02334",
@@ -512,7 +512,7 @@ export const CATEGORIES: Category[] = [
     "nameUr": "سرکاری قرضہ سکیمیں",
     "taglineEn": "Apni Chhat Apna Ghar, PM Youth & Kamyab Jawan",
     "taglineUr": "اپنی چھت اپنا گھر، پی ایم یوتھ اور کامیاب جوان قرضے",
-    "descriptionEn": "Verified guides for Government Interest-Free & Micro-Loan Schemes: Apni Chhat Apna Ghar (1.5 Million PKR), PM Youth Business Loan, Mera Ghar Ashiana, and Asaan Karobar.",
+    "descriptionEn": "Finding genuine government-backed financing in Pakistan means separating real bank-delivered schemes from fake social media loan apps. This Loans & Housing hub tracks verified initiatives such as Mera Ghar Mera Ashiana, CM Punjab Apni Chhat Apna Ghar, the Prime Minister's Youth Business & Agriculture Loan Scheme, and Punjab Asaan Karobar Finance. Each guide breaks down loan tiers, markup rates, repayment tenors, and required collateral or CNIC documentation before you submit an application on an official .gov.pk or participating commercial bank portal. We also publish clear red-flag checklists to help families avoid advance-fee scammers who ask for JazzCash or Easypaisa processing charges over WhatsApp.",
     "descriptionUr": "حکومت پاکستان کی بلا سود اور کم شرح سود قرضہ سکیمیں: اپنی چھت اپنا گھر (15 لاکھ روپے)، پرائم منسٹر یوتھ لون، آسان کاروبار اور کامیاب جوان سکیم۔",
     "iconName": "Landmark",
     "accentColor": "#B08D57",
@@ -573,7 +573,7 @@ export const CATEGORIES: Category[] = [
     "nameUr": "بے نظیر و احساس پروگرام",
     "taglineEn": "BISP 8171 Portal, PSER Survey, Taleemi Wazaif & Sehat Card",
     "taglineUr": "بی ایس پی 8171 پورٹل، پی ایس ای آر سروے اور کفالت کاؤنٹر",
-    "descriptionEn": "Official guidance for BISP 8171 CNIC eligibility check, current Benazir Kafaalat quarterly amount & schedule (check via 8171 portal), PSER Punjab survey, Taleemi Wazaif, Laptop Scheme, and Sehat Card.",
+    "descriptionEn": "Social protection programs in Pakistan rely on accurate NSER survey data and strict CNIC verification, yet misinformation and fake SMS scams cost vulnerable families thousands of rupees every quarter. This Social Welfare hub covers the Benazir Income Support Programme (BISP) Kafaalat installment schedule, 8171 web portal checks, Benazir Taleemi Wazaif education stipends, and Benazir Nashonuma nutrition support. You will also find dedicated guides on Punjab Himmat Card, PSER household surveys, EOBI old-age pensions, and how to verify real 8171 messages against fraudulent 11-digit mobile texts. Every page stresses that BISP registration and surveys are 100% free and lists official helplines (0800-26477 and FIA 1991).",
     "descriptionUr": "بے نظیر انکم سپورٹ پروگرام (BISP 8171) آن لائن اہلیت چیک، کفالت قسط، پی ایس ای آر سروے رجسٹریشن، تعلیمی وظائف اور صحت سہولت کارڈ۔",
     "iconName": "HeartHandshake",
     "accentColor": "#A02334",
@@ -644,7 +644,7 @@ export const CATEGORIES: Category[] = [
     "nameUr": "ٹریفک و گاڑیوں کی سروسز",
     "taglineEn": "E-Challan Check, Token Tax, Driving License & Transfer",
     "taglineUr": "ای چالان آن لائن، ٹوکن ٹیکس اور ڈرائیونگ لائسنس",
-    "descriptionEn": "Online PSCA E-Challan lookup by CNIC & vehicle registration, Excise Token Tax calculator, DLIMS driving license renewals, and vehicle ownership transfer guides.",
+    "descriptionEn": "Whether you are renewing a driving license in Punjab via DLIMS or Sindh via DLS, checking camera-based PSCA or Islamabad ITP e-challans, or transferring vehicle ownership after buying a used car, provincial excise and traffic rules require strict biometric compliance. Open transfer letters are no longer valid anywhere in Pakistan—both buyer and seller must complete NADRA e-Sahulat or Excise biometric verification. This hub provides province-by-province MTMIS vehicle verification links, annual token tax calculators, Motorway M-Tag registration steps, International Driving Permit (IDP) checklists, and guidance on clearing paid challans that still show pending online.",
     "descriptionUr": "ای چالان آن لائن چیک (پنجاب، سندھ، اسلام آباد)، یکمشت ٹوکن ٹیکس کی ادائیگی، ڈرائیونگ لائسنس رینیول اور گاڑی کی بائے نیم منتقلی کا مکمل گائیڈ۔",
     "iconName": "Car",
     "accentColor": "#1B2A4A",
@@ -659,7 +659,7 @@ export const CATEGORIES: Category[] = [
       {
         "en": "Vehicle Ownership Transfer Punjab",
         "ur": "گاڑی ملکیت منتقلی پنجاب 2026",
-        "slug": "/traffic/vehicle-ownership-transfer-online-punjab-2026"
+        "slug": "/traffic/vehicle-registration-transfer"
       },
       {
         "en": "International Driving Permit (IDP)",
@@ -735,7 +735,7 @@ export const CATEGORIES: Category[] = [
     "nameUr": "ٹیکس اور ایف بی آر سروسز",
     "taglineEn": "NTN Registration, Filer Status, Iris Portal & Active Taxpayer List",
     "taglineUr": "این ٹی این رجسٹریشن، فائلر سٹیٹس اور انکم ٹیکس گوشوارے",
-    "descriptionEn": "Complete guides for FBR online NTN registration, checking active taxpayer list (ATL) status by CNIC, salaried & business tax return filing on Iris 2.0, and withholding tax rates.",
+    "descriptionEn": "Staying on the Federal Board of Revenue (FBR) Active Taxpayer List (ATL) cuts withholding taxes in half on bank cash withdrawals, vehicle token taxes, property transfers, and telecom recharges. This Tax & FBR hub walks salaried individuals, freelancers, and small businesses through checking ATL status via SMS 9966, registering an NTN, and filing annual income tax returns on FBR's Iris 2.0 portal. We include up-to-date FY 2026–27 salary tax slab calculators, late-filer surcharge rules under Section 182A, guidance on resolving ATL-related SIM blocks, and foreign remittance tax exemptions. Every guide references official fbr.gov.pk circulars so you can file accurately without overpaying.",
     "descriptionUr": "ایف بی آر آن لائن این ٹی این رجسٹریشن، شناختی کارڈ سے ایکٹو ٹیکس پیئر لسٹ چیک، آئرس پورٹل پر انکم ٹیکس ریٹرن اور فائلر و نان فائلر ٹیکس شرح۔",
     "iconName": "Calculator",
     "accentColor": "#1B2A4A",
@@ -877,7 +877,7 @@ export const CATEGORIES: Category[] = [
     "nameUr": "زمین، جائیداد اور انتقال",
     "taglineEn": "PLRA Intiqal, Fard Malkiat, Property Tax & Housing Society NOCs",
     "taglineUr": "پنجاب لینڈ ریکارڈ انتقال، فرد ملکیت اور پراپرٹی ٹیکس",
-    "descriptionEn": "Verified guides for Punjab Land Record Authority (PLRA) online Intiqal, checking property mutation by CNIC, computerized Fard download, and e-Stamping Challan 32-A.",
+    "descriptionEn": "Real estate transactions in Pakistan require verifying computerized land records before paying any token money (bayana). This Property & Land Records hub explains how to verify a digital Fard (Record of Rights) and track Intiqal (mutation) through the Punjab Land Records Authority (PLRA / punjab-zameen.gov.pk) and Arazi Record Centers. You will also find step-by-step instructions for generating e-Stamping Challan 32-A for stamp duty and registration fees, checking housing society NOC approvals with RDA, LDA, and CDA, and understanding the legal difference between a registered sale deed (Registry) and mutation. Practical checklists help buyers avoid double-allotment and forged paper records.",
     "descriptionUr": "اراضی ریکارڈ سنٹر کے ذریعے آن لائن انتقال، شناختی کارڈ سے فرد ملکیت، رجسٹری بمقابلہ انتقال کا قانونی فرق اور ای سٹامپ پیپر چالان 32-A۔",
     "iconName": "Building",
     "accentColor": "#A02334",
@@ -1223,7 +1223,7 @@ export const CATEGORIES: Category[] = [
     "nameUr": "پولیس، ایف آئی آر اور قانونی سروسز",
     "taglineEn": "Online FIR Registration, Police Character Certificate (PCC) & PKM Centers",
     "taglineUr": "آن لائن ایف آئی آر، پولیس کریکٹر سرٹیفکیٹ اور خدمت مرکز",
-    "descriptionEn": "Official police portals and court guidelines: Punjab Police 1787 online FIR complaints, Police Character Certificate (PCC) for visas, PKM services, and Power of Attorney.",
+    "descriptionEn": "Navigating police and civil legal procedures in Pakistan is far easier when you know which portal or counter handles your request. This Legal Aid & Police Services hub covers filing or tracking an FIR via Punjab Police 1787 and Police Khidmat Markaz (PKM) portals, obtaining a certified FIR copy, and verifying a tenant or employee online. You will also find practical guidance on Digital Power of Attorney for overseas Pakistanis, filing Right to Information (RTI) requests, lodging Consumer Court complaints, reporting online fraud to NCCIA/FIA Cyber Crime (1991), and checking court case status online across District and High Courts.",
     "descriptionUr": "پنجاب پولیس آن لائن ایف آئی آر اندراج (1787)، غیر ملکی ویزا کے لیے پولیس کریکٹر سرٹیفکیٹ (PCC)، پولیس خدمت مرکز اور قانونی مختار نامہ۔",
     "iconName": "Scale",
     "accentColor": "#1B2A4A",
@@ -1233,7 +1233,7 @@ export const CATEGORIES: Category[] = [
       {
         "en": "Get Certified FIR Copy 2026",
         "ur": "مصدقہ ایف آئی آر کاپی حاصل کریں 2026",
-        "slug": "/legal/how-to-get-fir-copy-online-pakistan-2026"
+        "slug": "/legal/how-to-check-fir-status-online"
       },
       {
         "en": "Cybercrime Complaint NCCIA Guide 2026",
@@ -1293,7 +1293,7 @@ export const CATEGORIES: Category[] = [
       {
         "en": "Legal Heir Declaration (Wirasat)",
         "ur": "وراثت نامہ و جانشینی ڈیکلریشن",
-        "slug": "/legal/legal-heir-certificate-nadra-court"
+        "slug": "/nadra/succession-certificate-online"
       },
       {
         "en": "Police Khidmat Markaz 2026",
@@ -1370,7 +1370,7 @@ export const CATEGORIES: Category[] = [
     "nameUr": "موبائل و پی ٹی اے سروسز",
     "taglineEn": "PTA Mobile Tax, DIRBS IMEI Status & SIM Verification",
     "taglineUr": "پی ٹی اے موبائل ٹیکس، آئی ایم ای آئی تصدیق اور سم ویریفیکیشن",
-    "descriptionEn": "Official step-by-step guides and online tools for PTA DIRBS mobile device registration, Customs duty tax calculation for iPhones & Android (Passport vs CNIC), IMEI status verification (8484 SMS), and SIM information rules in Pakistan.",
+    "descriptionEn": "Every smartphone brought into Pakistan or bought locally must comply with the Pakistan Telecommunication Authority (PTA) Device Identification Registration and Blocking System (DIRBS) to keep cellular service active beyond 60 days. This Telecom & PTA hub shows how to verify any 15-digit IMEI for free via SMS 8484 or dirbs.pta.gov.pk before purchasing a used phone. We also explain how to register an imported handset using a Passport or CNIC PSID, estimate customs duty brackets, apply for the 120-day temporary duty-free exemption for overseas visitors, and check how many SIMs are registered against your CNIC via SMS 668.",
     "descriptionUr": "پی ٹی اے موبائل ٹیکس کیلکولیٹر، آئی ایم ای آئی رجسٹریشن چیک (8484)، اوورسیز 120 دن عارضی رجسٹریشن اور سم معلومات سسٹم کی مصدقہ رہنمائی۔",
     "iconName": "Smartphone",
     "accentColor": "#1B2A4A",
@@ -1442,7 +1442,7 @@ export const CATEGORIES: Category[] = [
     "nameUr": "بینکنگ و مالیاتی سروسز",
     "taglineEn": "Online Account Opening, IBAN Verification, Raast & Digital Banking",
     "taglineUr": "آن لائن بینک اکاؤنٹ، آئی بی اے این تصدیق اور راست ڈیجیٹل سروسز",
-    "descriptionEn": "State Bank of Pakistan (SBP) verified guidelines for online bank account opening, Asaan Digital Accounts, biometric video KYC, ISO 13616 IBAN format validation, and interbank transfers.",
+    "descriptionEn": "Managing personal banking and foreign exchange in Pakistan requires understanding State Bank of Pakistan (SBP) rules on account limits, digital remittances, and withholding taxes. This Banking & Finance hub features our interactive PKR currency converter alongside plain-English explanations of SBP Interbank rates versus Open Market exchange company spreads and Roshan Digital Account (RDA) remittance channels. You will also find step-by-step guides to opening an Asaan Digital Account with just a CNIC, validating a 24-character Pakistani IBAN, understanding Section 231AB cash-withdrawal tax rules for non-filers, and protecting your mobile banking apps from OTP and Raast phishing scams.",
     "descriptionUr": "اسٹیٹ بینک آف پاکستان کے منظور شدہ قواعد کے مطابق آن لائن بینک اکاؤنٹ کھولنے، آسان ڈیجیٹل اکاؤنٹ، بائیومیٹرک تصدیق اور 24 ہندسوں کے آئی بی اے این کی درستی جانچنے کی مکمل گائیڈ۔",
     "iconName": "Landmark",
     "accentColor": "#1B2A4A",

@@ -219,7 +219,7 @@ export default function PassportFeeCalculatorPage() {
             </p>
           </div>
           <Link
-            href="/passport/fee-2026"
+            href="/passport/fee-calculator"
             className="text-xs font-mono font-bold text-doc-seal dark:text-red-400 hover:underline flex items-center gap-1 pt-2"
           >
             <span>VIEW FULL RATE TABLES</span>

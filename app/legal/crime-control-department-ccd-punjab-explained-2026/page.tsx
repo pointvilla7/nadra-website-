@@ -429,7 +429,7 @@ export default function CCDPunjabExplainerPage() {
             </Link>
 
             <Link
-              href="/legal/how-to-get-fir-copy-online-pakistan-2026"
+              href="/legal/how-to-check-fir-status-online"
               className="p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-doc-brass transition group"
             >
               <span className="text-xs font-mono text-doc-brass font-bold uppercase block">Legal Records</span>

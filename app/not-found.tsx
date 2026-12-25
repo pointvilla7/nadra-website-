@@ -94,7 +94,7 @@ export default function NotFound() {
               <ArrowRight className="w-3.5 h-3.5 text-doc-brass transition-transform group-hover:translate-x-1" />
             </Link>
             <Link
-              href="/passport/fee-2026"
+              href="/passport/fee-calculator"
               className="p-3 rounded-xl bg-white dark:bg-doc-dark-base border border-doc-brass/30 hover:border-doc-brass hover:shadow-sm text-xs font-semibold text-slate-800 dark:text-slate-200 transition flex items-center justify-between group"
             >
               <span>🛂 {t('Passport Fee Schedule 2026', 'پاسپورٹ فیس شیڈول 2026')}</span>

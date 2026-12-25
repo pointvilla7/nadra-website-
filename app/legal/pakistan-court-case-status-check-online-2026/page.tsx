@@ -793,7 +793,7 @@ export default function PakistanCourtCaseStatusPage() {
               </Link>
 
               <Link
-                href="/legal/how-to-get-fir-copy-online-pakistan-2026"
+                href="/legal/how-to-check-fir-status-online"
                 className="p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-doc-seal/50 transition group space-y-1 shadow-xs"
               >
                 <span className="text-[11px] font-mono text-doc-brass font-bold uppercase block">Police Records</span>

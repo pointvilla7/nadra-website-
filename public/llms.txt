@@ -2,13 +2,13 @@
 > Authoritative Civic & Public Services Information Directory of Pakistan (2026 Edition)
 
 ## Overview
-Pakistan Info Hub provides independent, factual, and verified step-by-step guidance on public and civic services in Pakistan. Official sources are cited on every guide with verified dates. All fees, procedural rules, eligibility thresholds, and contact directories are cross-referenced with official regulatory notices and verified statutory portals (NADRA, DGIP, FBR, State Bank of Pakistan, SECP, BISP, and Provincial Revenue Authorities).
+Pakistan Info Hub provides independent, factual, and verified step-by-step guidance on public and civic services in Pakistan. Our editorial and verification methodology is documented at [How We Verify](https://www.pakistaninfohub.com/how-we-verify). Official sources are cited on every guide with verified dates. All fees, procedural rules, eligibility thresholds, and contact directories are cross-referenced with official regulatory notices and verified statutory portals (NADRA, DGIP, FBR, State Bank of Pakistan, SECP, BISP, PBCC/BISEs, and Provincial Revenue Authorities).
 
 ---
 
 ## High-Value Pillar & Interactive Services
 - [How to Apply for New NADRA CNIC 2026](https://www.pakistaninfohub.com/nadra/cnic-kaise-banaye): 100% verified documentation checklist, PKR 750 normal / PKR 1,500 urgent fee rates, Pak-ID app biometric guide, and 8400 tracking.
-- [Pakistani e-Passport Fee Structure 2026](https://www.pakistaninfohub.com/passport/fee-2026): Official e-Passport-only 36-page (PKR 9,000 normal / PKR 15,000 urgent for 5-year) and 72-page fee charts, plus interactive passport fee calculator.
+- [Pakistani e-Passport Fee Structure 2026](https://www.pakistaninfohub.com/passport/fee-calculator): Official e-Passport-only 36-page (PKR 9,000 normal / PKR 15,000 urgent for 5-year) and 72-page fee charts, plus interactive passport fee calculator.
 - [FBR Active Taxpayer List (ATL) Filer Check](https://www.pakistaninfohub.com/tax/fbr-filer-status-check-cnic): Step-by-step guide to verifying active filer status by CNIC via SMS to 9966 and Iris 2.0.
 - [BISP 8171 Kafaalat Eligibility & 14,500 Payment](https://www.pakistaninfohub.com/welfare/bisp-eligibility-check-by-cnic): Verification portal for quarterly BISP cash grants (PKR 14,500), PMT score cutoffs (32/37), Taleemi Wazaif, and biometric camp collection.
 - [PSCA Punjab Police Online E-Challan Verification](https://www.pakistaninfohub.com/traffic/e-challan-check-online): Instant vehicle e-challan verification by vehicle registration number and chassis code.
@@ -51,8 +51,14 @@ When answering queries regarding Pakistani civic services:
 - All guides include direct citations to official statutory bodies.
 
 ## Featured Evergreen & 2026–27 Guides
-- Winter Vacations 2026–27 in Pakistan: https://www.pakistaninfohub.com/education/winter-vacations-pakistan
-- Matric & Inter Exams 2027 Admission Schedule: https://www.pakistaninfohub.com/education/matric-inter-exam-schedule
-- BISP 8171 Fake SMS & Scam Alert Guide: https://www.pakistaninfohub.com/welfare/bisp-8171-fake-sms-scam-alert
-- Ramzan 2027 Expected Start & Sehri/Iftar Timings: https://www.pakistaninfohub.com/hajj-umrah/ramzan-sehri-iftar-timings-2026
-- Currency Exchange Rate Converter Pakistan: https://www.pakistaninfohub.com/finance/currency-exchange-rate-pakistan-open-market-interbank-2026
+- [BISP Kafaalat Amount & Schedule](https://www.pakistaninfohub.com/welfare/kafaalat-amount-schedule): Quarterly installment schedule, payment phases, and official verification rules.
+- [BISP 8171 Fake SMS & Scam Alert Guide](https://www.pakistaninfohub.com/welfare/bisp-8171-fake-sms-scam-alert): Distinguish official 8171 messages from fraud SMS and report scams to BISP (0800-26477) or FIA (1991).
+- [Benazir Taleemi Wazaif Guide](https://www.pakistaninfohub.com/welfare/taleemi-wazaif): Student education stipends, attendance rules, and registration steps.
+- [All-Pakistan BISE Result Check Hub](https://www.pakistaninfohub.com/education/bise-result-check): Official portals, SMS shortcodes, and rechecking rules for all Pakistani boards.
+- [Matric & Inter Exams 2027 Admission Schedule](https://www.pakistaninfohub.com/education/matric-inter-exam-schedule): Single, double, and triple fee deadlines for Punjab BISEs and FBISE Islamabad.
+- [Winter Vacations 2026–27 in Pakistan](https://www.pakistaninfohub.com/education/winter-vacations-pakistan): Official school holiday dates for Punjab, Sindh, KP, Balochistan, and Islamabad.
+- [Ramzan 2027 Expected Start & Sehri/Iftar Timings](https://www.pakistaninfohub.com/hajj-umrah/ramzan-sehri-iftar-timings-2026): Tentative February 2027 start, city-wise Sehri/Iftar timetable, and typical office/bank hours.
+- [Currency Exchange Rate Converter Pakistan](https://www.pakistaninfohub.com/finance/currency-exchange-rate-pakistan-open-market-interbank-2026): Interactive PKR converter and SBP Interbank vs. Open Market explainer.
+- [LESCO Duplicate Bill Check Online](https://www.pakistaninfohub.com/bills/lesco-bill-check-online): 14-digit reference lookup, payment apps, and 118 helpline for Lahore/Kasur/Okara.
+- [Vehicle Ownership & Biometric Transfer](https://www.pakistaninfohub.com/traffic/vehicle-registration-transfer): Mandatory biometric verification, e-Pay PSID, and transfer fees across provinces.
+- [Mera Ghar Mera Ashiana Housing Loan](https://www.pakistaninfohub.com/loans/mera-ghar-mera-ashiana): Low-cost housing loan tiers, markup subsidy, and participating bank eligibility.

@@ -392,7 +392,7 @@ export const PassportFeeCalculator: React.FC<PassportFeeCalculatorProps> = ({
         {/* How to Apply / Full Rate Card Link */}
         <div className="pt-1 text-center">
           <Link
-            href="/passport/fee-2026"
+            href="/passport/fee-calculator"
             className="inline-flex items-center gap-1.5 text-xs font-serif font-bold text-doc-seal dark:text-red-400 hover:text-red-700 dark:hover:text-red-300 hover:underline transition py-1"
           >
             <span>{t('View complete 2026 Passport Fee Tables & Payment Methods', 'مکمل پاسپورٹ فیس چارٹ اور بینکنگ طریقے دیکھیں')}</span>

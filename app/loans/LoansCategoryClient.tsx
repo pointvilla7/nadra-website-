@@ -6,6 +6,7 @@ import React from 'react';
 import Link from 'next/link';
 import { CATEGORIES } from '@/lib/data/categories';
 import { ARTICLES } from '@/lib/data/articles';
+import { getGuidesByCategory } from '@/lib/data/siteRegistry';
 import { useLanguage } from '@/lib/context/LanguageContext';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { ShieldCheck, ArrowRight, Landmark, Sparkles } from 'lucide-react';
@@ -16,7 +17,8 @@ import { CategoryHeroIllustration } from '@/components/visuals';
 export default function LoansCategoryPage() {
   const { t } = useLanguage();
   const category = CATEGORIES.find((c) => c.id === 'loans') || CATEGORIES[0];
-  const articles = Object.values(ARTICLES).filter((a) => a.categoryId === 'loans');
+  const schemaArticles = Object.values(ARTICLES).filter((a) => a.categoryId === 'loans');
+  const articles = getGuidesByCategory('loans');
   const breadcrumbs = [{ nameEn: category.nameEn, nameUr: category.nameUr }];
 
   return (
@@ -24,7 +26,7 @@ export default function LoansCategoryPage() {
       <SchemaInjector
         breadcrumbs={breadcrumbs}
         categoryName={category.nameEn}
-        categoryArticles={articles}
+        categoryArticles={schemaArticles}
       />
       <Breadcrumbs items={breadcrumbs} />
 

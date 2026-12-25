@@ -557,7 +557,7 @@ export default function PmLaptopSchemePage() {
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
             <Link
-              href="/education/hec-scholarship-status-2026"
+              href="/education/hec-scholarship-pakistan"
               className="p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-doc-brass transition group"
             >
               <span className="text-xs font-mono text-doc-brass font-bold uppercase block">HEC Grants</span>
@@ -583,7 +583,7 @@ export default function PmLaptopSchemePage() {
             </Link>
 
             <Link
-              href="/welfare/laptop-scheme-registration"
+              href="/education/pm-laptop-scheme-2026-eligibility-status-check"
               className="p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-doc-brass transition group"
             >
               <span className="text-xs font-mono text-emerald-600 font-bold uppercase block">Provincial Schemes</span>

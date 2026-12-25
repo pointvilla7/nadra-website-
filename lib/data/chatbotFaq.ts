@@ -59,7 +59,7 @@ export const CHATBOT_FAQ_DATABASE: ChatbotFaqItem[] = [
     answerUr: 'ڈی جی آئی پی نے اکتوبر 2026 میں پرانے ایم آر پی پاسپورٹ بند کر کے تمام نئے اور رینیول درخواستیں ای پاسپورٹ پر منتقل کر دی ہیں۔ 36 صفحات 5 سالہ ای پاسپورٹ فیس: نارمل 9,000 روپے (14 ورکنگ ڈیز) اور ارجنٹ 15,000 روپے (5 ورکنگ ڈیز)۔ 10 سالہ (36 صفحات): نارمل 13,500، ارجنٹ 22,500 روپے۔ 72 صفحات (5 سال): نارمل 16,500، ارجنٹ 27,000 روپے؛ (10 سال): نارمل 24,750، ارجنٹ 40,500 روپے۔',
     sourceTitleEn: 'Pakistan e-Passport Fee Structure 2026',
     sourceTitleUr: 'پاسپورٹ فیس شیڈول 2026',
-    sourceUrl: '/passport/fee-2026',
+    sourceUrl: '/passport/fee-calculator',
   },
   {
     id: 'passport-tracking',

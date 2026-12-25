@@ -865,13 +865,13 @@ export default function HECScholarshipsPage() {
           </h3>
           <div className="flex flex-wrap gap-2 text-xs font-sans">
             <Link
-              href="/education/hec-scholarship-status-2026"
+              href="/education/hec-scholarship-pakistan"
               className="px-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-doc-brass hover:text-doc-seal transition"
             >
               HEC Scholarship Status 2026 Tracker →
             </Link>
             <Link
-              href="/education/hec-degree-attestation-new-blockchain-system-2026"
+              href="/education/hec-degree-attestation-process"
               className="px-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-doc-brass hover:text-doc-seal transition"
             >
               HEC Blockchain Degree Attestation 2026 →

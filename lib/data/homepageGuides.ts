@@ -33,7 +33,7 @@ export const TRENDING_HOMEPAGE_ARTICLES: HomepageGuideSummary[] = [
   {
     slug: 'fee-2026',
     categoryId: 'passport',
-    fullPath: '/passport/fee-2026',
+    fullPath: '/passport/fee-calculator',
     titleEn: 'Pakistan e-Passport Fee Schedule 2026 (DGIP)',
     titleUr: 'پاکستان ای پاسپورٹ فیس شیڈول 2026 (DGIP)',
     directAnswerEn: 'DGIP now issues e-passports only (MRP discontinued Oct 2026). Official 36-page 5-year e-passport fees: Normal PKR 9,000 (14 working days), Urgent PKR 15,000 (5 working days). Pay via 1Bill PSID.',

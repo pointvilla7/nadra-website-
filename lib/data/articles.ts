@@ -274,7 +274,7 @@ export const ARTICLES: Record<string, Article> = {
               "answerUr": "یہ سہولت اسلام آباد، پنجاب، سندھ، خیبر پختونخوا اور بلوچستان کے نادرا SFU سینٹرز میں دستیاب ہے۔"
           }
       ],
-      "contentEn": "## Fast-Track Inheritance Without Years in Civil Court\n\nBefore **NADRA Succession Facilitation Units (SFUs)** launched, Pakistani families had to spend 1 to 3 years in civil courts just to unlock a deceased parent's bank account or transfer a house. Today, for **undisputed** inheritance cases, NADRA issues both the **Succession Certificate** (for bank balances, stocks, NSS certificates, and vehicles) and the **Letter of Administration** (for houses, plots, and land) within roughly **15 to 20 days**.\n\n### Official NADRA Succession Fee Schedule (2026)\n\n| Category | Asset Value | Verified Fee |\n|---|---|---|\n| **Standard Case** | Rs. 100,000 or more | **Rs. 20,000** (**Rs. 22,000** in Sindh) |\n| **Small Estate** | Under Rs. 100,000 | **Rs. 10,000** |\n| **Duplicate / Amendment** | Any value | **Rs. 5,000** |\n| **Decline Certificate** | Disputed / Incomplete | **Rs. 15,000** (>=100k) / **Rs. 5,000** (<100k) |\n\n### Prerequisites Before Visiting an SFU\n\n1. **Cancel the Deceased's CNIC First:** You must have the **NADRA Death Cancellation Certificate** before opening a succession file.\n2. **Updated FRC:** Every legal heir (spouse, sons, daughters, parents if alive) must appear accurately on the **Family Registration Certificate**.\n3. **Exact Asset Proof:** Bring a bank balance certificate (showing account title and balance on date of death), property *fard*/registry, or CDC/NSS statement.\n\n### How the 14-Day Public Notice & Biometrics Work\n\nOnce you file at **succession.nadra.gov.pk** or an SFU counter, NADRA publishes a **14-day public notice** inviting objections. If no one objects, all legal heirs complete thumb biometrics at any NADRA center nationwide (or via Pakistani Missions abroad). Because NADRA only handles **undisputed** cases, any disagreement among heirs results in a **Decline Certificate**, after which the family approaches a Civil Court.",
+      "contentEn": "## Fast-Track Inheritance Without Years in Civil Court\n\nBefore **NADRA Succession Facilitation Units (SFUs)** launched, Pakistani families had to spend 1 to 3 years in civil courts just to unlock a deceased parent's bank account or transfer a house. Today, for **undisputed** inheritance cases, NADRA issues both the **Succession Certificate** (for bank balances, stocks, NSS certificates, and vehicles) and the **Letter of Administration** (for houses, plots, and land) within roughly **15 to 20 days**.\n\n### Official NADRA Succession Fee Schedule (2026)\n\n| Category | Asset Value | Verified Fee |\n|---|---|---|\n| **Standard Case** | Rs. 100,000 or more | **Rs. 20,000** (**Rs. 22,000** in Sindh) |\n| **Small Estate** | Under Rs. 100,000 | **Rs. 10,000** |\n| **Duplicate / Amendment** | Any value | **Rs. 5,000** |\n| **Decline Certificate** | Disputed / Incomplete | **Rs. 15,000** (>=100k) / **Rs. 5,000** (<100k) |\n\n### Prerequisites Before Visiting an SFU\n\n1. **Cancel the Deceased's CNIC First:** You must have the **NADRA Death Cancellation Certificate** before opening a succession file.\n2. **Updated FRC:** Every legal heir (spouse, sons, daughters, parents if alive) must appear accurately on the **Family Registration Certificate**.\n3. **Exact Asset Proof:** Bring a bank balance certificate (showing account title and balance on date of death), property *fard*/registry, or CDC/NSS statement.\n\n### How the 14-Day Public Notice & Biometrics Work\n\nOnce you file at **succession.nadra.gov.pk** or an SFU counter, NADRA publishes a **14-day public notice** inviting objections. If no one objects, all legal heirs complete thumb biometrics at any NADRA center nationwide (or via Pakistani Missions abroad). Because NADRA only handles **undisputed** cases, any disagreement among heirs results in a **Decline Certificate**, after which the family approaches a Civil Court.\n\n### Civil Court Succession vs. NADRA SFU (When You Must Go to Court)\n\nIf legal heirs disagree, a minor or missing heir cannot complete biometrics, or NADRA issues a Decline Certificate, families must file for a Succession Certificate or Letter of Administration in Civil Court under the Succession Act 1925 rather than using a NADRA Succession Facilitation Unit.",
       "contentUr": "عدالتی چکروں کے بغیر نادرا سے وراثت نامہ حاصل کرنے کی مکمل معلوماتی گائیڈ۔",
       "relatedSlugs": [
           "/nadra/death-cancellation-certificate",
@@ -565,10 +565,10 @@ export const ARTICLES: Record<string, Article> = {
         "answerUr": "اصل سمارٹ شناختی کارڈ، فوٹو کاپی، ادا شدہ 17 ہندسوں کی PSID رسید اور پرانا پاسپورٹ ساتھ لائیں۔ ایجنٹوں کو نقد رقم ہرگز نہ دیں۔"
       }
     ],
-    "contentEn": "> **What Changed (October 2026 Cut-Off):** DGIP stopped issuing traditional MRPs in October 2026 (firm cutoff **October 23, 2026**; initial reports cited October 15). **Applied before the cut-off?** Pending pre-cutoff MRP files and existing valid MRPs remain valid until expiry.\n\n## Is Fast Track Active for e-Passports in December 2026?\nOn the official **DGIP Ordinary Passport** page (`dgip.gov.pk/passport/ordinary-passport.php`, verified **December 2026**), the Fast Track row is commented out and only **Normal (14 working days, PKR 9,000)** and **Urgent (5 working days, PKR 15,000)** are published for 36-page 5-year e-Passports. While one newspaper report cited Rs. 22,000 for Fast Track e-Passport, DGIP has not published that rate in its official fee table—confirm at your Regional Passport Office before paying.\n\n> **Scam Warning:** Never pay extra cash to agents promising \"24-hour Fast Track\" without an official 1Bill PSID from `fee.dgip.gov.pk`. Overseas fees are charged in local currency by each Pakistani Mission ([DGIP Foreign Missions](https://dgip.gov.pk/contactus/offices.php)).\n\n### Related Guides\n- [Official e-Passport Fee Schedule 2026](/passport/fee-2026)\n- [Urgent Passport Fee & Time](/passport/urgent-passport-fee-and-time-in-pakistan-2026)\n- [e-Passport Fee Calculator](/passport/fee-calculator)",
+    "contentEn": "> **What Changed (October 2026 Cut-Off):** DGIP stopped issuing traditional MRPs in October 2026 (firm cutoff **October 23, 2026**; initial reports cited October 15). **Applied before the cut-off?** Pending pre-cutoff MRP files and existing valid MRPs remain valid until expiry.\n\n## Is Fast Track Active for e-Passports in December 2026?\nOn the official **DGIP Ordinary Passport** page (`dgip.gov.pk/passport/ordinary-passport.php`, verified **December 2026**), the Fast Track row is commented out and only **Normal (14 working days, PKR 9,000)** and **Urgent (5 working days, PKR 15,000)** are published for 36-page 5-year e-Passports. While one newspaper report cited Rs. 22,000 for Fast Track e-Passport, DGIP has not published that rate in its official fee table—confirm at your Regional Passport Office before paying.\n\n> **Scam Warning:** Never pay extra cash to agents promising \"24-hour Fast Track\" without an official 1Bill PSID from `fee.dgip.gov.pk`. Overseas fees are charged in local currency by each Pakistani Mission ([DGIP Foreign Missions](https://dgip.gov.pk/contactus/offices.php)).\n\n### Related Guides\n- [Official e-Passport Fee Schedule 2026](/passport/fee-calculator)\n- [Urgent Passport Fee & Time](/passport/urgent-passport-fee-and-time-in-pakistan-2026)\n- [e-Passport Fee Calculator](/passport/fee-calculator)",
     "contentUr": "اکتوبر 2026 سے پرانے ایم آر پی پاسپورٹ بند ہو چکے ہیں۔ ڈی جی آئی پی کے آفیشل شیڈول میں فی الحال صرف نارمل (9,000 روپے، 14 دن) اور ارجنٹ (15,000 روپے، 5 دن) درج ہیں۔ کسی بھی ایجنٹ کو اضافی نقد رقم نہ دیں۔",
     "relatedSlugs": [
-      "/passport/fee-2026",
+      "/passport/fee-calculator",
       "/passport/urgent-passport-fee-and-time-in-pakistan-2026",
       "/passport/fee-calculator",
       "/passport/online-apply",
@@ -646,11 +646,11 @@ export const ARTICLES: Record<string, Article> = {
         "answerUr": "مقامی پولیس کو رپورٹ کریں اور قریبی پاکستانی سفارتخانے سے رابطہ کریں۔ بیرون ملک فیس مقامی کرنسی میں وصول کی جاتی ہے۔"
       }
     ],
-    "contentEn": "> **What Changed (October 2026 Cut-Off):** All replacement passports are now issued as **e-Passports** (MRP ended October 23, 2026; initial reports cited October 15). If you applied before the cut-off, your pending MRP file continues under that receipt.\n\n## Official Lost Passport Penalty Fees (December 2026)\nPer **DGIP Ordinary Passport Rules** (`dgip.gov.pk/passport/ordinary-passport.php`, verified **December 2026**):\n- **1st-time loss (Double Fee):** **PKR 18,000** Normal / **PKR 30,000** Urgent (for 36-page 5-year e-Passport).\n- **2nd-time loss (Quadruple / 4x Fee):** **PKR 36,000** Normal / **PKR 60,000** Urgent (for 36-page 5-year e-Passport).\n- **3rd-time loss:** Referred to DGIP Headquarters Islamabad (or Mission referral for employed overseas Pakistanis).\n\n> **Scam Warning:** Never pay touts to \"skip\" FIR verification. Generate your 1Bill PSID yourself on `fee.dgip.gov.pk`.\n\n### Related Guides\n- [Lost Passport Abroad Process](/passport/lost-passport-abroad-reissuance-process-2026) | [e-Passport Fee Schedule](/passport/fee-2026) | [Renewal Documents](/passport/renewal-documents)",
+    "contentEn": "> **What Changed (October 2026 Cut-Off):** All replacement passports are now issued as **e-Passports** (MRP ended October 23, 2026; initial reports cited October 15). If you applied before the cut-off, your pending MRP file continues under that receipt.\n\n## Official Lost Passport Penalty Fees (December 2026)\nPer **DGIP Ordinary Passport Rules** (`dgip.gov.pk/passport/ordinary-passport.php`, verified **December 2026**):\n- **1st-time loss (Double Fee):** **PKR 18,000** Normal / **PKR 30,000** Urgent (for 36-page 5-year e-Passport).\n- **2nd-time loss (Quadruple / 4x Fee):** **PKR 36,000** Normal / **PKR 60,000** Urgent (for 36-page 5-year e-Passport).\n- **3rd-time loss:** Referred to DGIP Headquarters Islamabad (or Mission referral for employed overseas Pakistanis).\n\n> **Scam Warning:** Never pay touts to \"skip\" FIR verification. Generate your 1Bill PSID yourself on `fee.dgip.gov.pk`.\n\n### Related Guides\n- [Lost Passport Abroad Process](/passport/lost-passport-abroad-reissuance-process-2026) | [e-Passport Fee Schedule](/passport/fee-calculator) | [Renewal Documents](/passport/renewal-documents)",
     "contentUr": "پاسپورٹ گم ہونے پر پولیس ایف آئی آر کے ساتھ پاسپورٹ آفس جانا لازمی ہے۔ اکتوبر 2026 سے نئے پاسپورٹ صرف ای پاسپورٹ جاری ہوتے ہیں، لہٰذا پہلی بار گم ہونے پر دگنی فیس (18,000 نارمل / 30,000 ارجنٹ) لاگو ہوتی ہے۔",
     "relatedSlugs": [
       "/passport/lost-passport-abroad-reissuance-process-2026",
-      "/passport/fee-2026",
+      "/passport/fee-calculator",
       "/passport/renewal-documents",
       "/passport/office-contact-directory",
       "/passport/passport-delay-complaint-helpline"
@@ -720,10 +720,10 @@ export const ARTICLES: Record<string, Article> = {
         "answerUr": "ڈی جی آئی پی رولز 2021 کے مطابق عدالتی کسٹڈی کے کاغذات اور دوسرے والد/والدہ کی تحریری اجازت (یا حاضری) لازمی ہے۔"
       }
     ],
-    "contentEn": "> **What Changed (October 2026 Cut-Off):** Traditional Rs. 4,500 MRP child passports ended in October 2026 (cutoff **October 23, 2026**; initial reports cited October 15). All new minor applications now receive a 5-year **e-Passport** (PKR 9,000 Normal / PKR 15,000 Urgent for 36 pages). Existing child MRPs stay valid until expiry.\n\n## What Documents Does the Counter Ask For?\n- Child’s original NADRA **Child Registration Certificate (CRC / B-Form)** + copy.\n- **Both parents’ original Smart CNICs** + photocopies (at least one parent must accompany the child).\n- Paid **17-digit 1Bill PSID** receipt from `fee.dgip.gov.pk`.\n- If parents are divorced/separated: court custody order + other parent’s physical presence or attested stamp-paper consent (Passport Rules 2021).\n\n> **Scam Warning:** Never hand cash or your family’s CNICs/B-Form to agents outside the office. Pay via 1Bill PSID yourself.\n\n### Related Guides\n- [Official e-Passport Fee Schedule](/passport/fee-2026) | [e-Passport Fee Calculator](/passport/fee-calculator) | [Renewal Documents](/passport/renewal-documents)",
+    "contentEn": "> **What Changed (October 2026 Cut-Off):** Traditional Rs. 4,500 MRP child passports ended in October 2026 (cutoff **October 23, 2026**; initial reports cited October 15). All new minor applications now receive a 5-year **e-Passport** (PKR 9,000 Normal / PKR 15,000 Urgent for 36 pages). Existing child MRPs stay valid until expiry.\n\n## What Documents Does the Counter Ask For?\n- Child’s original NADRA **Child Registration Certificate (CRC / B-Form)** + copy.\n- **Both parents’ original Smart CNICs** + photocopies (at least one parent must accompany the child).\n- Paid **17-digit 1Bill PSID** receipt from `fee.dgip.gov.pk`.\n- If parents are divorced/separated: court custody order + other parent’s physical presence or attested stamp-paper consent (Passport Rules 2021).\n\n> **Scam Warning:** Never hand cash or your family’s CNICs/B-Form to agents outside the office. Pay via 1Bill PSID yourself.\n\n### Related Guides\n- [Official e-Passport Fee Schedule](/passport/fee-calculator) | [e-Passport Fee Calculator](/passport/fee-calculator) | [Renewal Documents](/passport/renewal-documents)",
     "contentUr": "اکتوبر 2026 سے بچوں کا پاسپورٹ بھی ای پاسپورٹ جاری ہوتا ہے جس کی 36 صفحات 5 سالہ فیس 9,000 روپے (نارمل) اور 15,000 روپے (ارجنٹ) ہے۔ اصل بی فارم اور والدین کے شناختی کارڈ ساتھ لائیں۔",
     "relatedSlugs": [
-      "/passport/fee-2026",
+      "/passport/fee-calculator",
       "/passport/fee-calculator",
       "/passport/renewal-documents",
       "/passport/office-contact-directory",
@@ -2674,7 +2674,7 @@ export const ARTICLES: Record<string, Article> = {
       "relatedSlugs": [
           "/welfare/bisp-eligibility-check-by-cnic",
           "/welfare/taleemi-wazaif",
-          "/welfare/laptop-scheme-registration",
+          "/education/pm-laptop-scheme-2026-eligibility-status-check",
           "/agriculture/cm-punjab-kissan-card-registration-eligibility-2026"
       ]
   },
@@ -4051,129 +4051,6 @@ export const ARTICLES: Record<string, Article> = {
           "/nadra/cnic-kaise-banaye"
       ]
   },
-  "fee-2026": {
-    "slug": "fee-2026",
-    "fullPath": "/passport/fee-2026",
-    "categoryId": "passport",
-    "titleEn": "Pakistan e-Passport Fee 2026: Normal & Urgent DGIP Rates",
-    "titleUr": "پاکستان ای پاسپورٹ فیس شیڈول 2026: نارمل اور ارجنٹ ریٹس",
-    "metaDescriptionEn": "Official DGIP e-Passport fees (Dec 2026): 36-page 5-year Rs 9,000 Normal / Rs 15,000 Urgent. MRP discontinued Oct 2026. Check 10-year & 72-page rates.",
-    "metaDescriptionUr": "ڈی جی آئی پی کا تازہ ترین ای پاسپورٹ فیس شیڈول (دسمبر 2026)۔ 36 اور 72 صفحات، 5 اور 10 سالہ میعاد، ون بل PSID ادائیگی اور پرانے ایم آر پی کی بندش۔",
-    "directAnswerEn": "As of December 2026, the Directorate General of Immigration & Passports (DGIP — محکمہ امیگریشن و پاسپورٹس) issues e-Passports only. A 36-page 5-year e-Passport costs PKR 9,000 (Normal, 14 working days) and PKR 15,000 (Urgent, 5 working days). Old Machine-Readable Passport (MRP) fees of PKR 4,500 / 7,500 / 12,500 ended in October 2026.",
-    "directAnswerUr": "دسمبر 2026 تک محکمہ امیگریشن و پاسپورٹس (DGIP) صرف ای پاسپورٹ جاری کر رہا ہے۔ 36 صفحات 5 سالہ ای پاسپورٹ کی نارمل فیس 9,000 روپے (14 ورکنگ ڈیز) اور ارجنٹ فیس 15,000 روپے (5 ورکنگ ڈیز) ہے۔ پرانی ایم آر پی فیس (4,500 / 7,500 / 12,500 روپے) اکتوبر 2026 میں بند ہو چکی ہے۔",
-    "lastVerified": "December 17, 2026",
-    "officialSource": {
-      "name": "Directorate General of Immigration & Passports (DGIP)",
-      "url": "https://dgip.gov.pk/passport/ordinary-passport.php"
-    },
-    "author": {
-      "name": "Editorial Team",
-      "role": "Passport & Immigration Regulatory Desk"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "e-Passport 36 Pages (5 Years)",
-        "serviceUr": "ای پاسپورٹ 36 صفحات (5 سال میعاد)",
-        "normal": "PKR 9,000 (14 Working Days)",
-        "urgent": "PKR 15,000 (5 Working Days)",
-        "executive": "Not in DGIP table (confirm at RPO)"
-      },
-      {
-        "serviceEn": "e-Passport 36 Pages (10 Years)",
-        "serviceUr": "ای پاسپورٹ 36 صفحات (10 سال میعاد)",
-        "normal": "PKR 13,500 (14 Working Days)",
-        "urgent": "PKR 22,500 (5 Working Days)",
-        "executive": "Not in DGIP table (confirm at RPO)"
-      },
-      {
-        "serviceEn": "e-Passport 72 Pages (5 Years)",
-        "serviceUr": "ای پاسپورٹ 72 صفحات (5 سال میعاد)",
-        "normal": "PKR 16,500 (14 Working Days)",
-        "urgent": "PKR 27,000 (5 Working Days)",
-        "executive": "Not in DGIP table (confirm at RPO)"
-      },
-      {
-        "serviceEn": "e-Passport 72 Pages (10 Years)",
-        "serviceUr": "ای پاسپورٹ 72 صفحات (10 سال میعاد)",
-        "normal": "PKR 24,750 (14 Working Days)",
-        "urgent": "PKR 40,500 (5 Working Days)",
-        "executive": "Not in DGIP table (confirm at RPO)"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Generate 17-Digit PSID on Passport Fee Asaan App",
-        "titleUr": "پاسپورٹ فیس آسان ایپ سے PSID حاصل کریں",
-        "detailEn": "Open the official Passport Fee Asaan app or fee.dgip.gov.pk. Choose e-Passport, select 36 or 72 pages, pick 5 or 10 years validity, and select Normal or Urgent to generate your 17-digit PSID challan.",
-        "detailUr": "پاسپورٹ فیس آسان ایپ یا fee.dgip.gov.pk کھول کر ای پاسپورٹ، صفحات، میعاد اور نارمل یا ارجنٹ منتخب کر کے 17 ہندسوں کا PSID چالان بنائیں۔"
-      },
-      {
-        "stepNumber": 2,
-        "titleEn": "Pay Digitally via 1Bill / Online Banking / NBP",
-        "titleUr": "آن لائن بینکنگ، ایزی پیسہ یا این بی پی کاؤنٹر سے ادا کریں",
-        "detailEn": "Pay the PSID via any 1Link banking app (HBL, Meezan, JazzCash, EasyPaisa) under 1Bill Invoice/Govt Payments (banks charge ~PKR 10–30 processing fee), or deposit at an NBP counter.",
-        "detailUr": "کسی بھی بینک ایپ یا جاز کیش/ایزی پیسہ سے 1Bill کے ذریعے یا نیشنل بینک کے کاؤنٹر پر فیس جمع کروائیں۔"
-      },
-      {
-        "stepNumber": 3,
-        "titleEn": "Visit Regional Passport Office (RPO) With Documents",
-        "titleUr": "پاسپورٹ آفس جا کر بائیو میٹرک اور تصویر مکمل کریں",
-        "detailEn": "Bring your original CNIC/CRC (B-Form for minors), photocopy, paid PSID receipt (rasid), and old passport (if renewing). At the counter, staff verify the PSID, take biometrics and photo, and issue a token.",
-        "detailUr": "اصل شناختی کارڈ/ب فارم، فوٹو کاپی، فیس رسید اور پرانا پاسپورٹ لے کر پاسپورٹ آفس جائیں اور بائیومیٹرک مکمل کروائیں۔"
-      },
-      {
-        "stepNumber": 4,
-        "titleEn": "Track Printing & Collection",
-        "titleUr": "آن لائن یا ایس ایم ایس 9988 سے ٹریک کریں",
-        "detailEn": "Check progress using your tracking token at tracking.dgip.gov.pk or SMS your token number to 9988.",
-        "detailUr": "ویب سائٹ tracking.dgip.gov.pk یا 9988 پر ٹوکن نمبر ایس ایم ایس کر کے پاسپورٹ ٹریک کریں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "Can I still apply for the Rs. 4,500 Machine-Readable Passport (MRP)?",
-        "questionUr": "کیا اب بھی 4,500 روپے والا پرانا ایم آر پی پاسپورٹ بنوایا جا سکتا ہے؟",
-        "answerEn": "No. DGIP discontinued traditional MRPs in October 2026 (nationwide cutoff October 23, 2026; initial reports cited October 15). All new and renewal applications are now e-Passport only. Existing valid MRPs remain valid until their printed expiry date.",
-        "answerUr": "نہیں۔ ڈی جی آئی پی نے اکتوبر 2026 میں پرانے ایم آر پی پاسپورٹ بند کر دیے ہیں۔ اب تمام نئی درخواستیں صرف ای پاسپورٹ پر ہوتی ہیں۔ پرانے کارآمد ایم آر پی اپنی میعاد ختم ہونے تک چلتے رہیں گے۔"
-      },
-      {
-        "questionEn": "What is the 36-page 5-year e-Passport fee in Pakistan?",
-        "questionUr": "36 صفحات کے 5 سالہ ای پاسپورٹ کی فیس کتنی ہے؟",
-        "answerEn": "According to DGIP’s official Ordinary e-Passport schedule (verified December 2026), a 36-page 5-year e-Passport costs PKR 9,000 for Normal (14 working days) and PKR 15,000 for Urgent (5 working days).",
-        "answerUr": "ڈی جی آئی پی کے سرکاری شیڈول (دسمبر 2026) کے مطابق 36 صفحات 5 سالہ ای پاسپورٹ کی نارمل فیس 9,000 روپے (14 ورکنگ ڈیز) اور ارجنٹ فیس 15,000 روپے (5 ورکنگ ڈیز) ہے۔"
-      },
-      {
-        "questionEn": "Does Fast Track e-Passport cost Rs. 22,000?",
-        "questionUr": "کیا فاسٹ ٹریک ای پاسپورٹ کی فیس 22,000 روپے ہے؟",
-        "answerEn": "DGIP’s official Ordinary e-Passport fee table on dgip.gov.pk currently lists Normal and Urgent tiers only (the Fast Track row is disabled/commented out on the ordinary passport page). While one newspaper reported a Rs. 22,000 Fast Track e-Passport fee, confirm availability and exact charges directly with your Regional Passport Office or dgip.gov.pk before paying.",
-        "answerUr": "ڈی جی آئی پی کی ویب سائٹ پر ای پاسپورٹ فیس جدول میں فی الحال صرف نارمل اور ارجنٹ درج ہیں۔ اگرچہ ایک اخباری رپورٹ میں 22,000 روپے کا ذکر آیا ہے، ادائیگی سے پہلے اپنے قریبی پاسپورٹ آفس یا dgip.gov.pk سے تصدیق ضرور کریں۔"
-      },
-      {
-        "questionEn": "What if I applied for an MRP before the October 2026 cut-off?",
-        "questionUr": "جنہوں نے اکتوبر 2026 کی آخری تاریخ سے پہلے ایم آر پی اپلائی کیا تھا ان کا کیا ہوگا؟",
-        "answerEn": "If you submitted and paid for an MRP application before the October 23, 2026 cutoff, your file is processed under that submitted receipt, and any valid MRP already in your hand remains legal until its expiry date.",
-        "answerUr": "اگر آپ نے 23 اکتوبر 2026 کی حتمی تاریخ سے پہلے ایم آر پی درخواست جمع کروا دی تھی تو آپ کی پرانی رسید کارآمد رہے گی، اور جاری شدہ ایم آر پی میعاد ختم ہونے تک استعمال کیا جا سکتا ہے۔"
-      },
-      {
-        "questionEn": "How much do overseas Pakistanis pay for an e-Passport?",
-        "questionUr": "بیرون ملک مقیم پاکستانیوں کے لیے ای پاسپورٹ کی فیس کتنی ہے؟",
-        "answerEn": "Overseas passport fees are charged in local currency by each Pakistani diplomatic mission abroad (and vary by country/zone). Check your local mission’s fee schedule on dgip.gov.pk/contactus/offices.php or mofa.gov.pk/overseas-missions before applying.",
-        "answerUr": "بیرون ملک پاکستانیوں سے فیس ہر ملک کے پاکستانی سفارتخانے کی مقامی کرنسی کے مطابق وصول کی جاتی ہے۔ اپلائی کرنے سے پہلے dgip.gov.pk یا mofa.gov.pk پر متعلقہ مشن کا فیس شیڈول چیک کریں۔"
-      }
-    ],
-    "contentEn": "> **What Changed (October 2026 Cut-Off):** The **Directorate General of Immigration & Passports (DGIP — محکمہ امیگریشن و پاسپورٹس)** stopped issuing traditional Machine-Readable Passports (MRPs) in October 2026 and switched all new and renewal applications to **e-Passport only**. While initial reports cited October 15, 2026, DGIP’s e-Passport page was updated on **October 23, 2026**, which nationwide and mission reports cite as the firm cut-off (after the last MRP window on October 22). **Applied before the cut-off?** Pre-cutoff MRP applications and existing valid MRPs remain valid until their printed expiry date.\n\n---\n\n## What Are the Official DGIP e-Passport Fees in December 2026?\nAccording to the official Ordinary Passport schedule on `dgip.gov.pk/passport/ordinary-passport.php` (verified **December 2026**), every new inland passport application now uses the biometric chip-embedded **e-Passport** fee structure:\n\n- **36 Pages (5 Years):** **PKR 9,000** for Normal (14 working days) and **PKR 15,000** for Urgent (5 working days) — *Source: DGIP Ordinary Passport Schedule, Dec 2026*.\n- **36 Pages (10 Years):** **PKR 13,500** for Normal (14 working days) and **PKR 22,500** for Urgent (5 working days) — *Source: DGIP Ordinary Passport Schedule, Dec 2026*.\n- **72 Pages (5 Years):** **PKR 16,500** for Normal (14 working days) and **PKR 27,000** for Urgent (5 working days) — *Source: DGIP Ordinary Passport Schedule, Dec 2026*.\n- **72 Pages (10 Years):** **PKR 24,750** for Normal (14 working days) and **PKR 40,500** for Urgent (5 working days) — *Source: DGIP Ordinary Passport Schedule, Dec 2026*.\n\n| Item (Booklet & Validity) | Normal Fee (14 Working Days) | Urgent Fee (5 Working Days) | Source | Verified Date |\n| :--- | :--- | :--- | :--- | :--- |\n| **e-Passport 36 Pages (5 Years)** | **PKR 9,000** | **PKR 15,000** | `dgip.gov.pk` | Dec 2026 |\n| **e-Passport 36 Pages (10 Years)** | **PKR 13,500** | **PKR 22,500** | `dgip.gov.pk` | Dec 2026 |\n| **e-Passport 72 Pages (5 Years)** | **PKR 16,500** | **PKR 27,000** | `dgip.gov.pk` | Dec 2026 |\n| **e-Passport 72 Pages (10 Years)** | **PKR 24,750** | **PKR 40,500** | `dgip.gov.pk` | Dec 2026 |\n\n> **Fast Track Tier Note:** On `dgip.gov.pk/passport/ordinary-passport.php`, the Fast Track row is currently commented out and no Fast Track fee is listed in the official e-Passport fee table. Although one newspaper report mentioned a Rs. 22,000 Fast Track e-Passport fee, figures vary and it is not confirmed on DGIP’s published rate card — check directly with your Regional Passport Office (RPO) or `dgip.gov.pk` before paying.\n\n---\n\n## What Happened to the Old Rs. 4,500 / Rs. 7,500 MRP Fees?\nOld Machine-Readable Passport (MRP) rates — **PKR 4,500** (Normal), **PKR 7,500** (Urgent), and **PKR 12,500** (Fast Track) for 36-page 5-year booklets — **are discontinued** and cannot be selected for new applications anymore. If a bank counter or app still shows old MRP labels, do not generate a Rs. 4,500 challan; the passport counter will reject it and ask you to pay the difference or generate a new e-Passport PSID.\n\n### Worked Example at the Passport Counter\nSuppose Bilal in Lahore wants to renew his expired 5-year 36-page passport under **Urgent** processing. He opens **Passport Fee Asaan** (`fee.dgip.gov.pk`), selects **e-Passport → 36 Pages → 5 Years → Urgent**, and gets a 17-digit **PSID** for **PKR 15,000** (plus ~PKR 10–30 1Bill bank charge). At the RPO counter, the officer asks for: (1) original CNIC + copy, (2) old expired passport, and (3) paid 1Bill/NBP fee *rasid*. Common mistake to avoid: bringing a challan paid under the wrong CNIC or old Rs. 7,500 MRP rate — PSIDs are CNIC-locked.\n\n---\n\n## How Are Overseas e-Passport Fees Charged?\nIf you are applying from abroad at a Pakistani Embassy or Consulate, fees are **charged in local currency** by each mission (for example, USD, GBP, EUR, or SAR depending on the host country) rather than PKR. Always check your mission’s official schedule via [DGIP Foreign Missions](https://dgip.gov.pk/contactus/offices.php) or [MOFA Overseas Missions](https://www.mofa.gov.pk/overseas-missions), or renew online at [onlinemrp.dgip.gov.pk](https://onlinemrp.dgip.gov.pk/).\n\n> **Scam Warning:** Never pay cash to agents or touts outside passport offices, and never enter your CNIC or phone number on unofficial websites. Always generate your 17-digit 1Bill PSID yourself at `fee.dgip.gov.pk` or the official Passport Fee Asaan app.\n\n### Official Sources & Related Guides\n- Official Fee Table: [DGIP Ordinary e-Passport Schedule](https://dgip.gov.pk/passport/ordinary-passport.php) (Verified Dec 2026)\n- Official e-Passport Portal: [DGIP e-Passport Info](https://dgip.gov.pk/eServices/epassport.php) (Last modified Oct 23, 2026)\n- Overseas Mission Directory: [DGIP Foreign Missions](https://dgip.gov.pk/contactus/offices.php)\n- Related: [Passport Fee Calculator](/passport/fee-calculator) | [Urgent Passport Fee & Time](/passport/urgent-passport-fee-and-time-in-pakistan-2026) | [e-Passport New Rules 2026](/passport/passport-new-rules-2026-cashless-epassport)",
-    "contentUr": "## پاکستان ای پاسپورٹ فیس شیڈول 2026 (دسمبر 2026 کی تصدیق شدہ تفصیل)\nمحکمہ امیگریشن و پاسپورٹس (DGIP) نے اکتوبر 2026 (حتمی تاریخ 23 اکتوبر 2026) سے پرانے ایم آر پی پاسپورٹ بند کر دیے ہیں اور اب تمام نئی اور رینیول درخواستیں صرف ای پاسپورٹ پر وصول کی جاتی ہیں۔\n\n### سرکاری ای پاسپورٹ فیس چارٹ (دسمبر 2026)\n- **36 صفحات (5 سال)**: نارمل **9,000 روپے** (14 ورکنگ ڈیز) | ارجنٹ **15,000 روپے** (5 ورکنگ ڈیز)\n- **36 صفحات (10 سال)**: نارمل **13,500 روپے** | ارجنٹ **22,500 روپے**\n- **72 صفحات (5 سال)**: نارمل **16,500 روپے** | ارجنٹ **27,000 روپے**\n- **72 صفحات (10 سال)**: نارمل **24,750 روپے** | ارجنٹ **40,500 روپے**\n\n*نوٹ: پرانی ایم آر پی فیس (4,500 / 7,500 / 12,500 روپے) اب نئی درخواستوں کے لیے بند ہے۔ جن کا پرانا ایم آر پی کارآمد ہے یا جنہوں نے کٹ آف سے پہلے اپلائی کیا تھا ان کا پاسپورٹ میعاد ختم ہونے تک چلتا رہے گا۔ بیرون ملک مقیم پاکستانی اپنے متعلقہ سفارتخانے کی مقامی کرنسی میں فیس ادا کرتے ہیں۔*",
-    "relatedSlugs": [
-      "/passport/fee-calculator",
-      "/passport/urgent-passport-fee-and-time-in-pakistan-2026",
-      "/passport/passport-new-rules-2026-cashless-epassport",
-      "/passport/online-apply",
-      "/passport/renewal-documents",
-      "/passport/child-minor-passport-guide",
-      "/passport/lost-passport-application-fee"
-    ]
-  },
   "online-apply": {
     "slug": "online-apply",
     "fullPath": "/passport/online-apply",
@@ -4269,7 +4146,7 @@ export const ARTICLES: Record<string, Article> = {
     "contentEn": "The DGIP online passport system allows citizens inside Pakistan and overseas to renew Machine Readable Passports without visiting a regional office.\n\nVisit [onlinemrp.dgip.gov.pk](https://onlinemrp.dgip.gov.pk/) to create an account, upload documents, pay fee via PSID, and get doorstep delivery.",
     "contentUr": "آن لائن پاسپورٹ سسٹم کے ذریعے گھر بیٹھے پاسپورٹ رینیو کروائیں۔ [onlinemrp.dgip.gov.pk](https://onlinemrp.dgip.gov.pk/) پر جائیں۔",
     "relatedSlugs": [
-      "/passport/fee-2026",
+      "/passport/fee-calculator",
       "/passport/tracking-status",
       "/passport/renewal-documents",
       "/passport/lost-passport-application-fee"
@@ -4349,7 +4226,7 @@ export const ARTICLES: Record<string, Article> = {
     "contentEn": "Track your passport status online at [tracking.dgip.gov.pk](https://tracking.dgip.gov.pk/) or SMS your 11-digit Token Number to **9988**.",
     "contentUr": "پاسپورٹ کا آن لائن سٹیٹس [tracking.dgip.gov.pk](https://tracking.dgip.gov.pk/) پر چیک کریں یا 9988 پر ایس ایم ایس بھیجیں۔",
     "relatedSlugs": [
-      "/passport/fee-2026",
+      "/passport/fee-calculator",
       "/passport/online-apply",
       "/passport/renewal-documents"
     ]
@@ -4411,10 +4288,10 @@ export const ARTICLES: Record<string, Article> = {
         "answerUr": "بیرون ملک فیس متعلقہ سفارتخانے کی مقامی کرنسی میں یا onlinemrp.dgip.gov.pk پر آن لائن ادا کی جاتی ہے۔"
       }
     ],
-    "contentEn": "> **What Changed (October 2026 Cut-Off):** All passport renewals are now **e-Passport only** (PKR 9,000 Normal / PKR 15,000 Urgent for 36-page 5-year; old Rs. 4,500 / 7,500 MRP fees ended October 23, 2026).\n\n## Document Checklist for Adults (18+)\n- Original Valid Smart CNIC + 2 Photocopies.\n- Original Previous Passport + Photocopy of pages 1 and 2.\n- Paid **17-Digit PSID** Fee Receipt from `fee.dgip.gov.pk`.\n- NOC (if government/armed forces employee).\n\n> **Scam Warning:** Never pay cash to touts outside passport offices. Generate your PSID yourself at `fee.dgip.gov.pk`.\n\n### Related Guides\n- [e-Passport Fee Schedule 2026](/passport/fee-2026) | [e-Passport Fee Calculator](/passport/fee-calculator) | [Online Passport Apply](/passport/online-apply)",
+    "contentEn": "> **What Changed (October 2026 Cut-Off):** All passport renewals are now **e-Passport only** (PKR 9,000 Normal / PKR 15,000 Urgent for 36-page 5-year; old Rs. 4,500 / 7,500 MRP fees ended October 23, 2026).\n\n## Document Checklist for Adults (18+)\n- Original Valid Smart CNIC + 2 Photocopies.\n- Original Previous Passport + Photocopy of pages 1 and 2.\n- Paid **17-Digit PSID** Fee Receipt from `fee.dgip.gov.pk`.\n- NOC (if government/armed forces employee).\n\n> **Scam Warning:** Never pay cash to touts outside passport offices. Generate your PSID yourself at `fee.dgip.gov.pk`.\n\n### Related Guides\n- [e-Passport Fee Schedule 2026](/passport/fee-calculator) | [e-Passport Fee Calculator](/passport/fee-calculator) | [Online Passport Apply](/passport/online-apply)",
     "contentUr": "پاسپورٹ دفتر جانے سے قبل اصل شناختی کارڈ، پرانا پاسپورٹ اور ای پاسپورٹ PSID رسید (9,000 نارمل / 15,000 ارجنٹ) ساتھ لائیں۔",
     "relatedSlugs": [
-      "/passport/fee-2026",
+      "/passport/fee-calculator",
       "/passport/fee-calculator",
       "/passport/online-apply"
     ]
@@ -4479,7 +4356,7 @@ export const ARTICLES: Record<string, Article> = {
     "contentEn": "Find physical location addresses, phone numbers, and helpline details for all Regional Passport Offices across Pakistan.\n\n- **Islamabad HQ**: Sector G-10/4, Islamabad. Phone: 051-111-344-777.\n- **Lahore Executive**: Garden Town, Lahore. Phone: 042-99231405.\n- **Karachi RPO**: Awami Markaz, Shahrah-e-Faisal / Clifton Block 4, Karachi. Phone: 021-99206300.\n\nVerified via [DGIP Official Directory](https://dgip.gov.pk/).",
     "contentUr": "پاکستان بھر کے تمام پاسپورٹ دفاتر کے پتے اور رابطہ نمبرز نیچے دیے گئے ہیں۔",
     "relatedSlugs": [
-      "/passport/fee-2026",
+      "/passport/fee-calculator",
       "/passport/tracking-status",
       "/passport/passport-delay-complaint-helpline"
     ]
@@ -6725,94 +6602,6 @@ export const ARTICLES: Record<string, Article> = {
       "/welfare/taleemi-wazaif"
     ]
   },
-  "laptop-scheme-registration": {
-    "slug": "laptop-scheme-registration",
-    "fullPath": "/welfare/laptop-scheme-registration",
-    "categoryId": "welfare",
-    "titleEn": "PM & CM Laptop Scheme Registration 2026: Student Online Portal",
-    "titleUr": "وزیر اعظم و وزیر اعلیٰ لیپ ٹاپ سکیم آن لائن رجسٹریشن 2026",
-    "metaDescriptionEn": "Apply for PM Youth Laptop Scheme and CM Punjab Free Laptop Scheme 2026. Eligibility criteria for university & college students, merit lists, and HEC portal.",
-    "metaDescriptionUr": "طلباء کے لیے پرائم منسٹر اور چیف منسٹر لیپ ٹاپ سکیم 2026۔ آن لائن رجسٹریشن، ایچ ای سی میرٹ اور یونیورسٹی لسٹ۔",
-    "directAnswerEn": "The PM & CM Free Laptop Schemes distribute high-spec laptops to talented students enrolled in public sector universities and colleges. Selection is strictly merit-based based on academic GPA/percentage. Apply online at laptop.pmyp.gov.pk.",
-    "directAnswerUr": "لیپ ٹاپ سکیم کے تحت سرکاری جامعات کے باصلاحیت طلباء کو مفت لیپ ٹاپ دیے جاتے ہیں۔ آن لائن اپلائی laptop.pmyp.gov.pk پر کریں۔",
-    "lastVerified": "August 28, 2026",
-    "officialSource": {
-      "name": "HEC PM Youth Laptop Portal",
-      "url": "https://laptop.pmyp.gov.pk/"
-    },
-    "author": {
-      "name": "Editorial Team",
-      "role": "Student Welfare Desk"
-    },
-    "faqs": [
-      {
-        "questionEn": "How to check BISP 8171 payment status by CNIC?",
-        "questionUr": "شناختی کارڈ نمبر سے 8171 قسط کا سٹیٹس کیسے معلوم کریں؟",
-        "answerEn": "Visit 8171.bisp.gov.pk, enter 13-digit CNIC and security captcha, or send SMS with CNIC number to 8171 for instant reply.",
-        "answerUr": "8171.bisp.gov.pk پر اپنا شناختی کارڈ درج کریں یا 8171 پر SMS بھیجیں۔"
-      },
-      {
-        "questionEn": "What is the quarterly amount for Benazir Kafaalat in 2026?",
-        "questionUr": "2026 میں بے نظیر کفالت سہ ماہی قسط کی رقم کتنی ہے؟",
-        "answerEn": "Eligible women beneficiaries receive their quarterly financial cash grant (verify current installment amount via 8171 SMS or web portal) disbursed via biometric verification at bank campsites.",
-        "answerUr": "اہل خواتین کو سہ ماہی مالی امداد (موجودہ رقم 8171 پورٹل سے تصدیق کریں) بائیو میٹرک تصدیق پر ملتی ہے۔"
-      },
-      {
-        "questionEn": "Is BISP 8171 registration free or is there an agent fee?",
-        "questionUr": "کیا 8171 کی رجسٹریشن بالکل مفت ہے؟",
-        "answerEn": "BISP NSER dynamic survey registration is 100% FREE at BISP Tehsil Centers. Never pay money to private agents. Report fraud to 0800-26477.",
-        "answerUr": "بی ایس پی کی تمام سروسز مفت ہیں۔ ایجنٹوں کو رقم دینا سخت منع ہے۔"
-      }
-    ],
-    "contentEn": "Detailed criteria for BS 4-year, MS/MPhil, and PhD research scholars eligible for free laptop distribution.",
-    "contentUr": "بی ایس، ایم فل اور پی ایچ ڈی کے طلباء کے لیے میرٹ کی شرائط۔",
-    "relatedSlugs": [
-      "/education/hec-scholarship-pakistan",
-      "/welfare/pser-survey-registration",
-      "/welfare/bisp-nser-survey-center-locations"
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Prepare Verified Supporting Documents",
-        "titleUr": "ضروری دستاویزات کی تیاری",
-        "detailEn": "Gather your original CNIC/Smart Card, active phone number, and recent verified municipal/utility documents.",
-        "detailUr": "شناختی کارڈ اور ضروری سرکاری دستاویزات تیار کریں۔"
-      },
-      {
-        "stepNumber": 2,
-        "titleEn": "Submit Application Online or at Facilitation Center",
-        "titleUr": "آن لائن پورٹل یا کاؤنٹر پر اندراج",
-        "detailEn": "Access the designated official government portal or obtain a token at the nearest authorized facilitation center.",
-        "detailUr": "ویب سائٹ پر اپلائی کریں یا قریبی خدمت مرکز تشریف لے جائیں۔"
-      },
-      {
-        "stepNumber": 3,
-        "titleEn": "Pay Prescribed Fee & Receive Tracking Confirmation",
-        "titleUr": "فیس ادائیگی اور ٹریکنگ نمبر حاصل کریں",
-        "detailEn": "Pay the statutory government fee via 1Link, mobile banking, or bank counter and track the status via SMS/portal.",
-        "detailUr": "سرکاری فیس جمع کروا کر ایس ایم ایس سے سٹیٹس چیک کریں۔"
-      }
-    ],
-    "feeStructure": [
-      {
-        "serviceEn": "Standard Public Processing",
-        "serviceUr": "معیاری پروسیسنگ",
-        "normal": "Standard Govt Rates",
-        "urgent": "Fast-Track Available",
-        "executive": "VIP Facilitation",
-        "validity": "Official Validity"
-      },
-      {
-        "serviceEn": "Online Portal Status Verification",
-        "serviceUr": "آن لائن سٹیٹس چیک",
-        "normal": "100% FREE",
-        "urgent": "Instant Digital Check",
-        "executive": "Live System Sync",
-        "validity": "Live"
-      }
-    ]
-  },
   "ramzan-relief-package": {
     "slug": "ramzan-relief-package",
     "fullPath": "/welfare/ramzan-relief-package",
@@ -7427,7 +7216,7 @@ export const ARTICLES: Record<string, Article> = {
         "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
       }
     ],
-    "contentEn": "## Vehicle Ownership Transfer & Biometric Rules 2026\nThe Government of Pakistan has **permanently eliminated open transfer letters and blank sale deeds**. Operating or purchasing a vehicle on an open transfer letter is a punishable offense leading to vehicle impoundment and heavy fines.\n\n---\n\n## Why Biometric Verification is Mandatory\n1. **Crime Prevention**: Ensures stolen, tampered, or bank-default vehicles cannot be fraudulently transferred without the owner's knowledge.\n2. **Terrorism & Security**: Prevents vehicles from being used in subversive activities under ghost identities.\n3. **E-Challan Liability**: Ensures that automated speed camera tickets and challans are billed directly to the current actual driver.\n\n## Step-by-Step Biometric Transfer Workflow at NADRA e-Sahulat\n1. **Application Generation**: Seller or buyer enters plate and chassis number on the ePay / Excise portal to generate a 17-digit PSID.\n2. **Seller Biometrics**: The seller visits any authorized NADRA e-Sahulat counter, provides their CNIC, places their right thumb on the optical biometric scanner, and receives a digital clearance receipt.\n3. **Buyer Biometrics**: The buyer completes biometric scanning within the 30-day validity window.\n4. **Automated Excise Sync**: The Excise database automatically updates ownership records and initiates Smart Card printing.\n---\n\n## Comprehensive Document Checklist & Physical Counter Requirements\nWhen preparing your application file for official submission, ensure you carry both original documents and two sets of attested photocopies to prevent counter delays:\n\n1. **Original NADRA CNIC / NICOP / Smart Card**: Must be physically intact with visible chip and unexpired validity date.\n2. **Attested Photocopies of Immediate Dependents**: Father's CNIC, Mother's CNIC, Spouse's CNIC, and Children's Computerized B-Forms (CRC).\n3. **Recent Passport-Sized Color Photographs**: Exactly 4 photographs with a light blue or white background, taken within the last 30 days.\n4. **Proof of Residence & Utility Records**: Paid electricity (LESCO/IESCO/MEPCO/KE) or Sui Gas bills from the last 3 billing cycles matching your stated residential address.\n5. **Computerized Land Revenue / Educational Credentials**: Duly stamped Fard Malkiat, Inteqal registry, or HEC/IBCC attested degree certificates.\n\n---\n\n## Critical Warnings, Common Mistakes & How to Avoid Rejections\nExperienced applicants and civic facilitators report that over 65% of preliminary application delays occur due to avoidable clerical errors. Review this essential caution matrix before submitting your dossier:\n\n| Common Pitfall | Official Consequence | Corrective Preventive Action |\n| :--- | :--- | :--- |\n| **Name Spelling Inconsistency** | Immediate File Hold / Rejection | Cross-check spellings across Matric Certificate, CNIC, and Domicile before submission |\n| **Expired CNIC or Invalid SIM** | Biometric OTP Delivery Failure | Ensure your mobile number is officially registered against your own CNIC with PTA |\n| **Unattested Photocopies** | Counter Bar at Document Desk | Get all photocopies attested by a Grade-17+ gazetted government officer |\n| **Paying Cash to Unauthorized Agents** | Fraud Risk & File Cancellation | Never pay cash to touts outside offices; use only official 1Link PSID or Treasury Challan |\n| **Incomplete Khasra / Khatoni Details** | Field Inspection Disqualification | Obtain an updated *Aks-Shajra* and computerized Fard from your local Arazi Record Center |\n\n---\n\n## Official Grievance Redressal, Helplines & Office Timings\nIf you encounter undue administrative delays, harassment, or demand for unauthorized fees at any departmental counter, immediately register a formal grievance through the designated state oversight channels:\n\n- **Prime Minister's Performance Delivery Unit (PMDU)**: Download the **Pakistan Citizen's Portal** app on Android or iOS and submit a geo-tagged complaint under the relevant ministry.\n- **Federal Ombudsman (Wafaqi Mohtasib)**: Call toll-free helpline **1055** or file an online complaint at `complaint.mohtasib.gov.pk` for federal departments.\n- **Provincial Ombudsman (Mohtasib Punjab / Sindh / KPK)**: Contact regional provincial grievance offices for fast-track local administrative relief.\n- **Standard Government Counter Timings**: Monday through Thursday: 9:00 AM to 5:00 PM (Lunch & Prayer Break: 1:00 PM to 2:00 PM); Friday: 9:00 AM to 12:30 PM.\n\n## Comprehensive Guide to Motor Vehicle Ownership Transfer & Biometric Protocols 2026\nOperating a motor vehicle on an open transfer letter, un-executed stamp paper, or deceased relative's name is strictly illegal in Pakistan, leading to criminal liability, vehicle impoundment, and insurance forfeiture.\n\n### 1. Mandatory Biometric Transfer Steps for Buyer and Seller\n1. **Application Generation**: Seller or buyer enters plate and chassis number on the ePay / Excise portal to generate a 17-digit PSID.\n2. **Seller Biometrics**: The seller visits any authorized NADRA e-Sahulat counter, provides their CNIC, places their right thumb on the optical biometric scanner, and receives a digital clearance receipt.\n3. **Buyer Biometrics**: The buyer completes biometric scanning within the 30-day validity window.\n4. **Automated Excise Sync**: The Excise database automatically updates ownership records and initiates Smart Card printing.\n\n### 2. Transfer of Vehicles with Bank Hypothecation (HPA Leased Cars)\nIf a vehicle was purchased on bank lease, the owner must obtain an official **Bank Clearance Certificate (NOC)** and Form 35 (Termination of Hypothecation Agreement) signed by the bank's authorized branch manager before the Excise department will remove the bank lien and permit private transfer.\n\n---\n\n## Complete Guide to Safe Driving, Demerit Points & Road Safety Laws\nOperating motor vehicles across Pakistan's national highways, urban motorways, and city arteries requires strict compliance with the **National Highway Safety Ordinance (NHSO 2000)** and provincial traffic acts.\n\n### 1. Understanding the Provincial Demerit Points System\nUnder integrated traffic police databases, moving violations carry cumulative demerit points:\n- **Reckless Driving & Overtaking on Blind Curves**: 6 Demerit Points + Impoundment Notice.\n- **Driving Without Valid Insurance / Fitness Certificate**: 4 Demerit Points + Vehicle Fitness Inspection.\n- **Dangerous Loading & Over-Height Cargo (Commercial Pickups)**: 6 Demerit Points + Heavy Commercial Fine.\n- **Failure to Yield to Emergency Ambulances / Fire Brigades**: 8 Demerit Points + Direct License Suspension Hearing.\n\n### 2. Essential Road Trip Vehicle Maintenance Checklist\nBefore embarking on long-distance travel on M-2, M-3, M-5, or N-5:\n- **Tire Tread Depth & Pressure**: Ensure tire tread exceeds 1.6mm depth and tire age does not exceed 5 years. Check cold tire pressure according to manufacturer vehicle door jamb ratings.\n- **Radiator Coolant & Brake Fluid**: Never top up modern aluminum radiators with plain tap water; use certified 50/50 ethylene glycol coolant. Inspect brake fluid reservoir levels and brake pad thickness.\n- **Emergency Kit**: Carry an operational fire extinguisher, reflective breakdown warning triangle, hydraulic jack, spare wheel with proper air pressure, and high-intensity flashlight.\n\n---\n\n## What to Do in Case of a Highway Accident or Breakdown\n1. **Move to Shoulder Lane**: Immediately steer vehicle to the extreme left emergency lane and switch on 4-way hazard hazard flashers.\n2. **Deploy Warning Triangle**: Place the reflective warning triangle 50 meters behind your vehicle to alert oncoming high-speed traffic.\n3. **Dial Motorway Police Helpline 1307**: Call toll-free **1307** from any mobile phone. The National Highways & Motorway Police (NHMP) patrol van will arrive within 10 to 15 minutes to provide free roadside mechanical assistance or safe towing.",
+    "contentEn": "## Vehicle Ownership Transfer & Biometric Rules 2026\nThe Government of Pakistan has **permanently eliminated open transfer letters and blank sale deeds**. Operating or purchasing a vehicle on an open transfer letter is a punishable offense leading to vehicle impoundment and heavy fines.\n\n---\n\n## Why Biometric Verification is Mandatory\n1. **Crime Prevention**: Ensures stolen, tampered, or bank-default vehicles cannot be fraudulently transferred without the owner's knowledge.\n2. **Terrorism & Security**: Prevents vehicles from being used in subversive activities under ghost identities.\n3. **E-Challan Liability**: Ensures that automated speed camera tickets and challans are billed directly to the current actual driver.\n\n## Step-by-Step Biometric Transfer Workflow at NADRA e-Sahulat\n1. **Application Generation**: Seller or buyer enters plate and chassis number on the ePay / Excise portal to generate a 17-digit PSID.\n2. **Seller Biometrics**: The seller visits any authorized NADRA e-Sahulat counter, provides their CNIC, places their right thumb on the optical biometric scanner, and receives a digital clearance receipt.\n3. **Buyer Biometrics**: The buyer completes biometric scanning within the 30-day validity window.\n4. **Automated Excise Sync**: The Excise database automatically updates ownership records and initiates Smart Card printing.\n---\n\n## Comprehensive Document Checklist & Physical Counter Requirements\nWhen preparing your application file for official submission, ensure you carry both original documents and two sets of attested photocopies to prevent counter delays:\n\n1. **Original NADRA CNIC / NICOP / Smart Card**: Must be physically intact with visible chip and unexpired validity date.\n2. **Attested Photocopies of Immediate Dependents**: Father's CNIC, Mother's CNIC, Spouse's CNIC, and Children's Computerized B-Forms (CRC).\n3. **Recent Passport-Sized Color Photographs**: Exactly 4 photographs with a light blue or white background, taken within the last 30 days.\n4. **Proof of Residence & Utility Records**: Paid electricity (LESCO/IESCO/MEPCO/KE) or Sui Gas bills from the last 3 billing cycles matching your stated residential address.\n5. **Computerized Land Revenue / Educational Credentials**: Duly stamped Fard Malkiat, Inteqal registry, or HEC/IBCC attested degree certificates.\n\n---\n\n## Critical Warnings, Common Mistakes & How to Avoid Rejections\nExperienced applicants and civic facilitators report that over 65% of preliminary application delays occur due to avoidable clerical errors. Review this essential caution matrix before submitting your dossier:\n\n| Common Pitfall | Official Consequence | Corrective Preventive Action |\n| :--- | :--- | :--- |\n| **Name Spelling Inconsistency** | Immediate File Hold / Rejection | Cross-check spellings across Matric Certificate, CNIC, and Domicile before submission |\n| **Expired CNIC or Invalid SIM** | Biometric OTP Delivery Failure | Ensure your mobile number is officially registered against your own CNIC with PTA |\n| **Unattested Photocopies** | Counter Bar at Document Desk | Get all photocopies attested by a Grade-17+ gazetted government officer |\n| **Paying Cash to Unauthorized Agents** | Fraud Risk & File Cancellation | Never pay cash to touts outside offices; use only official 1Link PSID or Treasury Challan |\n| **Incomplete Khasra / Khatoni Details** | Field Inspection Disqualification | Obtain an updated *Aks-Shajra* and computerized Fard from your local Arazi Record Center |\n\n---\n\n## Official Grievance Redressal, Helplines & Office Timings\nIf you encounter undue administrative delays, harassment, or demand for unauthorized fees at any departmental counter, immediately register a formal grievance through the designated state oversight channels:\n\n- **Prime Minister's Performance Delivery Unit (PMDU)**: Download the **Pakistan Citizen's Portal** app on Android or iOS and submit a geo-tagged complaint under the relevant ministry.\n- **Federal Ombudsman (Wafaqi Mohtasib)**: Call toll-free helpline **1055** or file an online complaint at `complaint.mohtasib.gov.pk` for federal departments.\n- **Provincial Ombudsman (Mohtasib Punjab / Sindh / KPK)**: Contact regional provincial grievance offices for fast-track local administrative relief.\n- **Standard Government Counter Timings**: Monday through Thursday: 9:00 AM to 5:00 PM (Lunch & Prayer Break: 1:00 PM to 2:00 PM); Friday: 9:00 AM to 12:30 PM.\n\n## Comprehensive Guide to Motor Vehicle Ownership Transfer & Biometric Protocols 2026\nOperating a motor vehicle on an open transfer letter, un-executed stamp paper, or deceased relative's name is strictly illegal in Pakistan, leading to criminal liability, vehicle impoundment, and insurance forfeiture.\n\n### 1. Mandatory Biometric Transfer Steps for Buyer and Seller\n1. **Application Generation**: Seller or buyer enters plate and chassis number on the ePay / Excise portal to generate a 17-digit PSID.\n2. **Seller Biometrics**: The seller visits any authorized NADRA e-Sahulat counter, provides their CNIC, places their right thumb on the optical biometric scanner, and receives a digital clearance receipt.\n3. **Buyer Biometrics**: The buyer completes biometric scanning within the 30-day validity window.\n4. **Automated Excise Sync**: The Excise database automatically updates ownership records and initiates Smart Card printing.\n\n### 2. Transfer of Vehicles with Bank Hypothecation (HPA Leased Cars)\nIf a vehicle was purchased on bank lease, the owner must obtain an official **Bank Clearance Certificate (NOC)** and Form 35 (Termination of Hypothecation Agreement) signed by the bank's authorized branch manager before the Excise department will remove the bank lien and permit private transfer.\n\n---\n\n## Complete Guide to Safe Driving, Demerit Points & Road Safety Laws\nOperating motor vehicles across Pakistan's national highways, urban motorways, and city arteries requires strict compliance with the **National Highway Safety Ordinance (NHSO 2000)** and provincial traffic acts.\n\n### 1. Understanding the Provincial Demerit Points System\nUnder integrated traffic police databases, moving violations carry cumulative demerit points:\n- **Reckless Driving & Overtaking on Blind Curves**: 6 Demerit Points + Impoundment Notice.\n- **Driving Without Valid Insurance / Fitness Certificate**: 4 Demerit Points + Vehicle Fitness Inspection.\n- **Dangerous Loading & Over-Height Cargo (Commercial Pickups)**: 6 Demerit Points + Heavy Commercial Fine.\n- **Failure to Yield to Emergency Ambulances / Fire Brigades**: 8 Demerit Points + Direct License Suspension Hearing.\n\n### 2. Essential Road Trip Vehicle Maintenance Checklist\nBefore embarking on long-distance travel on M-2, M-3, M-5, or N-5:\n- **Tire Tread Depth & Pressure**: Ensure tire tread exceeds 1.6mm depth and tire age does not exceed 5 years. Check cold tire pressure according to manufacturer vehicle door jamb ratings.\n- **Radiator Coolant & Brake Fluid**: Never top up modern aluminum radiators with plain tap water; use certified 50/50 ethylene glycol coolant. Inspect brake fluid reservoir levels and brake pad thickness.\n- **Emergency Kit**: Carry an operational fire extinguisher, reflective breakdown warning triangle, hydraulic jack, spare wheel with proper air pressure, and high-intensity flashlight.\n\n---\n\n## What to Do in Case of a Highway Accident or Breakdown\n1. **Move to Shoulder Lane**: Immediately steer vehicle to the extreme left emergency lane and switch on 4-way hazard hazard flashers.\n2. **Deploy Warning Triangle**: Place the reflective warning triangle 50 meters behind your vehicle to alert oncoming high-speed traffic.\n3. **Dial Motorway Police Helpline 1307**: Call toll-free **1307** from any mobile phone. The National Highways & Motorway Police (NHMP) patrol van will arrive within 10 to 15 minutes to provide free roadside mechanical assistance or safe towing.\n\n### Online Biometric Vehicle Transfer in Punjab (e-Pay & Pak ID)\n\nIn Punjab, buyer and seller can generate the token/transfer fee PSID via the e-Pay Punjab app (`epay.punjab.gov.pk`) and complete biometric verification at any NADRA e-Sahulat center or via the Pak ID / Punjab Excise biometric workflow without visiting an Excise counter.",
     "contentUr": "## گاڑی کی ملکیت ٹرانسفر اور بائیو میٹرک گائیڈ 2026\nاوپن لیٹر پر گاڑی خریدنا یا چلانا مکمل طور پر بند کر دیا گیا ہے۔\n\nاب خریدار اور فروخت کنندہ دونوں کی نادرا ای سہولت سے فنگر پرنٹ بائیو میٹرک تصدیق کے بعد ہی نیا اسمارٹ کارڈ جاری کیا جاتا ہے۔",
     "relatedSlugs": [
       "/traffic/token-tax-check",
@@ -12663,7 +12452,7 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/health/sehat-card-eligibility-check-by-cnic",
       "/health/sehat-card-treatment-limit-2026",
-      "/health/medical-board-disability-certificate-pakistan",
+      "/health/disability-certificate-special-cnic-apply-2026",
       "/health/sehat-card-hospital-list-lahore-2026"
     ]
   },
@@ -12731,7 +12520,7 @@ export const ARTICLES: Record<string, Article> = {
       "/health/sehat-card-eligibility-check-by-cnic",
       "/health/how-to-apply-for-sehat-sahulat-card",
       "/health/sehat-card-hospital-list-lahore-2026",
-      "/health/medical-board-disability-certificate-pakistan",
+      "/health/disability-certificate-special-cnic-apply-2026",
       "/health/polio-yellow-fever-vaccine-certificate-travel"
     ]
   },
@@ -12799,81 +12588,7 @@ export const ARTICLES: Record<string, Article> = {
       "/nadra/family-registration-certificate",
       "/health/sehat-card-eligibility-check-by-cnic",
       "/health/sehat-card-hospital-list-near-me",
-      "/health/medical-board-disability-certificate-pakistan",
-      "/health/polio-yellow-fever-vaccine-certificate-travel"
-    ]
-  },
-  "medical-board-disability-certificate-pakistan": {
-    "slug": "medical-board-disability-certificate-pakistan",
-    "fullPath": "/health/medical-board-disability-certificate-pakistan",
-    "categoryId": "health",
-    "titleEn": "Medical Board Disability Certificate & Special CNIC in Pakistan",
-    "titleUr": "میڈیکل بورڈ معذوری سرٹیفکیٹ اور نادرا اسپیشل شناختی کارڈ گائیڈ",
-    "metaDescriptionEn": "Apply for a government Disability Certificate from District Medical Board. Get NADRA Special CNIC (Wheelchair Logo), 50% PIA/Rail fare discount, and job quotas.",
-    "metaDescriptionUr": "ڈسٹرکٹ میڈیکل بورڈ سے معذوری سرٹیفکیٹ حاصل کرنے کا طریقہ۔ نادرا کا وہیل چیئر لوگو والا شناختی کارڈ، پی آئی اے و ٹرین ٹکٹ میں 50% رعایت اور نوکری کوٹہ۔",
-    "directAnswerEn": "A Government Disability Certificate is issued by the District Assessment Board (DHQ Hospital) following a clinical examination. The certificate entitles persons with disabilities to obtain a NADRA Special CNIC (bearing the international wheelchair logo), 50% discount on Pakistan Railways and PIA airfare, duty-free custom car imports, and 3% government job quotas.",
-    "directAnswerUr": "سرکاری معذوری سرٹیفکیٹ ڈسٹرکٹ ہیڈ کوارٹر (DHQ) ہسپتال کے میڈیکل بورڈ کے معائنے کے بعد جاری ہوتا ہے۔ یہ سرٹیفکیٹ نادرا کے وہیل چیئر والے شناختی کارڈ، ریلوے اور پی آئی اے کے کرائے میں 50 فیصد رعایت اور سرکاری نوکریوں میں 3% کوٹہ کا حقدار بناتا ہے۔",
-    "lastVerified": "August 28, 2026",
-    "officialSource": {
-      "name": "Social Welfare Department & DHQ",
-      "url": "https://swd.punjab.gov.pk/"
-    },
-    "author": {
-      "name": "Syeda Fatima Zahra",
-      "role": "Social Welfare & BISP Verification Lead"
-    },
-    "feeStructure": [
-      {
-        "serviceEn": "Medical Board Assessment & Certificate",
-        "serviceUr": "میڈیکل بورڈ معائنہ فیس",
-        "normal": "100% FREE",
-        "urgent": "DHQ Board Schedule",
-        "executive": "Social Welfare Dept",
-        "validity": "Permanent / Review"
-      }
-    ],
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Register with Social Welfare Office",
-        "titleUr": "سوشل ویلفیئر آفس میں درخواست دیں",
-        "detailEn": "Submit CNIC/B-Form and medical hospital reports.",
-        "detailUr": "ہسپتال رپورٹس اور شناختی کارڈ جمع کروائیں۔"
-      },
-      {
-        "stepNumber": 2,
-        "titleEn": "Appear before District Medical Board",
-        "titleUr": "میڈیکل بورڈ کے سامنے پیش ہوں",
-        "detailEn": "Undergo examination by DHQ medical specialists.",
-        "detailUr": "ڈاکٹرز کے سامنے معائنہ مکمل کروائیں۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "How to get the wheelchair logo on my NADRA CNIC?",
-        "questionUr": "نادرا شناختی کارڈ پر وہیل چیئر کا نشان کیسے بنتا ہے؟",
-        "answerEn": "Present your original District Disability Certificate at any NADRA center to receive a free Special CNIC printed with the wheelchair emblem.",
-        "answerUr": "میڈیکل بورڈ کا سرٹیفکیٹ نادرا میں دکھا کر وہیل چیئر والا کارڈ مفت حاصل کریں۔"
-      },
-      {
-        "questionEn": "Which official portal or helpline should citizens use for Medical Board Disability Certificate & Special CNIC in Pakistan?",
-        "questionUr": "اس سروس کے لیے کون سا آفیشل پورٹل یا ہیلپ لائن استعمال کریں؟",
-        "answerEn": "Citizens should exclusively use verified government portals (such as NADRA, DGIP, FBR, or Provincial Government sites) or contact the official toll-free civic helplines cited in this article.",
-        "answerUr": "شہری صرف سرکاری پورٹلز اور منظور شدہ ہیلپ لائنز پر ہی رابطہ کریں۔"
-      },
-      {
-        "questionEn": "What essential documents are mandatory for verification?",
-        "questionUr": "تصدیق کے لیے کون سے ضروری کاغذات درکار ہیں؟",
-        "answerEn": "Mandatory documents typically include an original valid CNIC/Smart Card, proof of residence (utility bills/rent agreement), and biometric verification at the designated government facilitation center.",
-        "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
-      }
-    ],
-    "contentEn": "Comprehensive guide to disability assessment and special CNIC in Pakistan.",
-    "contentUr": "میڈیکل بورڈ معذوری سرٹیفکیٹ کی مکمل معلومات۔",
-    "relatedSlugs": [
-      "/welfare/punjab-himmat-card-registration",
-      "/nadra/cnic-kaise-banaye",
-      "/health/sehat-card-eligibility-check-by-cnic",
+      "/health/disability-certificate-special-cnic-apply-2026",
       "/health/polio-yellow-fever-vaccine-certificate-travel"
     ]
   },
@@ -12947,7 +12662,7 @@ export const ARTICLES: Record<string, Article> = {
     "relatedSlugs": [
       "/hajj-umrah/hajj-mandatory-vaccination-medical-fitness",
       "/health/how-to-apply-for-sehat-sahulat-card",
-      "/health/medical-board-disability-certificate-pakistan"
+      "/health/disability-certificate-special-cnic-apply-2026"
     ]
   },
   "online-fir-registration-punjab-police": {
@@ -13103,7 +12818,7 @@ export const ARTICLES: Record<string, Article> = {
     "contentUr": "پنجاب پولیس کے کرائم کنٹرول ڈیپارٹمنٹ کے مقاصد اور طریقہ کار کی مکمل رہنمائی۔",
     "relatedSlugs": [
       "/legal/punjab-khidmat-markaz-police-services",
-      "/legal/how-to-get-fir-copy-online-pakistan-2026",
+      "/legal/how-to-check-fir-status-online",
       "/legal/online-fir-registration-punjab-police",
       "/legal/suthra-punjab-anti-littering-squad-fines-explained-2026",
       "/legal/women-protection-domestic-violence-helplines-pakistan-2026"
@@ -13173,83 +12888,16 @@ export const ARTICLES: Record<string, Article> = {
         "answerUr": "خلاصہ آن لائن خدمت مرکز سے دیکھا جا سکتا ہے مگر عدالت میں پیش کرنے کے لیے خدمت مرکز یا کچہری نقل برانچ سے مہر شدہ مصدقہ کاپی لینا ضروری ہے۔"
       }
     ],
-    "contentEn": "## Tracking Police FIR & Criminal Investigation Progress in Pakistan (2026)\n\nIn Pakistan, tracking the status of a registered First Information Report (FIR) has transitioned to digital Police Record Management Systems (PRMS) and Police Khidmat Markaz (PKM) portals across Punjab, Sindh, Khyber Pakhtunkhwa, and Islamabad.\n\n---\n\n## 1. FIR vs Police Complaint: Understanding the Difference\n\nA frequent point of confusion for citizens is whether their case has been formally registered as an FIR:\n* **Written Application / E-Tag Complaint:** When you submit a complaint at a front desk or online portal, an E-Tag/Diary number is assigned for preliminary inquiry. **No arrests or criminal trial can proceed on an application alone.**\n* **Registered FIR (First Information Report):** Under **Section 154 of the Code of Criminal Procedure (CrPC) 1898**, an FIR is formally registered into the Police Station General Diary (Roznamcha) for cognizable offences. An FIR assigns a formal Crime Number (e.g., FIR No. 124/2026), triggers statutory investigation powers, and leads to a judicial Challan.\n\n---\n\n## 2. What to Do if an FIR Shows 'Under Investigation' (زیر تفتیش) with Long Delays\n\nUnder **Section 173 CrPC**, police investigators are legally mandated to conclude investigations without unnecessary delay and forward an interim or final report (Challan) to the Magistrate within **14 days**.\n\nIf your case has been stalled for months without progress, follow these concrete escalation avenues:\n\n### Step 1: Engage the Station House Officer (SHO) & Investigating Officer (IO)\nRequest an official update on whether the case diary (Zimni / ضمنی) has been maintained and if forensic evidence, witness statements (Section 161 CrPC), or recovery memos have been prepared.\n\n### Step 2: Escalate to Senior Police Hierarchy & IGP 1787 Center\n* **IGP Complaint Helpline 1787:** Call **1787** (toll-free in Punjab and KP) or SMS your E-Tag to log a formal grievance against delayed investigation.\n* **DPO / SSP Monitoring:** Submit a written application to the District Police Officer (DPO) or Senior Superintendent of Police (Investigative Branch) requesting transfer of investigation or a supervisory inquiry.\n\n### Step 3: Judicial Remedy Before the Area Magistrate (Section 156(3) CrPC)\nUnder **Section 156(3) CrPC**, an Area Judicial Magistrate possesses supervisory authority over cognizable cases. An aggrieved complainant can file an application praying the court to summon the IO along with police records and order a time-bound completion of the Challan.\n\n### Step 4: Petition the Justice of Peace (Section 22-A / 22-B CrPC)\nIf the local police station refuses to act or colludes with the opposing party, you can file a petition under **Section 22-A / 22-B CrPC** before the Sessions Judge (Ex-Officio Justice of Peace) seeking an explicit judicial directive ordering police compliance and disciplinary action.",
+    "contentEn": "## Tracking Police FIR & Criminal Investigation Progress in Pakistan (2026)\n\nIn Pakistan, tracking the status of a registered First Information Report (FIR) has transitioned to digital Police Record Management Systems (PRMS) and Police Khidmat Markaz (PKM) portals across Punjab, Sindh, Khyber Pakhtunkhwa, and Islamabad.\n\n---\n\n## 1. FIR vs Police Complaint: Understanding the Difference\n\nA frequent point of confusion for citizens is whether their case has been formally registered as an FIR:\n* **Written Application / E-Tag Complaint:** When you submit a complaint at a front desk or online portal, an E-Tag/Diary number is assigned for preliminary inquiry. **No arrests or criminal trial can proceed on an application alone.**\n* **Registered FIR (First Information Report):** Under **Section 154 of the Code of Criminal Procedure (CrPC) 1898**, an FIR is formally registered into the Police Station General Diary (Roznamcha) for cognizable offences. An FIR assigns a formal Crime Number (e.g., FIR No. 124/2026), triggers statutory investigation powers, and leads to a judicial Challan.\n\n---\n\n## 2. What to Do if an FIR Shows 'Under Investigation' (زیر تفتیش) with Long Delays\n\nUnder **Section 173 CrPC**, police investigators are legally mandated to conclude investigations without unnecessary delay and forward an interim or final report (Challan) to the Magistrate within **14 days**.\n\nIf your case has been stalled for months without progress, follow these concrete escalation avenues:\n\n### Step 1: Engage the Station House Officer (SHO) & Investigating Officer (IO)\nRequest an official update on whether the case diary (Zimni / ضمنی) has been maintained and if forensic evidence, witness statements (Section 161 CrPC), or recovery memos have been prepared.\n\n### Step 2: Escalate to Senior Police Hierarchy & IGP 1787 Center\n* **IGP Complaint Helpline 1787:** Call **1787** (toll-free in Punjab and KP) or SMS your E-Tag to log a formal grievance against delayed investigation.\n* **DPO / SSP Monitoring:** Submit a written application to the District Police Officer (DPO) or Senior Superintendent of Police (Investigative Branch) requesting transfer of investigation or a supervisory inquiry.\n\n### Step 3: Judicial Remedy Before the Area Magistrate (Section 156(3) CrPC)\nUnder **Section 156(3) CrPC**, an Area Judicial Magistrate possesses supervisory authority over cognizable cases. An aggrieved complainant can file an application praying the court to summon the IO along with police records and order a time-bound completion of the Challan.\n\n### Step 4: Petition the Justice of Peace (Section 22-A / 22-B CrPC)\nIf the local police station refuses to act or colludes with the opposing party, you can file a petition under **Section 22-A / 22-B CrPC** before the Sessions Judge (Ex-Officio Justice of Peace) seeking an explicit judicial directive ordering police compliance and disciplinary action.\n\n### How to Download Your FIR Copy Online (PSRM & Police Khidmat Markaz)\n\nIn Punjab and Islamabad, citizens can request a certified copy of an FIR through the Police Khidmat Markaz (PKM) portal (`pkm.punjab.gov.pk`) or provincial PSRM/CMS portals using their CNIC, FIR number, police station name, and year—or track complaint progress via SMS to `1787`.",
     "contentUr": "## پولیس ایف آئی آر اور تفتیش کا آن لائن سٹیٹس معلوم کرنے کا طریقہ 2026\n\nپاکستان میں درج شدہ ایف آئی آر کی موجودہ صورتحال، تفتیشی افسر (IO) کا نام اور عدالت میں چالان جمع ہونے کی تاریخ معلوم کرنے کی مکمل قانونی رہنمائی۔\n\n### ایف آئی آر طویل عرصے سے زیر تفتیش ہو تو کیا کریں؟\n1. **ایس ایچ او اور تفتیشی افسر سے رابطہ:** ضمنی اور پیش رفت کی تفصیل طلب کریں۔\n2. **1787 آئی جی پی کمپلینٹ سیل:** ہیلپ لائن 1787 پر تفتیش میں تاخیر کی شکایت درج کروائیں۔\n3. **علاقہ مجسٹریٹ کی عدالت (دفعہ 156/3):** مجسٹریٹ کے روبرو پولیس ریکارڈ طلب کرنے اور تفتیش جلد مکمل کروانے کی درخواست دائر کریں۔\n4. **جسٹس آف پیس (دفعہ 22-A):** سیشن کورٹ میں پولیس کی بے عملی کے خلاف درخواست دائر کریں۔",
     "relatedSlugs": [
-      "/legal/how-to-get-fir-copy-online-pakistan-2026",
+      "/legal/how-to-check-fir-status-online",
       "/legal/online-fir-registration-punjab-police",
       "/legal/punjab-khidmat-markaz-police-services",
       "/legal/women-protection-domestic-violence-helplines-pakistan-2026",
       "/legal/crime-control-department-ccd-punjab-explained-2026",
-      "/legal/legal-heir-certificate-nadra-court"
+      "/nadra/succession-certificate-online"
     ]
-  },
-  "legal-heir-certificate-nadra-court": {
-      "slug": "legal-heir-certificate-nadra-court",
-      "fullPath": "/legal/legal-heir-certificate-nadra-court",
-      "categoryId": "legal",
-      "titleEn": "Civil Court Legal Heir & Succession Petition Guide 2026 (Disputed Cases)",
-      "titleUr": "وراثت نامہ اور قانونی ورثاء سرٹیفکیٹ – نادرا بمقابلہ سول کورٹ طریقہ",
-      "metaDescriptionEn": "Learn how to obtain a Legal Heir Declaration (Wirasat Nama) in Pakistan. Understand the difference between a NADRA Succession Certificate and a Civil Court Declaration.",
-      "metaDescriptionUr": "مرحوم کی جائیداد کی تقسیم کے لیے قانونی ورثاء کا وراثت نامہ حاصل کرنے کا طریقہ۔ نادرا سکسیشن اور سول کورٹ ڈگری کا تفصیلی موازنہ۔",
-      "directAnswerEn": "When legal heirs disagree, a minor/missing heir cannot complete biometrics, or NADRA issues a Decline Certificate, families must file for a Succession Certificate or Letter of Administration in Civil Court under the Succession Act 1925—unlike undisputed cases handled by NADRA SFUs.",
-      "directAnswerUr": "وراثت نامہ مرحوم کے تمام شرعی و قانونی ورثاء کا تعین کرتا ہے۔ منقولہ جائیداد (بینک رقوم، گاڑی) کے لیے نادرا سے 15 دن میں سکسیشن سرٹیفکیٹ مل جاتا ہے، جبکہ غیر منقولہ جائیداد (مکان، زمین) کے لیے سول کورٹ سے ڈگری حاصل کی جاتی ہے۔",
-      "lastVerified": "December 17, 2026",
-      "officialSource": {
-          "name": "Civil Courts & NADRA Succession",
-          "url": "https://succession.nadra.gov.pk/"
-      },
-      "author": {
-          "name": "Muhammad Tariq Khan",
-          "role": "Editor-in-Chief & Senior Civic Policy Researcher"
-      },
-      "feeStructure": [
-          {
-              "serviceEn": "NADRA Legal Heir Succession (Movable)",
-              "serviceUr": "نادرا سکسیشن فیس",
-              "normal": "PKR 10,000 - 20,000",
-              "urgent": "15 Days Timeline",
-              "executive": "NADRA Centers",
-              "validity": "Permanent"
-          }
-      ],
-      "steps": [
-          {
-              "stepNumber": 1,
-              "titleEn": "Obtain NADRA Family Registration Certificate (FRC)",
-              "titleUr": "نادرا ایف آر سی حاصل کریں",
-              "detailEn": "Generate FRC by lineage to list all biological children and spouse.",
-              "detailUr": "مرحوم کی اولاد اور شریک حیات کا ایف آر سی بنوائیں۔"
-          }
-      ],
-      "faqs": [
-          {
-              "questionEn": "What shares do daughters and widows receive under Pakistani inheritance law?",
-              "questionUr": "بیٹیوں اور بیوہ کا شرعی حصہ کتنا ہوتا ہے؟",
-              "answerEn": "Under Islamic Shariah as applied in Pakistan, a single widow with children receives 1/8th of the estate, while a single daughter receives 1/2 (or 2/3 shared equally among multiple daughters).",
-              "answerUr": "اولاد کی موجودگی میں بیوہ کا آٹھواں حصہ اور بیٹیوں کا شرعی حصہ نافذ ہوتا ہے۔"
-          },
-          {
-              "questionEn": "Which official portal or helpline should citizens use for Legal Heir Certificate (Wirasat Nama)?",
-              "questionUr": "اس سروس کے لیے کون سا آفیشل پورٹل یا ہیلپ لائن استعمال کریں؟",
-              "answerEn": "Citizens should exclusively use verified government portals (such as NADRA, DGIP, FBR, or Provincial Government sites) or contact the official toll-free civic helplines cited in this article.",
-              "answerUr": "شہری صرف سرکاری پورٹلز اور منظور شدہ ہیلپ لائنز پر ہی رابطہ کریں۔"
-          },
-          {
-              "questionEn": "What essential documents are mandatory for verification?",
-              "questionUr": "تصدیق کے لیے کون سے ضروری کاغذات درکار ہیں؟",
-              "answerEn": "Mandatory documents typically include an original valid CNIC/Smart Card, proof of residence (utility bills/rent agreement), and biometric verification at the designated government facilitation center.",
-              "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
-          }
-      ],
-      "contentEn": "## Civil Court Succession vs. NADRA SFU: When You Must Go to Court\n\nUndisputed inheritance cases go through [NADRA Succession Facilitation Units](/nadra/succession-certificate-online) (**Rs. 20,000** for assets >= Rs. 100,000; **Rs. 10,000** under Rs. 100,000). However, you **must file in Civil Court** under the **Succession Act 1925** if:\n1. Any legal heir disputes asset distribution or refuses biometric verification.\n2. NADRA issues a **Decline Certificate** (Rs. 15,000 / Rs. 5,000).\n3. A minor heir or missing heir requires court-appointed guardianship or publication.\n\n### Step-by-Step Civil Court Petition\n1. File a succession petition through an advocate before the Senior Civil Judge / District Judge in the deceased's last place of residence.\n2. Submit the Union Council Death Certificate, NADRA Death Cancellation Certificate, FRC, and asset statements.\n3. Complete newspaper *ishtihar* (public notice), witness statements, and surety bond (equal to asset value) before receiving the Court Succession Certificate.",
-      "contentUr": "وراثت نامہ حاصل کرنے کی مکمل قانونی رہنمائی۔",
-      "relatedSlugs": [
-          "/nadra/succession-certificate-online",
-          "/nadra/family-registration-certificate",
-          "/legal/power-of-attorney-property-registration",
-          "/legal/crime-control-department-ccd-punjab-explained-2026"
-      ]
   },
   "power-of-attorney-property-registration": {
     "slug": "power-of-attorney-property-registration",
@@ -13316,7 +12964,7 @@ export const ARTICLES: Record<string, Article> = {
       "/legal/power-of-attorney-online-overseas-pakistanis-2026",
       "/legal/how-to-check-fir-status-online",
       "/legal/crime-control-department-ccd-punjab-explained-2026",
-      "/legal/legal-heir-certificate-nadra-court"
+      "/nadra/succession-certificate-online"
     ]
   },
   "punjab-khidmat-markaz-police-services": {
@@ -13383,7 +13031,7 @@ export const ARTICLES: Record<string, Article> = {
       "/certificates/police-character-certificate-online-apply-2026",
       "/traffic/driving-license-guide",
       "/legal/online-fir-registration-punjab-police",
-      "/legal/legal-heir-certificate-nadra-court",
+      "/nadra/succession-certificate-online",
       "/legal/power-of-attorney-property-registration"
     ]
   },
@@ -14311,7 +13959,7 @@ export const ARTICLES: Record<string, Article> = {
     "contentEn": "> **What Changed (October 2026 Cut-Off):** DGIP stopped issuing MRPs in October 2026 (cutoff **October 23, 2026**; initial reports cited October 15). All new applications are **e-Passport only**. Existing MRPs remain valid until expiry.\n\nDetails verified on [DGIP Ordinary Passport Schedule](https://dgip.gov.pk/passport/ordinary-passport.php) (December 2026).",
     "contentUr": "دسمبر 2026 کے قواعد کے تحت پاسپورٹ دفاتر میں کیش لیس ادائیگی لازمی ہے اور اکتوبر 2026 سے صرف ای پاسپورٹ جاری ہو رہے ہیں۔",
     "relatedSlugs": [
-      "/passport/fee-2026",
+      "/passport/fee-calculator",
       "/passport/fee-calculator",
       "/passport/urgent-passport-fee-and-time-in-pakistan-2026"
     ]
@@ -15221,55 +14869,8 @@ export const ARTICLES: Record<string, Article> = {
     "contentUr": "پاکستانی جامعات کی میرٹ لسٹوں، داخلہ کٹ آف اور فیس سٹرکچر کی مکمل معلوماتی گائیڈ۔",
     "relatedSlugs": [
       "/education/bise-result-check",
-      "/education/hec-scholarship-status-2026",
+      "/education/hec-scholarship-pakistan",
       "/jobs/nts-result-scorecard-checker-2026"
-    ]
-  },
-  "hec-scholarship-status-2026": {
-    "slug": "hec-scholarship-status-2026",
-    "fullPath": "/education/hec-scholarship-status-2026",
-    "categoryId": "education",
-    "titleEn": "HEC Scholarship Status Checker 2026 – Ehsaas Undergraduate & Overseas Scholarships",
-    "titleUr": "ایچ ای سی اسکالرشپ سٹیٹس چیکر 2026: احساس انڈرگریجویٹ اور اوورسیز اسکالرشپس",
-    "metaDescriptionEn": "Track Higher Education Commission (HEC) scholarship application status by CNIC. Check Ehsaas Undergraduate Scholarship, US-Need Based, Indigenous PhD, and Overseas Scholarship 2026 batches.",
-    "metaDescriptionUr": "ہائر ایجوکیشن کمیشن کی احساس سکالرشپ اور پی ایچ ڈی سکالرشپ کا آن لائن سٹیٹس چیک کریں۔",
-    "directAnswerEn": "Track your HEC scholarship application status by logging into the HEC e-portal (eportal.hec.gov.pk) with your CNIC to verify scrutiny status, interview shortlisting, and award notifications.",
-    "directAnswerUr": "ایچ ای سی پورٹل پر شناختی کارڈ سے لاگ ان کر کے اسکالرشپ درخواست، انٹرویو اور منظوری کا سٹیٹس دیکھیں۔",
-    "lastVerified": "September 9, 2026",
-    "officialSource": {
-      "name": "Higher Education Commission (HEC) Scholarships",
-      "url": "https://www.hec.gov.pk/english/scholarships"
-    },
-    "steps": [
-      {
-        "stepNumber": 1,
-        "titleEn": "Login to HEC ePortal",
-        "titleUr": "ایچ ای سی پورٹل پر لاگ ان کریں",
-        "detailEn": "Visit eportal.hec.gov.pk and log in with your registered CNIC and password.",
-        "detailUr": "ایچ ای سی ای پورٹل پر اپنے شناختی کارڈ سے لاگ ان کریں۔"
-      },
-      {
-        "stepNumber": 2,
-        "titleEn": "Check Application Stage",
-        "titleUr": "درخواست کی صورتحال دیکھیں",
-        "detailEn": "Review your application progress: Submitted, Under Scrutiny, Shortlisted, or Awarded.",
-        "detailUr": "دیکھیں کہ آپ کی درخواست منظور ہو چکی ہے یا جانچ کے مرحلے میں ہے۔"
-      }
-    ],
-    "faqs": [
-      {
-        "questionEn": "How do I check my HEC scholarship status?",
-        "questionUr": "ایچ ای سی اسکالرشپ سٹیٹس کیسے معلوم کریں؟",
-        "answerEn": "Log into the official HEC ePortal using your CNIC to check real-time application updates.",
-        "answerUr": "ایچ ای سی کے آفیشل ای پورٹل پر لاگ ان کر کے سٹیٹس چیک کریں۔"
-      }
-    ],
-    "contentEn": "Interactive scholarship tracking helper and comprehensive eligibility guide for all national HEC funding programs.",
-    "contentUr": "ہائر ایجوکیشن کمیشن پاکستان کے تمام وظائف اور تعلیمی گرانٹس کی رہنمائی۔",
-    "relatedSlugs": [
-      "/education/university-merit-list-checker-2026",
-      "/education/bise-result-check",
-      "/welfare/pmt-score-explained-bisp-eligibility-2026"
     ]
   },
   "driving-license-online-apply-renewal-dlims-2026": {
@@ -17600,7 +17201,7 @@ export const ARTICLES: Record<string, Article> = {
     "contentEn": "Official DGIP e-Passport fee calculator for 36 and 72 page Pakistani e-Passports (MRP discontinued October 2026).",
     "contentUr": "ڈائریکٹوریٹ جنرل آف امیگریشن اینڈ پاسپورٹس کا مصدقہ ای پاسپورٹ فیس کیلکولیٹر۔",
     "relatedSlugs": [
-      "/passport/fee-2026",
+      "/passport/fee-calculator",
       "/passport/tracking-status",
       "/passport/urgent-passport-fee-and-time-in-pakistan-2026"
     ]
@@ -18231,7 +17832,7 @@ export const ARTICLES: Record<string, Article> = {
       "/education/ptf-punjab-teacher-e-bike-scheme-2026",
       "/education/pm-laptop-scheme-2026-eligibility-status-check",
       "/traffic/driving-license-online-apply-renewal-dlims-2026",
-      "/education/hec-degree-attestation-new-blockchain-system-2026"
+      "/education/hec-degree-attestation-process"
     ]
   },
   "ptf-punjab-teacher-e-bike-scheme-2026": {
@@ -19797,7 +19398,7 @@ export const ARTICLES: Record<string, Article> = {
       "/overseas/nicop-renewal-from-abroad",
       "/overseas/poc-card-pakistan-apply-online",
       "/passport/overseas-pakistani-passport-renewal",
-      "/passport/fee-2026"
+      "/passport/fee-calculator"
     ]
   }
 };

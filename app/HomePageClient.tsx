@@ -193,7 +193,7 @@ export default function HomePage() {
 
             {/* Action Card 3: Passport Fee Calculator & Rules */}
             <Link
-              href="/passport/fee-2026"
+              href="/passport/fee-calculator"
               className="p-5 rounded-2xl doc-card border-2 border-doc-brass/30 hover:border-doc-seal dark:hover:border-amber-400 bg-white dark:bg-[#1E2A3F] hover:bg-[#FAF9F6] dark:hover:bg-slate-900 transition-all duration-200 flex flex-col justify-between group space-y-3 shadow-xs hover:shadow-md active:scale-[0.99] min-h-[160px]"
             >
               <div className="space-y-2">
@@ -415,6 +415,43 @@ export default function HomePage() {
       <ScrollReveal delayMs={120}>
         <AuthorityTrustBadges />
       </ScrollReveal>
+
+      {/* ── PRIORITY EVERGREEN & 2026–27 GUIDES (STATIC CRAWL HUB) ── */}
+      <section aria-label="Priority Public Service Guides" className="doc-card rounded-2xl border border-doc-brass/30 p-5 sm:p-7 bg-white dark:bg-[#1E2A3F] space-y-4">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 dark:border-slate-800 pb-3">
+          <h2 className="text-lg sm:text-xl font-serif font-bold text-[#0B1120] dark:text-white">
+            {t('Priority Civic & Seasonal Guides (2026–27)', 'اہم عوامی اور موسمی گائیڈز (2026-27)')}
+          </h2>
+          <span className="text-[11px] font-mono text-doc-brass font-bold uppercase">
+            {t('Direct Official Procedures', 'براہ راست رہنمائی')}
+          </span>
+        </div>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 text-xs sm:text-sm font-sans">
+          {[
+            { href: '/welfare/kafaalat-amount-schedule', label: 'BISP Kafaalat Amount & Schedule' },
+            { href: '/welfare/bisp-8171-fake-sms-scam-alert', label: 'BISP 8171 Fake SMS & Scam Alert' },
+            { href: '/welfare/taleemi-wazaif', label: 'Benazir Taleemi Wazaif Stipends' },
+            { href: '/education/bise-result-check', label: 'All-Pakistan BISE Result Check Hub' },
+            { href: '/education/matric-inter-exam-schedule', label: 'Matric & Inter Exams 2027 Schedule' },
+            { href: '/education/winter-vacations-pakistan', label: 'Winter Vacations 2026–27 Pakistan' },
+            { href: '/hajj-umrah/ramzan-sehri-iftar-timings-2026', label: 'Ramzan 2027 & Sehri/Iftar Timings' },
+            { href: '/finance/currency-exchange-rate-pakistan-open-market-interbank-2026', label: 'PKR Currency Converter & Rates' },
+            { href: '/nadra/cnic-kaise-banaye', label: 'NADRA Smart CNIC Apply & Fees' },
+            { href: '/bills/lesco-bill-check-online', label: 'LESCO Duplicate Bill Check' },
+            { href: '/traffic/vehicle-registration-transfer', label: 'Vehicle Biometric Ownership Transfer' },
+            { href: '/loans/mera-ghar-mera-ashiana', label: 'Mera Ghar Mera Ashiana Housing Loan' },
+          ].map((item) => (
+            <Link
+              key={item.href}
+              href={item.href}
+              className="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-[#FAF9F6] dark:bg-slate-900/60 border border-slate-200/80 dark:border-slate-800 hover:border-doc-brass text-[#0B1120] dark:text-slate-200 font-medium transition group"
+            >
+              <span className="truncate">{item.label}</span>
+              <ArrowRight className="w-3.5 h-3.5 text-slate-400 group-hover:text-doc-brass shrink-0 ml-2" />
+            </Link>
+          ))}
+        </div>
+      </section>
 
       {/* WHY PAKISTAN INFO HUB Section */}
       <ScrollReveal delayMs={160}>

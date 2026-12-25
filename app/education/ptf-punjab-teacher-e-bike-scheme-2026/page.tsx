@@ -888,7 +888,7 @@ export default function PtfPunjabTeacherEBikePage() {
               </Link>
 
               <Link
-                href="/education/hec-degree-attestation-new-blockchain-system-2026"
+                href="/education/hec-degree-attestation-process"
                 className="p-4 rounded-xl bg-slate-800/80 hover:bg-slate-800 border border-slate-700 transition flex items-center justify-between group"
               >
                 <div>

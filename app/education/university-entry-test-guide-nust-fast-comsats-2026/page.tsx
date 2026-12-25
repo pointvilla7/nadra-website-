@@ -499,7 +499,7 @@ export default function UniversityEntryTestGuidePage() {
             </Link>
 
             <Link
-              href="/education/hec-scholarship-status-2026"
+              href="/education/hec-scholarship-pakistan"
               className="p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-doc-brass transition group"
             >
               <span className="text-xs font-mono text-doc-brass font-bold uppercase block">Scholarships</span>
@@ -568,7 +568,7 @@ export default function UniversityEntryTestGuidePage() {
           </h3>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
             <Link
-              href="/education/hec-degree-attestation-new-blockchain-system-2026"
+              href="/education/hec-degree-attestation-process"
               className="p-3.5 rounded-xl border border-doc-brass/30 hover:border-doc-seal bg-slate-50 dark:bg-slate-800 transition flex items-center justify-between group"
             >
               <div className="space-y-0.5">

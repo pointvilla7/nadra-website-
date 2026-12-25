@@ -76,7 +76,7 @@ const POPULAR_GUIDES_FALLBACK = [
     titleEn: 'Pakistani e-Passport 36/72 Page Fee Chart',
     titleUr: 'پاکستان ای پاسپورٹ فیس شیڈول 2026',
     category: 'Passport',
-    path: '/passport/fee-2026',
+    path: '/passport/fee-calculator',
   },
   {
     key: 'fbr-filer-status-check-cnic',

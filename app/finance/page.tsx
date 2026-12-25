@@ -1,6 +1,7 @@
 import React from 'react';
 import { CATEGORIES } from '@/lib/data/categories';
 import { ARTICLES } from '@/lib/data/articles';
+import { getGuidesByCategory } from '@/lib/data/siteRegistry';
 import { CategoryPillNav } from '@/components/CategoryPillNav';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { SchemaInjector } from '@/components/SchemaInjector';
@@ -28,7 +29,7 @@ export const metadata: Metadata = {
 
 export default function Page() {
   const category = CATEGORIES.find((c) => c.slug === 'finance') || CATEGORIES[0];
-  const articles = Object.values(ARTICLES).filter((a) => a.categoryId === 'finance');
+  const articles = getGuidesByCategory('finance');
 
   return (
     <>
@@ -115,7 +116,7 @@ export default function Page() {
                   {art.titleEn}
                 </h3>
                 <p className="text-xs text-slate-600 dark:text-slate-400 line-clamp-2 leading-relaxed">
-                  {art.metaDescriptionEn}
+                  {art.metaDescriptionEn || art.directAnswerEn || art.titleEn}
                 </p>
               </div>
 

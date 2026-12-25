@@ -536,6 +536,15 @@ const nextConfig = {
       { source: '/bills/wasa-rawalpindi-bill-check-online', destination: '/bills/utility-bill-checker-2026', permanent: true },
       { source: '/bills/lesco-vs-fesco-bill-comparison', destination: '/bills/utility-bill-checker-2026', permanent: true },
       { source: '/bills/wapda-bill-complaint-number', destination: '/bills/wapda-complaint-status-tracker-2026', permanent: true },
+          // Step 2 Duplicate Consolidation
+      { source: '/legal/legal-heir-certificate-nadra-court', destination: '/nadra/succession-certificate-online', permanent: true },
+      { source: '/welfare/laptop-scheme-registration', destination: '/education/pm-laptop-scheme-2026-eligibility-status-check', permanent: true },
+      { source: '/education/hec-scholarship-status-2026', destination: '/education/hec-scholarship-pakistan', permanent: true },
+      { source: '/education/hec-degree-attestation-new-blockchain-system-2026', destination: '/education/hec-degree-attestation-process', permanent: true },
+      { source: '/health/medical-board-disability-certificate-pakistan', destination: '/health/disability-certificate-special-cnic-apply-2026', permanent: true },
+      { source: '/legal/how-to-get-fir-copy-online-pakistan-2026', destination: '/legal/how-to-check-fir-status-online', permanent: true },
+      { source: '/passport/fee-2026', destination: '/passport/fee-calculator', permanent: true },
+      { source: '/traffic/vehicle-ownership-transfer-online-punjab-2026', destination: '/traffic/vehicle-registration-transfer', permanent: true },
     ];
   },
 

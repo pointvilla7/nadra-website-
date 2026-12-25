@@ -597,7 +597,7 @@ export default function MtmisTokenTaxPage() {
             </Link>
 
             <Link
-              href="/traffic/vehicle-ownership-transfer-online-punjab-2026"
+              href="/traffic/vehicle-registration-transfer"
               className="p-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-doc-brass transition group flex flex-col justify-between"
             >
               <div>

@@ -6,6 +6,7 @@ import React from 'react';
 import Link from 'next/link';
 import { CATEGORIES } from '@/lib/data/categories';
 import { ARTICLES } from '@/lib/data/articles';
+import { getGuidesByCategory } from '@/lib/data/siteRegistry';
 import { useLanguage } from '@/lib/context/LanguageContext';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { ShieldCheck, ArrowRight, CreditCard, Sparkles } from 'lucide-react';
@@ -16,7 +17,8 @@ import { CategoryHeroIllustration } from '@/components/visuals';
 export default function NadraCategoryPage() {
   const { t } = useLanguage();
   const category = CATEGORIES.find((c) => c.id === 'nadra') || CATEGORIES[0];
-  const nadraArticles = Object.values(ARTICLES).filter((a) => a.categoryId === 'nadra');
+  const schemaArticles = Object.values(ARTICLES).filter((a) => a.categoryId === 'nadra');
+  const nadraArticles = getGuidesByCategory('nadra');
 
   const breadcrumbs = [{ nameEn: category.nameEn, nameUr: category.nameUr }];
 
@@ -25,7 +27,7 @@ export default function NadraCategoryPage() {
       <SchemaInjector
         breadcrumbs={breadcrumbs}
         categoryName={category.nameEn}
-        categoryArticles={nadraArticles}
+        categoryArticles={schemaArticles}
       />
       <Breadcrumbs items={breadcrumbs} />
 

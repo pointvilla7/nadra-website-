@@ -309,7 +309,7 @@ export default function UrgentPassportFeeAndTimePage() {
               <span>This guide focuses exclusively on urgent processing. For normal-pace delivery, executive fast-track rates, 1Bill charges, and overseas fee tables, view the complete guide.</span>
             </div>
             <Link
-              href="/passport/fee-2026"
+              href="/passport/fee-calculator"
               className="shrink-0 px-4 py-2.5 rounded-xl bg-doc-ink dark:bg-slate-800 text-white font-bold text-xs hover:bg-doc-seal transition inline-flex items-center gap-1.5"
             >
               <span>View Complete 2026 Fee Table →</span>
@@ -725,7 +725,7 @@ export default function UrgentPassportFeeAndTimePage() {
             </Link>
 
             <Link
-              href="/passport/fee-2026"
+              href="/passport/fee-calculator"
               className="p-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-doc-brass transition group flex flex-col justify-between"
             >
               <div>

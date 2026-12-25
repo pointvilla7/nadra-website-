@@ -7,8 +7,10 @@ export interface RegistryGuide {
   titleEn: string;
   titleUr: string;
   lastVerified: string;
-  directAnswerEn?: string;
-  directAnswerUr?: string;
+  directAnswerEn: string;
+  directAnswerUr: string;
+  metaDescriptionEn?: string;
+  feeStructure?: Article['feeStructure'];
   isStandalone?: boolean;
 }
 
@@ -16,7 +18,10 @@ export interface RegistryGuide {
  * Standalone custom App Router guides (app/<category>/<slug>/page.tsx)
  * that are not stored inside ARTICLES in lib/data/articles.ts.
  */
-export const STANDALONE_GUIDES: RegistryGuide[] = [
+export const STANDALONE_GUIDES: (Omit<RegistryGuide, 'directAnswerEn' | 'directAnswerUr'> & {
+  directAnswerEn?: string;
+  directAnswerUr?: string;
+})[] = [
   {
     "slug": "winter-vacations-pakistan",
     "fullPath": "/education/winter-vacations-pakistan",
@@ -198,15 +203,6 @@ export const STANDALONE_GUIDES: RegistryGuide[] = [
     "isStandalone": true
   },
   {
-    "slug": "hec-degree-attestation-new-blockchain-system-2026",
-    "fullPath": "/education/hec-degree-attestation-new-blockchain-system-2026",
-    "categoryId": "education",
-    "titleEn": "HEC Degree Attestation 2026: New Blockchain e-Attestation System Guide",
-    "titleUr": "HEC Degree Attestation 2026: New Blockchain e-Attestation System Guide",
-    "lastVerified": "December 2026",
-    "isStandalone": true
-  },
-  {
     "slug": "ibcc-matric-intermediate-attestation-guide-2026",
     "fullPath": "/education/ibcc-matric-intermediate-attestation-guide-2026",
     "categoryId": "education",
@@ -324,15 +320,6 @@ export const STANDALONE_GUIDES: RegistryGuide[] = [
     "isStandalone": true
   },
   {
-    "slug": "vehicle-ownership-transfer-online-punjab-2026",
-    "fullPath": "/traffic/vehicle-ownership-transfer-online-punjab-2026",
-    "categoryId": "traffic",
-    "titleEn": "Vehicle Ownership Transfer Online Punjab 2026: Biometric Pak ID & ePay Guide",
-    "titleUr": "Vehicle Ownership Transfer Online Punjab 2026: Biometric Pak ID & ePay Guide",
-    "lastVerified": "December 2026",
-    "isStandalone": true
-  },
-  {
     "slug": "foreign-remittance-tax-pakistan-overseas-2026",
     "fullPath": "/tax/foreign-remittance-tax-pakistan-overseas-2026",
     "categoryId": "tax",
@@ -401,15 +388,6 @@ export const STANDALONE_GUIDES: RegistryGuide[] = [
     "categoryId": "legal",
     "titleEn": "How to File Cybercrime Complaint in Pakistan (2026): NCCIA Portal & 1799 Helpline",
     "titleUr": "How to File Cybercrime Complaint in Pakistan (2026): NCCIA Portal & 1799 Helpline",
-    "lastVerified": "December 2026",
-    "isStandalone": true
-  },
-  {
-    "slug": "how-to-get-fir-copy-online-pakistan-2026",
-    "fullPath": "/legal/how-to-get-fir-copy-online-pakistan-2026",
-    "categoryId": "legal",
-    "titleEn": "How to Get FIR Copy Online in Pakistan 2026: Certified Copy & PKM Guide",
-    "titleUr": "How to Get FIR Copy Online in Pakistan 2026: Certified Copy & PKM Guide",
     "lastVerified": "December 2026",
     "isStandalone": true
   },
@@ -521,8 +499,10 @@ function buildDeduplicatedRegistry(): RegistryGuide[] {
       titleEn: art.titleEn,
       titleUr: art.titleUr,
       lastVerified: art.lastVerified,
-      directAnswerEn: art.directAnswerEn,
-      directAnswerUr: art.directAnswerUr,
+      directAnswerEn: art.directAnswerEn || art.titleEn,
+      directAnswerUr: art.directAnswerUr || art.titleUr,
+      metaDescriptionEn: art.metaDescriptionEn,
+      feeStructure: art.feeStructure,
       isStandalone: false,
     });
   }
@@ -531,7 +511,11 @@ function buildDeduplicatedRegistry(): RegistryGuide[] {
     const guide = STANDALONE_GUIDES[i];
     if (!guide || !guide.fullPath || seen[guide.fullPath]) continue;
     seen[guide.fullPath] = true;
-    list.push(guide);
+    list.push({
+      ...guide,
+      directAnswerEn: guide.directAnswerEn || guide.titleEn,
+      directAnswerUr: guide.directAnswerUr || guide.titleUr,
+    });
   }
 
   return list;
