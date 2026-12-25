@@ -911,16 +911,16 @@ export const ARTICLES: Record<string, Article> = {
     "slug": "iesco-bill-check-online",
     "fullPath": "/bills/iesco-bill-check-online",
     "categoryId": "bills",
-    "titleEn": "IESCO Bill Online Check 2026 – Tariff Slabs, FPA, Taxes & Duplicate Bill PDF | Pakistan Info Hub",
+    "titleEn": "IESCO Bill Check Online 2026: Islamabad & Rawalpindi Duplicate Bill",
     "titleUr": "آئیسکو آن لائن بجلی بل چیک 2026 – ٹیرف سلیب، ایف پی اے اور ڈپلیکیٹ بل ڈاؤن لوڈ",
     "metaDescriptionEn": "IESCO electricity bill guide 2026: Calculate domestic tariff slabs, understand FPA & QTA charges, check protected vs non-protected status, and download duplicate bill PDF for Islamabad & Rawalpindi.",
     "metaDescriptionUr": "آئیسکو آن لائن بجلی بل چیک 2026۔ اسلام آباد، راولپنڈی، اٹک اور جہلم کا ڈپلیکیٹ بل، فیول ایڈجسٹمنٹ (FPA) اور نیپرا ٹیرف سلیب کی مکمل تفصیل۔",
-    "directAnswerEn": "To perform an IESCO online bill check in 2026, visit http://bill.pitc.com.pk/iescobill/ or iesco.com.pk. Enter your 14-digit Reference Number or 10-digit Customer ID from the top header of any previous bill to view, print, or download your official duplicate electricity bill PDF for Islamabad, Rawalpindi, Attock, Jhelum, or Chakwal.",
+    "directAnswerEn": "Check your IESCO duplicate electricity bill online at bill.pitc.com.pk/iescobill or iesco.com.pk by entering your 14-digit Reference Number or 10-digit Customer ID. Covers Islamabad, Rawalpindi, Attock, Jhelum, and Chakwal. Pay via 1Link/RAAST/JazzCash, and call 118 or 051-9252933 for IESCO complaints.",
     "directAnswerUr": "آئیسکو بجلی کا آن لائن بل چیک کرنے کے لیے آفیشل پورٹل bill.pitc.com.pk/iescobill پر جائیں اور اپنے بل پر درج 14 ہندسوں کا ریفرنس نمبر یا 10 ہندسوں کا کسٹمر شناختی نمبر درج کریں۔ اسلام آباد اور راولپنڈی ریجن کا ڈپلیکیٹ بل پی ڈی ایف فوری دستیاب ہوگا۔",
-    "lastVerified": "August 28, 2026",
+    "lastVerified": "December 2026",
     "officialSource": {
-      "name": "IESCO / PITB Bill Gateway",
-      "url": "https://bill.pitb.gov.pk/"
+          "name": "IESCO / PITC Official Billing Portal",
+          "url": "http://bill.pitc.com.pk/iescobill/"
     },
     "author": {
       "name": "Editorial Team",
@@ -992,55 +992,61 @@ export const ARTICLES: Record<string, Article> = {
       }
     ],
     "faqs": [
-      {
-        "questionEn": "How to check IESCO bill online in Islamabad and Rawalpindi?",
-        "questionUr": "اسلام آباد اور راولپنڈی میں آئیسکو بجلی کا بل آن لائن کیسے چیک کریں؟",
-        "answerEn": "Locate your 14-digit Reference Number (or 10-digit Consumer ID) printed in the upper box of your electricity bill. Open the official PITC IESCO portal (bill.pitc.com.pk/iescobill/), enter the digits without spaces or hyphens, and click Submit to instantly view your bill amount, due date, and download a printable duplicate bill PDF.",
-        "answerUr": "اپنے پرانے بجلی کے بل کے اوپری حصے میں درج 14 ہندسوں والا ریفرنس نمبر تلاش کریں۔ آفیشل PITC آئیسکو ویب سائٹ پر بغیر ڈیش کے نمبر درج کریں اور سبمٹ پر کلک کریں۔ آپ کے سامنے بل کی رقم، آخری تاریخ اور پرنٹ ایبل ڈپلیکیٹ بل کھل جائے گا۔"
-      },
-      {
-        "questionEn": "Which districts are covered by IESCO?",
-        "questionUr": "آئیسکو میں کون سے اضلاع شامل ہیں؟",
-        "answerEn": "IESCO supplies power to the Federal Capital Territory (Islamabad), Rawalpindi, Attock, Jhelum, and Chakwal districts.",
-        "answerUr": "اسلام آباد، راولپنڈی، اٹک، جہلم اور چکوال کے اضلاع آئیسکو کے دائرہ اختیار میں آتے ہیں۔"
-      },
-      {
-        "questionEn": "What is Fuel Price Adjustment (FPA) and Quarterly Tariff Adjustment (QTA) on my IESCO bill?",
-        "questionUr": "آئیسکو کے بل پر فیول پرائس ایڈجسٹمنٹ (FPA) اور سہ ماہی ایڈجسٹمنٹ (QTA) کیا ہے؟",
-        "answerEn": "FPA (Fuel Price Adjustment) reflects the monthly difference between the actual fuel cost incurred by generation power plants and the baseline fuel tariff approved by NEPRA. QTA (Quarterly Tariff Adjustment) accounts for quarterly capacity charges, transmission losses, and exchange rate fluctuations. Both charges are variable and determined periodically by NEPRA.",
-        "answerUr": "ایف پی اے (FPA) ایندھن کی اصل قیمت اور منظور شدہ بنیادی ٹیرف کے فرق کو پورا کرنے کے لیے ہر ماہ بل میں شامل کیا جاتا ہے۔ کیو ٹی اے (QTA) سہ ماہی بنیادوں پر کپیسٹی چارجز اور نقصانات کے مطابق لاگو ہوتا ہے۔"
-      },
-      {
-        "questionEn": "How do I know if my IESCO domestic connection is Protected or Non-Protected?",
-        "questionUr": "مجھے کیسے معلوم ہوگا کہ میرا آئیسکو کنکشن پروٹیکٹڈ ہے یا نان پروٹیکٹڈ؟",
-        "answerEn": "Under NEPRA rules, a Protected Consumer is a domestic connection that consumed 200 units or less for 6 consecutive billing months, qualifying for heavily subsidized base tariffs (Rs. 7.74 to 10.06/unit). If consumption exceeds 200 units even once, the status flips to Non-Protected with base rates exceeding Rs. 27/unit plus surcharges.",
-        "answerUr": "مسلسل 6 ماہ تک 200 یا اس سے کم یونٹ استعمال کرنے والے پروٹیکٹڈ صارف کہلاتے ہیں اور سستا ٹیرف پاتے ہیں۔ کسی ایک ماہ بھی 200 سے زائد یونٹس ہونے پر کنکشن نان پروٹیکٹڈ ہو جاتا ہے۔"
-      }
+          {
+                "questionEn": "How do I check my IESCO bill online in Islamabad or Rawalpindi?",
+                "questionUr": "اسلام آباد اور راولپنڈی میں آئیسکو بل آن لائن کیسے چیک کریں؟",
+                "answerEn": "Open bill.pitc.com.pk/iescobill or iesco.com.pk, select Reference No (14 digits) or Customer ID (10 digits), enter the digits without spaces or U/R letters, and click Search to download your duplicate PDF.",
+                "answerUr": "bill.pitc.com.pk/iescobill پر اپنا 14 ہندسوں کا ریفرنس نمبر یا 10 ہندسوں کا کسٹمر آئی ڈی درج کر کے بل چیک کریں۔"
+          },
+          {
+                "questionEn": "Which cities and districts does IESCO cover?",
+                "questionUr": "آئیسکو کن شہروں اور اضلاع میں بجلی فراہم کرتا ہے؟",
+                "answerEn": "IESCO covers Islamabad Capital Territory and the Potohar districts of Rawalpindi, Attock, Jhelum, and Chakwal.",
+                "answerUr": "آئیسکو اسلام آباد، راولپنڈی، اٹک، جہلم اور چکوال میں بجلی فراہم کرتا ہے۔"
+          },
+          {
+                "questionEn": "How do I check solar export units on my IESCO net-metering bill?",
+                "questionUr": "آئیسکو نیٹ میٹرنگ بل پر سولر ایکسپورٹ یونٹس کیسے دیکھیں؟",
+                "answerEn": "On a green-meter IESCO PDF, look at the bottom meter-reading table showing Import Off-Peak, Import Peak, and Export kWh lines. Exported units are netted off against your off-peak import charges under NEPRA billing rules.",
+                "answerUr": "آئیسکو کے گرین میٹر بل کے نیچے موجود ٹیبل میں ایکسپورٹ یونٹس اور کریڈٹ رقم درج ہوتی ہے۔"
+          },
+          {
+                "questionEn": "What is the IESCO complaint and emergency phone number?",
+                "questionUr": "آئیسکو ایمرجنسی اور شکایت نمبر کیا ہے؟",
+                "answerEn": "Call 118 (toll-free 24/7), text 8118, or dial IESCO complaint desk at 051-9252933 for power outages, tripping feeders, or meter-reading disputes in Islamabad and Rawalpindi.",
+                "answerUr": "آئیسکو شکایات کے لیے 118، ایس ایم ایس 8118 یا 051-9252933 پر کال کریں۔"
+          },
+          {
+                "questionEn": "Why is my IESCO bill higher in winter even without ACs?",
+                "questionUr": "سردیوں میں اے سی کے بغیر آئیسکو بل زیادہ کیوں آتا ہے؟",
+                "answerEn": "Electric room heaters, geysers, and irons draw 1,500–2,000 watts each, which quickly pushes a household above 200 or 300 units into higher slab rates. Running heavy appliances outside evening peak hours (6:00 PM–10:00 PM) helps control costs.",
+                "answerUr": "الیکٹرک ہیٹر اور گیزر زیادہ بجلی استعمال کرتے ہیں جس سے یونٹس بڑھ کر مہنگے ٹیرف سلیب میں چلے جاتے ہیں۔"
+          }
     ],
-    "contentEn": "## Islamabad Electric Supply Company (IESCO) Complete Billing Guide 2026\n**IESCO (Islamabad Electric Supply Company)** is recognized for maintaining the highest recovery rates and lowest line losses among all distribution companies (DISCOs) in Pakistan. It manages electricity distribution for the Federal Capital Territory (Islamabad), Rawalpindi, Attock, Jhelum, and Chakwal districts.\n\n---\n\n## Understanding IESCO Electricity Bill Charges (FPA, QTA & Taxes)\nMany consumers are confused by additional surcharges that significantly increase monthly invoices:\n\n1. **Base Cost of Electricity**: Determined by monthly kWh units multiplied by your NEPRA tariff slab (Protected vs Non-Protected).\n2. **Fuel Price Adjustment (FPA)**: Monthly adjustment notified by NEPRA to account for variation in fuel generation costs (RLNG, coal, diesel).\n3. **Quarterly Tariff Adjustment (QTA)**: Quarterly capacity payment adjustments distributed across DISCO consumers.\n4. **Electricity Duty (ED) & General Sales Tax (GST)**: Provincial duty (1.5%) and standard 18% federal GST on bill amount.\n5. **Financing Cost Surcharge (FCS)**: Debt servicing charge per unit consumed.\n6. **PTV License Fee**: Fixed PKR 35 statutory monthly charge.\n\n---\n\n## Protected vs. Non-Protected Consumer Rules in 2026\n- **Protected Consumers**: Residential meters consuming ≤200 units for 6 consecutive months receive subsidized base tariffs (PKR 7.74/unit for 1–100 kWh, PKR 10.06/unit for 101–200 kWh).\n- **Non-Protected Consumers**: Households consuming >200 units in any single month lose protected status and pay PKR 27.14 to PKR 48.84 per unit across progressive slabs.\n\n---\n\n## Overview of IESCO Smart Metering (AMI) Project & TOU Peak Hours\n**IESCO** has deployed Advanced Metering Infrastructure (AMI) smart meters across Islamabad and Rawalpindi circles. These digital meters transmit real-time hourly consumption data via cellular SIMs, eliminating manual meter-reading errors.\n\n### Time of Use (TOU) Peak Hours Matrix\nFor connections with 5 kW or higher sanctioned load under dual-rate Time-of-Use meters:\n- **Peak Hours (Higher Unit Rate)**: 5:00 PM to 11:00 PM (Summer: April to October) and 5:00 PM to 9:00 PM (Winter: November to March).\n- **Off-Peak Hours (Standard Base Rate)**: Remaining hours with standard base tariffs.\n\n---\n\n## IESCO Administrative Circles & Regional Sub-Divisions\n- **Islamabad Circle**: Sector E, F, G, H, I series, Diplomatic Enclave, Bhara Kahu, Tarnol.\n- **Rawalpindi City Circle**: Raja Bazaar, Satellite Town, Westridge, Saddar Cantonment, Murree.\n- **Rawalpindi Cantt Circle**: DHA Islamabad, Bahria Town, Chaklala, Airport Road, Morgah.\n- **Attock Circle**: Attock city, Fateh Jang, Hassan Abdal, Pindi Gheb, Jand.\n- **Jhelum & Chakwal Circles**: Dina, Sohawa, Choa Saidan Shah, Talagang, Kalar Kahar.\n\n---\n\n## Step-by-Step Guide to Resolving IESCO Overbilling & Faulty Meters\n1. **Photograph Digital Meter**: Capture a clear photo of the LCD display showing cumulative kWh and MDI (Maximum Demand Indicator).\n2. **Contact Customer Service Center (CSC)**: Visit the IESCO Customer Services Center located at Sector G-7/4 Islamabad or regional sub-divisional offices.\n3. **Request Correction Voucher**: The billing officer audits meter reading logs and issues a revised bill with an extended payment deadline.\n4. **Escalate to Wafaqi Mohtasib**: If unresolved within 30 days, file a free dispute with the Federal Ombudsman at `complaint.mohtasib.gov.pk` or call **1055**.",
+    "contentEn": "## How to Check Your IESCO Electricity Bill Online\n\n1. Find either your **14-digit Reference Number** (top-left box) or **10-digit Customer ID** on an earlier IESCO bill.\n\n2. Visit **http://bill.pitc.com.pk/iescobill/** or **https://www.iesco.com.pk/** and enter the digits cleanly with no spaces, dashes, or trailing **U/R** letters.\n\n3. Click **Search** to open your current bill PDF showing imported units, solar export credits (if net-metered), FPA/QTA charges, and the due date.\n\n4. Pay via JazzCash, Easypaisa, RAAST, or any bank app under **IESCO**, or print the PDF for counter payment.\n\n### Regions Covered by IESCO\n\nIslamabad Electric Supply Company (IESCO) serves **Islamabad Capital Territory, Rawalpindi, Attock, Jhelum, and Chakwal** (plus parts of adjacent AJK border areas).\n\n### IESCO Solar Net-Metering & Winter Heating Notes\n\n- **Net-Metering Export Credits:** Islamabad and Rawalpindi have Pakistan's highest concentration of rooftop solar meters. Your IESCO green-meter bill lists both Import (Peak/Off-Peak) and Export units; verify exported kWh credits each cycle alongside [NEPRA Net Metering Rules](/bills/net-metering-net-billing-change-2026).\n\n- **Winter Electric Heating Spikes:** During December–February gas load-shedding in Rawalpindi and Islamabad, electric heaters and geysers frequently push homes from protected slabs into higher unprotected brackets.\n\n- **Official Helplines:** Dial **118**, text **8118**, or call IESCO Head Office complaint desk at **051-9252933**.\n\n### Common IESCO Errors & Real Fixes\n\n- **Wrong Input Box (14-Digit vs 10-Digit):** PITC offers separate radio buttons for 14-digit Reference Number and 10-digit Customer ID. Make sure the selected option matches the digits you entered.\n\n- **Missing Solar Export Deduction:** If your bidirectional meter was recently installed and export units are not yet credited, submit your green-meter installation completion slip at your IESCO SDO office.\n\n- **10% Late Payment Surcharge:** Missing the printed due date triggers a 10% LPS. Set a monthly reminder around the 20th to check `bill.pitc.com.pk/iescobill`.\n\n- **Scam Warning:** Never share OTPs or pay fake \"meter disconnection warning\" callers using personal mobile wallets. Confirm your status only on `iesco.com.pk` or `118`.\n\n### Useful Related Guides\n\n- Validate your reference digits on our [Utility Bill Portal Helper](/bills/utility-bill-checker-2026).\n\n- Need a new meter? Read [How to Apply for a New Electricity Connection](/bills/new-electricity-connection-application-guide-2026).\n\n- Track unresolved faults on the [WAPDA Complaint Status Tracker](/bills/wapda-complaint-status-tracker-2026).",
     "contentUr": "## اسلام آباد الیکٹرک سپلائی کمپنی (IESCO) گائیڈ 2026\nآئیسکو وفاقی دارالحکومت اور راولپنڈی ڈویژن کو بجلی فراہم کرتی ہے۔ صارفین اپنا ڈپلیکیٹ بل آن لائن چیک کر کے موبائل ایپ سے فوری ادا کر سکتے ہیں۔",
     "relatedSlugs": [
-      "/bills/lesco-bill-check-online",
-      "/bills/wapda-complaint-status-tracker-2026",
-      "/bills/pesco-bill-check-online",
-      "/bills/winter-gas-load-shedding-schedule-sngpl-ssgc-2026-27"
+          "/bills/utility-bill-checker-2026",
+          "/bills/net-metering-net-billing-change-2026",
+          "/bills/electricity-bill-installment-guide",
+          "/bills/wapda-complaint-status-tracker-2026"
     ]
   },
   "fesco-bill-check-online": {
       "slug": "fesco-bill-check-online",
       "fullPath": "/bills/fesco-bill-check-online",
       "categoryId": "bills",
-      "titleEn": "FESCO Bill Online Check 2026 – Download Duplicate Bill PDF | Pakistan Info Hub",
+      "titleEn": "FESCO Bill Check Online 2026: Faisalabad, Sargodha & Jhang Duplicate Bill",
       "titleUr": "فیسکو آن لائن بجلی بل چیک 2026 – ڈپلیکیٹ بل ڈاؤن لوڈ",
       "metaDescriptionEn": "Perform FESCO online bill check 2026. Download duplicate electricity bill for Faisalabad, Sargodha, Jhang, Toba Tek Singh & Chiniot using 14-digit reference number.",
       "metaDescriptionUr": "فیصل آباد اور سرگودھا کا فیسکو بجلی بل آن لائن 14 ہندسوں والے ریفرنس نمبر سے دیکھئے اور ڈپلیکیٹ پی ڈی ایف ڈاؤن لوڈ کریں۔",
-      "directAnswerEn": "To perform a FESCO online bill check in 2026, visit the official Power Information Technology Company (PITC) gateway at bill.pitc.com.pk/fescobill or www.fesco.com.pk. Enter your 14-digit reference number (without spaces) or 10-digit consumer ID to instantly view bill amount, due date, meter reading, and download a printable duplicate PDF copy.",
+      "directAnswerEn": "Check your FESCO duplicate electricity bill online at bill.pitc.com.pk/fescobill or fesco.com.pk using your 14-digit Reference Number (without spaces or U/R suffix) or 10-digit Customer ID. Download the official PDF free, pay via 1Link/JazzCash/Easypaisa, and call 118 or 0800-66554 for Faisalabad-region complaints.",
       "directAnswerUr": "فیصل آباد الیکٹرک سپلائی کمپنی (FESCO) کا آن لائن بجلی بل چیک کرنے کے لیے آفیشل پورٹل bill.pitc.com.pk/fescobill یا fesco.com.pk پر جائیں۔ اپنا 14 ہندسوں کا ریفرنس نمبر درج کر کے بل کی رقم، آخری تاریخ اور ڈپلیکیٹ پی ڈی ایف حاصل کریں۔",
-      "lastVerified": "December 17, 2026",
+      "lastVerified": "December 2026",
       "officialSource": {
-          "name": "FESCO Official Web Portal",
-          "url": "https://bill.pitc.com.pk/fescobill"
-      },
+          "name": "FESCO / PITC Official Billing Portal",
+          "url": "http://bill.pitc.com.pk/fescobill/"
+    },
       "author": {
           "name": "Editorial Team",
           "role": "Utility & Power Services Desk"
@@ -1095,66 +1101,59 @@ export const ARTICLES: Record<string, Article> = {
       ],
       "faqs": [
           {
-              "questionEn": "How to check fesco bill online?",
-              "questionUr": "فیسکو کا بل آن لائن کیسے چیک کریں؟",
-              "answerEn": "To check your FESCO bill online, open bill.pitc.com.pk/fescobill or www.fesco.com.pk. Enter your 14-digit reference number from any previous electricity bill. Click Submit to view your current bill amount, due date, units consumed, and download a printable duplicate bill PDF.",
-              "answerUr": "فیسکو کا بل آن لائن چیک کرنے کے لیے bill.pitc.com.pk/fescobill پر جا کر 14 ہندسوں کا ریفرنس نمبر درج کریں اور سبمٹ کا بٹن دبائیں۔"
+                "questionEn": "How can I download my FESCO duplicate bill PDF online?",
+                "questionUr": "فیسکو کا ڈپلیکیٹ بل آن لائن کیسے ڈاؤن لوڈ کریں؟",
+                "answerEn": "Open bill.pitc.com.pk/fescobill or fesco.com.pk, type your 14-digit Reference Number without spaces or the U/R suffix, and click Search. Once the bill appears, click Print or Save as PDF to get a barcode-ready copy accepted at every bank.",
+                "answerUr": "bill.pitc.com.pk/fescobill پر اپنا 14 ہندسوں کا ریفرنس نمبر بغیر اسپیس کے درج کریں اور پی ڈی ایف محفوظ کریں۔"
           },
           {
-              "questionEn": "How to check old fesco bill online?",
-              "questionUr": "فیسکو کا پرانا بل اور 12 ماہ کی ہسٹری آن لائن کیسے چیک کریں؟",
-              "answerEn": "You can check your old FESCO bill and past 12-month payment history directly on the generated duplicate bill PDF. Under the 'Payment History' table on bill.pitc.com.pk/fescobill, FESCO lists the monthly units consumed, billed amounts, and payment status for the preceding 12 billing cycles.",
-              "answerUr": "فیسکو ڈپلیکیٹ بل کے نچلے حصے میں پچھلے 12 مہینوں کی مکمل ہسٹری معہ استعمال شدہ یونٹس اور ادا شدہ رقم درج ہوتی ہے۔"
+                "questionEn": "Which districts are served by FESCO?",
+                "questionUr": "فیسکو کن اضلاع میں بجلی فراہم کرتا ہے؟",
+                "answerEn": "FESCO supplies electricity across eight districts in central Punjab: Faisalabad, Sargodha, Jhang, Chiniot, Toba Tek Singh, Mianwali, Bhakkar, and Khushab. Consumers in neighboring Lahore or Multan divisions fall under LESCO or MEPCO instead.",
+                "answerUr": "فیسکو فیصل آباد، سرگودھا، جھنگ، چنیوٹ، ٹوبہ ٹیک سنگھ، میانوالی، بھکر اور خوشاب میں بجلی فراہم کرتا ہے۔"
           },
           {
-              "questionEn": "Where is the 14-digit reference number located on a FESCO electricity bill?",
-              "questionUr": "فیسکو بجلی کے بل پر 14 ہندسوں کا ریفرنس نمبر کہاں لکھا ہوتا ہے؟",
-              "answerEn": "The 14-digit reference number is printed in a highlighted box on the top-left corner of your paper bill, directly below the consumer name and above the meter reading table (formatted as two digits batch code, five digits sub-division, and seven digits account number, followed by a letter e.g., 05 13123 1234567 U).",
-              "answerUr": "14 ہندسوں کا ریفرنس نمبر بل کے اوپر بائیں جانب صارف کے نام کے نیچے نمایاں باکس میں لکھا ہوتا ہے۔"
+                "questionEn": "What is the FESCO toll-free complaint helpline number?",
+                "questionUr": "فیسکو شکایت ہیلپ لائن نمبر کیا ہے؟",
+                "answerEn": "Call 118 (or SMS 8118) nationwide or dial FESCO Customer Care toll-free at 0800-66554 to report outages, damaged transformers, or billing errors. Keep your 14-digit Reference Number ready so the operator can log your feeder code.",
+                "answerUr": "فیسکو شکایات کے لیے 118 یا ٹول فری نمبر 0800-66554 پر کال کریں۔"
           },
           {
-              "questionEn": "What is the fesco bill check karne ka tarika in Roman Urdu?",
-              "questionUr": "فیسکو بل چیک کرنے کا طریقہ کیا ہے؟",
-              "answerEn": "FESCO bill check karne ka tarika nihayat aasan hai: official website bill.pitc.com.pk/fescobill par jayein, apna 14-digit reference number bina space ke darj karein aur 'Submit' par click karein. Aapka mukammal bijli ka bill screen par aa jayega jise aap PDF me download ya print kar sakte hain.",
-              "answerUr": "فیسکو بل چیک کرنے کا طریقہ: آفیشل ویب سائٹ bill.pitc.com.pk/fescobill پر جائیں، اپنا 14 ہندسوں کا ریفرنس نمبر درج کریں اور سبمٹ پر کلک کریں۔"
+                "questionEn": "What should I do if FESCO printed an average or wrong meter reading?",
+                "questionUr": "اگر فیسکو نے غلط یا اوسط بل بھیج دیا ہو تو کیا کریں؟",
+                "answerEn": "Compare the meter snapshot printed on your FESCO PDF against your physical meter. If it is wrong or marked average, take a clear photo of the meter display and submit a bill-correction request at your area FESCO SDO office before the due date.",
+                "answerUr": "میٹر کی واضح تصویر بنا کر مقررہ تاریخ سے پہلے اپنے متعلقہ فیسکو ایس ڈی او آفس میں بل درستگی کی درخواست دیں۔"
           },
           {
-              "questionEn": "How to pay FESCO online bill via JazzCash or Easypaisa?",
-              "questionUr": "جاز کیش یا ایزی پیسہ سے فیسکو کا بل کیسے ادا کریں؟",
-              "answerEn": "Open your JazzCash or Easypaisa mobile app, tap 'Bill Payment' > 'Electricity' > 'FESCO'. Enter your 14-digit reference number or 1Link Consumer ID. Verify the bill amount and consumer name on the screen, then enter your MPIN to confirm the payment instantly with zero extra surcharge.",
-              "answerUr": "جاز کیش یا ایزی پیسہ ایپ میں بل پیمنٹ > الیکٹرسٹی > فیسکو منتخب کریں، 14 ہندسوں کا ریفرنس نمبر درج کریں اور پن کوڈ لگا کر بل ادا کریں۔"
-          },
-          {
-              "questionEn": "What is the difference between FESCO protected and non-protected consumers?",
-              "questionUr": "فیسکو پروٹیکٹڈ اور نان پروٹیکٹڈ صارفین میں کیا فرق ہے؟",
-              "answerEn": "As of September 2026, a Protected Consumer is a domestic connection that consumed 200 units or less for 6 consecutive months, qualifying for subsidized base tariffs (PKR 7.74 to 10.06/unit). Consuming over 200 units in even a single month converts the connection to Non-Protected status with higher base rates (exceeding PKR 27/unit) plus FPA and QTA surcharges.",
-              "answerUr": "مسلسل 6 ماہ تک 200 یا اس سے کم یونٹ استعمال کرنے والے پروٹیکٹڈ کہلاتے ہیں اور سستا ریٹ پاتے ہیں۔ 200 سے زائد ہونے پر نان پروٹیکٹڈ ٹیرف لاگو ہوتا ہے۔"
+                "questionEn": "How much is the late payment fine on a FESCO bill?",
+                "questionUr": "فیسکو بل تاخیر سے جمع کروانے پر کتنا جرمانہ ہوتا ہے؟",
+                "answerEn": "Paying after the printed due date adds a 10% Late Payment Surcharge (LPS) to the current electricity charges. You can avoid it by paying up to midnight on the due date via JazzCash, Easypaisa, or a 1Link banking app.",
+                "answerUr": "مقررہ تاریخ گزرنے پر بل میں 10 فیصد لیٹ پیمنٹ سرچارج شامل ہو جاتا ہے۔"
           }
-      ],
-      "contentEn": "## How to Check FESCO Bill Online (Step-by-Step)\nChecking your **FESCO (Faisalabad Electric Supply Company)** electricity bill online in 2026 takes less than 30 seconds through the official PITC gateway:\n\n1. **Visit Official Portal**: Open `bill.pitc.com.pk/fescobill` or `www.fesco.com.pk` in any web browser.\n2. **Input 14-Digit Reference Number**: Type the 14-digit numeric sequence (without spaces or dashes) found on the top-left of any previous electricity bill.\n3. **Submit & Generate Duplicate Bill**: Click the **Submit** button to instantly generate your high-resolution duplicate electricity bill with the exact payable amount, due date, meter reading photograph, and applicable fuel price adjustments.\n4. **Download or Print PDF**: Click **Print Bill** or press `Ctrl + P` to save the document as a PDF for bank counter submission or mobile payment record.\n\n---\n\n## How to Check Old FESCO Bill Online & 12-Month Payment History\nConsumers frequently need to check previous billing records for tax filing, property lease verification, or meter audit disputes.\n\n- **12-Month Historical Table**: Every official duplicate bill generated via `bill.pitc.com.pk/fescobill` contains a standardized **12-Month Consumption & Billing Matrix** on the bottom-right corner.\n- **Data Displayed**: The table details units consumed, total billed amount, payment status, and Fuel Price Adjustment (FPA) charged for each of the past 12 billing cycles.\n- **Yearly Comparison**: By comparing units across winter and summer cycles, households can identify abnormal meter surges or uncredited arrears.\n\n---\n\n## FESCO Bill Check Karne Ka Tarika (Roman Urdu Guide)\nFESCO electricity bill online check karne ka tarika bohot aasan hai:\n- Sab se pehle apne purane bijli ke bill ke upar baayein (left) taraf likha **14-digit reference number** check karein.\n- Official PITC portal `bill.pitc.com.pk/fescobill` open karein aur reference number bina kisi space ke box mein enter karein.\n- 'Submit' par click karte hi aapka **fesco duplicate bill** screen par load ho jayega.\n- Is bill ko aap apne mobile mein PDF format mein save kar sakte hain aur JazzCash, Easypaisa ya banking app ke zariye ghar baithe ada kar sakte hain.\n\n---\n\n## FESCO Quick Facts & Coverage Directory (2026)\n\n| Parameter | Official Specification |\n| :--- | :--- |\n| **Full Entity Name** | FESCO (Faisalabad Electric Supply Company) |\n| **Official Web Portal** | `bill.pitc.com.pk/fescobill` & `www.fesco.com.pk` |\n| **Coverage Area (8 Districts)** | Faisalabad, Sargodha, Jhang, Toba Tek Singh, Chiniot, Mianwali, Bhakkar, Khushab |\n| **Active Consumers** | Over 4.9 Million Residential, Commercial & Industrial Accounts |\n| **Primary Account Identifier** | 14-Digit Reference Number (e.g. `05 13123 1234567 U`) |\n| **Customer ID Length** | 10 Numeric Digits |\n| **Central 24/7 Helpline** | Dial **118** or **0800-66554** (SMS: **8118**) |\n| **Online Verification Status** | As of September 2026, verified and fully operational |\n\n---\n\n## How to Pay FESCO Online Bill via Banking Apps & JazzCash\nAfter performing your **fesco online bill check**, pay instantly using any of these digital payment channels:\n\n### 1. Mobile Banking Apps (HBL, Meezan, Alfalah, UBL, MCB)\n- Sign in to your mobile banking application and navigate to **Bill Payments** > **Electricity**.\n- Select **FESCO** as the billing company.\n- Enter your **14-digit Reference Number** or **1Link Consumer Number**.\n- Verify the consumer name and exact billed amount, then tap **Confirm Payment**.\n\n### 2. JazzCash & Easypaisa Mobile Wallets\n- Open the JazzCash or Easypaisa app and select **Pay Bills** > **Electricity** > **FESCO**.\n- Enter your 14-digit reference number.\n- Authorize with your 4-digit MPIN. The transaction generates an instant digital receipt with a NADRA/1Link transaction ID.\n\n---\n\n## FESCO Electricity Bill Calculation & NEPRA Tariff Slabs\nAs of September 2026, domestic electricity bills in the FESCO distribution region are calculated under the following NEPRA-notified slab rates:\n\n- **Protected Slabs (Consistent ≤200 Units for 6 Months)**:\n  - 1 – 100 Units: PKR 7.74 / unit (Govt Subsidized)\n  - 101 – 200 Units: PKR 10.06 / unit (Govt Subsidized)\n- **Non-Protected Slabs**:\n  - 1 – 100 Units: PKR 16.48 / unit\n  - 101 – 200 Units: PKR 22.95 / unit\n  - 201 – 300 Units: PKR 27.14 / unit (+ PKR 200 Fixed Charge)\n  - 301 – 700 Units: PKR 35.50 – 41.50 / unit (+ PKR 400–800 Fixed Charge)\n  - Above 700 Units: PKR 48.84 / unit (+ PKR 1,000 Fixed Charge)\n- **Additional Statutory Taxes**: Standard 18% General Sales Tax (GST), Fuel Price Adjustment (FPA), Quarterly Tariff Adjustment (QTA), and PTV Fee (PKR 35).\n\n> **Official Portal Note & Look-Alike Warning:** PakistanInfoHub does **not** fetch, scrape, or store live utility bills on our own servers—we guide you directly to the verified official portal. Beware of look-alike websites mimicking DISCO or Sui Gas domains that inject pop-up ads or collect reference numbers; always confirm the URL ends in `.gov.pk`, `pitc.com.pk`, or `sngpl.com.pk`.",
+    ],
+      "contentEn": "## How to Check and Print Your FESCO Bill Online\n\n1. Find the **14-digit Reference Number** in the top-left header of any older FESCO slip (or use your **10-digit Customer ID**).\n\n2. Visit **http://bill.pitc.com.pk/fescobill/** or **https://www.fesco.com.pk/**. Enter the 14 digits cleanly without spaces, dashes, or the final **U/R** character.\n\n3. Click **Search** to open your current bill with meter reading photo, FPA/QTA surcharges, and payable amount before and after the due date.\n\n4. Save or print the PDF—its barcode is valid at all banks, NADRA e-Sahulat outlets, and post offices.\n\n### Districts Covered by FESCO\n\nFaisalabad Electric Supply Company (FESCO) covers eight central Punjab districts: **Faisalabad, Sargodha, Jhang, Chiniot, Toba Tek Singh, Mianwali, Bhakkar, and Khushab**.\n\n### FESCO Industrial, Tube-Well & Domestic Billing Notes\n\n- **Protected vs Non-Protected Domestic Slabs:** Staying at or below 200 units consistently over six months keeps domestic meters in lower protected brackets; crossing 201 units even once shifts the slab rate upward.\n\n- **Agricultural & Power-Loom Meters:** Tube-well and textile power-loom consumers in Faisalabad, Jhang, and Toba Tek Singh should check fixed charges and off-peak/peak split readings on the online copy every month.\n\n- **Helplines:** Call **118**, text **8118**, or dial FESCO's toll-free customer care **0800-66554** for feeder faults and voltage complaints.\n\n### Common FESCO Errors & Real Fixes\n\n- **Portal Timeout During Billing Rush:** Between the 18th and 25th of the month, PITC servers slow down around midday. Try opening `bill.pitc.com.pk/fescobill` early morning or verify your reference digits on our [Utility Bill Portal Helper](/bills/utility-bill-checker-2026).\n\n- **Estimated (\"Average\") Billing:** If your meter was locked or unreadable, FESCO prints an estimated reading. Take a clear photo of the current kWh reading and submit it at the local FESCO SDO office for an adjustment.\n\n- **Missed Due Date Penalty:** Paying even a day late adds a 10% Late Payment Surcharge (LPS). Use RAAST or banking apps on the due date before evening cutoffs.\n\n- **Scam Warning:** Never pay anyone claiming to \"reduce FESCO units\" or sharing personal wallet numbers on WhatsApp. Official payments go strictly through `1Link` bank apps or counters.\n\n### Useful Related Guides\n\n- Faisalabad residents can also check city water charges in our [Faisalabad WASA Bill Guide](/bills/faisalabad-water-bill-guide-2026).\n\n- Need split payments on a high bill? Read [How to Apply for WAPDA Bill Installments](/bills/electricity-bill-installment-guide).\n\n- Track unresolved meter complaints via the [WAPDA Complaint Status Tracker](/bills/wapda-complaint-status-tracker-2026).",
       "contentUr": "## فیصل آباد الیکٹرک سپلائی کمپنی (FESCO) گائیڈ 2026\nفیسکو فیصل آباد، سرگودھا، جھنگ، ٹوبہ ٹیک سنگھ، چنیوٹ، میانوالی، بھکر اور خوشاب میں بجلی فراہم کرتی ہے۔",
       "relatedSlugs": [
-          "/bills/lesco-bill-check-online",
-          "/bills/gepco-bill-check-online",
-          "/bills/sui-gas-bill-check-online",
-          "/bills/winter-gas-load-shedding-schedule-sngpl-ssgc-2026-27",
-          "/bills/electricity-bill-installment-guide"
-      ]
+          "/bills/utility-bill-checker-2026",
+          "/bills/faisalabad-water-bill-guide-2026",
+          "/bills/electricity-bill-installment-guide",
+          "/bills/wapda-complaint-status-tracker-2026"
+    ]
   },
   "mepco-bill-check-online": {
     "slug": "mepco-bill-check-online",
     "fullPath": "/bills/mepco-bill-check-online",
     "categoryId": "bills",
-    "titleEn": "MEPCO Bill Online Check 2026 – South Punjab Tariff Slabs, FPA & Duplicate Bill PDF | Pakistan Info Hub",
+    "titleEn": "MEPCO Bill Check Online 2026: South Punjab Duplicate Bill & Helpline",
     "titleUr": "میپکو آن لائن بجلی بل چیک 2026 – ملتان و جنوبی پنجاب ٹیرف سلیب، FPA اور ڈپلیکیٹ بل",
     "metaDescriptionEn": "MEPCO electricity bill guide 2026 for Multan & South Punjab: Understand protected vs non-protected tariff slabs, FPA/QTA taxes, tube-well agricultural billing, and download duplicate bill PDF.",
     "metaDescriptionUr": "میپکو آن لائن بجلی بل چیک 2026۔ ملتان، بہاولپور، ڈی جی خان اور رحیم یار خان کا ڈپلیکیٹ بل، فیول ایڈجسٹمنٹ (FPA) اور نیپرا سلیب ریٹس۔",
-    "directAnswerEn": "To perform a MEPCO bill online check in 2026, navigate to the official PITC portal at http://bill.pitc.com.pk/mepcobill/. Enter your 14-digit Reference Number without spaces to check your current bill amount, units consumed, and download a duplicate copy for all South Punjab districts including Multan, Bahawalpur, D.G. Khan, and Sahiwal.",
+    "directAnswerEn": "Check your MEPCO duplicate electricity bill online at bill.pitc.com.pk/mepcobill or mepco.com.pk by entering your 14-digit Reference Number (without spaces or U/R). Covers all 13 South Punjab districts including Multan, Bahawalpur, and D.G. Khan. Pay via 1Link/JazzCash/Easypaisa and call 118 or 0800-63726 for help.",
     "directAnswerUr": "میپکو آن لائن بل 2026 چیک کرنے کے لیے PITC پورٹل bill.pitc.com.pk/mepcobill پر جائیں اور 14 ہندسوں کا ریفرنس نمبر درج کریں۔ ملتان، بہاولپور، رحیم یار خان اور ڈی جی خان کے صارفین اپنا بل فوری دیکھ اور پرنٹ کر سکتے ہیں۔",
     "lastVerified": "December 2026",
     "officialSource": {
-      "name": "MEPCO Official Bill Gateway",
-      "url": "https://bill.pitb.gov.pk/"
+          "name": "MEPCO / PITC Official Billing Portal",
+          "url": "http://bill.pitc.com.pk/mepcobill/"
     },
     "author": {
       "name": "Editorial Team",
@@ -1218,40 +1217,44 @@ export const ARTICLES: Record<string, Article> = {
       }
     ],
     "faqs": [
-      {
-        "questionEn": "How to check MEPCO bill online for South Punjab districts?",
-        "questionUr": "جنوبی پنجاب کے اضلاع کے لیے میپکو بجلی کا بل آن لائن کیسے چیک کریں؟",
-        "answerEn": "To check your MEPCO bill across South Punjab (Multan, Bahawalpur, D.G. Khan, Rahim Yar Khan, Sahiwal, Muzaffargarh, Vehari), enter your 14-digit numeric reference number on the official PITC MEPCO portal. The system generates an exact duplicate bill with consumer barcode for payment via JazzCash, Easypaisa, or 1Link banking apps.",
-        "answerUr": "میپکو بل چیک کرنے کے لیے اپنے 14 ہندسوں والے ریفرنس نمبر کو آفیشل پورٹل پر درج کریں۔ سسٹم بارکوڈ کے ساتھ مکمل ڈپلیکیٹ بل فراہم کرتا ہے جسے جاز کیش، ایزی پیسہ یا بینکنگ ایپ کے ذریعے ادا کیا جا سکتا ہے۔"
-      },
-      {
-        "questionEn": "What is the MEPCO jurisdiction area?",
-        "questionUr": "میپکو کا دائرہ اختیار کون سے اضلاع پر ہے؟",
-        "answerEn": "MEPCO is the largest DISCO in Pakistan by geographic area, covering 13 districts in South Punjab: Multan, Khanewal, Sahiwal, Pakpattan, Vehari, Lodhran, Bahawalpur, Bahawalnagar, Rahim Yar Khan, D.G. Khan, Muzaffargarh, Layyah, and Rajanpur.",
-        "answerUr": "میپکو جنوبی پنجاب کے 13 اضلاع بشمول ملتان، ساہیوال، بہاولپور، رحیم یار خان اور ڈی جی خان پر محیط سب سے بڑی تقسیم کار کمپنی ہے۔"
-      },
-      {
-        "questionEn": "What is Fuel Price Adjustment (FPA) on MEPCO electricity bills?",
-        "questionUr": "میپکو بجلی کے بل پر فیول پرائس ایڈجسٹمنٹ (FPA) کیوں لگایا جاتا ہے؟",
-        "answerEn": "FPA is a variable monthly surcharge determined by NEPRA that reflects the difference in actual fuel costs incurred to generate electricity versus the estimated reference tariff. During heavy summer peak demand, high RLNG and thermal generation in South Punjab can increase FPA charges on non-protected consumers.",
-        "answerUr": "ایف پی اے نیپرا کا منظور شدہ ماہانہ چارج ہے جو بجلی پیدا کرنے والے ایندھن کی قیمتوں میں اتار چڑھاؤ کے فرق کو پورا کرنے کے لیے لگایا جاتا ہے۔"
-      },
-      {
-        "questionEn": "How do agricultural consumers get tube-well electricity subsidies in MEPCO?",
-        "questionUr": "میپکو میں زرعی صارفین ٹیوب ویل بجلی سبسڈی کیسے حاصل کرتے ہیں؟",
-        "answerEn": "Farmers registered under the Punjab Agricultural Department can avail subsidized flat-rate tariffs on D-1 and D-2 tube-well connections. Applications for tube-well solar hybrid connections can also be submitted at MEPCO divisional revenue offices.",
-        "answerUr": "محکمہ زراعت سے رجسٹرڈ کاشتکار میپکو ریونیو آفس سے ٹیوب ویل ڈی ٹیرف سبسڈی اور سولر ہائبرڈ اسکیم کے لیے رجوع کر سکتے ہیں۔"
-      }
+          {
+                "questionEn": "How do I download a duplicate MEPCO electricity bill online?",
+                "questionUr": "میپکو کا ڈپلیکیٹ بل آن لائن کیسے ڈاؤن لوڈ کریں؟",
+                "answerEn": "Go to bill.pitc.com.pk/mepcobill, enter your 14-digit Reference Number without spaces or trailing letters, and click Search. You can print or save the full PDF with its bank barcode immediately.",
+                "answerUr": "bill.pitc.com.pk/mepcobill پر 14 ہندسوں کا ریفرنس نمبر درج کر کے ڈپلیکیٹ بل پی ڈی ایف ڈاؤن لوڈ کریں۔"
+          },
+          {
+                "questionEn": "Which districts fall under MEPCO jurisdiction?",
+                "questionUr": "میپکو کن اضلاع میں بجلی فراہم کرتا ہے؟",
+                "answerEn": "MEPCO serves 13 districts of South Punjab: Multan, Bahawalpur, Bahawalnagar, D.G. Khan, Muzaffargarh, Rahim Yar Khan, Sahiwal, Vehari, Khanewal, Layyah, Lodhran, Pakpattan, and Rajanpur.",
+                "answerUr": "میپکو جنوبی پنجاب کے 13 اضلاع بشمول ملتان، بہاولپور، ڈی جی خان، رحیم یار خان، ساہیوال اور وہاڑی میں بجلی فراہم کرتا ہے۔"
+          },
+          {
+                "questionEn": "What is the MEPCO customer care and outage helpline?",
+                "questionUr": "میپکو ہیلپ لائن اور شکایت نمبر کیا ہے؟",
+                "answerEn": "Call 118 (toll-free 24/7), send an SMS to 8118, or call MEPCO Customer Care at 0800-63726 for power failures, transformer faults, or meter-reading complaints across South Punjab.",
+                "answerUr": "میپکو شکایات کے لیے 118، ایس ایم ایس 8118 یا ٹول فری نمبر 0800-63726 پر رابطہ کریں۔"
+          },
+          {
+                "questionEn": "How can I pay a MEPCO bill if the paper copy arrived late?",
+                "questionUr": "اگر میپکو کا کاغذی بل تاخیر سے ملے تو ادائیگی کیسے کریں؟",
+                "answerEn": "Download your duplicate bill online around the 22nd of the month using your 14-digit Reference Number, then pay instantly via JazzCash, Easypaisa, RAAST, or any Pakistani banking app before the due date to avoid the 10% late surcharge.",
+                "answerUr": "آن لائن پورٹل سے ریفرنس نمبر کے ذریعے بل چیک کر کے جاز کیش، ایزی پیسہ یا بینک ایپ سے بروقت ادائیگی کریں۔"
+          },
+          {
+                "questionEn": "Can I get installments on a high MEPCO electricity bill?",
+                "questionUr": "کیا زیادہ میپکو بل پر اقساط بنوائی جا سکتی ہیں؟",
+                "answerEn": "Yes. Visit your local MEPCO SDO office (or XEN office for larger commercial bills) before the due date with your original bill and CNIC copy to request an approved installment stamp.",
+                "answerUr": "جی ہاں، مقررہ تاریخ سے پہلے اپنے متعلقہ میپکو ایس ڈی او آفس جا کر اقساط کی منظوری کروائیں۔"
+          }
     ],
-    "contentEn": "## How to Check Your MEPCO (Multan Electric Power Company) Duplicate Bill Online\n\nMEPCO covers 13 districts across South Punjab and is Pakistan's largest distribution company by geographical area. Agricultural tube-well and residential consumers in Multan and Bahawalpur divisions frequently face high summer peak-hour charges on Time-of-Use (TOU) meters. Before paying, verify the meter reading snapshot printed on the bill against your physical meter and confirm the due date so you avoid the 10% Late Payment Surcharge (LPS).\n\n### Step-by-Step Guide to Downloading Your Bill\n\n1. Locate your **14-digit Reference Number** located in the upper-left corner of your MEPCO bill (14 digits, excluding any trailing U or R character).\n\n2. Open the official portal at **http://bill.pitc.com.pk/mepcobill/** (or access it safely via our [Utility Bill Portal Helper](/bills/utility-bill-checker-2026)).\n\n3. Enter the digits without spaces, dashes, or trailing letters, and click **Search / View Bill**.\n\n4. Download or print the duplicate PDF—it carries the same barcode as the paper bill and is accepted at all bank branches, NADRA e-Sahulat kiosks, and post offices.\n\n### Covered Districts & Service Area\n\nMEPCO (Multan Electric Power Company) serves consumers in **Multan, Bahawalpur, Bahawalnagar, Dera Ghazi Khan, Muzaffargarh, Rahim Yar Khan, Sahiwal, Vehari, Khanewal, Layyah, Lodhran, Pakpattan, and Rajanpur**.\n\n### Official Payment Channels & Helpline\n\n- **Digital Wallets & Banking:** Pay directly via JazzCash, Easypaisa, SadaPay, NayaPay, RAAST, or any Pakistani commercial bank app (HBL, Meezan, UBL, Alfalah, MCB) under Bill Payments.\n\n- **Helpline & Complaints:** Call **118 (or SMS 8118) and MEPCO Customer Care 0800-63726** for power/gas outages, wrong meter readings, or billing adjustments. For meter-reading errors, keep a timestamped photo of your physical meter ready.\n\n### Scam & Look-Alike Website Warning\n\nMany unofficial blogs mimic utility portals or display misleading \"Pay Now\" buttons. Only trust **http://bill.pitc.com.pk/mepcobill/**, **https://www.mepco.com.pk/**, or verified banking apps. Never transfer bill amounts to any personal Easypaisa/JazzCash mobile number.",
+    "contentEn": "## How to Check Your MEPCO Bill Online in South Punjab\n\n1. Locate the **14-digit Reference Number** in the top-left corner of any previous MEPCO bill.\n\n2. Open **http://bill.pitc.com.pk/mepcobill/** (or **https://www.mepco.com.pk/**). Type all 14 digits continuously—skip spaces and any trailing **U** or **R**.\n\n3. Click **Search** to inspect your units consumed, meter reading photo, FPA/QTA adjustments, and due date.\n\n4. Download or print the PDF for payment at banks, NADRA e-Sahulat, or pay digitally via JazzCash, Easypaisa, or RAAST.\n\n### 13 Districts Covered by MEPCO\n\nMultan Electric Power Company (MEPCO) is Pakistan's largest DISCO by area, serving **Multan, Bahawalpur, Bahawalnagar, Dera Ghazi Khan, Muzaffargarh, Rahim Yar Khan, Sahiwal, Vehari, Khanewal, Layyah, Lodhran, Pakpattan, and Rajanpur**.\n\n### South Punjab Billing Quirks & Helplines\n\n- **High Summer Peak Bills:** Extreme heat in Multan, Bahawalpur, and R.Y. Khan drives heavy AC usage during evening TOU peak hours (7:00 PM–11:00 PM in summer; 6:00 PM–10:00 PM in winter). Monitoring units mid-month helps keep domestic meters inside lower tariff slabs.\n\n- **Rural Paper Bill Delays:** Because MEPCO covers wide rural tehsils, paper slips often arrive only 2–3 days before the due date. Checking `bill.pitc.com.pk/mepcobill` around the 22nd prevents missing the deadline.\n\n- **Official Helplines:** Dial **118**, text **8118**, or call MEPCO Customer Care toll-free at **0800-63726**.\n\n### Common MEPCO Errors & Real Fixes\n\n- **\"Invalid Reference Number\":** Make sure you entered 14 digits only—no spaces and no `U` or `R` suffix. Validate the format on our [Utility Bill Portal Helper](/bills/utility-bill-checker-2026).\n\n- **Disputed Meter Snapshot:** If the photo on your online PDF is blurry or shows the wrong digits, take a clear photo of your meter and apply for bill correction at the local MEPCO SDO office before the due date.\n\n- **Overbilling or Split Payment Need:** Request a 2-to-3 installment plan from your MEPCO SDO/XEN office prior to the due date using our [Electricity Bill Installment Guide](/bills/electricity-bill-installment-guide).\n\n- **Scam Warning:** Ignore SMS or WhatsApp messages offering \"MEPCO bill discounts\" or asking for JazzCash transfers to personal numbers. Always pay through official banking apps.\n\n### Useful Related Guides\n\n- Sahiwal residents can check local water charges in our [WASA Sahiwal Bill Check Guide](/bills/wasa-sahiwal-bill-check-online).\n\n- Log and track unresolved MEPCO complaints via the [WAPDA Complaint Status Tracker](/bills/wapda-complaint-status-tracker-2026).",
     "contentUr": "میپکو جنوبی پنجاب کے 13 اضلاع (ملتان، بہاولپور، ڈی جی خان، رحیم یار خان، ساہیوال، وہاڑی، خانیوال اور مظفرگڑھ) میں بجلی فراہم کرتا ہے۔ بل کی ادائیگی سے پہلے میٹر ریڈنگ کی تصویر اور آخری تاریخ لازمی چیک کریں۔\n\nآفیشل پورٹل: http://bill.pitc.com.pk/mepcobill/\nہیلپ لائن: 118 (or SMS 8118) and MEPCO Customer Care 0800-63726\n\nجعلی ویب سائٹس اور ذاتی موبائل نمبرز پر رقم بھیجنے سے گریز کریں۔ بل کی ادائیگی صرف بینک ایپ، جاز کیش، ایزی پیسہ کے بل پیمنٹ سیکشن یا بینک کاؤنٹر سے کریں۔",
     "relatedSlugs": [
-      "/bills/lesco-bill-check-online",
-      "/bills/wapda-complaint-status-tracker-2026",
-      "/bills/fesco-bill-check-online",
-      "/bills/winter-gas-load-shedding-schedule-sngpl-ssgc-2026-27",
-      "/bills/electricity-bill-installment-guide",
-      "/bills/wasa-sahiwal-bill-check-online"
+          "/bills/utility-bill-checker-2026",
+          "/bills/electricity-bill-installment-guide",
+          "/bills/wapda-complaint-status-tracker-2026",
+          "/bills/wasa-sahiwal-bill-check-online"
     ]
   },
   "ssgc-duplicate-bill-check": {
@@ -4724,13 +4727,13 @@ export const ARTICLES: Record<string, Article> = {
       "titleUr": "لیسکو آن لائن بل چیک 2026: ڈپلیکیٹ بجلی بل پی ڈی ایف ڈاؤن لوڈ کریں",
       "metaDescriptionEn": "Check and print your LESCO duplicate electricity bill online at bill.pitc.com.pk/lescobill. 14-digit Reference No guide, 118 helpline, SMS 8118 & JazzCash.",
       "metaDescriptionUr": "لاہور، قصور، اوکاڑہ اور شیخوپورہ کا لیسکو بجلی کا بل آن لائن 14 ہندسوں والے ریفرنس نمبر یا کسٹمر آئی ڈی سے دیکھئے اور ڈاؤن لوڈ کریں۔",
-      "directAnswerEn": "To check your LESCO duplicate electricity bill online, open bill.pitc.com.pk/lescobill and enter your 14-digit Reference Number from the top-left of any old LESCO bill (digits only, without U or R). Pay via JazzCash, Easypaisa, or RAAST, and call 118 or text 8118 for outages.",
+      "directAnswerEn": "Check your LESCO duplicate electricity bill online at bill.pitc.com.pk/lescobill or lesco.gov.pk by entering your 14-digit Reference Number (or 7-digit Customer ID) without spaces or U/R suffixes. Download the barcode PDF free, pay via JazzCash, Easypaisa, or RAAST, and call 118 or text 8118 for Lahore-region outages.",
       "directAnswerUr": "لیسکو (LESCO) بجلی کا بل آن لائن چیک اور ڈاؤن لوڈ کرنے کے لیے bill.pitc.com.pk/lescobill پر جائیں۔ اپنے پرانے بل سے 14 ہندسوں کا ریفرنس نمبر یا 10 ہندسوں کی کسٹمر آئی ڈی درج کریں۔ بل کی رقم، آخری تاریخ اور یونٹس چیک کر کے پرنٹ شدہ ڈپلیکیٹ بل ڈاؤن لوڈ کریں۔",
       "lastVerified": "December 2026",
       "officialSource": {
-          "name": "PITC LESCO Web Bill Portal",
-          "url": "https://bill.pitc.com.pk/lescobill"
-      },
+          "name": "LESCO / PITC Official Billing Portal",
+          "url": "http://bill.pitc.com.pk/lescobill/"
+    },
       "author": {
           "name": "Editorial Team",
           "role": "Utility & Power Services Desk"
@@ -4783,46 +4786,44 @@ export const ARTICLES: Record<string, Article> = {
       ],
       "faqs": [
           {
-              "questionEn": "Which districts fall under LESCO jurisdiction?",
-              "questionUr": "لیسکو (LESCO) کن اضلاع کو بجلی فراہم کرتا ہے؟",
-              "answerEn": "Lahore Electric Supply Company (LESCO) serves five districts: Lahore, Kasur, Okara, Sheikhupura, and Nankana Sahib.",
-              "answerUr": "لیسکو لاہور، قصور، اوکاڑہ، شیخوپورہ اور ننکانہ صاحب کے اضلاع کو بجلی فراہم کرتا ہے۔"
+                "questionEn": "How do I check my LESCO bill online without a reference number?",
+                "questionUr": "ریفرنس نمبر کے بغیر لیسکو بل آن لائن کیسے چیک کریں؟",
+                "answerEn": "Use your 7-digit LESCO Customer ID on lesco.gov.pk or bill.pitc.com.pk/lescobill instead of the 14-digit Reference Number. If you have neither number, call the LESCO helpline at 118 or visit your local Sub-Divisional Officer (SDO) office with your CNIC and meter number.",
+                "answerUr": "آپ 14 ہندسوں کے ریفرنس نمبر کے بجائے 7 ہندسوں کا کسٹمر آئی ڈی استعمال کر سکتے ہیں یا 118 پر کال کر کے اپنا نمبر معلوم کر سکتے ہیں۔"
           },
           {
-              "questionEn": "Where do I find the 14-digit Reference Number on a LESCO bill?",
-              "questionUr": "لیسکو بل پر 14 ہندسوں کا ریفرنس نمبر کہاں ہوتا ہے؟",
-              "answerEn": "It is printed in the top-left box right beside your 10-digit Consumer ID. Leave out any trailing U or R letter when entering it on bill.pitc.com.pk/lescobill.",
-              "answerUr": "یہ بل کے اوپری بائیں کونے میں کنزیومر آئی ڈی کے ساتھ لکھا ہوتا ہے؛ آخری حرف (U یا R) نہ لکھیں۔"
+                "questionEn": "Why does the LESCO portal say \"Reference Number Not Found\"?",
+                "questionUr": "لیسکو پورٹل پر ریفرنس نمبر ناٹ فاؤنڈ کا ایرر کیوں آتا ہے؟",
+                "answerEn": "The PITC portal rejects entries that include spaces, dashes, or the trailing U (Urban) or R (Rural) letter printed on paper bills. Enter only the 14 numeric digits in the Reference Number box, or switch to the 7-digit Customer ID option.",
+                "answerUr": "ریفرنس نمبر کے آخر میں لکھا U یا R یا اسپیس درج کرنے سے ایرر آتا ہے؛ صرف 14 ہندسے بغیر اسپیس کے لکھیں۔"
           },
           {
-              "questionEn": "How do I use LESCO SMS service 8118?",
-              "questionUr": "لیسکو کی 8118 SMS سروس کیسے استعمال کریں؟",
-              "answerEn": "You can call 118 or send outage/billing SMS alerts via 8118 (or log complaints online at ccms.pitc.com.pk with your 14-digit Reference Number).",
-              "answerUr": "بجلی کی شکایت کے لیے 118 پر کال کریں یا 8118 پر SMS اور ccms.pitc.com.pk استعمال کریں۔"
+                "questionEn": "What are LESCO peak hours for three-phase meters in Lahore?",
+                "questionUr": "لاہور میں تھری فیز میٹر کے لیسکو پیک آورز کیا ہیں؟",
+                "answerEn": "LESCO TOU peak hours run from 6:00 PM to 10:00 PM during winter (December–February), 7:00 PM to 11:00 PM in peak summer (June–August), and shift seasonally in spring and autumn. Running heavy ACs or motors outside these four hours lowers your monthly bill.",
+                "answerUr": "سردیوں میں شام 6 سے رات 10 بجے اور گرمیوں میں شام 7 سے رات 11 بجے تک پیک آورز ہوتے ہیں۔"
           },
           {
-              "questionEn": "Can I pay my LESCO bill in installments if the summer bill is too high?",
-              "questionUr": "اگر لیسکو کا بل زیادہ آ جائے تو کیا قسطیں ہو سکتی ہیں؟",
-              "answerEn": "Yes. Visit your local LESCO Sub-Divisional Officer (SDO) or Revenue Office before the due date with your original bill and CNIC to request official installment splitting.",
-              "answerUr": "جی ہاں، مقررہ تاریخ سے پہلے اپنے متعلقہ لیسکو SDO آفس میں اصل بل اور شناختی کارڈ لے جا کر اقساط کی درخواست دی جا سکتی ہے۔"
+                "questionEn": "What is the LESCO emergency and billing complaint number?",
+                "questionUr": "لیسکو ہیلپ لائن اور شکایت نمبر کیا ہے؟",
+                "answerEn": "Dial 118 (toll-free 24/7) from any phone or send an SMS to 8118 for power outages, feeder tripping, or meter faults in Lahore, Kasur, Okara, Sheikhupura, and Nankana Sahib. For billing errors, visit your area SDO office with a photo of your meter reading.",
+                "answerUr": "بجلی کی خرابی یا بل کی شکایت کے لیے 118 پر کال کریں یا 8118 پر ایس ایم ایس بھیجیں۔"
           },
           {
-              "questionEn": "What is the late payment surcharge on LESCO bills?",
-              "questionUr": "مقررہ تاریخ گزرنے پر لیسکو بل پر کتنا جرمانہ لگتا ہے؟",
-              "answerEn": "Missing the due date adds an automatic ~10% Late Payment Surcharge on current energy charges, visible in the Payable After Due Date box.",
-              "answerUr": "مقررہ تاریخ کے بعد ادائیگی پر موجودہ بل پر تقریباً 10 فیصد لیٹ پیمنٹ سرچارج لگتا ہے۔"
+                "questionEn": "Can I pay my LESCO duplicate PDF bill via JazzCash or Easypaisa?",
+                "questionUr": "کیا میں لیسکو کا ڈپلیکیٹ بل جاز کیش یا ایزی پیسہ سے ادا کر سکتا ہوں؟",
+                "answerEn": "Yes. Open JazzCash, Easypaisa, or any Pakistani bank app, go to Electricity Bills, select LESCO, and enter your 14-digit Reference Number. Verify the consumer name and amount on screen before confirming, and save the digital receipt until next month.",
+                "answerUr": "جی ہاں، جاز کیش، ایزی پیسہ یا بینک ایپ میں LESCO منتخب کر کے 14 ہندسوں کا ریفرنس نمبر درج کر کے بل ادا کریں۔"
           }
-      ],
-      "contentEn": "## How to Check Your LESCO (Lahore Electric Supply Company) Duplicate Bill Online\n\nLESCO consumers in Lahore, Kasur, Okara, Sheikhupura, and Nankana Sahib can download a barcode-ready duplicate bill PDF directly from the PITC LESCO portal. If your meter is a three-phase TOU meter, check both Peak (6:00 PM – 10:00 PM in winter / 7:00 PM – 11:00 PM in summer) and Off-Peak readings. LESCO also supports installment requests at the relevant Sub-Divisional Officer (SDO) office before the due date if a bill is unusually high.\n\n### Step-by-Step Guide to Downloading Your Bill\n\n1. Locate your **14-digit Reference Number (or 7-digit Customer ID)** printed in the top-left header box of any previous LESCO electricity bill (omit spaces and the U/R suffix).\n\n2. Open the official portal at **http://bill.pitc.com.pk/lescobill/** (or access it safely via our [Utility Bill Portal Helper](/bills/utility-bill-checker-2026)).\n\n3. Enter the digits without spaces, dashes, or trailing letters, and click **Search / View Bill**.\n\n4. Download or print the duplicate PDF—it carries the same barcode as the paper bill and is accepted at all bank branches, NADRA e-Sahulat kiosks, and post offices.\n\n### Covered Districts & Service Area\n\nLESCO (Lahore Electric Supply Company) serves consumers in **Lahore, Kasur, Okara, Sheikhupura, and Nankana Sahib**.\n\n### Official Payment Channels & Helpline\n\n- **Digital Wallets & Banking:** Pay directly via JazzCash, Easypaisa, SadaPay, NayaPay, RAAST, or any Pakistani commercial bank app (HBL, Meezan, UBL, Alfalah, MCB) under Bill Payments.\n\n- **Helpline & Complaints:** Call **118 (toll-free 24/7) or SMS 8118** for power/gas outages, wrong meter readings, or billing adjustments. For meter-reading errors, keep a timestamped photo of your physical meter ready.\n\n### Scam & Look-Alike Website Warning\n\nMany unofficial blogs mimic utility portals or display misleading \"Pay Now\" buttons. Only trust **http://bill.pitc.com.pk/lescobill/**, **http://www.lesco.gov.pk/**, or verified banking apps. Never transfer bill amounts to any personal Easypaisa/JazzCash mobile number.",
+    ],
+      "contentEn": "## How to Download Your LESCO Duplicate Bill Online\n\n1. Pick up any previous LESCO paper bill and copy the **14-digit Reference Number** from the top-left box (or the **7-digit Customer ID** printed right beside it).\n\n2. Open **http://bill.pitc.com.pk/lescobill/** (or **http://www.lesco.gov.pk/** -> Customer Bill). Type the 14 digits continuously with no spaces, dashes, or trailing **U** (Urban) or **R** (Rural) letters.\n\n3. Click **Search** to open the current month bill showing units consumed, Fuel Price Adjustment (FPA), Quarterly Tariff Adjustment (QTA), and the exact due date.\n\n4. Print or save the PDF directly. The online copy carries the same bank barcode as the paper slip and works at all commercial bank branches, NADRA e-Sahulat kiosks, and Pakistan Post counters.\n\n### Districts Covered by LESCO\n\nLahore Electric Supply Company (LESCO) supplies domestic, commercial, and industrial connections across five Punjab districts: **Lahore, Kasur, Okara, Sheikhupura, and Nankana Sahib**.\n\n### LESCO Billing Quirks, Peak Hours & Payments\n\n- **Three-Phase TOU Peak Hours:** If your home or shop uses a Time-of-Use (TOU) meter, LESCO charges higher peak rates from **6:00 PM to 10:00 PM** (Dec–Feb) and **7:00 PM to 11:00 PM** (June–Aug).\n\n- **Digital Payments:** Pay before 11:59 PM on the due date using JazzCash, Easypaisa, SadaPay, NayaPay, RAAST, or any 1Link bank app under **LESCO**.\n\n- **Installment Requests:** If you need split payments on a heavy bill, apply at your local LESCO Sub-Divisional Officer (SDO) office *before* the due date—see our [Electricity Bill Installment Guide](/bills/electricity-bill-installment-guide).\n\n### Common LESCO Portal Errors & Real Fixes\n\n- **\"Record Not Found\" Error:** Nine times out of ten, this happens because someone typed the trailing `U` or `R` after the 14 digits or confused the 7-digit Customer ID field with the 14-digit Reference Number field. Re-enter digits only in the matching box.\n\n- **10% Late Payment Surcharge (LPS):** Missing the due date even by one day triggers a 10% surcharge on the current bill amount. Download the online PDF by the 20th of the month if your paper bill has not arrived.\n\n- **Wrong Meter Reading on Bill:** Check the printed meter-snap photo on your PDF. If the digits do not match your physical meter, take a clear timestamped photo and file a correction request at the SDO office or call **118** (or SMS **8118**).\n\n- **Scam & Look-Alike Warning:** Fake sites copy LESCO layouts with misleading \"Pay Now\" links. Only trust `lesco.gov.pk`, `bill.pitc.com.pk`, or your verified bank app—never send money to personal mobile numbers.\n\n### Useful Related Guides\n\n- Validate your 14-digit number first on our [Utility Bill Portal Helper](/bills/utility-bill-checker-2026).\n\n- Track billing or transformer faults with the [WAPDA Complaint Status Tracker](/bills/wapda-complaint-status-tracker-2026).\n\n- Exporting rooftop solar units? Check [NEPRA Net Metering to Net Billing Rules](/bills/net-metering-net-billing-change-2026).",
       "contentUr": "لیسکو لاہور، قصور، اوکاڑہ، شیخوپورہ اور ننکانہ صاحب کے صارفین کو بجلی فراہم کرتا ہے۔ ڈپلیکیٹ بل ڈاؤن لوڈ کرنے کے لیے 14 ہندسوں کا ریفرنس نمبر یا 7 ہندسوں کا کسٹمر آئی ڈی درج کریں۔\n\nآفیشل پورٹل: http://bill.pitc.com.pk/lescobill/\nہیلپ لائن: 118 (toll-free 24/7) or SMS 8118\n\nجعلی ویب سائٹس اور ذاتی موبائل نمبرز پر رقم بھیجنے سے گریز کریں۔ بل کی ادائیگی صرف بینک ایپ، جاز کیش، ایزی پیسہ کے بل پیمنٹ سیکشن یا بینک کاؤنٹر سے کریں۔",
       "relatedSlugs": [
-          "/bills/fesco-bill-check-online",
-          "/bills/gepco-bill-check-online",
-          "/bills/sui-gas-bill-check-online",
           "/bills/utility-bill-checker-2026",
-          "/bills/utility-bill-checker-2026",
-          "/bills/utility-bill-checker-2026"
-      ]
+          "/bills/electricity-bill-installment-guide",
+          "/bills/wapda-complaint-status-tracker-2026",
+          "/bills/net-metering-net-billing-change-2026"
+    ]
   },
   "k-electric-duplicate-bill": {
     "slug": "k-electric-duplicate-bill",
@@ -7299,17 +7300,17 @@ export const ARTICLES: Record<string, Article> = {
       "slug": "gepco-bill-check-online",
       "fullPath": "/bills/gepco-bill-check-online",
       "categoryId": "bills",
-      "titleEn": "GEPCO Bill Check Online 2026: Download Duplicate Bill & Helpline",
+      "titleEn": "GEPCO Bill Check Online 2026: Gujranwala, Sialkot & Gujrat Duplicate Bill",
       "titleUr": "گیپکو آن لائن بجلی بل چیک 2026 – گوجرانوالہ و سیالکوٹ ڈپلیکیٹ بل",
       "metaDescriptionEn": "Check and download your GEPCO duplicate electricity bill online via bill.pitc.com.pk/gepcobill. 14-digit Reference Number guide, 118 helpline & JazzCash pay.",
       "metaDescriptionUr": "گیپکو آن لائن بجلی بل چیک 2026۔ گوجرانوالہ، سیالکوٹ، گجرات، حافظ آباد اور نارووال کا ڈپلیکیٹ بجلی بل 14 ہندسوں کے ریفرنس نمبر سے حاصل کریں۔",
-      "directAnswerEn": "To check your GEPCO duplicate electricity bill online, open bill.pitc.com.pk/gepcobill and enter your 14-digit Reference Number (printed on the top-left of any old GEPCO bill, digits only). Pay via JazzCash, Easypaisa, or RAAST banking apps, and call 118 for Gujranwala region power complaints.",
+      "directAnswerEn": "Check your GEPCO duplicate electricity bill online at bill.pitc.com.pk/gepcobill or gepco.com.pk by entering your 14-digit Reference Number (no spaces or U/R suffix). Covers Gujranwala, Sialkot, Gujrat, Mandi Bahauddin, Hafizabad, and Narowal. Pay via JazzCash, Easypaisa, or RAAST, and call 118 or 055-9200504 for complaints.",
       "directAnswerUr": "گیپکو بجلی بل آن لائن چیک کرنے کے لیے bill.pitc.com.pk/gepcobill پر اپنا 14 ہندسوں کا ریفرنس نمبر درج کریں۔ گوجرانوالہ، سیالکوٹ، گجرات اور نارووال کے صارفین کا تصدیق شدہ ڈپلیکیٹ بل فوری لوڈ ہو جائے گا۔",
       "lastVerified": "December 2026",
       "officialSource": {
-          "name": "PITC GEPCO Web Bill Portal",
-          "url": "https://bill.pitc.com.pk/gepcobill"
-      },
+          "name": "GEPCO / PITC Official Billing Portal",
+          "url": "http://bill.pitc.com.pk/gepcobill/"
+    },
       "author": {
           "name": "Editorial Team",
           "role": "Utility & Energy Desk"
@@ -7362,46 +7363,44 @@ export const ARTICLES: Record<string, Article> = {
       ],
       "faqs": [
           {
-              "questionEn": "Which cities and districts fall under GEPCO?",
-              "questionUr": "گیپکو (GEPCO) کن اضلاع کو بجلی فراہم کرتا ہے؟",
-              "answerEn": "Gujranwala Electric Power Company (GEPCO) serves six districts in central Punjab: Gujranwala, Sialkot, Gujrat, Narowal, Mandi Bahauddin, and Hafizabad.",
-              "answerUr": "گیپکو گوجرانوالہ، سیالکوٹ، گجرات، نارووال، منڈی بہاؤالدین اور حافظ آباد کے اضلاع کو بجلی فراہم کرتا ہے۔"
+                "questionEn": "How do I check my GEPCO electricity bill online by reference number?",
+                "questionUr": "گیپکو بجلی کا بل ریفرنس نمبر سے آن لائن کیسے چیک کریں؟",
+                "answerEn": "Visit bill.pitc.com.pk/gepcobill or gepco.com.pk, enter your 14-digit Reference Number from the top-left of an old bill without spaces or the U/R letter, and click Search to download your duplicate PDF.",
+                "answerUr": "bill.pitc.com.pk/gepcobill پر پرانے بل کے اوپر بائیں جانب موجود 14 ہندسوں کا ریفرنس نمبر درج کر کے بل چیک کریں۔"
           },
           {
-              "questionEn": "Where is the 14-digit Reference Number on a GEPCO bill?",
-              "questionUr": "گیپکو بل پر 14 ہندسوں کا ریفرنس نمبر کہاں لکھا ہوتا ہے؟",
-              "answerEn": "It is printed in the top-left header box right beside your Consumer ID. Do not type the trailing letter (U or R) when checking online at bill.pitc.com.pk/gepcobill.",
-              "answerUr": "یہ بل کے اوپری بائیں کونے میں کنزیومر آئی ڈی کے ساتھ لکھا ہوتا ہے۔ آن لائن چیک کرتے وقت آخری حرف (U یا R) نہ لکھیں۔"
+                "questionEn": "Which districts are covered by GEPCO?",
+                "questionUr": "گیپکو کن اضلاع میں بجلی فراہم کرتا ہے؟",
+                "answerEn": "GEPCO supplies electricity to six districts in upper central Punjab: Gujranwala, Sialkot, Gujrat, Mandi Bahauddin, Hafizabad, and Narowal.",
+                "answerUr": "گیپکو گوجرانوالہ، سیالکوٹ، گجرات، منڈی بہاؤالدین، حافظ آباد اور نارووال میں بجلی فراہم کرتا ہے۔"
           },
           {
-              "questionEn": "Can I check my GEPCO bill using my 10-digit Consumer ID?",
-              "questionUr": "کیا 10 ہندسوں کے کنزیومر آئی ڈی سے گیپکو بل چیک ہو سکتا ہے؟",
-              "answerEn": "The PITC web portal (bill.pitc.com.pk/gepcobill) uses the 14-digit Reference Number, whereas some mobile banking apps accept the 10-digit Consumer ID or 14-digit Reference Number.",
-              "answerUr": "ویب پورٹل پر 14 ہندسوں کا ریفرنس نمبر درکار ہوتا ہے، جبکہ کچھ بینک ایپس کنزیومر آئی ڈی سے بھی بل نکال لیتی ہیں۔"
+                "questionEn": "What is the GEPCO complaint and helpline number?",
+                "questionUr": "گیپکو ہیلپ لائن اور شکایت نمبر کیا ہے؟",
+                "answerEn": "Call 118 (toll-free 24/7), SMS 8118, or dial GEPCO Head Office helpline at 055-9200504 to report power outages, voltage drops, or wrong meter readings.",
+                "answerUr": "گیپکو شکایات کے لیے 118، ایس ایم ایس 8118 یا 055-9200504 پر کال کریں۔"
           },
           {
-              "questionEn": "What is the late payment surcharge on a GEPCO bill?",
-              "questionUr": "گیپکو بل مقررہ تاریخ کے بعد جمع کروانے پر کتنا جرمانہ لگتا ہے؟",
-              "answerEn": "Paying after the due date triggers an automatic Late Payment Surcharge (LPS) of roughly 10% on the current energy charges in the next billing cycle.",
-              "answerUr": "مقررہ تاریخ گزرنے پر موجودہ بجلی کے بل پر تقریباً 10 فیصد لیٹ پیمنٹ سرچارج لگتا ہے۔"
+                "questionEn": "Can I pay my GEPCO bill through JazzCash or Easypaisa?",
+                "questionUr": "کیا میں گیپکو کا بل جاز کیش یا ایزی پیسہ سے ادا کر سکتا ہوں؟",
+                "answerEn": "Yes. Select GEPCO under Electricity Bills in JazzCash, Easypaisa, RAAST, or any commercial bank app, enter your 14-digit Reference Number, verify your name and due amount, and confirm payment.",
+                "answerUr": "جی ہاں، جاز کیش، ایزی پیسہ یا بینک ایپ میں GEPCO منتخب کر کے 14 ہندسوں کا ریفرنس نمبر درج کر کے ادائیگی کریں۔"
           },
           {
-              "questionEn": "How do I report a GEPCO meter fault or wrong reading?",
-              "questionUr": "گیپکو میٹر کی خرابی یا غلط ریڈنگ کی شکایت کیسے کریں؟",
-              "answerEn": "Call 118, log a ticket on ccms.pitc.com.pk with your 14-digit Reference Number, or visit your local GEPCO SDO office with a current photo of your meter.",
-              "answerUr": "118 پر کال کریں یا ccms.pitc.com.pk پر اپنا ریفرنس نمبر درج کر کے شکایت جمع کروائیں۔"
+                "questionEn": "What if my GEPCO meter reading photo on the bill is wrong?",
+                "questionUr": "اگر گیپکو بل پر میٹر ریڈنگ کی تصویر غلط ہو تو کیا کریں؟",
+                "answerEn": "Take a clear, well-lit photo of your physical meter showing the current kWh reading and submit it with your bill copy at the area GEPCO SDO office before the due date for a revised challan.",
+                "answerUr": "میٹر کی واضح تصویر بنا کر مقررہ تاریخ سے پہلے اپنے متعلقہ گیپکو ایس ڈی او آفس میں درستگی کی درخواست جمع کروائیں۔"
           }
-      ],
-      "contentEn": "## How to Check Your GEPCO (Gujranwala Electric Power Company) Duplicate Bill Online\n\nGEPCO supplies electricity to the industrial and residential belt of Gujranwala, Sialkot, Gujrat, Mandi Bahauddin, Hafizabad, and Narowal. After downloading your duplicate PDF, you can pay instantly via JazzCash, Easypaisa, RAAST, or any Pakistani banking app using the 14-digit reference number (or 1Link biller). Always retain the digital transaction receipt until the next billing cycle reflects the paid status.\n\n### Step-by-Step Guide to Downloading Your Bill\n\n1. Locate your **14-digit Reference Number** shown at the top-left of your GEPCO bill (batch + subdivision + consumer number, 14 digits total).\n\n2. Open the official portal at **http://bill.pitc.com.pk/gepcobill/** (or access it safely via our [Utility Bill Portal Helper](/bills/utility-bill-checker-2026)).\n\n3. Enter the digits without spaces, dashes, or trailing letters, and click **Search / View Bill**.\n\n4. Download or print the duplicate PDF—it carries the same barcode as the paper bill and is accepted at all bank branches, NADRA e-Sahulat kiosks, and post offices.\n\n### Covered Districts & Service Area\n\nGEPCO (Gujranwala Electric Power Company) serves consumers in **Gujranwala, Sialkot, Gujrat, Mandi Bahauddin, Hafizabad, and Narowal**.\n\n### Official Payment Channels & Helpline\n\n- **Digital Wallets & Banking:** Pay directly via JazzCash, Easypaisa, SadaPay, NayaPay, RAAST, or any Pakistani commercial bank app (HBL, Meezan, UBL, Alfalah, MCB) under Bill Payments.\n\n- **Helpline & Complaints:** Call **118 (or SMS 8118) and GEPCO Helpline 055-9200504** for power/gas outages, wrong meter readings, or billing adjustments. For meter-reading errors, keep a timestamped photo of your physical meter ready.\n\n### Scam & Look-Alike Website Warning\n\nMany unofficial blogs mimic utility portals or display misleading \"Pay Now\" buttons. Only trust **http://bill.pitc.com.pk/gepcobill/**, **https://www.gepco.com.pk/**, or verified banking apps. Never transfer bill amounts to any personal Easypaisa/JazzCash mobile number.",
+    ],
+      "contentEn": "## How to Download Your GEPCO Duplicate Bill Online\n\n1. Copy the **14-digit Reference Number** from the top-left corner of any previous GEPCO paper bill (batch + subdivision + consumer digits).\n\n2. Open **http://bill.pitc.com.pk/gepcobill/** or **https://www.gepco.com.pk/** and type the 14 digits continuously without spaces, dashes, or trailing **U/R**.\n\n3. Click **Search** to view your current billing statement, meter reading photo, FPA/QTA charges, and due date.\n\n4. Print or save the barcode PDF for banks, or pay directly via JazzCash, Easypaisa, RAAST, or any Pakistani bank app under **GEPCO**.\n\n### Six Districts Covered by GEPCO\n\nGujranwala Electric Power Company (GEPCO) serves the industrial and residential belt of **Gujranwala, Sialkot, Gujrat, Mandi Bahauddin, Hafizabad, and Narowal**.\n\n### GEPCO Export-Industry & Residential Billing Notes\n\n- **Commercial & Light-Industry Connections:** Workshops and export units in Sialkot (surgical/sports) and Gujranwala (ceramics/fans) should check Maximum Demand Indicator (MDI) and TOU peak readings on the online PDF each cycle.\n\n- **Domestic Protected Slab Protection:** Keeping household consumption at or below 200 units consistently preserves protected tariff rates; check mid-month meter readings before running electric heaters or water pumps.\n\n- **Official Helplines:** Dial **118**, text **8118**, or call GEPCO Head Office helpline at **055-9200504** for outages and billing complaints.\n\n### Common GEPCO Errors & Real Fixes\n\n- **\"Record Not Found\":** Remove spaces, hyphens, and any trailing `U` or `R` character after the 14 digits. You can verify the digit format on our [Utility Bill Portal Helper](/bills/utility-bill-checker-2026).\n\n- **Double-Billing After Online Payment:** Bank and mobile wallet payments take up to 24 hours to sync with GEPCO's ledger. Keep your transaction ID screenshot and avoid paying twice on the same cycle.\n\n- **10% Late Payment Surcharge:** Paying even one day after the due date adds a 10% surcharge. Download your bill by the 21st of each month if your paper slip is delayed.\n\n- **Scam Warning:** Never pay third-party individuals promising \"meter adjustment\" or discounted GEPCO bills. Always use `gepco.com.pk`, `bill.pitc.com.pk`, or authorized bank apps.\n\n### Useful Related Guides\n\n- Need split payments on a high bill? Read our [Electricity Bill Installment Guide](/bills/electricity-bill-installment-guide).\n\n- Track transformer or meter complaints via the [WAPDA Complaint Status Tracker](/bills/wapda-complaint-status-tracker-2026).\n\n- Applying for a new meter? Check [New Electricity Connection Guide](/bills/new-electricity-connection-application-guide-2026).",
       "contentUr": "گیپکو گوجرانوالہ، سیالکوٹ، گجرات، منڈی بہاؤالدین، حافظ آباد اور نارووال میں بجلی فراہم کرتا ہے۔ ڈپلیکیٹ بل پی ڈی ایف ڈاؤن لوڈ کرنے کے بعد آپ جاز کیش، ایزی پیسہ یا بینک ایپ سے ادائیگی کر سکتے ہیں۔\n\nآفیشل پورٹل: http://bill.pitc.com.pk/gepcobill/\nہیلپ لائن: 118 (or SMS 8118) and GEPCO Helpline 055-9200504\n\nجعلی ویب سائٹس اور ذاتی موبائل نمبرز پر رقم بھیجنے سے گریز کریں۔ بل کی ادائیگی صرف بینک ایپ، جاز کیش، ایزی پیسہ کے بل پیمنٹ سیکشن یا بینک کاؤنٹر سے کریں۔",
       "relatedSlugs": [
-          "/bills/lesco-bill-check-online",
-          "/bills/fesco-bill-check-online",
-          "/bills/pesco-bill-check-online",
           "/bills/utility-bill-checker-2026",
-          "/bills/hesco-bill-check-online",
-          "/bills/utility-bill-checker-2026"
-      ]
+          "/bills/electricity-bill-installment-guide",
+          "/bills/wapda-complaint-status-tracker-2026",
+          "/bills/new-electricity-connection-application-guide-2026"
+    ]
   },
   "hesco-bill-check-online": {
       "slug": "hesco-bill-check-online",
