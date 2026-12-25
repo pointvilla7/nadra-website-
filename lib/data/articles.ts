@@ -4054,16 +4054,16 @@ export const ARTICLES: Record<string, Article> = {
     "slug": "online-apply",
     "fullPath": "/passport/online-apply",
     "categoryId": "passport",
-    "titleEn": "e-Passport Online Apply Portal 2026: Step-by-Step Registration",
+    "titleEn": "Pakistan e-Passport Online Apply 2026: DGIP Portal & Renewal Steps",
     "titleUr": "آن لائن پاسپورٹ اپلائی اور ای پاسپورٹ رجسٹریشن گائیڈ 2026",
     "metaDescriptionEn": "Learn how to apply for Pakistani passport renewal online via official DGIP portal onlinemrp.dgip.gov.pk. Photo specs, fee PSID, fingerprint form, and tracking.",
     "metaDescriptionUr": "ڈی جی آئی پی پورٹل سے آن لائن پاسپورٹ رینیول اور ای پاسپورٹ اپلائی کرنے کا مکمل طریقہ۔ فوٹو سائز، فیس پی ایس آئی ڈی اور بائیو میٹرک فارم۔",
-    "directAnswerEn": "To apply for passport renewal online in Pakistan or abroad, visit onlinemrp.dgip.gov.pk. Register an account, choose \"Renewal\", upload a white-background photograph and scanned Smart CNIC, generate 17-digit PSID fee voucher, upload the fingerprint form, and submit for home delivery.",
+    "directAnswerEn": "Renew or modify an existing Pakistani passport online at onlinemrp.dgip.gov.pk (DGIP issues e-Passports only since October 2026). First-time applicants must visit a Regional Passport Office (RPO) for live biometrics. A 36-page 5-year e-Passport costs PKR 9,000 (Normal, 14 working days) or PKR 15,000 (Urgent, 5 working days).",
     "directAnswerUr": "آن لائن پاسپورٹ رینیو کرنے کے لیے onlinemrp.dgip.gov.pk پر جا کر اکاؤنٹ بنائیں۔ رینیول منتخب کریں، شناختی کارڈ کا سکین اور تصویر اپلوڈ کریں اور آن لائن فیس جمع کروائیں۔",
-    "lastVerified": "December 17, 2026",
+    "lastVerified": "December 2026",
     "officialSource": {
-      "name": "DGIP Online Passport Portal",
-      "url": "https://onlinemrp.dgip.gov.pk/"
+          "name": "DGIP Online e-Services Portal",
+          "url": "https://onlinemrp.dgip.gov.pk/"
     },
     "author": {
       "name": "Editorial Team",
@@ -4123,32 +4123,44 @@ export const ARTICLES: Record<string, Article> = {
       }
     ],
     "faqs": [
-      {
-        "questionEn": "Who is eligible for online passport renewal?",
-        "questionUr": "آن لائن پاسپورٹ تجدید کا اہل کون ہے؟",
-        "answerEn": "Existing Machine Readable Passport holders whose passport has expired or has less than 7 months validity remaining can renew online. First-time passport applicants MUST visit a physical passport office.",
-        "answerUr": "جن کا پاسپورٹ پہلے سے بنا ہو اور ایکسپائر ہو رہا ہو وہ آن لائن رینیو کر سکتے ہیں۔ پہلی بار بنوانے والے آن لائن اپلائی نہیں کر سکتے۔"
-      },
-      {
-        "questionEn": "Which official portal or helpline should citizens use for e-Passport Online Apply Portal 2026: Step-by-Step Registration?",
-        "questionUr": "اس سروس کے لیے کون سا آفیشل پورٹل یا ہیلپ لائن استعمال کریں؟",
-        "answerEn": "Citizens should exclusively use verified government portals (such as NADRA, DGIP, FBR, or Provincial Government sites) or contact the official toll-free civic helplines cited in this article.",
-        "answerUr": "شہری صرف سرکاری پورٹلز اور منظور شدہ ہیلپ لائنز پر ہی رابطہ کریں۔"
-      },
-      {
-        "questionEn": "What essential documents are mandatory for verification?",
-        "questionUr": "تصدیق کے لیے کون سے ضروری کاغذات درکار ہیں؟",
-        "answerEn": "Mandatory documents typically include an original valid CNIC/Smart Card, proof of residence (utility bills/rent agreement), and biometric verification at the designated government facilitation center.",
-        "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
-      }
+          {
+                "questionEn": "Can I apply for a brand-new first-time Pakistani passport online?",
+                "questionUr": "کیا پہلی بار نیا پاکستانی پاسپورٹ آن لائن اپلائی ہو سکتا ہے؟",
+                "answerEn": "No. First-time applicants must visit a Regional Passport Office (RPO) in person for initial biometric capture and interview. The onlinemrp.dgip.gov.pk portal is for renewals, damaged/exhausted-page replacements, and modifications.",
+                "answerUr": "نہیں، پہلی بار نیا پاسپورٹ بنوانے کے لیے ریجنل پاسپورٹ آفس (RPO) جانا لازمی ہے؛ آن لائن پورٹل تجدید (رینیول) کے لیے ہے۔"
+          },
+          {
+                "questionEn": "What is the fee for an online e-Passport renewal in December 2026?",
+                "questionUr": "دسمبر 2026 میں آن لائن ای پاسپورٹ رینیول کی فیس کتنی ہے؟",
+                "answerEn": "Under DGIP’s e-Passport-only schedule, a 36-page 5-year e-Passport costs PKR 9,000 (Normal, 14 working days) and PKR 15,000 (Urgent, 5 working days). Check 10-year and 72-page rates on our e-Passport Fee Calculator.",
+                "answerUr": "36 صفحات 5 سالہ ای پاسپورٹ کی نارمل فیس 9,000 روپے (14 دن) اور ارجنٹ فیس 15,000 روپے (5 دن) ہے۔"
+          },
+          {
+                "questionEn": "Why does DGIP reject uploaded fingerprint forms on onlinemrp.dgip.gov.pk?",
+                "questionUr": "آن لائن پاسپورٹ پورٹل پر فنگر پرنٹ فارم مسترد کیوں ہوتا ہے؟",
+                "answerEn": "Over-inked smudges, low-resolution phone photos, or fingers placed outside the numbered boxes cause automatic rejection. Use light ink, scan at 600 DPI on a flat scanner, and ensure all four finger impressions are crisp.",
+                "answerUr": "زیادہ سیاہی لگنے یا کم ریزولوشن سکین سے فنگر پرنٹ مسترد ہوتا ہے؛ ہلکی سیاہی اور 600 DPI سکین استعمال کریں۔"
+          },
+          {
+                "questionEn": "How can I pay my online passport fee using JazzCash, Easypaisa, or a bank app?",
+                "questionUr": "آن لائن پاسپورٹ فیس جاز کیش، ایزی پیسہ یا بینک ایپ سے کیسے ادا کریں؟",
+                "answerEn": "Generate your 1Bill PSID challan inside the DGIP portal or Asaan Assignment app, then open JazzCash, Easypaisa, or your bank app -> Government Payments -> 1Bill -> Passport Fee and enter the PSID number.",
+                "answerUr": "پورٹل سے 1Bill PSID نمبر بنا کر جاز کیش، ایزی پیسہ یا بینک ایپ کے گورنمنٹ پیمنٹس سیکشن میں فیس ادا کریں۔"
+          },
+          {
+                "questionEn": "What if my online passport renewal is stuck in printing or verification?",
+                "questionUr": "اگر آن لائن پاسپورٹ رینیول تاخیر کا شکار ہو جائے تو کہاں رابطہ کریں؟",
+                "answerEn": "Call the DGIP helpline at 051-111-344-777 with your tracking token or lodge a complaint on the DGIP portal and Pakistan Citizen Portal.",
+                "answerUr": "ٹریکنگ نمبر کے ساتھ ڈی جی آئی پی ہیلپ لائن 051-111-344-777 پر کال کریں یا پاکستان سٹیزن پورٹل پر شکایت درج کروائیں۔"
+          }
     ],
-    "contentEn": "The DGIP online passport system allows citizens inside Pakistan and overseas to renew Machine Readable Passports without visiting a regional office.\n\nVisit [onlinemrp.dgip.gov.pk](https://onlinemrp.dgip.gov.pk/) to create an account, upload documents, pay fee via PSID, and get doorstep delivery.",
+    "contentEn": "## Online Renewal vs First-Time Passport (Who Can Apply Online)\n\n- **Eligible for Online Apply (`onlinemrp.dgip.gov.pk`):** Renewal of an expired or expiring Pakistani passport (less than 1 year validity left), lost/damaged replacement (with FIR/supporting proof), or exhausted pages.\n\n- **In-Person RPO Visit Required:** **First-time applicants** and children under 18 applying for their first passport must visit a Regional Passport Office (RPO) in person for live biometrics and photo capture.\n\n### Step-by-Step DGIP Online Renewal Process\n\n1. Create an account at **https://onlinemrp.dgip.gov.pk/** and click **New Application -> Passport Renewal**.\n\n2. Upload your **white-background passport photo** (no glasses, shadows, or filters) and download the **4-finger Fingerprint Form**—ink-print your fingerprints clearly on white paper and scan at 600 DPI.\n\n3. Generate your **1Bill PSID** or pay online by debit/credit card: a **36-page 5-year e-Passport** costs **PKR 9,000** (Normal, 14 working days) or **PKR 15,000** (Urgent, 5 working days). Check all 72-page and 10-year rates on our [e-Passport Fee Calculator](/passport/fee-calculator).\n\n4. Submit the application and track printing status on the DGIP dashboard or call **051-111-344-777** if delayed.\n\n### Common DGIP Online Rejections & Real Fixes\n\n- **Smudged Fingerprint Form:** Using too much ink blots out the ridges and triggers a manual hold. Press lightly on an ink pad, dab once on scrap paper, then roll cleanly onto the DGIP fingerprint box.\n\n- **Photo Background Rejection:** Selfies against off-white walls or harsh flash shadows fail automated checks. Take a matte studio-style photo against pure white.\n\n- **Old MRP Fees Confusion:** DGIP discontinued new Machine-Readable Passports (MRPs) in October 2026 and shifted all new/renewal applications to e-Passport rates—if you applied before the cutoff, your application finishes under those terms.",
     "contentUr": "آن لائن پاسپورٹ سسٹم کے ذریعے گھر بیٹھے پاسپورٹ رینیو کروائیں۔ [onlinemrp.dgip.gov.pk](https://onlinemrp.dgip.gov.pk/) پر جائیں۔",
     "relatedSlugs": [
-      "/passport/fee-calculator",
-      "/passport/tracking-status",
-      "/passport/renewal-documents",
-      "/passport/lost-passport-application-fee"
+          "/passport/fee-calculator",
+          "/passport/urgent-passport-fee-and-time-in-pakistan-2026",
+          "/passport/passport-delay-complaint-helpline",
+          "/overseas/overseas-nadra-passport-services-pak-id-online"
     ]
   },
   "tracking-status": {
@@ -5907,16 +5919,16 @@ export const ARTICLES: Record<string, Article> = {
     slug: "8171-portal-guide",
     fullPath: "/welfare/8171-portal-guide",
     categoryId: "welfare",
-    titleEn: "8171 Web Portal & SMS Guide 2026 (CNIC Check & Wallet)",
+    titleEn: "8171 Web Portal & SMS Guide 2026: CNIC Check & Status Meanings",
     titleUr: "8171 ویب پورٹل اور ایس ایم ایس گائیڈ 2026 (بی آئی ایس پی)",
     metaDescriptionEn: "Official 8171.bisp.gov.pk portal & 8171 SMS guide for BISP Rs 14,500 (Oct-Dec 2026), Digital Wallet status, age 45+ rule & 0800-26477 complaint helpline.",
     metaDescriptionUr: "8171.bisp.gov.pk ویب پورٹل اور 8171 ایس ایم ایس سے بینظیر کفالت 14,500 روپے، ڈیجیٹل والٹ اور شکایت ہیلپ لائن 0800-26477 کی مکمل رہنمائی۔",
-    directAnswerEn: `Use only ${BISP_FACTS.portalUrl} or SMS your 13-digit CNIC to ${BISP_FACTS.smsCode} to check ${BISP_FACTS.quarterLabel} BISP Kafaalat (${BISP_FACTS.kafaalatAmountFormatted}) and Taleemi Wazaif status. Survey and wallet activation are free; report fake 8171 messages to ${BISP_FACTS.helpline}.`,
+    directAnswerEn: "Check your BISP eligibility online by entering your 13-digit CNIC (no dashes) and the 4-digit image captcha at 8171.bisp.gov.pk, or send your CNIC via SMS to 8171. Official messages come ONLY from 8171—never from 11-digit mobile numbers.",
     directAnswerUr: `مستند معلومات کے لیے صرف 8171.bisp.gov.pk یا 8171 ایس ایم ایس استعمال کریں۔ رجسٹریشن اور والٹ سم بالکل مفت ہیں۔`,
-    lastVerified: BISP_FACTS.lastVerified,
+    lastVerified: "December 2026",
     officialSource: {
-      name: "Benazir Income Support Programme (BISP)",
-      url: BISP_FACTS.officialSiteUrl
+          "name": "BISP 8171 Web Portal",
+          "url": "https://8171.bisp.gov.pk/"
     },
     author: {
       name: "Editorial Team",
@@ -5969,32 +5981,38 @@ export const ARTICLES: Record<string, Article> = {
       }
     ],
     faqs: [
-      {
-        questionEn: `What is the BISP Kafaalat amount for ${BISP_FACTS.quarterLabel}?`,
-        questionUr: "اکتوبر تا دسمبر 2026 میں بینظیر کفالت کی قسط کتنی ہے؟",
-        answerEn: `The confirmed Benazir Kafaalat quarterly installment for ${BISP_FACTS.quarterLabel} is ${BISP_FACTS.kafaalatAmountFormatted}, disbursed in phases (up from ${BISP_FACTS.kafaalatPreviousAmountFormatted} in early 2026).`,
-        answerUr: `اکتوبر تا دسمبر 2026 کے لیے بینظیر کفالت کی تصدیق شدہ قسط ${BISP_FACTS.kafaalatAmountFormatted} ہے جو مراحل میں دی جا رہی ہے۔`
-      },
-      {
-        questionEn: "Is the Rs. 18,000 Kafaalat increase for Jan 2027 confirmed?",
-        questionUr: "کیا جنوری 2027 سے 18,000 روپے قسط کا نوٹیفکیشن جاری ہو گیا ہے؟",
-        answerEn: `No. An increase to ${BISP_FACTS.kafaalatPlanned2027Formatted} from January 2027 was mentioned in a June 2026 government briefing, so it is shown as planned and not yet officially notified on bisp.gov.pk.`,
-        answerUr: "نہیں، جون 2026 کی بریفنگ میں جنوری 2027 سے 18,000 روپے کا ذکر ہوا تھا مگر تاحال اس کا سرکاری نوٹیفکیشن جاری نہیں ہوا۔"
-      },
-      {
-        questionEn: "Are unmarried women aged 45 and above eligible for BISP Kafaalat?",
-        questionUr: "کیا 45 سال یا اس سے زائد عمر کی غیر شادی شدہ خواتین اہل ہیں؟",
-        answerEn: `Yes. Per BISP’s ${BISP_FACTS.age45PolicyDate} press releases, the BISP Board approved including never-married/unmarried women aged 45 years and above in Benazir Kafaalat, subject to NSER PMT eligibility.`,
-        answerUr: "جی ہاں، 17 نومبر 2026 کے بی آئی ایس پی بورڈ فیصلے کے مطابق 45 سال یا اس سے زائد عمر کی غیر شادی شدہ خواتین بھی پی ایم ٹی اسکور کے مطابق اہل ہیں۔"
-      },
-      {
-        questionEn: "What is the BISP complaint helpline and is registration free?",
-        questionUr: "بی آئی ایس پی ہیلپ لائن کیا ہے اور کیا رجسٹریشن مفت ہے؟",
-        answerEn: `BISP registration, NSER surveys, and Digital Wallet SIMs are 100% free. Report deductions or fake SMS to the official toll-free helpline ${BISP_FACTS.helpline}.`,
-        answerUr: "رجسٹریشن، سروے اور والٹ سم بالکل مفت ہیں۔ کسی بھی شکایت یا کٹوتی کے لیے 0800-26477 پر کال کریں۔"
-      }
+          {
+                "questionEn": "What is the official website and SMS code for BISP 8171 checks?",
+                "questionUr": "بی آئی ایس پی 8171 چیک کرنے کی اصل ویب سائٹ اور ایس ایم ایس کوڈ کیا ہے؟",
+                "answerEn": "The only official web portal is 8171.bisp.gov.pk and the only official SMS short code is 8171. Do not enter your CNIC on third-party blogs or respond to 11-digit mobile numbers.",
+                "answerUr": "اصل ویب سائٹ 8171.bisp.gov.pk اور سرکاری ایس ایم ایس کوڈ صرف 8171 ہے۔"
+          },
+          {
+                "questionEn": "What does \"Under Verification\" mean on the 8171 portal?",
+                "questionUr": "8171 پورٹل پر \"جانچ پڑتال جاری ہے\" کا کیا مطلب ہے؟",
+                "answerEn": "It means BISP is verifying your family tree, bank/travel history, and PMT score with NADRA before approving cash support. No action is needed unless 8171 asks you to complete a Dynamic Survey.",
+                "answerUr": "اس کا مطلب ہے کہ نادرا اور بی آئی ایس پی آپ کے کوائف اور پی ایم ٹی سکور کی تصدیق کر رہے ہیں۔"
+          },
+          {
+                "questionEn": "Why does 8171 say \"Dynamic Survey Required\" for my CNIC?",
+                "questionUr": "8171 پر \"ڈائنامک سروے کروائیں\" کیوں لکھا آتا ہے؟",
+                "answerEn": "Your household data is either missing or older than the current verification cycle. Visit your local BISP Tehsil Office with your CNIC, children’s B-Forms, and electricity/gas bill to update your NSER survey for free.",
+                "answerUr": "آپ کے گھرانے کا ریکارڈ پرانا یا نامکمل ہے؛ قریبی بی آئی ایس پی تحصیل دفتر جا کر مفت ڈائنامک سروے کروائیں۔"
+          },
+          {
+                "questionEn": "Why does 8171.bisp.gov.pk reject my captcha code repeatedly?",
+                "questionUr": "8171 ویب پورٹل پر کیپچا کوڈ بار بار غلط کیوں آتا ہے؟",
+                "answerEn": "Heavy traffic causes session timeouts on the captcha image. Click the refresh icon next to the captcha to load a fresh code, enter your 13-digit CNIC without dashes, and submit immediately.",
+                "answerUr": "ٹریفک زیادہ ہونے پر کیپچا ایکسپائر ہو جاتا ہے؛ نیا کوڈ ریفریش کر کے فوراً درج کریں۔"
+          },
+          {
+                "questionEn": "Can I send an 8171 SMS from someone else’s mobile SIM?",
+                "questionUr": "کیا میں کسی اور کی سم سے 8171 پر شناختی کارڈ بھیج سکتا ہوں؟",
+                "answerEn": "It is strongly recommended to send the SMS from a SIM registered against your own CNIC so BISP’s future payment alerts reach your personal phone directly.",
+                "answerUr": "اپنے نام پر رجسٹرڈ سم سے میسج بھیجنا بہتر ہے تاکہ آئندہ قسطوں کے الرٹ آپ کے اپنے نمبر پر آئیں۔"
+          }
     ],
-    contentEn: `Verified on ` + `bisp.gov.pk (${BISP_FACTS.lastVerified}): Current Benazir Kafaalat installment is **${BISP_FACTS.kafaalatAmountFormatted}** for **${BISP_FACTS.quarterLabel}** (phased payout).
+    contentEn: "## How to Check Your CNIC on 8171.bisp.gov.pk & SMS 8171\n\n1. Open **https://8171.bisp.gov.pk/** in your phone or desktop browser.\n\n2. Type your **13-digit CNIC** without dashes in the first box and enter the **4-digit captcha code** shown in the image.\n\n3. Click **Maloom Karein (معلوم کریں)** to view your household status on screen.\n\n4. **SMS Alternative:** Open your phone's Messages app, type your 13-digit CNIC without spaces or dashes, and send it to **8171** from a SIM registered in your own name.\n\n### What Every 8171 Status Message Means\n\n- **Eligible (اہل):** Your household passed the PMT poverty threshold and is approved for Kafaalat—check payout release on our [BISP Payment Check Guide](/welfare/bisp-payment-check).\n\n- **Under Verification (جانچ پڑتال جاری ہے):** NADRA and BISP are cross-checking family, asset, and travel records. Wait for the confirmation SMS from **8171**.\n\n- **Dynamic Survey Required (سروے کروائیں):** Your household record is missing or outdated. Visit your nearest **BISP Tehsil Office** with original CNICs and children's B-Forms for a free NSER Dynamic Survey.\n\n- **Ineligible (نااہل):** Your PMT score exceeded the limit or a disqualifying factor (such as government employment or overseas travel) appeared in NADRA/FBR records.\n\n### Portal Captcha & Scam Fixes\n\n- **Captcha Invalid / Portal Slow:** During payment launch weeks, `8171.bisp.gov.pk` gets heavy traffic at midday. Refresh the captcha image or try early morning/late evening.\n\n- **Fake 8171 SMS Alert:** Real BISP alerts arrive **strictly from 8171**. Never trust 11-digit mobile numbers or WhatsApp links asking for JazzCash/Easypaisa fees—read our [BISP 8171 Fake SMS & Scam Alert](/welfare/bisp-8171-fake-sms-scam-alert)." + `bisp.gov.pk (${BISP_FACTS.lastVerified}): Current Benazir Kafaalat installment is **${BISP_FACTS.kafaalatAmountFormatted}** for **${BISP_FACTS.quarterLabel}** (phased payout).
 
 ## Jan–Mar 2027 Outlook: Confirmed vs. Planned
 - **Confirmed (Active in Dec 2026):** Benazir Kafaalat quarterly installment is **${BISP_FACTS.kafaalatAmountFormatted}** for **${BISP_FACTS.quarterLabel}** (paid in phases, up from ${BISP_FACTS.kafaalatPreviousAmountFormatted} in early 2026). Taleemi Wazaif and Nashonuma stipends reflect the Feb 2026 +Rs. 500 adjustment (Nashonuma: Rs. 3,500 for mothers/boys under 2 and Rs. 4,000 for girls under 2; Taleemi Wazaif: Rs. 2,500–5,000 depending on level/gender, though older pass.gov.pk pages list pre-Feb 2026 base rates). BISP has established **${BISP_FACTS.walletCountLabel}** and approved inclusion of **never-married women aged 45+** on **${BISP_FACTS.age45PolicyDate}** (subject to PMT criteria).
@@ -6007,16 +6025,10 @@ export const ARTICLES: Record<string, Article> = {
 - **تصدیق شدہ (دسمبر 2026):** بینظیر کفالت کی سہ ماہی قسط **${BISP_FACTS.quarterLabel}** کے لیے **${BISP_FACTS.kafaalatAmountFormatted}** ہے (مراحل میں ادائیگی)۔ 1 کروڑ سے زائد ڈیجیٹل والٹس قائم ہو چکے ہیں اور **${BISP_FACTS.age45PolicyDate}** کو 45 سال یا اس سے زائد عمر کی غیر شادی شدہ خواتین کی شمولیت کی منظوری دی گئی ہے۔
 - **مجوزہ (سرکاری نوٹیفکیشن تاحال جاری نہیں):** جون 2026 کی بریفنگ میں جنوری 2027 سے قسط **${BISP_FACTS.kafaalatPlanned2027Formatted}** کرنے کی تجویز پیش کی گئی تھی، تاہم سرکاری نوٹیفکیشن ابھی جاری نہیں ہوا۔ شکایت کے لیے مفت ہیلپ لائن **${BISP_FACTS.helpline}** پر کال کریں۔`,
     relatedSlugs: [
-      "/welfare/bisp-eligibility-check-by-cnic",
-      "/welfare/bisp-how-to-register",
-      "/welfare/kafaalat-amount-schedule",
-      "/welfare/bisp-payment-check",
-      "/welfare/8171-portal-guide",
-      "/welfare/taleemi-wazaif",
-      "/welfare/bisp-kafaalat-vs-nashonuma-vs-taleemi-wazaif-explained-2026",
-      "/welfare/benazir-nashonuma-program-guide",
-      "/welfare/ehsaas-rashan-riayat-program-8123-2026",
-      "/welfare/ehsaas-program-guide"
+          "/welfare/bisp-8171-fake-sms-scam-alert",
+          "/welfare/bisp-payment-check",
+          "/welfare/kafaalat-amount-schedule",
+          "/welfare/bisp-how-to-register"
     ].filter((s) => s !== "/welfare/8171-portal-guide")
   },
   "bisp-how-to-register": {
@@ -6138,16 +6150,16 @@ export const ARTICLES: Record<string, Article> = {
     slug: "bisp-payment-check",
     fullPath: "/welfare/bisp-payment-check",
     categoryId: "welfare",
-    titleEn: "BISP Payment Check 2026: Digital Wallet & 8171 Withdrawals",
+    titleEn: "BISP Payment Check 2026: Collect Rs. 14,500 & Fix Deductions",
     titleUr: "بی آئی ایس پی قسط چیک 2026 (ڈیجیٹل والٹ اور 8171)",
     metaDescriptionEn: "Check BISP Rs 14,500 (Oct-Dec 2026) payment via 8171 & Social Protection Digital Wallet. Free SIM activation, phased payouts & 0800-26477 helpline.",
     metaDescriptionUr: "8171 اور بی آئی ایس پی ڈیجیٹل والٹ کے ذریعے 14,500 روپے کی قسط چیک کرنے اور نکالنے کا مکمل طریقہ۔ مفت سم اور ہیلپ لائن 0800-26477۔",
-    directAnswerEn: `Check your ${BISP_FACTS.quarterLabel} BISP payment (${BISP_FACTS.kafaalatAmountFormatted}) at ${BISP_FACTS.portalUrl} or SMS ${BISP_FACTS.smsCode}. BISP has established ${BISP_FACTS.walletCountLabel} with free SIMs so women can withdraw full payments anytime without deductions. Report illegal cuts at ${BISP_FACTS.helpline}.`,
+    directAnswerEn: "Check if your BISP Oct–Dec 2026 installment (Rs. 14,500) is released at 8171.bisp.gov.pk or via SMS 8171, then collect cash free of charge at partner bank ATMs (HBL / Bank Alfalah) or BISP campsites after biometric thumbprint verification. Report any agent deduction immediately to BISP helpline 0800-26477.",
     directAnswerUr: `${BISP_FACTS.quarterLabel} کی ${BISP_FACTS.kafaalatAmountFormatted} قسط چیک کرنے کے لیے 8171.bisp.gov.pk استعمال کریں۔ بی آئی ایس پی نے 1 کروڑ سے زائد ڈیجیٹل والٹس قائم کر دیے ہیں۔ کٹوتی کی شکایت 0800-26477 پر کریں۔`,
-    lastVerified: BISP_FACTS.lastVerified,
+    lastVerified: "December 2026",
     officialSource: {
-      name: "Benazir Income Support Programme (BISP)",
-      url: BISP_FACTS.officialSiteUrl
+          "name": "BISP Official Portal",
+          "url": "https://8171.bisp.gov.pk/"
     },
     author: {
       name: "Editorial Team",
@@ -6200,32 +6212,38 @@ export const ARTICLES: Record<string, Article> = {
       }
     ],
     faqs: [
-      {
-        questionEn: `What is the BISP Kafaalat amount for ${BISP_FACTS.quarterLabel}?`,
-        questionUr: "اکتوبر تا دسمبر 2026 میں بینظیر کفالت کی قسط کتنی ہے؟",
-        answerEn: `The confirmed Benazir Kafaalat quarterly installment for ${BISP_FACTS.quarterLabel} is ${BISP_FACTS.kafaalatAmountFormatted}, disbursed in phases (up from ${BISP_FACTS.kafaalatPreviousAmountFormatted} in early 2026).`,
-        answerUr: `اکتوبر تا دسمبر 2026 کے لیے بینظیر کفالت کی تصدیق شدہ قسط ${BISP_FACTS.kafaalatAmountFormatted} ہے جو مراحل میں دی جا رہی ہے۔`
-      },
-      {
-        questionEn: "Is the Rs. 18,000 Kafaalat increase for Jan 2027 confirmed?",
-        questionUr: "کیا جنوری 2027 سے 18,000 روپے قسط کا نوٹیفکیشن جاری ہو گیا ہے؟",
-        answerEn: `No. An increase to ${BISP_FACTS.kafaalatPlanned2027Formatted} from January 2027 was mentioned in a June 2026 government briefing, so it is shown as planned and not yet officially notified on bisp.gov.pk.`,
-        answerUr: "نہیں، جون 2026 کی بریفنگ میں جنوری 2027 سے 18,000 روپے کا ذکر ہوا تھا مگر تاحال اس کا سرکاری نوٹیفکیشن جاری نہیں ہوا۔"
-      },
-      {
-        questionEn: "Are unmarried women aged 45 and above eligible for BISP Kafaalat?",
-        questionUr: "کیا 45 سال یا اس سے زائد عمر کی غیر شادی شدہ خواتین اہل ہیں؟",
-        answerEn: `Yes. Per BISP’s ${BISP_FACTS.age45PolicyDate} press releases, the BISP Board approved including never-married/unmarried women aged 45 years and above in Benazir Kafaalat, subject to NSER PMT eligibility.`,
-        answerUr: "جی ہاں، 17 نومبر 2026 کے بی آئی ایس پی بورڈ فیصلے کے مطابق 45 سال یا اس سے زائد عمر کی غیر شادی شدہ خواتین بھی پی ایم ٹی اسکور کے مطابق اہل ہیں۔"
-      },
-      {
-        questionEn: "What is the BISP complaint helpline and is registration free?",
-        questionUr: "بی آئی ایس پی ہیلپ لائن کیا ہے اور کیا رجسٹریشن مفت ہے؟",
-        answerEn: `BISP registration, NSER surveys, and Digital Wallet SIMs are 100% free. Report deductions or fake SMS to the official toll-free helpline ${BISP_FACTS.helpline}.`,
-        answerUr: "رجسٹریشن، سروے اور والٹ سم بالکل مفت ہیں۔ کسی بھی شکایت یا کٹوتی کے لیے 0800-26477 پر کال کریں۔"
-      }
+          {
+                "questionEn": "Where can I withdraw my BISP Rs. 14,500 payment without deductions?",
+                "questionUr": "بی آئی ایس پی کے 14,500 روپے بغیر کٹوتی کہاں سے نکلوائے جا سکتے ہیں؟",
+                "answerEn": "Withdraw your full Rs. 14,500 installment free at partner bank biometric ATMs (HBL or Bank Alfalah depending on your district) or official BISP campsites. Always collect a printed receipt showing the full disbursed amount.",
+                "answerUr": "آپ اپنے ضلع کے نامزد بینک (HBL یا الفلاح) کے بایومیٹرک اے ٹی ایم یا بی آئی ایس پی کیمپ سائٹ سے پوری رقم بغیر کٹوتی نکلوا سکتے ہیں۔"
+          },
+          {
+                "questionEn": "What should I do if a BISP retailer deducts money from my installment?",
+                "questionUr": "اگر بی آئی ایس پی ایجنٹ قسط سے پیسے کاٹ لے تو کہاں شکایت کریں؟",
+                "answerEn": "Do not leave without your printed slip. Call the toll-free BISP helpline at 0800-26477 immediately with the retailer’s ID, shop address, and your 13-digit CNIC, or report in person at the nearest BISP Tehsil Office.",
+                "answerUr": "فوری طور پر پرچی لے کر بی آئی ایس پی ہیلپ لائن 0800-26477 پر کال کریں یا قریبی تحصیل دفتر میں تحریری شکایت دیں۔"
+          },
+          {
+                "questionEn": "Why does the biometric machine fail to verify my thumbprint at the BISP camp?",
+                "questionUr": "کیمپ میں انگوٹھے کی بایومیٹرک تصدیق بار بار فیل کیوں ہوتی ہے؟",
+                "answerEn": "Worn ridges from age or household work cause scanner errors. Wash and dry your hands, try another finger, or visit your BISP Tehsil Office to request NADRA biometric-failure clearance.",
+                "answerUr": "ہاتھ دھو کر دوسری انگلی سے کوشش کریں یا مسلسل ناکامی پر بی آئی ایس پی تحصیل دفتر سے نادرا تصدیقی فارم حاصل کریں۔"
+          },
+          {
+                "questionEn": "Is there any fee to check or collect a BISP Kafaalat payment?",
+                "questionUr": "کیا بی آئی ایس پی رقم چیک کرنے یا وصول کرنے کی کوئی فیس ہے؟",
+                "answerEn": "No. Checking via 8171.bisp.gov.pk and withdrawing cash at campsites or bank ATMs are 100% free. Only standard mobile SMS charges apply if you text 8171.",
+                "answerUr": "نہیں، پورٹل چیک اور رقم کی وصولی 100 فیصد مفت ہے۔"
+          },
+          {
+                "questionEn": "Why does my 8171 status say eligible but the ATM shows zero balance?",
+                "questionUr": "اگر 8171 پر اہل شو ہو رہا ہو لیکن اے ٹی ایم میں پیسے نہ آئیں تو کیا کریں؟",
+                "answerEn": "BISP releases quarterly payments in phases by district. If your district’s phase has not opened yet, wait for the official 8171 SMS alert confirming funds are credited before visiting the ATM.",
+                "answerUr": "قسطیں ضلع وار مراحل میں جاری ہوتی ہیں؛ اپنے ضلع میں مرحلہ شروع ہونے اور 8171 سے تصدیقی میسج آنے کا انتظار کریں۔"
+          }
     ],
-    contentEn: `Verified on ` + `bisp.gov.pk (${BISP_FACTS.lastVerified}): Current Benazir Kafaalat installment is **${BISP_FACTS.kafaalatAmountFormatted}** for **${BISP_FACTS.quarterLabel}** (phased payout).
+    contentEn: "## How to Check Release & Collect Your BISP Cash Safely\n\n1. Confirm your **Oct–Dec 2026** installment (**Rs. 14,500**) is marked **Released / Ready** on **https://8171.bisp.gov.pk/** or by SMSing your 13-digit CNIC to **8171**.\n\n2. Visit your district's designated **BISP Payment Campsite**, partner bank biometric **ATM** (**HBL** in Punjab/Sindh/Balochistan or **Bank Alfalah** in KP/GB/AJK, depending on district tender), or authorized POS retailer.\n\n3. Place your thumb on the biometric scanner, verify the exact **Rs. 14,500** amount on screen, and **insist on a printed receipt** before leaving.\n\n### Common Withdrawal Problems & Real Fixes\n\n- **Biometric Thumbprint Mismatch:** Dry or worn fingerprints (common among elderly women and manual workers) often fail after 3–4 tries. Wash your hands, try the index or middle finger, or visit your local **BISP Tehsil Office** for NADRA-linked facial/non-biometric payment verification.\n\n- **POS Agent Cutting Rs. 500–1,000:** Agents are strictly prohibited from charging any fee or \"system tax.\" Count your cash at the counter, keep the printed slip, and call **0800-26477** right away with the agent's ID and shop location.\n\n- **Digital Wallet Rollout:** In selected pilot districts, BISP is shifting payments toward biometric bank accounts and digital wallets—never hand your CNIC or PIN to anyone offering to \"withdraw it for you.\"\n\n### Useful Related Guides\n\n- Check your CNIC status message meanings on our [8171 Portal & SMS Guide](/welfare/8171-portal-guide).\n\n- View district disbursement phases on the [Kafaalat Amount & Schedule Guide](/welfare/kafaalat-amount-schedule).\n\n- Spot fake SMS fraud on our [BISP 8171 Fake SMS & Scam Alert](/welfare/bisp-8171-fake-sms-scam-alert)." + `bisp.gov.pk (${BISP_FACTS.lastVerified}): Current Benazir Kafaalat installment is **${BISP_FACTS.kafaalatAmountFormatted}** for **${BISP_FACTS.quarterLabel}** (phased payout).
 
 ## Jan–Mar 2027 Outlook: Confirmed vs. Planned
 - **Confirmed (Active in Dec 2026):** Benazir Kafaalat quarterly installment is **${BISP_FACTS.kafaalatAmountFormatted}** for **${BISP_FACTS.quarterLabel}** (paid in phases, up from ${BISP_FACTS.kafaalatPreviousAmountFormatted} in early 2026). Taleemi Wazaif and Nashonuma stipends reflect the Feb 2026 +Rs. 500 adjustment (Nashonuma: Rs. 3,500 for mothers/boys under 2 and Rs. 4,000 for girls under 2; Taleemi Wazaif: Rs. 2,500–5,000 depending on level/gender, though older pass.gov.pk pages list pre-Feb 2026 base rates). BISP has established **${BISP_FACTS.walletCountLabel}** and approved inclusion of **never-married women aged 45+** on **${BISP_FACTS.age45PolicyDate}** (subject to PMT criteria).
@@ -6238,14 +6256,10 @@ export const ARTICLES: Record<string, Article> = {
 - **تصدیق شدہ (دسمبر 2026):** بینظیر کفالت کی سہ ماہی قسط **${BISP_FACTS.quarterLabel}** کے لیے **${BISP_FACTS.kafaalatAmountFormatted}** ہے (مراحل میں ادائیگی)۔ 1 کروڑ سے زائد ڈیجیٹل والٹس قائم ہو چکے ہیں اور **${BISP_FACTS.age45PolicyDate}** کو 45 سال یا اس سے زائد عمر کی غیر شادی شدہ خواتین کی شمولیت کی منظوری دی گئی ہے۔
 - **مجوزہ (سرکاری نوٹیفکیشن تاحال جاری نہیں):** جون 2026 کی بریفنگ میں جنوری 2027 سے قسط **${BISP_FACTS.kafaalatPlanned2027Formatted}** کرنے کی تجویز پیش کی گئی تھی، تاہم سرکاری نوٹیفکیشن ابھی جاری نہیں ہوا۔ شکایت کے لیے مفت ہیلپ لائن **${BISP_FACTS.helpline}** پر کال کریں۔`,
     relatedSlugs: [
-      "/welfare/bisp-eligibility-check-by-cnic",
-      "/welfare/bisp-how-to-register",
-      "/welfare/kafaalat-amount-schedule",
-      "/welfare/bisp-payment-check",
-      "/welfare/8171-portal-guide",
-      "/welfare/taleemi-wazaif",
-      "/welfare/bisp-kafaalat-vs-nashonuma-vs-taleemi-wazaif-explained-2026",
-      "/welfare/ehsaas-program-guide"
+          "/welfare/8171-portal-guide",
+          "/welfare/kafaalat-amount-schedule",
+          "/welfare/bisp-8171-fake-sms-scam-alert",
+          "/welfare/bisp-how-to-register"
     ].filter((s) => s !== "/welfare/bisp-payment-check")
   },
   "taleemi-wazaif": {
@@ -6349,12 +6363,12 @@ export const ARTICLES: Record<string, Article> = {
     titleUr: "بینظیر کفالت قسط 14,500 روپے شیڈول 2026 (اکتوبر تا دسمبر)",
     metaDescriptionEn: "BISP Kafaalat quarterly installment is Rs 14,500 for Oct-Dec 2026 (paid in phases). Digital Wallet rollout, Feb 2026 Taleemi Wazaif hike & Jan 2027 Rs 18,000 plan.",
     metaDescriptionUr: "اکتوبر تا دسمبر 2026 کے لیے بینظیر کفالت قسط 14,500 روپے مراحل میں جاری۔ ڈیجیٹل والٹ، تعلیمی وظائف اور جنوری 2027 کی مجوزہ تفصیل۔",
-    directAnswerEn: `For ${BISP_FACTS.quarterLabel}, the Benazir Kafaalat quarterly installment is ${BISP_FACTS.kafaalatAmountFormatted} (paid in phases, up from ${BISP_FACTS.kafaalatPreviousAmountFormatted} in early 2026). A proposed increase to ${BISP_FACTS.kafaalatPlanned2027Formatted} from January 2027 (June 2026 briefing) is planned but not yet officially notified on bisp.gov.pk. Helpline: ${BISP_FACTS.helpline}.`,
+    directAnswerEn: "The verified Benazir Kafaalat quarterly installment for Oct–Dec 2026 is Rs. 14,500 (raised from Rs. 13,500 earlier in 2026), paid in district-wise phases. A proposed increase to Rs. 18,000 for Jan–Mar 2027 was mentioned in a June 2026 briefing and remains planned pending official BISP notification.",
     directAnswerUr: `${BISP_FACTS.quarterLabel} کے لیے بینظیر کفالت کی قسط ${BISP_FACTS.kafaalatAmountFormatted} ہے جو مراحل میں دی جا رہی ہے۔ جنوری 2027 سے 18,000 روپے مجوزہ ہے مگر اس کا سرکاری نوٹیفکیشن تاحال جاری نہیں ہوا۔`,
-    lastVerified: BISP_FACTS.lastVerified,
+    lastVerified: "December 2026",
     officialSource: {
-      name: "Benazir Income Support Programme (BISP)",
-      url: BISP_FACTS.officialSiteUrl
+          "name": "BISP Official Press Releases",
+          "url": "https://bisp.gov.pk/"
     },
     author: {
       name: "Editorial Team",
@@ -6407,32 +6421,38 @@ export const ARTICLES: Record<string, Article> = {
       }
     ],
     faqs: [
-      {
-        questionEn: `What is the BISP Kafaalat amount for ${BISP_FACTS.quarterLabel}?`,
-        questionUr: "اکتوبر تا دسمبر 2026 میں بینظیر کفالت کی قسط کتنی ہے؟",
-        answerEn: `The confirmed Benazir Kafaalat quarterly installment for ${BISP_FACTS.quarterLabel} is ${BISP_FACTS.kafaalatAmountFormatted}, disbursed in phases (up from ${BISP_FACTS.kafaalatPreviousAmountFormatted} in early 2026).`,
-        answerUr: `اکتوبر تا دسمبر 2026 کے لیے بینظیر کفالت کی تصدیق شدہ قسط ${BISP_FACTS.kafaalatAmountFormatted} ہے جو مراحل میں دی جا رہی ہے۔`
-      },
-      {
-        questionEn: "Is the Rs. 18,000 Kafaalat increase for Jan 2027 confirmed?",
-        questionUr: "کیا جنوری 2027 سے 18,000 روپے قسط کا نوٹیفکیشن جاری ہو گیا ہے؟",
-        answerEn: `No. An increase to ${BISP_FACTS.kafaalatPlanned2027Formatted} from January 2027 was mentioned in a June 2026 government briefing, so it is shown as planned and not yet officially notified on bisp.gov.pk.`,
-        answerUr: "نہیں، جون 2026 کی بریفنگ میں جنوری 2027 سے 18,000 روپے کا ذکر ہوا تھا مگر تاحال اس کا سرکاری نوٹیفکیشن جاری نہیں ہوا۔"
-      },
-      {
-        questionEn: "Are unmarried women aged 45 and above eligible for BISP Kafaalat?",
-        questionUr: "کیا 45 سال یا اس سے زائد عمر کی غیر شادی شدہ خواتین اہل ہیں؟",
-        answerEn: `Yes. Per BISP’s ${BISP_FACTS.age45PolicyDate} press releases, the BISP Board approved including never-married/unmarried women aged 45 years and above in Benazir Kafaalat, subject to NSER PMT eligibility.`,
-        answerUr: "جی ہاں، 17 نومبر 2026 کے بی آئی ایس پی بورڈ فیصلے کے مطابق 45 سال یا اس سے زائد عمر کی غیر شادی شدہ خواتین بھی پی ایم ٹی اسکور کے مطابق اہل ہیں۔"
-      },
-      {
-        questionEn: "What is the BISP complaint helpline and is registration free?",
-        questionUr: "بی آئی ایس پی ہیلپ لائن کیا ہے اور کیا رجسٹریشن مفت ہے؟",
-        answerEn: `BISP registration, NSER surveys, and Digital Wallet SIMs are 100% free. Report deductions or fake SMS to the official toll-free helpline ${BISP_FACTS.helpline}.`,
-        answerUr: "رجسٹریشن، سروے اور والٹ سم بالکل مفت ہیں۔ کسی بھی شکایت یا کٹوتی کے لیے 0800-26477 پر کال کریں۔"
-      }
+          {
+                "questionEn": "What is the current Benazir Kafaalat quarterly amount in December 2026?",
+                "questionUr": "دسمبر 2026 میں بینظیر کفالت کی سہ ماہی قسط کتنی ہے؟",
+                "answerEn": "The confirmed Benazir Kafaalat installment for the Oct–Dec 2026 quarter is Rs. 14,500 per eligible family (up from Rs. 13,500 earlier in 2026).",
+                "answerUr": "اکتوبر تا دسمبر 2026 کی تصدیق شدہ بینظیر کفالت قسط 14,500 روپے ہے۔"
+          },
+          {
+                "questionEn": "Is the Rs. 18,000 Kafaalat increase for January 2027 officially notified?",
+                "questionUr": "کیا جنوری 2027 سے کفالت قسط 18,000 روپے ہونے کا سرکاری نوٹیفکیشن جاری ہو گیا ہے؟",
+                "answerEn": "No. An increase to Rs. 18,000 from January 2027 was mentioned in a June 2026 government briefing, but remains planned rather than officially notified until BISP publishes a formal circular on bisp.gov.pk.",
+                "answerUr": "نہیں، 18,000 روپے کا اضافہ فی الحال مجوزہ ہے؛ سرکاری نوٹیفکیشن تک موجودہ قسط 14,500 روپے ہی ہے۔"
+          },
+          {
+                "questionEn": "Why do some districts receive their Kafaalat payment earlier than others?",
+                "questionUr": "کچھ اضلاع میں کفالت کی قسط پہلے اور کچھ میں بعد میں کیوں ملتی ہے؟",
+                "answerEn": "BISP disburses quarterly installments in phases across clusters of districts to manage ATM cash availability and avoid overcrowding at payment campsites.",
+                "answerUr": "اے ٹی ایم اور کیمپ سائٹس پر رش کم رکھنے کے لیے بی آئی ایس پی قسطیں ضلع وار مراحل میں جاری کرتا ہے۔"
+          },
+          {
+                "questionEn": "Can I receive Benazir Taleemi Wazaif alongside my Kafaalat Rs. 14,500?",
+                "questionUr": "کیا کفالت کے 14,500 روپے کے ساتھ تعلیمی وظائف بھی مل سکتے ہیں؟",
+                "answerEn": "Yes. Active Kafaalat beneficiary mothers can register their school- and college-going children at a BISP Tehsil Office for Taleemi Wazaif, which pays separate quarterly stipends provided the child maintains 70% school attendance.",
+                "answerUr": "جی ہاں، کفالت کی اہل مائیں 70 فیصد حاضری کی شرط پر بچوں کے لیے علیحدہ تعلیمی وظائف حاصل کر سکتی ہیں۔"
+          },
+          {
+                "questionEn": "What PMT score is required to qualify for Benazir Kafaalat?",
+                "questionUr": "بینظیر کفالت کے لیے پی ایم ٹی سکور کتنا ہونا چاہیے؟",
+                "answerEn": "Regular households generally qualify with an NSER PMT score of 32 or below, while special relaxations up to 37 apply for widows and households with registered persons with disabilities.",
+                "answerUr": "عام گھرانوں کے لیے پی ایم ٹی سکور 32 یا اس سے کم ہونا ضروری ہے (بیوہ اور معذور افراد کے لیے 37 تک رعایت ہے)۔"
+          }
     ],
-    contentEn: `Verified on ` + `bisp.gov.pk (${BISP_FACTS.lastVerified}): Current Benazir Kafaalat installment is **${BISP_FACTS.kafaalatAmountFormatted}** for **${BISP_FACTS.quarterLabel}** (phased payout).
+    contentEn: "## Confirmed vs Planned Kafaalat Installments (December 2026)\n\n- **Confirmed (Oct–Dec 2026 Quarter):** **Rs. 14,500** per eligible household (increased from Rs. 13,500 earlier in 2026).\n\n- **Planned / Unconfirmed (Jan–Mar 2027 Quarter):** A possible increase to **Rs. 18,000** from January 2027 was mentioned in a June 2026 government briefing, but has **not** yet been officially notified by BISP—treat Rs. 14,500 as the active amount until `bisp.gov.pk` issues a formal circular.\n\n### Phase-Wise District Disbursement & Eligibility Rules\n\n- **Phase-Wise Rollout:** To prevent overcrowding at campsites and ATMs, BISP releases quarterly funds in district phases (Phase 1, Phase 2, Phase 3). Wait for your **8171** SMS before lining up.\n\n- **PMT Score Rules:** Eligibility is determined by your NSER Dynamic Survey Poverty Means Test (PMT) score (generally **32 or below** for regular families; relaxed up to **37** for qualifying widows/persons with disabilities).\n\n- **Combining With Taleemi Wazaif:** Mothers receiving Kafaalat can enroll school-going children (ages 4–22) for additional quarterly education stipends—see our [Benazir Taleemi Wazaif Guide](/welfare/taleemi-wazaif).\n\n### Useful Related Guides\n\n- Verify your CNIC eligibility on our [8171 Web Portal Guide](/welfare/8171-portal-guide).\n\n- Learn how to collect cash safely on our [BISP Payment Check Guide](/welfare/bisp-payment-check).\n\n- Protect your installment from fraud on our [BISP 8171 Fake SMS & Scam Alert](/welfare/bisp-8171-fake-sms-scam-alert)." + `bisp.gov.pk (${BISP_FACTS.lastVerified}): Current Benazir Kafaalat installment is **${BISP_FACTS.kafaalatAmountFormatted}** for **${BISP_FACTS.quarterLabel}** (phased payout).
 
 ## Jan–Mar 2027 Outlook: Confirmed vs. Planned
 - **Confirmed (Active in Dec 2026):** Benazir Kafaalat quarterly installment is **${BISP_FACTS.kafaalatAmountFormatted}** for **${BISP_FACTS.quarterLabel}** (paid in phases, up from ${BISP_FACTS.kafaalatPreviousAmountFormatted} in early 2026). Taleemi Wazaif and Nashonuma stipends reflect the Feb 2026 +Rs. 500 adjustment (Nashonuma: Rs. 3,500 for mothers/boys under 2 and Rs. 4,000 for girls under 2; Taleemi Wazaif: Rs. 2,500–5,000 depending on level/gender, though older pass.gov.pk pages list pre-Feb 2026 base rates). BISP has established **${BISP_FACTS.walletCountLabel}** and approved inclusion of **never-married women aged 45+** on **${BISP_FACTS.age45PolicyDate}** (subject to PMT criteria).
@@ -6445,13 +6465,10 @@ export const ARTICLES: Record<string, Article> = {
 - **تصدیق شدہ (دسمبر 2026):** بینظیر کفالت کی سہ ماہی قسط **${BISP_FACTS.quarterLabel}** کے لیے **${BISP_FACTS.kafaalatAmountFormatted}** ہے (مراحل میں ادائیگی)۔ 1 کروڑ سے زائد ڈیجیٹل والٹس قائم ہو چکے ہیں اور **${BISP_FACTS.age45PolicyDate}** کو 45 سال یا اس سے زائد عمر کی غیر شادی شدہ خواتین کی شمولیت کی منظوری دی گئی ہے۔
 - **مجوزہ (سرکاری نوٹیفکیشن تاحال جاری نہیں):** جون 2026 کی بریفنگ میں جنوری 2027 سے قسط **${BISP_FACTS.kafaalatPlanned2027Formatted}** کرنے کی تجویز پیش کی گئی تھی، تاہم سرکاری نوٹیفکیشن ابھی جاری نہیں ہوا۔ شکایت کے لیے مفت ہیلپ لائن **${BISP_FACTS.helpline}** پر کال کریں۔`,
     relatedSlugs: [
-      "/welfare/bisp-eligibility-check-by-cnic",
-      "/welfare/bisp-how-to-register",
-      "/welfare/kafaalat-amount-schedule",
-      "/welfare/bisp-payment-check",
-      "/welfare/8171-portal-guide",
-      "/welfare/taleemi-wazaif",
-      "/welfare/bisp-kafaalat-vs-nashonuma-vs-taleemi-wazaif-explained-2026"
+          "/welfare/taleemi-wazaif",
+          "/welfare/bisp-payment-check",
+          "/welfare/8171-portal-guide",
+          "/welfare/bisp-8171-fake-sms-scam-alert"
     ].filter((s) => s !== "/welfare/kafaalat-amount-schedule")
   },
   "pser-survey-registration": {
@@ -7037,47 +7054,60 @@ export const ARTICLES: Record<string, Article> = {
     "slug": "driving-license-guide",
     "fullPath": "/traffic/driving-license-guide",
     "categoryId": "traffic",
-    "titleEn": "Pakistan Driving License Guide 2026: DLIMS Online Apply & Renewal",
+    "titleEn": "Pakistan Driving License Guide 2026: Learner to Regular & DLIMS",
     "titleUr": "ڈرائیونگ لائسنس آن لائن اپلائی گائیڈ 2026: DLIMS پورٹل اور رینیول",
     "metaDescriptionEn": "How to apply for Learner Permit and International Driving License online via DLIMS Punjab (dlims.punjab.gov.pk) or Sindh Police. Fees, test rules, and electronic DL download.",
     "metaDescriptionUr": "ڈی ایل آئی ایم ایس پورٹل (dlims.punjab.gov.pk) سے لرنر پرمٹ، پکا ڈرائیونگ لائسنس اور انٹرنیشنل لائسنس اپلائی کرنے کا طریقہ۔",
-    "directAnswerEn": "To apply for or renew a Driving License in Pakistan in 2026, visit dlims.punjab.gov.pk (Punjab), dls.sindhpolice.gov.pk (Sindh), or your local Police Khidmat Markaz. Learner permits cost PKR 500 (valid 6 months), regular computerized licenses cost PKR 1,000-2,500, and online renewal is fully digital.",
+    "directAnswerEn": "Getting a regular driving license in Pakistan follows two steps: obtain a Learner Permit (valid 42 days minimum before your test), then pass the sign and road test for a Regular License. Online renewal and learner permits are available via Punjab DLIMS 2.0, Sindh DLS, Islamabad ITP, and KP Traffic Police.",
     "directAnswerUr": "پاکستان میں 2026 کے دوران ڈرائیونگ لائسنس بنوانے یا رینیو کرنے کے لیے dlims.punjab.gov.pk یا قریبی پولیس خدمت مرکز جائیں۔ لرنر پرمٹ کی فیس 500 روپے ہے جبکہ ریگولر لائسنس 1000 سے 2500 روپے میں جاری کیا جاتا ہے۔",
-    "lastVerified": "August 28, 2026",
+    "lastVerified": "December 2026",
     "officialSource": {
-      "name": "DLIMS Punjab Traffic Police Portal",
-      "url": "https://dlims.punjab.gov.pk/"
+          "name": "DLIMS Punjab Traffic Police",
+          "url": "https://dlims.punjab.gov.pk/"
     },
     "author": {
       "name": "Editorial Team",
       "role": "Licensing & Road Safety Desk"
     },
     "faqs": [
-      {
-        "questionEn": "Can I drive legally while holding only a Learner Driving Permit?",
-        "questionUr": "کیا لرنر پرمٹ پر اکیلے گاڑی چلائی جا سکتی ہے؟",
-        "answerEn": "No. You cannot drive alone on a learner permit. A licensed driver holding a valid full license must accompany you in the front passenger seat, and an official red 'L' sign must be displayed on front and rear windows.",
-        "answerUr": "نہیں! لرنر کے دوران ساتھ لائسنس یافتہ ڈرائیور کا بیٹھنا اور گاڑی پر 'L' کا نشان لگانا لازمی ہے۔"
-      },
-      {
-        "questionEn": "What happens if I fail the practical driving test?",
-        "questionUr": "اگر ڈرائیونگ ٹیسٹ فیل ہو جائے تو کیا دوبارہ موقع ملتا ہے؟",
-        "answerEn": "If you fail the sign test or driving track, you can re-appear after a mandatory 42-day practice window by paying a nominal re-test fee.",
-        "answerUr": "ٹیسٹ فیل ہونے کی صورت میں 42 دن بعد دوبارہ ٹیسٹ دینے کی اجازت ہوتی ہے۔"
-      },
-      {
-        "questionEn": "What essential documents are mandatory for verification?",
-        "questionUr": "تصدیق کے لیے کون سے ضروری کاغذات درکار ہیں؟",
-        "answerEn": "Mandatory documents typically include an original valid CNIC/Smart Card, proof of residence (utility bills/rent agreement), and biometric verification at the designated government facilitation center.",
-        "answerUr": "اصل شناختی کارڈ، رہائش کا ثبوت (بجلی کا بل) اور بائیومیٹرک تصدیق لازمی درکار ہوتی ہے۔"
-      }
+          {
+                "questionEn": "How many days must I hold a Learner Permit before taking the driving test in Pakistan?",
+                "questionUr": "پاکستان میں ریگولر ڈرائیونگ ٹیسٹ سے پہلے لرنر پرمٹ کتنے دن پرانا ہونا ضروری ہے؟",
+                "answerEn": "You must hold a valid Learner Permit for at least 42 days (6 weeks) before you are eligible to appear for the computerized sign test and practical road test for a Regular License.",
+                "answerUr": "ریگولر ڈرائیونگ ٹیسٹ دینے کے لیے لرنر پرمٹ کم از کم 42 دن (6 ہفتے) پرانا ہونا لازمی ہے۔"
+          },
+          {
+                "questionEn": "Can I apply for a regular driving license completely online without a driving test?",
+                "questionUr": "کیا پہلی بار ریگولر ڈرائیونگ لائسنس ٹیسٹ دیے بغیر آن لائن بن سکتا ہے؟",
+                "answerEn": "No. Only Learner Permits and renewals of existing computerized licenses can be completed fully online (via Punjab DLIMS 2.0 or Sindh DLS). Every first-time regular license requires an in-person sign and road test.",
+                "answerUr": "نہیں، لرنر پرمٹ اور موجودہ لائسنس کی تجدید آن لائن ہو سکتی ہے، لیکن پہلی بار ریگولر لائسنس کے لیے ٹیسٹ سینٹر جا کر ٹیسٹ دینا لازمی ہے۔"
+          },
+          {
+                "questionEn": "What are the official driving license portals for Punjab, Sindh, and Islamabad?",
+                "questionUr": "پنجاب، سندھ اور اسلام آباد کے آفیشل ڈرائیونگ لائسنس پورٹل کون سے ہیں؟",
+                "answerEn": "Punjab uses dlims.punjab.gov.pk (DLIMS 2.0), Sindh uses dls.gos.pk (DLS), and Islamabad Capital Territory applications are handled by Islamabad Traffic Police (ITP) at islamabadtrafficpolice.gov.pk.",
+                "answerUr": "پنجاب میں dlims.punjab.gov.pk، سندھ میں dls.gos.pk اور اسلام آباد میں آئی ٹی پی کا آفیشل پورٹل استعمال ہوتا ہے۔"
+          },
+          {
+                "questionEn": "Who needs a medical fitness certificate for a Pakistani driving license?",
+                "questionUr": "ڈرائیونگ لائسنس کے لیے میڈیکل فٹنس سرٹیفکیٹ کن افراد کے لیے ضروری ہے؟",
+                "answerEn": "Applicants aged 50 years or older, as well as anyone applying for an LTV, HTV, or PSV commercial driving license, must attach a signed medical fitness form from an authorized government medical officer.",
+                "answerUr": "50 سال یا زائد عمر کے درخواست گزاروں اور کمرشل (LTV/HTV) لائسنس کے لیے میڈیکل فٹنس سرٹیفکیٹ لازمی ہے۔"
+          },
+          {
+                "questionEn": "How can I check my driving license verification status online?",
+                "questionUr": "اپنے ڈرائیونگ لائسنس کی آن لائن تصدیق کیسے چیک کریں؟",
+                "answerEn": "Enter your 13-digit CNIC and license number on your provincial verification portal (dlims.punjab.gov.pk/verify for Punjab or dls.gos.pk for Sindh) to confirm active status and expiry.",
+                "answerUr": "متعلقہ صوبائی پورٹل پر اپنا شناختی کارڈ اور لائسنس نمبر درج کر کے لائسنس کی تصدیق چیک کریں۔"
+          }
     ],
-    "contentEn": "## Complete Pakistan Driving License (DLIMS) Guide 2026\nIn 2026, obtaining a driving license in Pakistan has transitioned into a **100% paperless, automated digital ecosystem**. Through the **Driving License Information Management System (DLIMS)** and Police Khidmat Markaz networks, citizens can generate learner permits and renew expired licenses entirely online.\n\n---\n\n## 2026 Complete Fee Structure Across All License Categories\n\n| License Class | Learner Permit Fee | Regular License (5 Years) | Renewal Fee | International Permit |\n| :--- | :--- | :--- | :--- | :--- |\n| **Motorcycle (M/Cycle)** | PKR 500 | PKR 1,000 | PKR 1,000 | N/A |\n| **Motor Car / Jeep (M/Car)** | PKR 500 | PKR 1,800 | PKR 1,800 | PKR 4,000 |\n| **LTV (Light Transport Vehicle)** | PKR 500 | PKR 2,000 | PKR 2,000 | N/A |\n| **HTV (Heavy Transport Vehicle)** | PKR 500 | PKR 2,500 | PKR 2,500 | N/A |\n| **Commercial PSV (Bus/Coach)** | PKR 500 | PKR 3,000 | PKR 3,000 | N/A |\n\n---\n\n## The Computerized Sign Test: Essential Rules\nThe touch-screen test consists of:\n- **Mandatory Signs (Red Circles)**: Stop, No Entry, No Left Turn, Speed Limits.\n- **Warning Signs (Red Triangles)**: Steep Hill, Road Narrows, Pedestrian Crossing, Slippery Road.\n- **Informatory Signs (Blue/Green Rectangles)**: Hospital, Parking, Mosque, Highway Exits.\n\n## In-Depth Breakdown of the Practical Driving Track Test (Car & Motorcycle)\n\n### 1. The L-Shaped Reverse Track Test (Car / LTV)\n- **Track Dimensions**: Standard 10-foot wide asphalt track marked with fluorescent cones.\n- **Task**: Drive forward into the L-track, stop at the perimeter line without crossing, and reverse the entire length of the track into the parking bay using only side mirrors and rearview mirror without knocking down any cone.\n- **Disqualification Criteria**: Hitting or grazing any cone, stopping the vehicle midway for more than 5 seconds, or looking back over your shoulder instead of using mirrors.\n\n### 2. The Motorcycle Slalom & Balance Test\n- **Task**: Drive through an 8-cone zigzag slalom track at steady speed, complete a narrow 90-degree turn, and stop inside the designated stop-box without putting your feet down on the ground.\n---\n\n## Comprehensive Document Checklist & Physical Counter Requirements\nWhen preparing your application file for official submission, ensure you carry both original documents and two sets of attested photocopies to prevent counter delays:\n\n1. **Original NADRA CNIC / NICOP / Smart Card**: Must be physically intact with visible chip and unexpired validity date.\n2. **Attested Photocopies of Immediate Dependents**: Father's CNIC, Mother's CNIC, Spouse's CNIC, and Children's Computerized B-Forms (CRC).\n3. **Recent Passport-Sized Color Photographs**: Exactly 4 photographs with a light blue or white background, taken within the last 30 days.\n4. **Proof of Residence & Utility Records**: Paid electricity (LESCO/IESCO/MEPCO/KE) or Sui Gas bills from the last 3 billing cycles matching your stated residential address.\n5. **Computerized Land Revenue / Educational Credentials**: Duly stamped Fard Malkiat, Inteqal registry, or HEC/IBCC attested degree certificates.\n\n---\n\n## Critical Warnings, Common Mistakes & How to Avoid Rejections\nExperienced applicants and civic facilitators report that over 65% of preliminary application delays occur due to avoidable clerical errors. Review this essential caution matrix before submitting your dossier:\n\n| Common Pitfall | Official Consequence | Corrective Preventive Action |\n| :--- | :--- | :--- |\n| **Name Spelling Inconsistency** | Immediate File Hold / Rejection | Cross-check spellings across Matric Certificate, CNIC, and Domicile before submission |\n| **Expired CNIC or Invalid SIM** | Biometric OTP Delivery Failure | Ensure your mobile number is officially registered against your own CNIC with PTA |\n| **Unattested Photocopies** | Counter Bar at Document Desk | Get all photocopies attested by a Grade-17+ gazetted government officer |\n| **Paying Cash to Unauthorized Agents** | Fraud Risk & File Cancellation | Never pay cash to touts outside offices; use only official 1Link PSID or Treasury Challan |\n| **Incomplete Khasra / Khatoni Details** | Field Inspection Disqualification | Obtain an updated *Aks-Shajra* and computerized Fard from your local Arazi Record Center |\n\n---\n\n## Official Grievance Redressal, Helplines & Office Timings\nIf you encounter undue administrative delays, harassment, or demand for unauthorized fees at any departmental counter, immediately register a formal grievance through the designated state oversight channels:\n\n- **Prime Minister's Performance Delivery Unit (PMDU)**: Download the **Pakistan Citizen's Portal** app on Android or iOS and submit a geo-tagged complaint under the relevant ministry.\n- **Federal Ombudsman (Wafaqi Mohtasib)**: Call toll-free helpline **1055** or file an online complaint at `complaint.mohtasib.gov.pk` for federal departments.\n- **Provincial Ombudsman (Mohtasib Punjab / Sindh / KPK)**: Contact regional provincial grievance offices for fast-track local administrative relief.\n- **Standard Government Counter Timings**: Monday through Thursday: 9:00 AM to 5:00 PM (Lunch & Prayer Break: 1:00 PM to 2:00 PM); Friday: 9:00 AM to 12:30 PM.\n\n---\n\n## Complete Guide to Safe Driving, Demerit Points & Road Safety Laws\nOperating motor vehicles across Pakistan's national highways, urban motorways, and city arteries requires strict compliance with the **National Highway Safety Ordinance (NHSO 2000)** and provincial traffic acts.\n\n### 1. Understanding the Provincial Demerit Points System\nUnder integrated traffic police databases, moving violations carry cumulative demerit points:\n- **Reckless Driving & Overtaking on Blind Curves**: 6 Demerit Points + Impoundment Notice.\n- **Driving Without Valid Insurance / Fitness Certificate**: 4 Demerit Points + Vehicle Fitness Inspection.\n- **Dangerous Loading & Over-Height Cargo (Commercial Pickups)**: 6 Demerit Points + Heavy Commercial Fine.\n- **Failure to Yield to Emergency Ambulances / Fire Brigades**: 8 Demerit Points + Direct License Suspension Hearing.\n\n### 2. Essential Road Trip Vehicle Maintenance Checklist\nBefore embarking on long-distance travel on M-2, M-3, M-5, or N-5:\n- **Tire Tread Depth & Pressure**: Ensure tire tread exceeds 1.6mm depth and tire age does not exceed 5 years. Check cold tire pressure according to manufacturer vehicle door jamb ratings.\n- **Radiator Coolant & Brake Fluid**: Never top up modern aluminum radiators with plain tap water; use certified 50/50 ethylene glycol coolant. Inspect brake fluid reservoir levels and brake pad thickness.\n- **Emergency Kit**: Carry an operational fire extinguisher, reflective breakdown warning triangle, hydraulic jack, spare wheel with proper air pressure, and high-intensity flashlight.\n\n---\n\n## What to Do in Case of a Highway Accident or Breakdown\n1. **Move to Shoulder Lane**: Immediately steer vehicle to the extreme left emergency lane and switch on 4-way hazard hazard flashers.\n2. **Deploy Warning Triangle**: Place the reflective warning triangle 50 meters behind your vehicle to alert oncoming high-speed traffic.\n3. **Dial Motorway Police Helpline 1307**: Call toll-free **1307** from any mobile phone. The National Highways & Motorway Police (NHMP) patrol van will arrive within 10 to 15 minutes to provide free roadside mechanical assistance or safe towing.",
+    "contentEn": "## Step 1: Learner Permit (Mandatory 42-Day Waiting Period)\n\n1. **Age & CNIC:** You must be **18+** with an original valid CNIC (21+ for LTV/HTV commercial licenses).\n\n2. **Online or Center Apply:** In Punjab, apply online at **https://dlims.punjab.gov.pk/** (DLIMS 2.0) or at any e-Khidmat / Traffic Police center; in Sindh use **https://dls.gos.pk/**; in Islamabad visit ITP; in KP visit your District Traffic Police center.\n\n3. **Wait 42 Days:** Under Pakistani traffic law, you must hold a valid Learner Permit for at least **42 days** before booking the regular driving test.\n\n## Step 2: Sign Test, Road Test & Regular License\n\n1. **Medical Form:** Applicants aged 50+ (or applying for LTV/HTV) must submit a medical fitness form signed by an authorized medical officer.\n\n2. **E-Sign & Practical Driving Test:** Visit your city's Traffic Police testing center with your original CNIC, valid Learner Permit, and paid PSID challan. You must pass the computerized traffic-sign test first, then complete the reverse/L-park road test.\n\n3. **Online Renewal Only (No Test Needed):** Once you already hold a computerized regular license, renewals and duplicate cards in Punjab (DLIMS 2.0) and Sindh (DLS) can be completed **100% online** without repeating the driving test—see our [Punjab DLIMS Online Apply & Renewal Guide](/traffic/driving-license-online-apply-renewal-dlims-2026).\n\n### Common Mistakes & Real Fixes\n\n- **Expired Learner Permit Before Test:** If your 6-month learner permit expires before you take the road test, renew the learner permit first on DLIMS/DLS before showing up at the testing track.\n\n- **PSID Payment Not Syncing:** Always generate your fee PSID via the official provincial portal (e.g. e-Pay Punjab / DLIMS) and wait for the \"Paid\" status before visiting the center.\n\n- **Traveling Abroad?** Apply for an [International Driving Permit (IDP)](/traffic/international-driving-permit-pakistan-2026) using your valid regular Pakistani license.",
     "contentUr": "## پاکستان ڈرائیونگ لائسنس (DLIMS) گائیڈ 2026\nڈرائیونگ لائسنس مینجمنٹ سسٹم نے لائسنس کے حصول کو انتہائی آسان اور پیپر لیس بنا دیا ہے۔\n\nشہری گھر بیٹھے لرنر پرمٹ حاصل کر سکتے ہیں، آن لائن رینیول کروا سکتے ہیں اور پولیس خدمت مراکز سے اسمارٹ کارڈ حاصل کر سکتے ہیں۔",
     "relatedSlugs": [
-      "/traffic/sindh-driving-license-online-apply",
-      "/traffic/token-tax-check",
-      "/traffic/e-challan-check-online"
+          "/traffic/driving-license-online-apply-renewal-dlims-2026",
+          "/traffic/driving-license-status-check-online-2026",
+          "/traffic/sindh-driving-license-online-apply",
+          "/traffic/international-driving-permit-pakistan-2026"
     ],
     "feeStructure": [
       {
