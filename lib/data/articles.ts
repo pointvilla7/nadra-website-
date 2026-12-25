@@ -1265,13 +1265,13 @@ export const ARTICLES: Record<string, Article> = {
       "titleUr": "ایس ایس جی سی ڈپلیکیٹ گیس بل چیک 2026 – کراچی، سندھ و بلوچستان",
       "metaDescriptionEn": "Check and print your SSGC duplicate gas bill online at ssgc.com.pk using your Customer Number. Covers Karachi, Sindh & Balochistan, 1199 helpline & JazzCash.",
       "metaDescriptionUr": "ایس ایس جی سی ڈپلیکیٹ گیس بل چیک 2026۔ کراچی، حیدرآباد، کوئٹہ اور سکھر کا سوئی سدرن گیس بل 10 ہندسوں والے کسٹمر نمبر سے چیک کریں۔",
-      "directAnswerEn": "To check your SSGC duplicate gas bill online, visit ssgc.com.pk, click View Bill, and enter your 10-digit Customer Number from any old Sui Southern slip. You can pay via JazzCash, Easypaisa, or RAAST banking apps, and call 1199 for Karachi, interior Sindh, and Balochistan gas complaints.",
+      "directAnswerEn": "Check your SSGC duplicate gas bill online at viewbill.ssgc.com.pk or ssgc.com.pk by entering your 10-digit Customer Number without dashes. Covers Karachi, interior Sindh, and Balochistan. Pay via JazzCash, Easypaisa, or RAAST, and call 1199 for gas pressure, leaks, or billing complaints.",
       "directAnswerUr": "سوئی سدرن (SSGC) کا ڈپلیکیٹ گیس بل آن لائن چیک کرنے کے لیے ssgc.com.pk پر جائیں اور اپنا 10 ہندسوں کا کسٹمر نمبر درج کریں۔ کراچی اور بلوچستان کے صارفین کا بل فوری دستیاب ہوگا۔",
       "lastVerified": "December 2026",
       "officialSource": {
           "name": "SSGC Official Portal",
-          "url": "https://www.ssgc.com.pk/"
-      },
+          "url": "https://viewbill.ssgc.com.pk/"
+    },
       "author": {
           "name": "Editorial Team",
           "role": "Gas Services Desk"
@@ -1324,46 +1324,44 @@ export const ARTICLES: Record<string, Article> = {
       ],
       "faqs": [
           {
-              "questionEn": "Which areas does SSGC supply gas to?",
-              "questionUr": "سوئی سدرن (SSGC) کن علاقوں کو گیس فراہم کرتا ہے؟",
-              "answerEn": "Sui Southern Gas Company (SSGC) serves all of Sindh (including Karachi, Hyderabad, Sukkur, Larkana) and Balochistan (including Quetta, Kalat, Sibi).",
-              "answerUr": "سوئی سدرن پورے سندھ (کراچی، حیدرآباد، سکھر، لاڑکانہ) اور بلوچستان (کوئٹہ، قلات، سبی) کو گیس فراہم کرتا ہے۔"
+                "questionEn": "How do I check my SSGC duplicate gas bill online in Karachi or Quetta?",
+                "questionUr": "کراچی یا کوئٹہ میں ایس ایس جی سی کا ڈپلیکیٹ بل آن لائن کیسے چیک کریں؟",
+                "answerEn": "Visit viewbill.ssgc.com.pk, enter your 10-digit Customer Number without dashes or spaces, and click Search to view and download your printable Sui Southern gas bill PDF.",
+                "answerUr": "viewbill.ssgc.com.pk پر اپنا 10 ہندسوں کا کسٹمر نمبر بغیر ڈیش کے درج کر کے ڈپلیکیٹ بل ڈاؤن لوڈ کریں۔"
           },
           {
-              "questionEn": "What number do I need to check my SSGC duplicate bill online?",
-              "questionUr": "SSGC ڈپلیکیٹ بل آن لائن چیک کرنے کے لیے کون سا نمبر درکار ہوتا ہے؟",
-              "answerEn": "Enter your 10-digit Customer Number printed on the top-left of any previous SSGC bill on ssgc.com.pk.",
-              "answerUr": "پرانے بل کے اوپری بائیں کونے پر لکھا ہوا 10 ہندسوں کا کسٹمر نمبر ssgc.com.pk پر درج کریں۔"
+                "questionEn": "What is the difference between SSGC and SNGPL customer numbers?",
+                "questionUr": "ایس ایس جی سی اور ایس این جی پی ایل کے کنزیومر نمبرز میں کیا فرق ہے؟",
+                "answerEn": "SSGC serves Sindh and Balochistan and uses a 10-digit Customer Number on viewbill.ssgc.com.pk, while SNGPL serves Punjab, KP, Islamabad, and AJK and uses an 11-digit Consumer Number on sngpl.com.pk.",
+                "answerUr": "سندھ و بلوچستان میں ایس ایس جی سی 10 ہندسوں کا کسٹمر نمبر جبکہ پنجاب و کے پی میں ایس این جی پی ایل 11 ہندسوں کا نمبر استعمال کرتی ہے۔"
           },
           {
-              "questionEn": "What is the difference between SNGPL and SSGC?",
-              "questionUr": "SNGPL اور SSGC میں کیا فرق ہے؟",
-              "answerEn": "SNGPL serves Punjab, KP, Islamabad, and AJK (11-digit Consumer Number), whereas SSGC serves Sindh and Balochistan (10-digit Customer Number). Both share emergency helpline 1199.",
-              "answerUr": "SNGPL پنجاب، کے پی اور اسلام آباد کے لیے ہے جبکہ SSGC سندھ اور بلوچستان کے لیے ہے۔ دونوں کی ہیلپ لائن 1199 ہے۔"
+                "questionEn": "What is the SSGC emergency and complaint helpline number?",
+                "questionUr": "ایس ایس جی سی گیس شکایت اور ایمرجنسی ہیلپ لائن نمبر کیا ہے؟",
+                "answerEn": "Call 1199 (24/7 toll-free) from any phone to report gas leaks, low gas pressure, or meter faults anywhere in Karachi, interior Sindh, or Balochistan.",
+                "answerUr": "گیس لیکج، کم پریشر یا بل کی شکایت کے لیے 1199 پر کال کریں۔"
           },
           {
-              "questionEn": "Can I pay my SSGC bill through JazzCash or Easypaisa?",
-              "questionUr": "کیا SSGC گیس کا بل جیز کیش یا ایزی پیسہ سے ادا ہو سکتا ہے؟",
-              "answerEn": "Yes. Select Gas Bills → SSGC in JazzCash, Easypaisa, or any banking app, enter your 10-digit Customer Number, confirm the amount, and pay.",
-              "answerUr": "جی ہاں، جیز کیش، ایزی پیسہ یا بینک ایپ میں SSGC منتخب کر کے 10 ہندسوں کے نمبر سے ادائیگی کی جا سکتی ہے۔"
+                "questionEn": "Why does the SSGC duplicate bill fail to open on my phone?",
+                "questionUr": "موبائل پر ایس ایس جی سی کا ڈپلیکیٹ بل اوپن کیوں نہیں ہوتا؟",
+                "answerEn": "The viewbill.ssgc.com.pk portal opens the bill inside a new window or pop-up, which mobile browsers sometimes block. Enable pop-ups for ssgc.com.pk or open the page in Chrome Desktop mode.",
+                "answerUr": "موبائل براؤزر میں پاپ اپ بلاک ہونے کی وجہ سے بل نہیں کھلتا؛ براؤزر میں پاپ اپ آن کریں یا ڈیسک ٹاپ موڈ استعمال کریں۔"
           },
           {
-              "questionEn": "What is the SSGC helpline for gas leaks or wrong meter reading?",
-              "questionUr": "گیس لیکج یا غلط میٹر ریڈنگ کی شکایت کس نمبر پر کریں؟",
-              "answerEn": "Call 1199 anytime (24/7) from Karachi, interior Sindh, or Balochistan, or submit a complaint through ssgc.com.pk.",
-              "answerUr": "کراچی، سندھ اور بلوچستان سے 24 گھنٹے ہیلپ لائن 1199 پر کال کریں۔"
+                "questionEn": "Can I pay my SSGC gas bill through JazzCash or Easypaisa?",
+                "questionUr": "کیا میں ایس ایس جی سی گیس کا بل جاز کیش یا ایزی پیسہ سے ادا کر سکتا ہوں؟",
+                "answerEn": "Yes. Open JazzCash, Easypaisa, RAAST, or any Pakistani bank app, select SSGC under Gas Bills, enter your 10-digit Customer Number, and confirm the payable amount before the due date.",
+                "answerUr": "جی ہاں، جاز کیش، ایزی پیسہ یا بینک ایپ میں SSGC منتخب کر کے 10 ہندسوں کا کسٹمر نمبر درج کر کے ادائیگی کریں۔"
           }
-      ],
-      "contentEn": "## How to Check Your SSGC (Sui Southern Gas Company) Duplicate Bill Online\n\nSSGC serves residential, commercial, and industrial gas consumers across Karachi, interior Sindh, and Balochistan. Enter your 10-digit Customer Number on viewbill.ssgc.com.pk to download a printable duplicate bill showing your previous reading, current reading, MMBTU volume, and slab charges. You can pay via JazzCash, Easypaisa, RAAST, or bank counters before the due date.\n\n### Step-by-Step Guide to Downloading Your Bill\n\n1. Locate your **10-digit Customer Number** located in the upper-right summary box of any SSGC gas bill (10 digits).\n\n2. Open the official portal at **https://viewbill.ssgc.com.pk/** (or access it safely via our [Utility Bill Portal Helper](/bills/utility-bill-checker-2026)).\n\n3. Enter the digits without spaces, dashes, or trailing letters, and click **Search / View Bill**.\n\n4. Download or print the duplicate PDF—it carries the same barcode as the paper bill and is accepted at all bank branches, NADRA e-Sahulat kiosks, and post offices.\n\n### Covered Districts & Service Area\n\nSSGC (Sui Southern Gas Company) serves consumers in **Karachi, Hyderabad, Sukkur, Larkana, Quetta, and all of Sindh and Balochistan**.\n\n### Official Payment Channels & Helpline\n\n- **Digital Wallets & Banking:** Pay directly via JazzCash, Easypaisa, SadaPay, NayaPay, RAAST, or any Pakistani commercial bank app (HBL, Meezan, UBL, Alfalah, MCB) under Bill Payments.\n\n- **Helpline & Complaints:** Call **1199 (24/7 Emergency & Billing Complaint Helpline)** for power/gas outages, wrong meter readings, or billing adjustments. For meter-reading errors, keep a timestamped photo of your physical meter ready.\n\n### Scam & Look-Alike Website Warning\n\nMany unofficial blogs mimic utility portals or display misleading \"Pay Now\" buttons. Only trust **https://viewbill.ssgc.com.pk/**, **https://www.ssgc.com.pk/**, or verified banking apps. Never transfer bill amounts to any personal Easypaisa/JazzCash mobile number.",
+    ],
+      "contentEn": "## How to Download Your SSGC Duplicate Gas Bill Online\n\n1. Locate your **10-digit Customer Number** in the top-right summary box of any previous Sui Southern Gas slip.\n\n2. Open **https://viewbill.ssgc.com.pk/** (or **https://www.ssgc.com.pk/** -> View Bill).\n\n3. Enter all 10 digits with no spaces or dashes, verify the security check, and click **Search / View Bill**.\n\n4. Print or save the duplicate PDF for bank counters, or pay directly using your 10-digit Customer Number in JazzCash, Easypaisa, RAAST, or any 1Link bank app under **SSGC**.\n\n### Regions Covered by SSGC\n\nSui Southern Gas Company (SSGC) supplies natural gas across **Karachi, Hyderabad, Sukkur, Larkana, Quetta**, and all districts of **Sindh and Balochistan**.\n\n### Winter Pressure, Fixed Rent & Bill Download Tips\n\n- **10-Digit Customer Number vs 11-Digit SNGPL ID:** SSGC strictly uses a **10-digit Customer Number** (do not confuse it with SNGPL's 11-digit Consumer Number used in Punjab/KP).\n\n- **Winter Cooking-Time Supply Slots:** SSGC schedules domestic gas supply around morning, afternoon, and evening cooking windows in winter—check exact notified times on our [Winter Gas Load-Shedding Schedule](/bills/winter-gas-load-shedding-schedule-sngpl-ssgc-2026-27).\n\n- **Fixed Meter Rent & Slab Jumps:** Even with low winter pressure, using a gas geyser or compressor pushes monthly HM3 consumption into higher non-protected brackets and raises fixed charges.\n\n### Common SSGC Errors & Real Fixes\n\n- **\"Customer Number Not Found\":** Confirm you are on `viewbill.ssgc.com.pk` (not SNGPL) and enter only the 10 numeric digits without spaces or dashes. Validate your number on our [Utility Bill Portal Helper](/bills/utility-bill-checker-2026).\n\n- **Bill PDF Not Opening on Mobile:** Some mobile browsers block pop-ups when SSGC generates the bill preview. Allow pop-ups for `viewbill.ssgc.com.pk` or switch to Chrome/desktop view.\n\n- **Low Pressure or Gas Leakages:** Call **1199** (24/7 SSGC helpline) immediately to register a complaint and get a tracking number.\n\n- **Scam Warning:** Never pay fake \"gas meter inspection\" callers or WhatsApp numbers asking for JazzCash transfers. Official payments go strictly through `1Link` apps or banks.\n\n### Useful Related Guides\n\n- Check confirmed 2026–27 SSGC winter timings on our [Winter Gas Load-Shedding Schedule](/bills/winter-gas-load-shedding-schedule-sngpl-ssgc-2026-27).\n\n- Check your Karachi electricity bill on our [K-Electric Duplicate Bill Guide](/bills/k-electric-duplicate-bill).",
       "contentUr": "سوئی سدرن گیس (SSGC) کراچی، اندرون سندھ اور بلوچستان میں قدرتی گیس فراہم کرتی ہے۔ viewbill.ssgc.com.pk پر اپنا 10 ہندسوں کا کسٹمر نمبر درج کر کے ڈپلیکیٹ بل ڈاؤن لوڈ کریں۔\n\nآفیشل پورٹل: https://viewbill.ssgc.com.pk/\nہیلپ لائن: 1199 (24/7 Emergency & Billing Complaint Helpline)\n\nجعلی ویب سائٹس اور ذاتی موبائل نمبرز پر رقم بھیجنے سے گریز کریں۔ بل کی ادائیگی صرف بینک ایپ، جاز کیش، ایزی پیسہ کے بل پیمنٹ سیکشن یا بینک کاؤنٹر سے کریں۔",
       "relatedSlugs": [
-          "/bills/sui-gas-bill-check-online",
-          "/bills/wapda-complaint-status-tracker-2026",
-          "/bills/qesco-bill-check-online",
-          "/bills/electricity-bill-installment-guide",
-          "/bills/wasa-sahiwal-bill-check-online",
-          "/bills/utility-bill-checker-2026"
-      ]
+          "/bills/winter-gas-load-shedding-schedule-sngpl-ssgc-2026-27",
+          "/bills/utility-bill-checker-2026",
+          "/bills/sngpl-bill-check-online",
+          "/bills/k-electric-duplicate-bill"
+    ]
   },
   "electricity-bill-installment-guide": {
     "slug": "electricity-bill-installment-guide",
@@ -4829,16 +4827,16 @@ export const ARTICLES: Record<string, Article> = {
     "slug": "k-electric-duplicate-bill",
     "fullPath": "/bills/k-electric-duplicate-bill",
     "categoryId": "bills",
-    "titleEn": "K-Electric Duplicate Bill Online Check 2026 – Download KE Bill PDF | Pakistan Info Hub",
+    "titleEn": "K-Electric Duplicate Bill Online Check 2026: Karachi & Hub PDF",
     "titleUr": "کے الیکٹرک کراچی ڈپلیکیٹ بل آن لائن چیک اور ڈاؤن لوڈ 2026",
     "metaDescriptionEn": "Download K-Electric duplicate bill online 2026 for Karachi. Enter 13-digit account number or 8-digit consumer number at ke.com.pk to view charges and pay online.",
     "metaDescriptionUr": "کے الیکٹرک کراچی کا بجلی بل آن لائن 13 ہندسوں والے اکاؤنٹ نمبر یا 8 ہندسوں والے کنزیومر نمبر سے حاصل کریں اور پی ڈی ایف ڈاؤن لوڈ کریں۔",
-    "directAnswerEn": "To get your K-Electric duplicate bill download in 2026, visit www.ke.com.pk or use the KE Live Mobile App. Enter your 13-digit Account Number (beginning with 04) and 8-digit Consumer Number to instantly view current billing amount, due date, and download a printable duplicate PDF copy. Payment can be made online via 1Link, Easypaisa, or JazzCash.",
+    "directAnswerEn": "Download your K-Electric (KE) duplicate bill online at ke.com.pk or via the KE Live app and KE WhatsApp self-service using your 13-digit Account Number (starting with 04) and 8-digit Consumer Number. Covers Karachi, Hub, Uthal, Bela, and Dhabeji. Pay via 1Link/JazzCash/Easypaisa, and call 118 for faults.",
     "directAnswerUr": "کراچی میں کے الیکٹرک (K-Electric) کا ڈپلیکیٹ بجلی کا بل حاصل کرنے کے لیے ke.com.pk یا KE Live ایپ استعمال کریں۔ اپنا 13 ہندسوں کا اکاؤنٹ نمبر اور 8 ہندسوں کا کنزیومر نمبر درج کر کے ڈپلیکیٹ پی ڈی ایف ڈاؤن لوڈ کریں اور ایزی پیسہ، جاز کیش یا بینک ایپ سے ادا کریں۔",
-    "lastVerified": "August 28, 2026",
+    "lastVerified": "December 2026",
     "officialSource": {
-      "name": "K-Electric Customer Services Portal",
-      "url": "https://www.ke.com.pk/"
+          "name": "K-Electric Customer Services Portal",
+          "url": "https://www.ke.com.pk/"
     },
     "author": {
       "name": "Editorial Team",
@@ -4893,52 +4891,44 @@ export const ARTICLES: Record<string, Article> = {
       }
     ],
     "faqs": [
-      {
-        "questionEn": "How to get k electric duplicate bill?",
-        "questionUr": "کے الیکٹرک کا ڈپلیکیٹ بل کیسے حاصل کریں؟",
-        "answerEn": "To get your K-Electric duplicate bill, visit www.ke.com.pk or use the KE Live app. Enter your 13-digit Account Number (starting with 04) and 8-digit Consumer Number found on any previous KE invoice. Click View Bill to see your current charges, meter reading, and download a printable duplicate bill PDF.",
-        "answerUr": "کے الیکٹرک کا ڈپلیکیٹ بل حاصل کرنے کے لیے www.ke.com.pk پر جا کر 13 ہندسوں کا اکاؤنٹ نمبر اور 8 ہندسوں کا کنزیومر نمبر درج کریں۔"
-      },
-      {
-        "questionEn": "How to download k electric duplicate bill in PDF format?",
-        "questionUr": "کے الیکٹرک کا ڈپلیکیٹ بل پی ڈی ایف فارمیٹ میں کیسے ڈاؤن لوڈ کریں؟",
-        "answerEn": "On the generated bill page at www.ke.com.pk, click the 'Download PDF' button or press Ctrl + P on your keyboard. Select 'Save as PDF' to download the high-resolution official copy, which can be presented at bank counters or used for tax documentation.",
-        "answerUr": "پورٹل پر بل کھولنے کے بعد 'Download PDF' یا Ctrl + P دبا کر پی ڈی ایف محفوظ کریں۔"
-      },
-      {
-        "questionEn": "What is the difference between KE 13-digit Account Number and 8-digit Consumer Number?",
-        "questionUr": "کے الیکٹرک کے 13 ہندسوں والے اکاؤنٹ نمبر اور 8 ہندسوں والے کنزیومر نمبر میں کیا فرق ہے؟",
-        "answerEn": "The 13-digit Account Number (beginning with 04) is your primary billing identification code used for online banking payments and digital duplicate bill retrieval. The 8-digit Consumer Number identifies your specific meter hardware connection in the KE sub-station registry.",
-        "answerUr": "13 ہندسوں کا اکاؤنٹ نمبر آن لائن ادائیگی اور بل حاصل کرنے کے لیے استعمال ہوتا ہے جبکہ 8 ہندسوں کا کنزیومر نمبر میٹر کی شناخت ہے۔"
-      },
-      {
-        "questionEn": "What is the k electric bill check karne ka tarika in Roman Urdu?",
-        "questionUr": "کے الیکٹرک بل چیک کرنے کا طریقہ کیا ہے؟",
-        "answerEn": "K-Electric bill check karne ka tarika bohot aasan hai: official portal `www.ke.com.pk` par jayein, apna 13-digit account number (jo 04 se shuru hota hai) aur 8-digit consumer number darj karein. 'View Bill' par click karte hi aapka duplicate bill screen par show ho jayega jise aap PDF download ya 1Link/JazzCash se pay kar sakte hain.",
-        "answerUr": "کے الیکٹرک بل چیک کرنے کا طریقہ: ke.com.pk پر جا کر 13 ہندسوں کا اکاؤنٹ نمبر درج کریں اور ڈپلیکیٹ بل دیکھیں۔"
-      },
-      {
-        "questionEn": "How to pay K-Electric bill online through banking apps or JazzCash?",
-        "questionUr": "بینکنگ ایپ یا جاز کیش سے کے الیکٹرک کا بل کیسے ادا کریں؟",
-        "answerEn": "Open your mobile banking app, JazzCash, or Easypaisa. Navigate to 'Bill Payment' > 'Electricity' > 'K-Electric'. Enter your 13-digit Account Number. Verify the consumer name and exact amount due, then authorize payment with your MPIN. The transaction updates instantly in the KE billing database.",
-        "answerUr": "بینک ایپ یا جاز کیش میں جا کر الیکٹرسٹی > کے الیکٹرک منتخب کریں اور 13 ہندسوں کا اکاؤنٹ نمبر درج کر کے بل ادا کریں۔"
-      },
-      {
-        "questionEn": "How to register for K-Electric 8119 SMS alerts for load shedding?",
-        "questionUr": "کے الیکٹرک 8119 ایس ایم ایس الرٹس کیسے حاصل کریں؟",
-        "answerEn": "Send an SMS with **REG <space> 13-Digit Account Number** to **8119** from your registered mobile phone. You will receive automated SMS notifications for upcoming maintenance shutdowns, load shedding schedules, and monthly bill generation.",
-        "answerUr": "اپنے موبائل سے REG لکھ کر 13 ہندسوں کا اکاؤنٹ نمبر 8119 پر بھیجیں، تمام ضروری الرٹس موصول ہوں گے۔"
-      }
+          {
+                "questionEn": "What is the difference between KE Account Number and Consumer Number?",
+                "questionUr": "کے الیکٹرک اکاؤنٹ نمبر اور کنزیومر نمبر میں کیا فرق ہے؟",
+                "answerEn": "Your K-Electric Account Number is 13 digits long (starting with 04) and is used for paying bills in banking apps and JazzCash/Easypaisa. Your Consumer Number is 8 digits long and identifies your physical meter. The ke.com.pk duplicate bill form asks for both.",
+                "answerUr": "اکاؤنٹ نمبر 13 ہندسوں (04 سے شروع) کا ہوتا ہے جو ادائیگی کے لیے استعمال ہوتا ہے، جبکہ کنزیومر نمبر 8 ہندسوں کا میٹر نمبر ہے۔"
+          },
+          {
+                "questionEn": "Can I get my K-Electric duplicate bill on WhatsApp or KE Live?",
+                "questionUr": "کیا میں کے الیکٹرک کا ڈپلیکیٹ بل واٹس ایپ یا کے ای لائیو ایپ سے حاصل کر سکتا ہوں؟",
+                "answerEn": "Yes. You can download your duplicate PDF inside the official KE Live app or via K-Electric’s official WhatsApp self-service linked directly on ke.com.pk using your 13-digit Account Number.",
+                "answerUr": "جی ہاں، کے ای لائیو ایپ یا ke.com.pk پر موجود آفیشل واٹس ایپ سروس کے ذریعے ڈپلیکیٹ بل حاصل کیا جا سکتا ہے۔"
+          },
+          {
+                "questionEn": "Which cities outside Karachi does K-Electric supply?",
+                "questionUr": "کراچی کے علاوہ کے الیکٹرک کن شہروں میں بجلی فراہم کرتا ہے؟",
+                "answerEn": "Beyond Karachi, K-Electric supplies electricity to Hub, Uthal, Bela, and Vinder in Balochistan, as well as Dhabeji and Gharo in Thatta district.",
+                "answerUr": "کراچی کے علاوہ حب، اوتھل، بیلہ، ونڈر، گھارو اور دھابیجی میں بھی کے الیکٹرک بجلی فراہم کرتا ہے۔"
+          },
+          {
+                "questionEn": "What is the K-Electric emergency and outage helpline?",
+                "questionUr": "کے الیکٹرک ایمرجنسی اور شکایت ہیلپ لائن نمبر کیا ہے؟",
+                "answerEn": "Call 118 (24/7) from any phone or log a fault inside the KE Live app for power outages, sparking lines, or billing disputes.",
+                "answerUr": "بجلی کی خرابی یا ہنگامی شکایت کے لیے 118 پر کال کریں یا کے ای لائیو ایپ استعمال کریں۔"
+          },
+          {
+                "questionEn": "How do I fix a K-Electric bill that shows estimated or average units?",
+                "questionUr": "اگر کے الیکٹرک نے اوسط یونٹس کا بل بھیج دیا ہو تو اسے کیسے ٹھیک کروائیں؟",
+                "answerEn": "Take a clear photo of your meter display showing the current kWh reading and upload it through the KE Live app or visit your area KE Customer Care Centre before the due date for bill revision.",
+                "answerUr": "میٹر کی واضح تصویر کے ای لائیو ایپ پر اپ لوڈ کریں یا قریبی کے الیکٹرک کسٹمر کیئر سینٹر جا کر بل درست کروائیں۔"
+          }
     ],
-    "contentEn": "## How to Get K Electric Duplicate Bill Online (Step-by-Step)\nChecking and printing your **K-Electric (KE)** electricity bill online in Karachi in 2026 is fully automated:\n\n1. **Locate Account Credentials**: Find your **13-digit Account Number** (starts with `04...`) and **8-digit Consumer Number** on the top-right corner of any previous K-Electric paper invoice.\n2. **Access Official KE Web Portal**: Visit `www.ke.com.pk/customer-services/bill-payment/duplicate-bill/` or launch the **KE Live App** on iOS / Android.\n3. **Enter Credentials**: Input your 13-digit Account Number and 8-digit Consumer Number into the secure form.\n4. **Generate & Download PDF**: Click **View Bill** to display your complete bill breakdown, meter reading photograph, FPA, and due date. Tap **Download PDF** to save a printable copy.\n\n---\n\n## K-Electric Duplicate Bill Download via 13-Digit Account & 8-Digit Consumer Number\nThe K-Electric database uses dual-identifier authentication to ensure consumer privacy:\n- **13-Digit Account Number**: The master financial identifier used for banking app payments across 1Link, Easypaisa, and JazzCash.\n- **8-Digit Consumer ID**: The physical grid connection coordinate linking your premises to the local Integrated Business Center (IBC).\n- Both numbers are clearly printed in the highlighted top-right summary section of every monthly bill.\n\n---\n\n## How to Pay K-Electric Duplicate Bill via KE Live App, 1Link & JazzCash\nAfter checking your **k electric duplicate bill**, complete your payment through any of the following verified channels:\n\n### 1. KE Live Mobile Application\n- Download **KE Live** from Google Play Store or Apple App Store.\n- Pay instantly using debit/credit cards (Visa/Mastercard) or digital wallets with zero transaction fees.\n\n### 2. Commercial Mobile Banking Apps (Meezan, HBL, Bank Alfalah, UBL)\n- Sign in to your banking app and navigate to **Bill Payments** > **Electricity** > **K-Electric**.\n- Enter your **13-digit Account Number**.\n- Confirm the consumer name and exact amount payable. The status updates in the KE system within 60 seconds.\n\n### 3. JazzCash & Easypaisa\n- Open the app > Select **Pay Bills** > **Electricity** > **K-Electric**.\n- Enter your 13-digit Account Number and authorize with your MPIN.\n\n---\n\n## K-Electric Bill Check Karne Ka Tarika (Roman Urdu Guide)\nKarachi mein K-Electric ka duplicate bijli bill online check karne ka tarika:\n- Apne purane bill se **13-digit account number** (jo `04` se shuru hota hai) aur **8-digit consumer number** check karein.\n- `www.ke.com.pk` website open karein aur Duplicate Bill page par jayein.\n- Dono numbers enter kar ke **View Bill** par click karein.\n- Aapka bill screen par load ho jayega jise aap PDF format mein download kar sakte hain ya mobile banking ke zariye foran pay kar sakte hain.\n\n---\n\n## K-Electric Quick Facts & Karachi Tariff Schedule (2026)\n\n| Parameter | Official Specification |\n| :--- | :--- |\n| **Full Entity Name** | K-Electric Limited (KE) — Privatized Vertically Integrated Power Utility |\n| **Official Web Portal** | `www.ke.com.pk` & KE Live Mobile Application |\n| **Coverage Area** | Greater Karachi Metropolis, Dhabeji, Hub, and Uthal (Balochistan) |\n| **Connected Consumers** | Over 3.4 Million Residential, Commercial & Industrial Accounts |\n| **Primary Account Identifier** | 13-Digit Account Number (starts with `04...`) |\n| **Secondary Identifier** | 8-Digit Consumer Number |\n| **24/7 Helpline** | Dial **118** or **021-99000** (SMS: **8119** / WhatsApp: **0348-0000118**) |\n| **Online Verification Status** | As of September 2026, verified and operational |\n\n---\n\n## K-Electric Load Shedding Schedule & SMS Registration Guide\nTo receive automated load shedding and emergency outage schedules for your feeder in Karachi:\n- Send an SMS with **REG <space> 13-Digit Account Number** to **8119**.\n- K-Electric will link your mobile number to your feeder and send real-time SMS alerts prior to scheduled grid maintenance or power restoration.",
+    "contentEn": "## How to Download Your K-Electric Duplicate Bill Online\n\n1. Pick up any older KE bill and note two separate numbers: your **13-digit Account Number** (starting with `04`) and your **8-digit Consumer Number** (printed right below or beside it).\n\n2. Open **https://www.ke.com.pk/** -> **Duplicate Bill** (or log into the **KE Live** app / official KE WhatsApp self-service linked on ke.com.pk).\n\n3. Enter both the 13-digit Account Number and 8-digit Consumer Number, complete the captcha, and click **View / Download Bill**.\n\n4. Save the barcode PDF for bank counters, or pay immediately using your 13-digit Account Number in JazzCash, Easypaisa, SadaPay, NayaPay, RAAST, or any 1Link banking app.\n\n### Service Areas Covered by K-Electric\n\nUnlike PITC DISCOs, K-Electric is a private vertically integrated utility serving **Karachi** along with adjacent Balochistan/Sindh industrial towns including **Hub, Uthal, Bela, Vinder, Gharo, and Dhabeji**.\n\n### Account Number vs Consumer Number & Billing Quirks\n\n- **13-Digit Account Number vs 8-Digit Consumer Number:** KE uses your **13-digit Account Number** (beginning with `04`) for bank/wallet bill payments and online duplicate lookup, while the **8-digit Consumer Number** identifies the specific meter premises. You need both on `ke.com.pk` unless you are logged into KE Live.\n\n- **KE Live & Official WhatsApp:** Registering your `04...` account once inside the **KE Live** mobile app lets you pull duplicate PDFs and view load-shedding schedules without entering captchas every month.\n\n- **Official Helpline:** Call **118** (24/7) for power faults, feeder tripping, and meter emergencies across Karachi, Hub, and Dhabeji.\n\n### Common K-Electric Errors & Real Fixes\n\n- **\"Invalid Account or Consumer Number\":** People often enter the 13-digit Account Number into the Consumer Number field or skip the leading `04`. Double-check both numbers on an old KE slip.\n\n- **10% Late Payment Surcharge (LPS):** Missing the due date triggers a 10% surcharge on current charges. Use KE Live or 1Link banking apps before midnight on the due date.\n\n- **Estimated or High-Slab Billing:** Check the meter-reading photo on the PDF. If your premise was locked and billed on average units, submit a current meter photo via KE Live or your nearest KE Customer Care Centre.\n\n- **Scam Warning:** Never pay anyone on WhatsApp claiming to waive KE arrears or fix \"slow/fast meter\" fines via personal mobile wallets. Official payments go strictly through `1Link` apps or KE centres.\n\n### Useful Related Guides\n\n- Karachi residents can check water charges in our [Karachi Water Board (KW&SC) Bill Guide](/bills/karachi-water-board-bill-guide-2026).\n\n- Check your Karachi gas slip on our [SSGC Duplicate Bill Guide](/bills/ssgc-duplicate-bill-check).\n\n- Validate utility IDs on the [Utility Bill Portal Helper](/bills/utility-bill-checker-2026).",
     "contentUr": "## کے الیکٹرک (KE) کراچی ڈپلیکیٹ بلنگ گائیڈ 2026\nکراچی کے تمام رہائشی اور تجارتی صارفین کے لیے کے الیکٹرک کا مکمل بلنگ اور آن لائن ادائیگی کا نظام۔",
     "relatedSlugs": [
-      "/bills/lesco-bill-check-online",
-      "/bills/sui-gas-bill-check-online",
-      "/bills/wapda-complaint-status-tracker-2026",
-      "/bills/utility-bill-checker-2026",
-      "/bills/utility-bill-checker-2026",
-      "/bills/gb-electric-bill-guide"
+          "/bills/utility-bill-checker-2026",
+          "/bills/karachi-water-board-bill-guide-2026",
+          "/bills/ssgc-duplicate-bill-check",
+          "/bills/electricity-bill-installment-guide"
     ]
   },
   "sui-gas-bill-check-online": {
@@ -7410,13 +7400,13 @@ export const ARTICLES: Record<string, Article> = {
       "titleUr": "حیسکو آن لائن بجلی بل چیک 2026 – حیدرآباد و زیریں سندھ ڈپلیکیٹ بل",
       "metaDescriptionEn": "Check and download your HESCO duplicate electricity bill online at bill.pitc.com.pk/hescobill. 14-digit Reference No guide, 118 helpline & covered districts.",
       "metaDescriptionUr": "حیسکو آن لائن بجلی بل چیک 2026۔ حیدرآباد، جامشورو، ٹھٹھہ، بدین اور میرپورخاص کا ڈپلیکیٹ بجلی بل 14 ہندسوں کے ریفرنس نمبر سے ڈاؤن لوڈ کریں۔",
-      "directAnswerEn": "To check your HESCO duplicate electricity bill online, open bill.pitc.com.pk/hescobill and enter your 14-digit Reference Number from the top-left of any old bill (digits only). You can pay via JazzCash, Easypaisa, or RAAST banking apps, and call 118 for Hyderabad and lower Sindh complaints.",
+      "directAnswerEn": "Check your HESCO duplicate electricity bill online at bill.pitc.com.pk/hescobill or hesco.gov.pk by entering your 14-digit Reference Number (digits only, no spaces or U/R). Covers Hyderabad, Jamshoro, Mirpurkhas, Nawabshah, Thatta, and Badin. Pay via JazzCash, Easypaisa, or RAAST, and call 118 or 022-9260161.",
       "directAnswerUr": "حیسکو کا بجلی بل آن لائن چیک کرنے کے لیے bill.pitc.com.pk/hescobill پر 14 ہندسوں کا ریفرنس نمبر درج کریں۔ حیدرآباد، جامشورو، ٹھٹھہ اور بدین کے صارفین اپنا ڈپلیکیٹ بل فوری دیکھ سکتے ہیں۔",
       "lastVerified": "December 2026",
       "officialSource": {
           "name": "PITC HESCO Web Bill Portal",
           "url": "https://bill.pitc.com.pk/hescobill"
-      },
+    },
       "author": {
           "name": "Editorial Team",
           "role": "Utility & Energy Desk"
@@ -7469,60 +7459,59 @@ export const ARTICLES: Record<string, Article> = {
       ],
       "faqs": [
           {
-              "questionEn": "Which Sindh districts are served by HESCO?",
-              "questionUr": "حیسکو (HESCO) سندھ کے کن اضلاع کو بجلی فراہم کرتا ہے؟",
-              "answerEn": "Hyderabad Electric Supply Company (HESCO) covers 13 districts of lower and central Sindh: Hyderabad, Jamshoro, Matiari, Tando Allahyar, Tando Muhammad Khan, Badin, Thatta, Sujawal, Mirpurkhas, Umerkot, Tharparkar, Sanghar, and Shaheed Benazirabad (Nawabshah).",
-              "answerUr": "حیسکو حیدرآباد، جامشورو، مٹیاری، ٹنڈو الہیار، ٹنڈو محمد خان، بدین، ٹھٹہ، سجاول، میرپورخاص، عمرکوٹ، تھرپارکر، سانگھڑ اور نوابشاہ کو بجلی فراہم کرتا ہے۔"
+                "questionEn": "How do I download my HESCO duplicate bill online in Hyderabad?",
+                "questionUr": "حیدرآباد میں حیسکو کا ڈپلیکیٹ بل آن لائن کیسے ڈاؤن لوڈ کریں؟",
+                "answerEn": "Open bill.pitc.com.pk/hescobill or hesco.gov.pk, enter your 14-digit Reference Number without spaces or the U/R suffix, and click Search to view and print your official barcode PDF.",
+                "answerUr": "bill.pitc.com.pk/hescobill پر اپنا 14 ہندسوں کا ریفرنس نمبر بغیر اسپیس کے درج کر کے ڈپلیکیٹ بل ڈاؤن لوڈ کریں۔"
           },
           {
-              "questionEn": "Where is the 14-digit Reference Number printed on a HESCO bill?",
-              "questionUr": "حیسکو بل پر 14 ہندسوں کا ریفرنس نمبر کہاں لکھا ہوتا ہے؟",
-              "answerEn": "It sits in the top-left corner right beside your 10-digit Consumer ID. Leave out any trailing U or R letter when entering it on bill.pitc.com.pk/hescobill.",
-              "answerUr": "یہ بل کے اوپری بائیں کونے میں کنزیومر آئی ڈی کے ساتھ ہوتا ہے؛ آن لائن چیک کرتے وقت آخر میں U یا R نہ لکھیں۔"
+                "questionEn": "Which districts in Sindh are covered by HESCO?",
+                "questionUr": "سندھ کے کون سے اضلاع حیسکو کے تحت آتے ہیں؟",
+                "answerEn": "HESCO covers 13 districts across lower and central Sindh: Hyderabad, Jamshoro, Matiari, Tando Allahyar, Tando Muhammad Khan, Badin, Thatta, Sujawal, Mirpurkhas, Umerkot, Tharparkar, Sanghar, and Shaheed Benazirabad (Nawabshah).",
+                "answerUr": "حیسکو حیدرآباد، جامشورو، بدین، ٹھٹھہ، میرپورخاص، عمرکوٹ، تھرپارکر، سانگھڑ اور نوابشاہ میں بجلی فراہم کرتا ہے۔"
           },
           {
-              "questionEn": "How do I pay my HESCO bill online without visiting a bank?",
-              "questionUr": "بینک جائے بغیر حیسکو کا بل آن لائن کیسے ادا کریں؟",
-              "answerEn": "Open JazzCash, Easypaisa, or any Pakistani banking app, go to Electricity Bills → HESCO, type your 14-digit Reference Number, verify the amount, and pay via MPIN.",
-              "answerUr": "جیز کیش، ایزی پیسہ یا بینک ایپ میں HESCO منتخب کر کے 14 ہندسوں کا ریفرنس نمبر درج کریں اور ادائیگی کریں۔"
+                "questionEn": "What is the HESCO helpline number for complaints and outages?",
+                "questionUr": "حیسکو شکایت اور ہیلپ لائن نمبر کیا ہے؟",
+                "answerEn": "Call 118 (toll-free 24/7), SMS 8118, or dial the HESCO Control Room at 022-9260161 for feeder outages, transformer faults, or billing queries.",
+                "answerUr": "حیسکو شکایات کے لیے 118، ایس ایم ایس 8118 یا 022-9260161 پر کال کریں۔"
           },
           {
-              "questionEn": "What is the late payment surcharge on HESCO bills?",
-              "questionUr": "حیسکو بل مقررہ تاریخ کے بعد جمع کروانے پر کتنا سرچارج لگتا ہے؟",
-              "answerEn": "Any HESCO bill paid after the due date incurs a ~10% Late Payment Surcharge on current electricity charges, either at checkout or on the next month's bill.",
-              "answerUr": "مقررہ تاریخ کے بعد ادائیگی پر موجودہ بل پر تقریباً 10 فیصد لیٹ پیمنٹ سرچارج لگتا ہے۔"
+                "questionEn": "Why did my paid HESCO bill show up as arrears next month?",
+                "questionUr": "ادا شدہ حیسکو بل اگلے مہینے بقایا جات میں کیوں ظاہر ہوتا ہے؟",
+                "answerEn": "Payments made late on the due date via banks or mobile wallets sometimes take 24–48 hours to reconcile in HESCO’s billing cycle. Take your bank/JazzCash receipt to your local HESCO Revenue Office (RO) to have the duplicate charge removed.",
+                "answerUr": "بینک یا موبائل والٹ کی ادائیگی کی رسید لے کر متعلقہ حیسکو ریونیو آفس (RO) سے بقایا جات ختم کروائیں۔"
           },
           {
-              "questionEn": "How can I report a HESCO billing error or transformer fault?",
-              "questionUr": "حیسکو بلنگ کی غلطی یا ٹرانسفارمر فالٹ کی شکایت کیسے کریں؟",
-              "answerEn": "Call 118, file a complaint with your 14-digit Reference Number on ccms.pitc.com.pk, or visit your local HESCO SDO office in Hyderabad or your district.",
-              "answerUr": "118 پر کال کریں یا ccms.pitc.com.pk پر اپنا ریفرنس نمبر درج کر کے شکایت جمع کروائیں۔"
+                "questionEn": "Can I apply for installments on HESCO electricity arrears?",
+                "questionUr": "کیا حیسکو کے بقایا بل پر اقساط بنوائی جا سکتی ہیں؟",
+                "answerEn": "Yes. Visit your local HESCO SDO or Revenue Office before the due date with your bill copy and CNIC to get an authorized installment stamp.",
+                "answerUr": "جی ہاں، مقررہ تاریخ سے پہلے اپنے متعلقہ حیسکو ایس ڈی او یا ریونیو آفس جا کر اقساط کروائیں۔"
           }
-      ],
-      "contentEn": "## How to Check Your HESCO (Hyderabad Electric Supply Company) Duplicate Bill Online\n\nHESCO serves 13 districts across lower and central Sindh. Because paper bill delivery can occasionally be delayed in rural talukas, checking your duplicate HESCO bill online via PITC ensures you do not miss the due date and incur a 10% late payment surcharge. Verify your meter reading date and tariff category (A-1 Domestic vs A-2 Commercial) on the online copy.\n\n### Step-by-Step Guide to Downloading Your Bill\n\n1. Locate your **14-digit Reference Number** found on the top-left box of your HESCO electricity bill (digits only, no spaces).\n\n2. Open the official portal at **http://bill.pitc.com.pk/hescobill/** (or access it safely via our [Utility Bill Portal Helper](/bills/utility-bill-checker-2026)).\n\n3. Enter the digits without spaces, dashes, or trailing letters, and click **Search / View Bill**.\n\n4. Download or print the duplicate PDF—it carries the same barcode as the paper bill and is accepted at all bank branches, NADRA e-Sahulat kiosks, and post offices.\n\n### Covered Districts & Service Area\n\nHESCO (Hyderabad Electric Supply Company) serves consumers in **Hyderabad, Jamshoro, Matiari, Tando Allahyar, Tando Muhammad Khan, Badin, Thatta, Sujawal, Mirpurkhas, Umerkot, Tharparkar, Sanghar, and Shaheed Benazirabad**.\n\n### Official Payment Channels & Helpline\n\n- **Digital Wallets & Banking:** Pay directly via JazzCash, Easypaisa, SadaPay, NayaPay, RAAST, or any Pakistani commercial bank app (HBL, Meezan, UBL, Alfalah, MCB) under Bill Payments.\n\n- **Helpline & Complaints:** Call **118 (or SMS 8118) and HESCO Control Room 022-9260161** for power/gas outages, wrong meter readings, or billing adjustments. For meter-reading errors, keep a timestamped photo of your physical meter ready.\n\n### Scam & Look-Alike Website Warning\n\nMany unofficial blogs mimic utility portals or display misleading \"Pay Now\" buttons. Only trust **http://bill.pitc.com.pk/hescobill/**, **https://www.hesco.gov.pk/**, or verified banking apps. Never transfer bill amounts to any personal Easypaisa/JazzCash mobile number.",
+    ],
+      "contentEn": "## How to Check Your HESCO Duplicate Bill Online\n\n1. Copy the **14-digit Reference Number** from the top-left corner of any previous HESCO electricity slip.\n\n2. Visit **https://bill.pitc.com.pk/hescobill** (or **https://www.hesco.gov.pk/**) and enter all 14 digits without spaces, hyphens, or trailing **U/R** letters.\n\n3. Click **Search** to open your current month PDF with meter reading snapshot, FPA/QTA charges, arrears (if any), and the due date.\n\n4. Save or print the barcode PDF for banks, or pay digitally via JazzCash, Easypaisa, RAAST, or any 1Link banking app under **HESCO**.\n\n### 13 Districts Covered by HESCO\n\nHyderabad Electric Supply Company (HESCO) serves lower and central Sindh: **Hyderabad, Jamshoro, Matiari, Tando Allahyar, Tando Muhammad Khan, Badin, Thatta, Sujawal, Mirpurkhas, Umerkot, Tharparkar, Sanghar, and Shaheed Benazirabad (Nawabshah)**.\n\n### Lower Sindh Billing Quirks, Arrears & Helplines\n\n- **Rural Taluka Paper-Bill Delays:** In Badin, Tharparkar, Sujawal, and interior talukas, paper slips frequently arrive close to the due date. Pulling your duplicate PDF online around the 20th avoids the 10% Late Payment Surcharge.\n\n- **Arrears & Installment Stamping:** If old arrears appear on your HESCO bill after a dispute or missed cycle, visit your area HESCO SDO/RO office *before* the due date to verify payment history or request a stamped installment plan—see our [Electricity Bill Installment Guide](/bills/electricity-bill-installment-guide).\n\n- **Official Helplines:** Dial **118**, text **8118**, or call the HESCO Control Room at **022-9260161**.\n\n### Common HESCO Errors & Real Fixes\n\n- **\"Record Not Found\":** Ensure you typed 14 numeric digits only—no spaces and no `U` or `R` suffix. You can validate the number on our [Utility Bill Portal Helper](/bills/utility-bill-checker-2026).\n\n- **Paid Bill Still Showing as Arrears:** Mobile wallet and bank payments can take 24–48 hours to clear in HESCO's billing ledger if paid right on the due date. Keep your digital receipt and present it at the HESCO Revenue Office (RO) if arrears carry over.\n\n- **Wrong Tariff Category:** Make sure your domestic meter is billed under **A-1** (Domestic) and not accidentally flagged as **A-2** (Commercial). Submit an application at the SDO office if the category changed.\n\n- **Scam Warning:** Never hand over cash to unverified individuals promising to \"clear HESCO arrears\" offline. Only pay through official bank counters or `1Link` apps.\n\n### Useful Related Guides\n\n- Check your Sindh gas bill on our [SSGC Duplicate Bill Guide](/bills/ssgc-duplicate-bill-check).\n\n- Track billing or line complaints on the [WAPDA Complaint Status Tracker](/bills/wapda-complaint-status-tracker-2026).",
       "contentUr": "حیسکو حیدرآباد، جامشورو، بدین، ٹھٹھہ، میرپورخاص، سانگھڑ اور نوابشاہ سمیت زیریں سندھ کے اضلاع میں بجلی فراہم کرتا ہے۔ بروقت ادائیگی کے لیے آن لائن ڈپلیکیٹ بل چیک کریں۔\n\nآفیشل پورٹل: http://bill.pitc.com.pk/hescobill/\nہیلپ لائن: 118 (or SMS 8118) and HESCO Control Room 022-9260161\n\nجعلی ویب سائٹس اور ذاتی موبائل نمبرز پر رقم بھیجنے سے گریز کریں۔ بل کی ادائیگی صرف بینک ایپ، جاز کیش، ایزی پیسہ کے بل پیمنٹ سیکشن یا بینک کاؤنٹر سے کریں۔",
       "relatedSlugs": [
           "/bills/utility-bill-checker-2026",
-          "/bills/k-electric-duplicate-bill",
+          "/bills/electricity-bill-installment-guide",
           "/bills/wapda-complaint-status-tracker-2026",
-          "/bills/utility-bill-checker-2026",
-          "/bills/ajk-electric-bill-check-online"
-      ]
+          "/bills/ssgc-duplicate-bill-check"
+    ]
   },
   "pesco-bill-check-online": {
     "slug": "pesco-bill-check-online",
     "fullPath": "/bills/pesco-bill-check-online",
     "categoryId": "bills",
-    "titleEn": "PESCO Bill Online Check 2026 – KPK Tariff Slabs, FPA & Duplicate Bill PDF | Pakistan Info Hub",
+    "titleEn": "PESCO Bill Check Online 2026: KPK Duplicate Electricity Bill & Helpline",
     "titleUr": "پیسکو آن لائن بجلی بل چیک 2026 – خیبر پختونخوا ٹیرف سلیب، FPA اور ڈپلیکیٹ بل",
     "metaDescriptionEn": "Perform PESCO bill check online 2026 for Khyber Pakhtunkhwa: Check duplicate bills for Peshawar, Mardan, Swat, Abbottabad, understand FPA taxes & protected units.",
     "metaDescriptionUr": "پیسکو آن لائن بجلی بل چیک 2026 خیبر پختونخوا۔ پشاور، مردان، سوات، ایبٹ آباد اور بنوں کا ڈپلیکیٹ بل 14 ہندسوں کے ریفرنس نمبر سے ڈاؤن لوڈ کریں اور ٹیرف سلیب چیک کریں۔",
-    "directAnswerEn": "To check your PESCO electricity bill online in 2026 across Khyber Pakhtunkhwa, visit http://bill.pitc.com.pk/pescobill/. Enter your 14-digit Reference Number to download duplicate bills for Peshawar, Mardan, Swat, Abbottabad, Swabi, Nowshera, and Bannu.",
+    "directAnswerEn": "Check your PESCO duplicate electricity bill online at bill.pitc.com.pk/pescobill or pesco.gov.pk by entering your 14-digit Reference Number (without spaces or U/R suffixes). Covers Peshawar, Mardan, Swat, Swabi, Nowshera, Charsadda, Kohat, Bannu, and D.I. Khan (Hazara districts are under HAZECO). Pay via JazzCash, Easypaisa, or RAAST, and call 118 or 091-9212010.",
     "directAnswerUr": "خیبر پختونخوا میں پیسکو کا آن لائن بجلی بل چیک کرنے کے لیے bill.pitc.com.pk/pescobill پر جائیں اور 14 ہندسوں کا ریفرنس نمبر درج کریں۔ پشاور، مردان، سوات اور ایبٹ آباد کے صارفین اپنا بل فوری حاصل کر سکتے ہیں۔",
     "lastVerified": "December 2026",
     "officialSource": {
-      "name": "PITC PESCO Duplicate Bill Gateway",
-      "url": "http://bill.pitc.com.pk/pescobill/"
+          "name": "PITC PESCO Duplicate Bill Gateway",
+          "url": "http://bill.pitc.com.pk/pescobill/"
     },
     "author": {
       "name": "Editorial Team",
@@ -7589,39 +7578,44 @@ export const ARTICLES: Record<string, Article> = {
       }
     ],
     "faqs": [
-      {
-        "questionEn": "How to check PESCO bill online across Khyber Pakhtunkhwa?",
-        "questionUr": "خیبر پختونخوا میں پیسکو کا بجلی بل آن لائن کیسے چیک کریں؟",
-        "answerEn": "Enter your 14-digit reference number on the official PITC PESCO portal without hyphens. The portal generates a high-resolution duplicate bill that can be saved as a PDF or printed for physical payment at any commercial bank branch or post office across KPK.",
-        "answerUr": "آفیشل PITC پیسکو پورٹل پر اپنا 14 ہندسوں کا ریفرنس نمبر درج کریں۔ سسٹم فوری طور پر تصدیق شدہ پی ڈی ایف بل جاری کرتا ہے جسے کسی بھی بینک برانچ یا پوسٹ آفس میں جمع کروایا جا سکتا ہے۔"
-      },
-      {
-        "questionEn": "Which areas are served by PESCO in Khyber Pakhtunkhwa?",
-        "questionUr": "پیسکو خیبر پختونخوا کے کن اضلاع کو بجلی فراہم کرتی ہے؟",
-        "answerEn": "PESCO supplies electricity across most of KPK, including Peshawar, Mardan, Swat, Swabi, Nowshera, Charsadda, Abbottabad, Haripur, Mansehra, Kohat, Karak, Bannu, Lakki Marwat, and D.I. Khan.",
-        "answerUr": "پیسکو پشاور، مردان، سوات، صوابی، نوشہرہ، چارسدہ، ایبٹ آباد، ہری پور، مانسہرہ، کوہاٹ، بنوں اور ڈی آئی خان سمیت بیشتر کے پی کے کو بجلی فراہم کرتی ہے۔"
-      },
-      {
-        "questionEn": "What is the PESCO emergency complaint number?",
-        "questionUr": "پیسکو کا ایمرجنسی شکایت نمبر کیا ہے؟",
-        "answerEn": "Dial 118 (toll-free 24/7) or PESCO central complaint cell at 091-9212010 or 091-9212028.",
-        "answerUr": "کسی بھی شکایت کے لیے 118 پر کال کریں یا پیسکو شکایات سیل 091-9212010 پر رابطہ کریں۔"
-      },
-      {
-        "questionEn": "What is the difference between PESCO protected and non-protected consumers?",
-        "questionUr": "پیسکو پروٹیکٹڈ اور نان پروٹیکٹڈ صارفین میں کیا فرق ہے؟",
-        "answerEn": "A Protected consumer is a domestic connection consuming 200 units or less for 6 consecutive months, qualifying for heavily subsidized base tariffs (Rs. 7.74 to 10.06/unit). Consuming over 200 units shifts the connection to Non-Protected rates with higher base slabs and full FPA charges.",
-        "answerUr": "مسلسل 6 ماہ 200 یا کم یونٹ استعمال کرنے والے پروٹیکٹڈ رہتے ہیں، جبکہ اس سے زائد استعمال پر نان پروٹیکٹڈ مہنگا ٹیرف لاگو ہوتا ہے۔"
-      }
+          {
+                "questionEn": "How do I check my PESCO electricity bill online in KPK?",
+                "questionUr": "خیبر پختونخوا میں پیسکو بجلی کا بل آن لائن کیسے چیک کریں؟",
+                "answerEn": "Visit bill.pitc.com.pk/pescobill or pesco.gov.pk, type your 14-digit Reference Number without spaces or the trailing U/R letter, and click Search to download your printable duplicate PDF.",
+                "answerUr": "bill.pitc.com.pk/pescobill پر اپنا 14 ہندسوں کا ریفرنس نمبر بغیر اسپیس کے درج کر کے ڈپلیکیٹ بل دیکھیں۔"
+          },
+          {
+                "questionEn": "Which districts in Khyber Pakhtunkhwa are under PESCO?",
+                "questionUr": "خیبر پختونخوا کے کون سے اضلاع پیسکو کے تحت آتے ہیں؟",
+                "answerEn": "PESCO covers Peshawar, Mardan, Swat, Swabi, Nowshera, Charsadda, Kohat, Bannu, Karak, Lakki Marwat, and D.I. Khan. Merged tribal districts fall under TESCO, and Hazara division districts (Abbottabad, Mansehra, Haripur) are now served by HAZECO.",
+                "answerUr": "پیسکو پشاور، مردان، سوات، ایبٹ آباد، مانسہرہ، صوابی، نوشہرہ، چارسدہ، کوہاٹ، بنوں اور ڈی آئی خان میں بجلی فراہم کرتا ہے۔"
+          },
+          {
+                "questionEn": "What is the PESCO helpline number for power outages and billing?",
+                "questionUr": "پیسکو بجلی شکایت اور ہیلپ لائن نمبر کیا ہے؟",
+                "answerEn": "Call 118 (toll-free 24/7), SMS 8118, or dial the PESCO Head Office complaint cell at 091-9212010 for feeder faults, transformer failures, or billing complaints.",
+                "answerUr": "پیسکو شکایات کے لیے 118، ایس ایم ایس 8118 یا 091-9212010 پر رابطہ کریں۔"
+          },
+          {
+                "questionEn": "Why does PESCO portal show \"Record Not Found\" when I enter my reference number?",
+                "questionUr": "پیسکو پورٹل پر ریفرنس نمبر درج کرنے پر ریکارڈ ناٹ فاؤنڈ کیوں آتا ہے؟",
+                "answerEn": "The PITC portal rejects entries with spaces, dashes, or the final U (Urban) or R (Rural) suffix printed on paper slips. Enter only the 14 numeric digits in the Reference Number field.",
+                "answerUr": "ریفرنس نمبر کے آخر میں U یا R یا اسپیس لکھنے سے ایرر آتا ہے؛ صرف 14 ہندسے درج کریں۔"
+          },
+          {
+                "questionEn": "How can I fix an estimated PESCO bill in winter?",
+                "questionUr": "سردیوں میں پیسکو کے اوسط یا اندازے والے بل کو کیسے درست کروائیں؟",
+                "answerEn": "Take a clear photo of your meter screen showing the current kWh reading and bring it with your bill copy to your area PESCO SDO office before the due date to get a corrected challan.",
+                "answerUr": "میٹر کی واضح تصویر بنا کر مقررہ تاریخ سے پہلے اپنے متعلقہ پیسکو ایس ڈی او آفس میں بل درستگی کی درخواست دیں۔"
+          }
     ],
-    "contentEn": "## How to Check Your PESCO (Peshawar Electric Supply Company) Duplicate Bill Online\n\nPESCO serves domestic, commercial, industrial, and agricultural tube-well consumers across Khyber Pakhtunkhwa. When checking your PESCO duplicate bill online, always check the Fuel Price Adjustment (FPA), Quarterly Tariff Adjustment (QTA), and TV/Neelum-Jhelum surcharge lines separately from your base unit slab. Domestic consumers using up to 200 units consistently qualify for protected/lifeline slabs if their previous six-month consumption stays within the NEPRA threshold.\n\n### Step-by-Step Guide to Downloading Your Bill\n\n1. Locate your **14-digit Reference Number** printed in the top-left box of your paper bill (enter digits only, without spaces or the U/R suffix).\n\n2. Open the official portal at **http://bill.pitc.com.pk/pescobill/** (or access it safely via our [Utility Bill Portal Helper](/bills/utility-bill-checker-2026)).\n\n3. Enter the digits without spaces, dashes, or trailing letters, and click **Search / View Bill**.\n\n4. Download or print the duplicate PDF—it carries the same barcode as the paper bill and is accepted at all bank branches, NADRA e-Sahulat kiosks, and post offices.\n\n### Covered Districts & Service Area\n\nPESCO (Peshawar Electric Supply Company) serves consumers in **Peshawar, Mardan, Swat, Abbottabad, Mansehra, Swabi, Nowshera, Charsadda, Kohat, Bannu, and D.I. Khan**.\n\n### Official Payment Channels & Helpline\n\n- **Digital Wallets & Banking:** Pay directly via JazzCash, Easypaisa, SadaPay, NayaPay, RAAST, or any Pakistani commercial bank app (HBL, Meezan, UBL, Alfalah, MCB) under Bill Payments.\n\n- **Helpline & Complaints:** Call **118 (or SMS 8118) and PESCO Head Office complaint cell 091-9212010** for power/gas outages, wrong meter readings, or billing adjustments. For meter-reading errors, keep a timestamped photo of your physical meter ready.\n\n### Scam & Look-Alike Website Warning\n\nMany unofficial blogs mimic utility portals or display misleading \"Pay Now\" buttons. Only trust **http://bill.pitc.com.pk/pescobill/**, **https://www.pesco.gov.pk/**, or verified banking apps. Never transfer bill amounts to any personal Easypaisa/JazzCash mobile number.",
+    "contentEn": "## How to Download Your PESCO Duplicate Bill Online\n\n1. Find the **14-digit Reference Number** in the top-left corner of any previous PESCO electricity bill.\n\n2. Open **http://bill.pitc.com.pk/pescobill/** or **https://www.pesco.gov.pk/**. Enter all 14 digits continuously without spaces, hyphens, or the trailing **U** (Urban) or **R** (Rural) character.\n\n3. Click **Search** to open your current month statement showing units consumed, Fuel Price Adjustment (FPA), Quarterly Tariff Adjustment (QTA), and due date.\n\n4. Save or print the barcode PDF for bank counters, or pay directly via JazzCash, Easypaisa, RAAST, or any 1Link banking app under **PESCO**.\n\n### Districts Covered by PESCO\n\nPeshawar Electric Supply Company (PESCO) serves consumers across Khyber Pakhtunkhwa including **Peshawar, Mardan, Swat, Swabi, Nowshera, Charsadda, Kohat, Bannu, and D.I. Khan**. Note that Hazara division districts (**Abbottabad, Mansehra, Haripur, Battagram, and Kohistan**) are now served by **HAZECO** (see the HAZECO section on our [Utility Bill Portal Helper](/bills/utility-bill-checker-2026)).\n\n### Hilly-Area Meter Reading & Slab Rules in KP\n\n- **Protected 200-Unit Domestic Bracket:** Households using 200 units or fewer consistently over six months stay in protected slabs; crossing 201 units once shifts the tariff upward.\n\n- **Hilly & Rural Delivery Delays:** In Swat, Chitral-border feeders, Mansehra, and rural Bannu/Kohat tehsils, paper bills can arrive late during winter weather. Checking `bill.pitc.com.pk/pescobill` around the 21st prevents late penalties.\n\n- **Official Helplines:** Dial **118**, send an SMS to **8118**, or call the PESCO Head Office complaint cell at **091-9212010**.\n\n### Common PESCO Errors & Real Fixes\n\n- **\"Record Not Found\":** Remove spaces and any trailing `U` or `R` letter from the 14-digit Reference Number. Validate your digits on our [Utility Bill Portal Helper](/bills/utility-bill-checker-2026).\n\n- **Missed Due Date (10% LPS):** Paying even one day late adds a 10% Late Payment Surcharge. Use mobile wallets or banking apps on the due date before midnight.\n\n- **Average / Unread Meter Billing:** When snowfall or locked gates prevent meter reading, PESCO may issue an estimated bill. Take a clear photo of your meter display and submit it to your local PESCO SDO office for correction.\n\n- **Scam Warning:** Never pay middlemen offering \"adjusted PESCO bills\" or personal wallet transfers. Only pay through official `1Link` channels.\n\n### Useful Related Guides\n\n- Peshawar residents can check city water charges in our [WSSP Peshawar Water Bill Guide](/bills/wssp-peshawar-water-bill-guide).\n\n- Need split payments? Read our [Electricity Bill Installment Guide](/bills/electricity-bill-installment-guide).\n\n- Track unresolved complaints on the [WAPDA Complaint Status Tracker](/bills/wapda-complaint-status-tracker-2026).",
     "contentUr": "پیسکو خیبر پختونخوا کے تمام بڑے اضلاع بشمول پشاور، مردان، سوات، ایبٹ آباد، نوشہرہ، صوابی، کوہاٹ اور بنوں کو بجلی فراہم کرتا ہے۔ ڈپلیکیٹ بل دیکھنے کے لیے بل کے اوپر بائیں جانب درج 14 ہندسوں کا ریفرنس نمبر بغیر کسی اسپیس کے درج کریں۔\n\nآفیشل پورٹل: http://bill.pitc.com.pk/pescobill/\nہیلپ لائن: 118 (or SMS 8118) and PESCO Head Office complaint cell 091-9212010\n\nجعلی ویب سائٹس اور ذاتی موبائل نمبرز پر رقم بھیجنے سے گریز کریں۔ بل کی ادائیگی صرف بینک ایپ، جاز کیش، ایزی پیسہ کے بل پیمنٹ سیکشن یا بینک کاؤنٹر سے کریں۔",
     "relatedSlugs": [
-      "/bills/utility-bill-checker-2026",
-      "/bills/utility-bill-checker-2026",
-      "/bills/wssp-peshawar-water-bill-guide",
-      "/bills/ajk-electric-bill-check-online",
-      "/bills/utility-bill-checker-2026"
+          "/bills/utility-bill-checker-2026",
+          "/bills/wssp-peshawar-water-bill-guide",
+          "/bills/electricity-bill-installment-guide",
+          "/bills/wapda-complaint-status-tracker-2026"
     ]
   },
   "qesco-bill-check-online": {
@@ -16594,13 +16588,13 @@ export const ARTICLES: Record<string, Article> = {
       "titleUr": "سوئی ناردرن گیس بل آن لائن چیک 2026",
       "metaDescriptionEn": "Check and download your SNGPL duplicate gas bill online using your 11-digit Consumer Number. Covers Punjab, KP & ICT, 1199 helpline, and JazzCash payment.",
       "metaDescriptionUr": "سوئی ناردرن گیس (SNGPL) کا ڈپلیکیٹ گیس بل 11 ہندسوں کے کنزیومر نمبر سے آن لائن چیک کریں۔",
-      "directAnswerEn": "To check your SNGPL duplicate gas bill online, visit sngpl.com.pk, open the Consumer Bill section, and enter your 11-digit Consumer Number from the top-left of any old Sui Northern bill. You can pay via JazzCash, Easypaisa, or RAAST banking apps, and call 1199 for gas leaks or billing complaints.",
+      "directAnswerEn": "Check your SNGPL duplicate gas bill online at sngpl.com.pk/web/bill by entering your 11-digit Consumer Number (Account ID) without dashes. Covers Punjab, Khyber Pakhtunkhwa, Islamabad, and AJK. Pay via JazzCash, Easypaisa, or RAAST, and call 1199 for gas leaks, low pressure, or billing complaints.",
       "directAnswerUr": "سوئی گیس بل معلوم کرنے کے لیے 11 ہندسوں کا کنزیومر نمبر درج کر کے آن لائن بل دیکھیں۔",
       "lastVerified": "December 2026",
       "officialSource": {
           "name": "SNGPL Official Portal",
-          "url": "https://www.sngpl.com.pk/"
-      },
+          "url": "https://www.sngpl.com.pk/web/bill"
+    },
       "author": {
           "name": "Editorial Team",
           "role": "Utility Billing Desk"
@@ -16653,42 +16647,44 @@ export const ARTICLES: Record<string, Article> = {
       ],
       "faqs": [
           {
-              "questionEn": "Which provinces and regions does SNGPL cover?",
-              "questionUr": "سوئی ناردرن (SNGPL) کن صوبوں اور شہروں کو گیس فراہم کرتا ہے؟",
-              "answerEn": "Sui Northern Gas Pipelines Limited (SNGPL) supplies natural gas across Punjab, Khyber Pakhtunkhwa (KP), Islamabad (ICT), and parts of Azad Kashmir (AJK).",
-              "answerUr": "سوئی ناردرن پنجاب، خیبر پختونخوا، اسلام آباد اور آزاد کشمیر کے علاقوں کو گیس فراہم کرتا ہے۔"
+                "questionEn": "How do I check my SNGPL gas bill online by Consumer Number?",
+                "questionUr": "ایس این جی پی ایل گیس کا بل کنزیومر نمبر سے آن لائن کیسے چیک کریں؟",
+                "answerEn": "Open sngpl.com.pk/web/bill, enter your 11-digit Consumer Number without spaces or dashes, complete the captcha, and click Submit to view and download your duplicate Sui Northern bill PDF.",
+                "answerUr": "sngpl.com.pk/web/bill پر اپنا 11 ہندسوں کا کنزیومر نمبر بغیر ڈیش کے درج کر کے ڈپلیکیٹ بل ڈاؤن لوڈ کریں۔"
           },
           {
-              "questionEn": "Where is the 11-digit Consumer Number located on an SNGPL bill?",
-              "questionUr": "SNGPL بل پر 11 ہندسوں کا کنزیومر نمبر کہاں ہوتا ہے؟",
-              "answerEn": "It is printed in the top-left corner box of your monthly paper bill alongside your Meter Number and Billing Month.",
-              "answerUr": "یہ ماہانہ کاغذی بل کے اوپری بائیں کونے میں میٹر نمبر کے ساتھ لکھا ہوتا ہے۔"
+                "questionEn": "Which provinces and regions does SNGPL cover?",
+                "questionUr": "سوئی ناردرن گیس (SNGPL) کن صوبوں اور علاقوں میں گیس فراہم کرتی ہے؟",
+                "answerEn": "SNGPL supplies natural gas across Punjab, Khyber Pakhtunkhwa (KPK), Islamabad Capital Territory, and Azad Jammu & Kashmir, whereas Sindh and Balochistan are served by SSGC.",
+                "answerUr": "ایس این جی پی ایل پنجاب، خیبر پختونخوا، اسلام آباد اور آزاد کشمیر میں گیس فراہم کرتی ہے۔"
           },
           {
-              "questionEn": "How do I pay my SNGPL gas bill online without visiting a bank?",
-              "questionUr": "بینک جائے بغیر سوئی گیس بل آن لائن کیسے ادا کریں؟",
-              "answerEn": "Open JazzCash, Easypaisa, or your bank mobile app, tap Gas Bills → SNGPL, enter your 11-digit Consumer Number, verify the payable amount, and pay via MPIN.",
-              "answerUr": "جیز کیش، ایزی پیسہ یا بینک ایپ میں SNGPL منتخب کر کے 11 ہندسوں کا کنزیومر نمبر درج کریں اور ادائیگی کریں۔"
+                "questionEn": "Why did my SNGPL gas bill jump sharply in winter?",
+                "questionUr": "سردیوں میں سوئی ناردرن گیس کا بل اچانک اتنا زیادہ کیوں آتا ہے؟",
+                "answerEn": "Running gas geysers and heaters increases HM3 consumption, which can push a household out of the Protected category into higher Non-Protected MMBTU slabs with higher fixed charges and GST.",
+                "answerUr": "گیزر اور ہیٹر چلانے سے گیس کا استعمال بڑھ کر پروٹیکٹڈ سے نان پروٹیکٹڈ مہنگے سلیب میں چلا جاتا ہے۔"
           },
           {
-              "questionEn": "What is the SNGPL emergency helpline for gas leaks or low pressure?",
-              "questionUr": "گیس لیکج یا کم پریشر کی شکایت کے لیے SNGPL ہیلپ لائن کیا ہے؟",
-              "answerEn": "Dial 1199 immediately from any landline or mobile phone across Punjab, KP, and Islamabad—it operates 24/7.",
-              "answerUr": "پنجاب، کے پی اور اسلام آباد میں 24 گھنٹے ہیلپ لائن 1199 پر کال کریں۔"
+                "questionEn": "What is the SNGPL helpline for gas leaks or missing supply?",
+                "questionUr": "گیس لیکج یا کم پریشر کی شکایت کے لیے ایس این جی پی ایل کا ہیلپ لائن نمبر کیا ہے؟",
+                "answerEn": "Dial 1199 (24/7 toll-free) from any phone to report gas leakages, damaged meters, or missing gas supply during notified cooking hours, and note down your complaint tracking number.",
+                "answerUr": "گیس لیکج، کم پریشر یا میٹر شکایت کے لیے 24 گھنٹے فعال ہیلپ لائن 1199 پر کال کریں۔"
           },
           {
-              "questionEn": "What happens if I pay my SNGPL bill after the due date?",
-              "questionUr": "مقررہ تاریخ کے بعد SNGPL بل جمع کروانے پر کتنا جرمانہ ہوتا ہے؟",
-              "answerEn": "Late payment triggers an automatic 10% Late Payment Surcharge (LPS) on current gas charges, reflected in the payable-after-due-date total.",
-              "answerUr": "مقررہ تاریخ کے بعد ادائیگی پر موجودہ گیس بل پر 10 فیصد لیٹ پیمنٹ سرچارج عائد ہوتا ہے۔"
+                "questionEn": "Why do I still get an SNGPL bill when gas usage is zero?",
+                "questionUr": "گیس استعمال نہ کرنے کے باوجود ایس این جی پی ایل کا بل کیوں آتا ہے؟",
+                "answerEn": "Every active SNGPL connection is billed monthly fixed charges (meter rent and minimum slab/fixed fee) plus applicable GST as long as the meter remains installed, even if zero units are consumed.",
+                "answerUr": "میٹر فعال ہونے کی صورت میں گیس استعمال نہ کرنے پر بھی ماہانہ فکسڈ چارجز، میٹر کرایہ اور جی ایس ٹی لاگو ہوتا ہے۔"
           }
-      ],
-      "contentEn": "## How to Check Your SNGPL (Sui Northern Gas Pipelines Limited) Duplicate Bill Online\n\nSNGPL supplies natural gas across Punjab, Khyber Pakhtunkhwa (KPK), Islamabad Capital Territory, and Azad Jammu & Kashmir. Domestic gas tariffs follow seasonal slab brackets plus fixed meter rent and GST; winter consumption spikes can push a household into a higher slab, significantly increasing the per-MMBTU rate. Check your SNGPL duplicate bill early each month on sngpl.com.pk, and report low gas pressure or leakages immediately by calling 1199.\n\n### Step-by-Step Guide to Downloading Your SNGPL Bill\n\n1. Locate your **11-digit Consumer Number** printed near the top-right of your Sui Northern gas bill (11 digits without dashes).\n\n2. Open the official portal at **https://www.sngpl.com.pk/web/bill** (or access it safely via our [Utility Bill Portal Helper](/bills/utility-bill-checker-2026)).\n\n3. Enter the 11 digits without spaces or dashes, solve the captcha if shown, and click **Submit / View Bill**.\n\n4. Download or print the duplicate PDF—it carries the same barcode as the paper bill and is accepted at all bank branches, NADRA e-Sahulat kiosks, and post offices.\n\n### Covered Regions & Winter Load-Shedding Schedule\n\nSNGPL covers Punjab, KP, Islamabad, and AJK. For seasonal cooking-hour supply slots, see our [Winter Gas Load-Shedding Schedule (SNGPL & SSGC)](/bills/winter-gas-load-shedding-schedule-sngpl-ssgc-2026-27).\n\n### Official Payment Channels & Helpline\n\n- **Digital Wallets & Banking:** Pay directly via JazzCash, Easypaisa, SadaPay, NayaPay, RAAST, or any Pakistani commercial bank app under SNGPL Bill Payments.\n\n- **Helpline & Complaints:** Call **1199** (24/7 Gas Emergency & Complaint Helpline) for gas leakage, meter faults, or billing adjustments.\n\n### Scam & Look-Alike Website Warning\n\nOnly trust **https://www.sngpl.com.pk/web/bill** or verified banking apps. Never transfer bill amounts to any personal Easypaisa/JazzCash mobile number.",
+    ],
+      "contentEn": "## How to Download Your SNGPL Duplicate Gas Bill Online\n\n1. Find your **11-digit Consumer Number** (Account ID) in the top-right box of any previous Sui Northern gas bill.\n\n2. Open **https://www.sngpl.com.pk/web/bill** (or **https://www.sngpl.com.pk/** -> Consumer Bill).\n\n3. Enter the 11 digits with no spaces or dashes, solve the security captcha if shown, and click **Submit**.\n\n4. Download or print the PDF for bank counters, or pay digitally via JazzCash, Easypaisa, RAAST, or any commercial bank app under **SNGPL**.\n\n### Regions Covered by SNGPL\n\nSui Northern Gas Pipelines Limited (SNGPL) supplies natural gas across **Punjab, Khyber Pakhtunkhwa (KPK), Islamabad Capital Territory, and Azad Jammu & Kashmir (AJK)**.\n\n### Winter Protected vs Non-Protected Gas Slabs & Fixed Charges\n\n- **Protected vs Non-Protected Domestic Categories:** SNGPL bills domestic households under either **Protected** (low-volume users who stay within the winter/annual threshold) or **Non-Protected** brackets. Moving from Protected to Non-Protected raises both the per-MMBTU rate and monthly fixed charges noticeably.\n\n- **Winter Geyser & Heater Spikes:** Even a single gas geyser or room heater running in December–February can push consumption into higher HM3/MMBTU slabs, doubling or tripling the monthly bill.\n\n- **Winter Cooking-Time Slots:** For confirmed 2026–27 daily gas supply timings, see our [Winter Gas Load-Shedding Schedule (SNGPL & SSGC)](/bills/winter-gas-load-shedding-schedule-sngpl-ssgc-2026-27).\n\n### Common SNGPL Errors & Real Fixes\n\n- **Captcha or Portal Timeout:** If `sngpl.com.pk/web/bill` rejects your captcha or hangs during peak billing days, refresh the page in a private window and re-enter the 11-digit Consumer Number without spaces.\n\n- **Minimum / Fixed Meter Rent Even With Zero Gas:** Even when gas supply is low or shut off outside cooking slots, SNGPL bills the monthly fixed meter rent and GST unless the meter is officially disconnected.\n\n- **Gas Leak or Zero Supply During Cooking Slots:** Call **1199** immediately (24/7 emergency helpline) to log a complaint number for your street or regulator.\n\n- **Scam Warning:** Never pay anyone claiming to \"reset your SNGPL category\" or offering discounted gas bills on WhatsApp. Official payments go strictly through `1Link` apps or banks.\n\n### Useful Related Guides\n\n- Check confirmed 2026–27 gas hours on the [Winter Gas Load-Shedding Schedule](/bills/winter-gas-load-shedding-schedule-sngpl-ssgc-2026-27).\n\n- Applying for a meter? Read our [New Gas Connection Application Guide](/bills/new-gas-connection-application-guide-2026).\n\n- Validate your 11-digit ID on the [Utility Bill Portal Helper](/bills/utility-bill-checker-2026).",
       "contentUr": "سوئی ناردرن گیس (SNGPL) پنجاب، خیبر پختونخوا، اسلام آباد اور آزاد کشمیر میں گیس فراہم کرتی ہے۔ آن لائن بل چیک کرنے کے لیے 11 ہندسوں کا کنزیومر نمبر درج کریں اور گیس شکایات کے لیے 1199 پر کال کریں۔\n\nآفیشل پورٹل: https://www.sngpl.com.pk/web/bill\nہیلپ لائن: 1199\n\nجعلی ویب سائٹس اور ذاتی موبائل نمبرز پر رقم بھیجنے سے گریز کریں۔",
       "relatedSlugs": [
+          "/bills/winter-gas-load-shedding-schedule-sngpl-ssgc-2026-27",
           "/bills/utility-bill-checker-2026",
-          "/bills/sui-gas-bill-check-online"
-      ]
+          "/bills/ssgc-duplicate-bill-check",
+          "/bills/new-gas-connection-application-guide-2026"
+    ]
   },
   "jobs-beoe-protector-fee-calculator-2026": {
     "slug": "beoe-protector-fee-calculator-2026",
