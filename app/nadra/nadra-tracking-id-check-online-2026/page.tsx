@@ -81,7 +81,7 @@ const jsonLd = {
       author: { '@type': 'Organization', name: 'Pakistan Info Hub', url: 'https://www.pakistaninfohub.com' },
       publisher: { '@type': 'Organization', name: 'Pakistan Info Hub', url: 'https://www.pakistaninfohub.com' },
       datePublished: '2026-09-03',
-      dateModified: '2026-09-03',
+      dateModified: '2026-12-25',
       mainEntityOfPage: 'https://www.pakistaninfohub.com/nadra/nadra-tracking-id-check-online-2026',
     },
     {
@@ -274,7 +274,7 @@ export default function NadraTrackingIdPage() {
         <header className="space-y-4">
           <div className="flex flex-wrap items-center gap-2">
             <InteractiveToolBadge labelEn="NADRA TRACKING SERVICE 2026" labelUr="نادرا شناختی کارڈ ٹریکنگ" variant="navy" />
-            <VerifiedBadge textEn="SMS 8400 & PAK-ID PORTAL VERIFIED" />
+            <VerifiedBadge textEn="UPDATED DECEMBER 2026 • SMS 8400 & PAK-ID" />
           </div>
           <h1 className="text-3xl sm:text-4xl font-serif font-extrabold tracking-tight text-doc-ink dark:text-white">
             NADRA Tracking ID Check Online 2026: Check CNIC Status via SMS 8400 &amp; Portal

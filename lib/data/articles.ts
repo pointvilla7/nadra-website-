@@ -3268,16 +3268,16 @@ export const ARTICLES: Record<string, Article> = {
     "slug": "cnic-kaise-banaye",
     "fullPath": "/nadra/cnic-kaise-banaye",
     "categoryId": "nadra",
-    "titleEn": "How to Apply for New NADRA CNIC in Pakistan (2026 Complete Guide)",
+    "titleEn": "How to Apply for New NADRA CNIC in Pakistan (2026 Guide)",
     "titleUr": "نیا نادرا شناختی کارڈ کیسے بنوائیں؟ 2026 کی مکمل اور آسان رہنمائی",
     "metaDescriptionEn": "Complete step-by-step guide to apply for a new NADRA Smart CNIC in Pakistan. Verified 2026 fee table, mandatory document checklist, biometric attestation rules, Pak-ID app, and tracking.",
     "metaDescriptionUr": "نیا نادرا سمارٹ شناختی کارڈ بنوانے کا مکمل طریقہ۔ ضروری دستاویزات، نادرا فیس کا نیا شیڈول، بایومیٹرک تصدیق، ٹوکن اور آن لائن ٹریکنگ کی آسان اور تفصیلی رہنمائی۔",
-    "directAnswerEn": "To get a new NADRA Smart CNIC in Pakistan, citizens turning 18 must visit any NADRA Registration Center (NRC). Bring your original B-Form (CRC), original matric certificate or birth certificate, father and mother's original CNICs, and one blood relative for mandatory biometric cross-verification. Normal delivery fee is PKR 750 (31 working days), Urgent is PKR 1,500 (15 working days), and Executive is PKR 2,500 (7 working days).",
+    "directAnswerEn": "First-time Smart CNIC applicants (18+) must visit a NADRA Registration Center (NRC) in person with their original B-Form (CRC) and a parent or blood relative with a valid CNIC for biometric attestation. Fees are PKR 750 (Normal, 31 days), PKR 1,500 (Urgent, 15 days), or PKR 2,500 (Executive, 7 days).",
     "directAnswerUr": "پاکستان میں نیا سمارٹ شناختی کارڈ (CNIC) بنوانے کے لیے 18 سال کے شہری اپنے اصل بی فارم، میٹرک سرٹیفکیٹ، اور والد و والدہ کے اصل شناختی کارڈ کے ساتھ کسی بھی نادرا رجسٹریشن سینٹر جائیں۔ تصدیق کے لیے خونی رشتہ دار کا ساتھ ہونا لازمی ہے۔ نارمل فیس 750 روپے، ارجنٹ 1500 روپے اور ایگزیکٹو فیس 2500 روپے ہے۔",
-    "lastVerified": "September 6, 2026",
+    "lastVerified": "December 2026",
     "officialSource": {
-      "name": "NADRA Pak-ID Official Portal",
-      "url": "https://id.nadra.gov.pk/"
+          "name": "NADRA Official Portal",
+          "url": "https://www.nadra.gov.pk/"
     },
     "author": {
       "name": "Editorial Team",
@@ -3351,46 +3351,44 @@ export const ARTICLES: Record<string, Article> = {
       }
     ],
     "faqs": [
-      {
-        "questionEn": "What is the minimum age to apply for a CNIC in Pakistan?",
-        "questionUr": "پاکستان میں شناختی کارڈ بنوانے کی کم از کم عمر کیا ہے؟",
-        "answerEn": "You must be at least 18 years old on the day of application. For individuals under 18 years of age, NADRA issues a Juvenile Card or Child Registration Certificate (B-Form).",
-        "answerUr": "سمارٹ شناختی کارڈ بنوانے کے لیے درخواست دہندہ کی عمر کم از کم 18 سال ہونی چاہیے۔ 18 سال سے کم عمر افراد کے لیے بی فارم یا جووینائل کارڈ جاری کیا جاتا ہے۔"
-      },
-      {
-        "questionEn": "Can I apply for a first-time CNIC online through the Pak-ID app?",
-        "questionUr": "کیا پہلی بار شناختی کارڈ آن لائن پاک آئی ڈی ایپ سے بن سکتا ہے؟",
-        "answerEn": "No. First-time CNIC applicants MUST physically visit a NADRA Registration Center (NRC) because initial biometric records (full 10-finger scans and facial capture) and physical relative attestation are mandatory. Online Pak-ID app processing is reserved for renewals, modifications, and duplicate card requests.",
-        "answerUr": "نہیں، پہلی بار شناختی کارڈ بنوانے کے لیے نادرا سینٹر جانا لازمی ہے تاکہ بائیو میٹرک اور فیملی تصدیق ہو سکے۔ آن لائن ایپ صرف تجدید اور ترمیم کے لیے استعمال ہوتی ہے۔"
-      },
-      {
-        "questionEn": "What if my father or mother is deceased? How can I attest my application?",
-        "questionUr": "اگر والد یا والدہ وفات پا چکے ہوں تو تصدیق کا کیا طریقہ ہوگا؟",
-        "answerEn": "If a parent is deceased, bring their Death Certificate issued by the Union Council along with their original CNIC number. A living blood relative (adult brother, sister, or paternal/maternal grandparent registered in the same family tree) can provide biometric attestation. Alternatively, a Grade-17+ Gazetted Government Officer can attest the printed NADRA application form.",
-        "answerUr": "والدین کی وفات کی صورت میں ڈیتھ سرٹیفکیٹ ساتھ لائیں۔ فیملی میں شامل بڑا بھائی، بہن یا گریڈ 17 کا سرکاری افسر نادرا فارم کی تصدیق کر سکتا ہے۔"
-      },
-      {
-        "questionEn": "What is the difference between Normal, Urgent, and Executive CNIC processing?",
-        "questionUr": "نارمل، ارجنٹ اور ایگزیکٹو نادرا پروسیسنگ میں کیا فرق ہے؟",
-        "answerEn": "The difference lies in fee and delivery timeline: Normal costs PKR 750 and takes 31 working days; Urgent costs PKR 1,500 and takes 15 working days; Executive costs PKR 2,500 and is processed in 7 working days via dedicated executive counters with minimal queue waiting.",
-        "answerUr": "فرق فیس اور ترسیل کے وقت کا ہے: نارمل فیس 750 روپے (31 کام کے دن)، ارجنٹ فیس 1500 روپے (15 کام کے دن) اور ایگزیکٹو فیس 2500 روپے (7 کام کے دن) ہے۔"
-      },
-      {
-        "questionEn": "What should I do if my fingerprints fail biometric scanning at the counter?",
-        "questionUr": "اگر نادرا سینٹر میں فنگر پرنٹس نہ آ رہے ہوں تو کیا کریں؟",
-        "answerEn": "Biometric scan failures are common due to dry skin, manual labor, or age. NADRA staff will apply biometric moisture wipes or try multiple finger angles. If biometric matching continuously fails, NADRA routes the application through physical verification via local police station or Gazetted Officer attestation.",
-        "answerUr": "خشک جلد یا عمر کی وجہ سے فنگر پرنٹس واضح نہ ہوں تو عملہ موئسچرائزر استعمال کرتا ہے۔ شدید مسئلے کی صورت میں گزٹڈ افسر یا مقامی تصدیق کے ذریعے فارم پاس کیا جاتا ہے۔"
-      }
+          {
+                "questionEn": "Can I apply for my first CNIC at 18 online through the Pak-ID app?",
+                "questionUr": "کیا 18 سال کی عمر میں پہلا شناختی کارڈ پاک آئی ڈی ایپ سے آن لائن بن سکتا ہے؟",
+                "answerEn": "No. First-time 18+ CNIC applicants must visit a NADRA Registration Center (NRC) in person for initial ten-finger biometrics, live photo capture, and parent/blood-relative biometric attestation. Online Pak-ID is available for renewals and modifications once your record exists.",
+                "answerUr": "نہیں، 18 سال کی عمر میں پہلی بار شناختی کارڈ بنوانے کے لیے بایومیٹرک اور والدین کی تصدیق کی غرض سے نادرا سینٹر جانا لازمی ہے۔"
+          },
+          {
+                "questionEn": "What is the NADRA fee for a first-time Smart CNIC in 2026?",
+                "questionUr": "پہلی بار سمارٹ شناختی کارڈ بنوانے کی سرکاری فیس کتنی ہے؟",
+                "answerEn": "Official NADRA Smart CNIC fees are PKR 750 for Normal (31 days), PKR 1,500 for Urgent (15 days), and PKR 2,500 for Executive (7 days).",
+                "answerUr": "پہلی بار سمارٹ شناختی کارڈ کی فیس نارمل 750 روپے، ارجنٹ 1,500 روپے اور ایگزیکٹو 2,500 روپے ہے۔"
+          },
+          {
+                "questionEn": "What documents are required for a new 18+ CNIC?",
+                "questionUr": "نیا شناختی کارڈ بنوانے کے لیے کون سے کاغذات درکار ہیں؟",
+                "answerEn": "Bring your original NADRA B-Form (CRC), Matric certificate (if applicable), and one parent or adult blood relative with a valid original CNIC for biometric verification at the counter.",
+                "answerUr": "اپنا اصل بی فارم (CRC)، میٹرک کی سند (اگر ہو) اور والدین یا کسی قریبی خونی رشتہ دار کا کارآمد اصل شناختی کارڈ ساتھ لے جائیں۔"
+          },
+          {
+                "questionEn": "What if my father or mother CNIC is expired on the day of my visit?",
+                "questionUr": "اگر والدین کا شناختی کارڈ ایکسپائر ہو تو کیا نیا کارڈ بن سکتا ہے؟",
+                "answerEn": "No. An expired CNIC cannot be used for biometric attestation at NADRA. Either renew your parent’s CNIC first or bring an adult sibling/paternal uncle whose CNIC is valid.",
+                "answerUr": "ایکسپائر شناختی کارڈ سے بایومیٹرک تصدیق نہیں ہوتی؛ پہلے والدین کا کارڈ تجدید کروائیں یا کسی بالغ بہن بھائی کا کارآمد کارڈ ساتھ لائیں۔"
+          },
+          {
+                "questionEn": "How do I track my new CNIC after applying at the NADRA center?",
+                "questionUr": "نادرا سینٹر میں درخواست دینے کے بعد کارڈ کا سٹیٹس کیسے چیک کریں؟",
+                "answerEn": "Send your 12-digit Tracking ID (printed on the NRC receipt) via SMS to 8400 or check online at id.nadra.gov.pk.",
+                "answerUr": "اپنی رسید پر درج 12 ہندسوں کی ٹریکنگ آئی ڈی 8400 پر ایس ایم ایس کریں یا id.nadra.gov.pk پر چیک کریں۔"
+          }
     ],
-    "contentEn": "Turning 18 in Pakistan is a major legal milestone, and getting your Computerized National Identity Card (CNIC) is the very first step toward full civic independence. Your Smart CNIC serves as proof of Pakistani citizenship and is strictly required for opening bank accounts, buying a mobile SIM card, applying for a passport, registering a vehicle, voting in elections, and taking university admission tests.\n\nNADRA (National Database and Registration Authority) handles all national identity processing through state-of-the-art Smart CNICs embedded with biometric microchips. If you are preparing to visit a NADRA Registration Center (NRC) for the first time, this detailed guide covers everything you need to know to ensure a smooth, single-visit experience without counter delays.\n\n## Mandatory Documents Checklist for First-Time CNIC Applicants\n\nBefore heading to your local NADRA office, double-check that you have all required original documents. Bringing incomplete paperwork is the single biggest reason applicants get turned away at the entry counter.\n\n1. **Original Child Registration Certificate (B-Form / CRC)**: This is your primary identity document in NADRA's database. Photocopies are not accepted for initial processing.\n2. **Educational or Birth Proof**: Original Matriculation Certificate, School Leaving Certificate, or Union Council Birth Certificate displaying your exact date of birth and full name.\n3. **Parents' Identity Documents**: Original CNIC/Smart CNIC of both your father and mother. If either parent is deceased, bring their official Union Council Death Certificate.\n4. **Blood Relative for Biometric Attestation**: One blood relative (father, mother, adult brother, or sister) whose CNIC is active in NADRA's records must physically accompany you to the center for live biometric thumb verification.\n\n> **Pro Tip for Fast Processing**: Arrive at the NADRA Registration Center by 8:15 AM. Executive and Mega NADRA centers in cities like Lahore, Karachi, Islamabad, Rawalpindi, Peshawar, and Multan experience peak crowds between 11:00 AM and 2:00 PM. Visiting early morning saves you up to 2 hours of waiting time.\n\n## Step-by-Step NADRA Center Processing Walkthrough\n\nUnderstanding what happens inside the NADRA center helps you feel prepared and prevents silly mistakes during data entry.\n\n### Step 1: Entry Token Allocation\nAt the entrance counter, present your original B-Form and parents' CNICs to the receptionist officer. Once verified, you will be handed a printed computer token number indicating your queue position.\n\n### Step 2: Biometric & Facial Capture Booth\nWhen your token number is displayed on the overhead LED screens, walk over to the assigned counter booth. The NADRA officer will:\n- Capture a high-definition digital photo against a white background (ensure your face is clearly visible, without tinted glasses or heavy shadows).\n- Scan all 10 fingerprints using an optical biometric scanner.\n- Capture your digital signature on a touch tablet stylus pad.\n\n### Step 3: Family Tree Attestation\nYour accompanying blood relative will step forward to place their thumb on the scanner. NADRA's automated database instantly cross-matches their biometric data against your family tree record to verify lineage authenticity.\n\n### Step 4: Data Entry Review & Verification\nThe officer will input your personal information (English spelling of your name, Urdu translation, permanent and current address, blood group, and marital status). \n\n**CRITICAL STEP**: The officer will print a draft application summary. Carefully read every line on this paper. Check that your name spelling matches your Matric certificate exactly. Any error uncorrected at this stage will cost extra money and time to modify later!\n\n### Step 5: Fee Payment & Receipt Collection\nAfter confirming the details, pay the processing fee at the cash counter. You will be handed a printed receipt containing a **12-digit Tracking ID** (e.g. `123456789012`). Keep this receipt safe — you will need it to track card delivery and to collect the physical card.\n\n## Official NADRA Smart CNIC Fee Schedule 2026\n\nNADRA offers three processing tiers depending on how urgently you need your card:\n\n| Processing Category | Official Fee | Processing & Delivery Timeframe | Recommended For |\n| :--- | :--- | :--- | :--- |\n| **Normal Processing** | PKR 750 | 31 Working Days | Standard applicants with no immediate deadline |\n| **Urgent Processing** | PKR 1,500 | 15 Working Days | College admissions & passport applicants |\n| **Executive Processing** | PKR 2,500 | 7 Working Days | Urgent travel, banking, or official job deadlines |\n\n*Source: Confirmed via [NADRA Official Fee Portal](https://id.nadra.gov.pk/).*\n\n## Smart CNIC vs. Old Paper Card: Key Features\n\nAll new identity cards issued by NADRA are **Smart CNICs**. Unlike old paper-laminated cards, the Smart CNIC features:\n- **Embedded Biometric Chip**: Stores 10 fingerprints, facial geometry, and family tree mapping.\n- **ICAO Standard Security**: Multi-layered anti-counterfeiting guilloche patterns and UV ghost images.\n- **Lifetime Durability**: High-grade polycarbonate substrate resistant to heat, water, and bending.\n\n## How to Track Your CNIC Application Status\n\nOnce your application is submitted, you can monitor its printing and courier progress through two convenient methods:\n\n1. **SMS Tracking via 8400**: Send your 12-digit Tracking ID as an SMS to **8400** from any mobile network in Pakistan. You will receive an instant reply showing your application stage (e.g., *In-Process*, *Printed*, or *Dispatched*).\n2. **Online Tracking via Pak-ID**: Visit [id.nadra.gov.pk/tracking](https://id.nadra.gov.pk/) and enter your Tracking ID to view detailed logistics status.\n\nFor any unexpected delays or biometric flags, contact the central NADRA Helpline at **1777** (from mobile) or **051-111-786-100** (from landline).",
+    "contentEn": "## First-Time 18+ CNIC: NRC Visit vs Pak-ID App\n\nUnlike renewals, **first-time CNIC applications cannot be completed fully online** because NADRA must capture live ten-finger biometrics, an iris scan, and a studio photograph at a **NADRA Registration Center (NRC)**.\n\n### Required Documents at the Counter\n\n1. **Original Computerized B-Form (CRC)** or Matriculation/Birth Certificate.\n\n2. **Accompanying Parent or Blood Relative:** At least one parent (father or mother) or sibling holding a valid CNIC must accompany you for biometric attestation. If both parents are deceased, bring their NADRA Death Cancellation Certificates and a Grade-17+ Gazetted Officer attestation.\n\n3. **Marital Proof (If Married):** Original computerized Nikah Nama and spouse CNIC copy.\n\n### Official Smart CNIC Fees & Delivery Timelines\n\n- **Normal:** PKR 750 (approx. 31 days)\n\n- **Urgent:** PKR 1,500 (approx. 15 days)\n\n- **Executive:** PKR 2,500 (approx. 7 days)\n\n### Common Objections & Real Fixes\n\n- **Expired Parent CNIC:** NADRA counters reject biometric attestation if your father's or mother's CNIC is expired. Renew the parent's card first via [Online CNIC Renewal](/nadra/card-renewal-online) or bring another blood relative (adult brother/sister) with a valid CNIC.\n\n- **Date of Birth Mismatch (B-Form vs Matric):** If your Matric certificate date differs from your B-Form, NADRA requires board verification or a magistrate order depending on the gap—always verify your [B-Form (CRC)](/nadra/b-form-kaise-banaye) spelling before turning 18.\n\n- **Lost Token / Tracking:** Save your 12-digit Tracking ID from the NRC receipt and check printing progress via SMS **8400** on our [NADRA Tracking ID Guide](/nadra/nadra-tracking-id-check-online-2026).\n\n- **Scam Warning:** Never pay agents outside an NRC to \"skip the queue\" or \"approve age correction\"—official fees are paid strictly at the NADRA cash counter or via official e-Sahulat/1Link.",
     "contentUr": "پاکستان میں 18 سال کی عمر کو پہنچنا ایک اہم قانونی مرحلہ ہے، اور نادرا کا کمپیوٹرائزڈ قومی شناختی کارڈ (CNIC) حاصل کرنا آپ کی شہری شناخت کا پہلا قدم ہے۔ شناختی کارڈ بینک اکاؤنٹ کھولنے، سم کارڈ خریدنے، پاسپورٹ بنوانے، ڈرائیونگ لائسنس، اور ووٹنگ کے لیے بنیادی دستاویز ہے۔\n\nنیشنل ڈیٹا بیس اینڈ رجسٹریشن اتھارٹی (نادرا) سمارٹ کارڈ کے ذریعے شہریوں کا بایومیٹرک ڈیٹا محفوظ کرتی ہے۔ اگر آپ پہلی بار شناختی کارڈ بنوانے نادرا رجسٹریشن سینٹر (NRC) جا رہے ہیں، تو یہ تفصیلی گائیڈ آپ کے لیے تمام معلومات فراہم کرتی ہے۔\n\n## پہلی بار شناختی کارڈ کے لیے ضروری دستاویزات کی فہرست\n\nنادرا سینٹر جانے سے پہلے یہ تمام اصل کاغذات اپنے ساتھ رکھنا لازمی ہے:\n\n1. **اصل بی فارم (چائلڈ رجسٹریشن سرٹیفکیٹ / CRC)**: یہ نادرا ڈیٹا بیس میں آپ کی بنیادی شناخت کی سند ہے۔\n2. **میٹرک سرٹیفکیٹ یا تاریخ پیدائش کا ثبوت**: اصل میٹرک کی سند یا سکول چھوڑنے کا سرٹیفکیٹ جس پر تاریخ پیدائش درج ہو۔\n3. **والدین کے اصل شناختی کارڈز**: والد اور والدہ کے اصل سمارٹ شناختی کارڈز۔ اگر والدین میں سے کوئی وفات پا چکا ہو تو یونین کونسل کا جاری کردہ ڈیتھ سرٹیفکیٹ ساتھ لائیں۔\n4. **خونی رشتہ دار برائے بایومیٹرک تصدیق**: والد، والدہ، سگا بھائی یا سگی بہن میں سے کسی ایک کا نادرا سینٹر میں ساتھ ہونا لازمی ہے تاکہ وہ موقع پر انگوٹھا لگا کر نادرا فیملی ٹری میں آپ کی تصدیق کر سکیں۔\n\n## نادرا سینٹر کا مرحلہ وار طریقہ کار\n\n1. **ٹوکن حاصل کرنا**: سینٹر کے داخلے پر اپنے اصل کاغذات دکھا کر ٹوکن لیں۔\n2. **تصویر اور بایومیٹرک**: ٹوکن نمبر پکارے جانے پر کاؤنٹر پر جائیں جہاں آپ کی تازہ تصویر لی جائے گی اور 10 انگلیوں کے فنگر پرنٹس سکین کیے جائیں گے۔\n3. **خونی رشتہ دار کی تصدیق**: ساتھ آئے والد یا بھائی کا انگوٹھا لگا کر بائیو میٹرک تصدیق کی جائے گی۔\n4. **ڈرافٹ کی جانچ**: عملہ آپ کے قوائف درج کر کے پرنٹ شدہ ڈرافٹ دے گا۔ انگریزی و اردو نام کے ہجوں کو اچھی طرح چیک کریں۔\n5. **فیس کی ادائیگی**: کاؤنٹر پر فیس جمع کروائیں اور 12 ہندسوں کی ٹریکنگ رسید حاصل کریں۔\n\n## نادرا سمارٹ کارڈ فیس شیڈول 2026\n\n| کیٹیگری | سرکاری فیس | پروسیسنگ اور ڈلیوری کا وقت |\n| :--- | :--- | :--- |\n| **نارمل فیس** | 750 روپے | 31 کام کے دن |\n| **ارجنٹ فیس** | 1,500 روپے | 15 کام کے دن |\n| **ایگزیکٹو فیس** | 2,500 روپے | 7 کام کے دن |\n\nآفیشل فیس اور تفصیلات نادرا کے پورٹل [NADRA Official Portal](https://id.nadra.gov.pk/) سے تصدیق شدہ ہیں۔\n\n## ٹریکنگ کا طریقہ\n\nاپنی درخواست کا سٹیٹس جاننے کے لیے اپنی 12 ہندسوں پر مشتمل ٹریکنگ آئی ڈی لکھ کر **8400** پر ایس ایم ایس کریں یا نادرا پاک آئی ڈی پورٹل پر آن لائن چیک کریں۔",
     "relatedSlugs": [
-      "/nadra/nadra-card-fee",
-      "/nadra/nadra-tracking-id-check-online-2026",
-      "/nadra/b-form-kaise-banaye",
-      "/nadra/nims-vaccination-certificate-nadra-2026",
-      "/nadra/cnic-vs-nicop-vs-poc-comparison",
-      "/nadra/death-cancellation-certificate"
+          "/nadra/b-form-kaise-banaye",
+          "/nadra/family-registration-certificate",
+          "/nadra/card-renewal-online",
+          "/nadra/nadra-tracking-id-check-online-2026"
     ]
   },
   "b-form-kaise-banaye": {
@@ -3401,12 +3399,12 @@ export const ARTICLES: Record<string, Article> = {
     "titleUr": "نادرا بی فارم (CRC) بنوانے کا طریقہ، کاغذات اور فیس 2026",
     "metaDescriptionEn": "Complete guide to get a NADRA B-Form (Child Registration Certificate) in Pakistan. Union Council birth certificate prerequisites, official PKR 50 fee, documents, and center process.",
     "metaDescriptionUr": "18 سال سے کم عمر بچوں کا نادرا بی فارم (CRC) بنوانے کی مکمل معلومات۔ یونین کونسل کمپیوٹرائزڈ برتھ سرٹیفکیٹ، نادرا سینٹر کی فیس 50 روپے اور ضروری کاغذات۔",
-    "directAnswerEn": "To get a NADRA B-Form (Child Registration Certificate / CRC) for children under 18 in Pakistan, parents must first obtain a Computerized Birth Certificate from their local Union Council or Cantonment Board. Then, visit any NADRA Registration Center with the birth certificate and original CNICs of both parents. Normal processing fee is PKR 50, Executive counter processing is PKR 500.",
+    "directAnswerEn": "To get a NADRA Child Registration Certificate (CRC / B-Form) for children under 18, first obtain a Union Council Computerized Birth Certificate, then visit a NADRA Registration Center with both parents’ original CNICs (or apply via Pak-ID). Normal fee is PKR 50 (31 days) and Executive is PKR 500 (same day).",
     "directAnswerUr": "18 سال سے کم عمر بچوں کا نادرا بی فارم (CRC) بنوانے کے لیے پہلے متعلقہ یونین کونسل یا کینٹ بورڈ سے کمپیوٹرائزڈ برتھ سرٹیفکیٹ حاصل کریں۔ اس کے بعد والدین اپنے اصل شناختی کارڈز اور برتھ سرٹیفکیٹ کے ساتھ نادرا سینٹر جائیں۔ نارمل فیس صرف 50 روپے اور ایگزیکٹو فیس 500 روپے ہے۔",
-    "lastVerified": "September 6, 2026",
+    "lastVerified": "December 2026",
     "officialSource": {
-      "name": "NADRA Official Portal",
-      "url": "https://www.nadra.gov.pk/"
+          "name": "NADRA Official Portal",
+          "url": "https://www.nadra.gov.pk/"
     },
     "author": {
       "name": "Editorial Team",
@@ -3466,46 +3464,44 @@ export const ARTICLES: Record<string, Article> = {
       }
     ],
     "faqs": [
-      {
-        "questionEn": "What is the difference between B-Form (CRC) and Juvenile Card?",
-        "questionUr": "بی فارم (CRC) اور جووینائل کارڈ میں کیا فرق ہے؟",
-        "answerEn": "B-Form is a printed paper certificate listing all minor children of a family (costs PKR 50). A Juvenile Smart Card is an individual chip-embedded card issued to a minor child with their photo and biometrics (costs PKR 750), useful for international travel or bank accounts for minors.",
-        "answerUr": "بی فارم ایک کاغذ کی سند ہے جس پر خاندان کے تمام بچوں کے نام ہوتے ہیں (فیس 50 روپے)۔ جووینائل کارڈ بچے کا انفرادی چپ والا کارڈ ہوتا ہے (فیس 750 روپے)۔"
-      },
-      {
-        "questionEn": "Is the physical presence of the child required at NADRA center?",
-        "questionUr": "کیا نادرا سینٹر میں بچے کا جسمانی طور پر موجود ہونا لازمی ہے؟",
-        "answerEn": "For a regular paper B-Form (CRC), physical presence of newborn babies or young children is NOT required — either parent can process it alone. However, for a Juvenile Smart Card (or children aged 15-17 capturing biometrics), the child must be physically present.",
-        "answerUr": "عام بی فارم بنوانے کے لیے شیرخوار اور چھوٹے بچوں کو نادرا سینٹر لے جانا ضروری نہیں، صرف والد یا والدہ جا سکتے ہیں۔"
-      },
-      {
-        "questionEn": "What if parents' marriage is not registered in NADRA records?",
-        "questionUr": "اگر والد اور والدہ کی شادی نادرا ریکارڈ میں درج نہ ہو؟",
-        "answerEn": "Before applying for a B-Form, the mother's CNIC must show her married name or husband's CNIC number. If not, parents must first update marriage status at NADRA counter by presenting their official Union Council Nikkah Nama.",
-        "answerUr": "بی فارم سے پہلے والدہ کے شناختی کارڈ پر شوہر کا نام درج ہونا ضروری ہے۔ اس کے لیے نکاح نامہ دکھا کر نادرا میں شادی کا اندراج کروائیں۔"
-      },
-      {
-        "questionEn": "How can I fix a spelling error in my child's name on B-Form?",
-        "questionUr": "بی فارم پر بچے کے نام کے ہجوں کی غلطی کیسے ٹھیک کریں؟",
-        "answerEn": "If there is a spelling error, first correct the birth certificate at your local Union Council. Then visit NADRA with the corrected Union Council birth certificate and pay PKR 50 for B-Form modification.",
-        "answerUr": "غلطی کی صورت میں پہلے یونین کونسل سے برتھ سرٹیفکیٹ درست کروائیں اور پھر نادرا سینٹر سے 50 روپے فیس کے ساتھ نیا بی فارم بنوائیں۔"
-      },
-      {
-        "questionEn": "What is the fee for adding a new newborn child to an existing B-Form?",
-        "questionUr": "موجودہ بی فارم میں نئے پیدا ہونے والے بچے کا نام شامل کرنے کی فیس کیا ہے؟",
-        "answerEn": "The fee for modifying or adding a new child to an existing family B-Form is PKR 50 for Normal delivery.",
-        "answerUr": "موجودہ بی فارم میں نئے بچے کے نام کا اضافہ کرنے کی نارمل فیس بھی صرف 50 روپے ہے۔"
-      }
+          {
+                "questionEn": "What is the official NADRA fee for a B-Form (CRC) in 2026?",
+                "questionUr": "نادرا بی فارم (CRC) بنوانے کی سرکاری فیس کتنی ہے؟",
+                "answerEn": "A standard NADRA Child Registration Certificate (B-Form) costs PKR 50 for Normal processing and PKR 500 for Executive same-day service.",
+                "answerUr": "نارمل بی فارم کی سرکاری فیس 50 روپے اور ایگزیکٹو سروس کی فیس 500 روپے ہے۔"
+          },
+          {
+                "questionEn": "Can I make a NADRA B-Form with only a hospital birth slip?",
+                "questionUr": "کیا صرف ہسپتال کی پرچی پر نادرا بی فارم بن سکتا ہے؟",
+                "answerEn": "No. You must first register the birth at your local Union Council, Cantonment Board, or TMA to get a Computerized Birth Certificate before NADRA can issue a B-Form.",
+                "answerUr": "نہیں، ہسپتال کی پرچی کے بعد پہلے یونین کونسل سے کمپیوٹرائزڈ برتھ سرٹیفکیٹ بنوانا لازمی ہے۔"
+          },
+          {
+                "questionEn": "Do both parents need to visit NADRA for a child B-Form?",
+                "questionUr": "کیا بچے کا بی فارم بنوانے کے لیے والدین دونوں کا نادرا جانا ضروری ہے؟",
+                "answerEn": "At least one parent must visit the NADRA center with both parents’ original CNICs for biometric verification, provided the parents’ marital status is already updated in NADRA.",
+                "answerUr": "اگر والدین کا ازدواجی سٹیٹس نادرا میں اپڈیٹ ہے تو دونوں میں سے ایک کا اصل شناختی کارڈز کے ساتھ جانا کافی ہے۔"
+          },
+          {
+                "questionEn": "Why did NADRA reject my B-Form because of marital status?",
+                "questionUr": "شادی کا سٹیٹس اپڈیٹ نہ ہونے پر نادرا بی فارم کیوں مسترد کرتا ہے؟",
+                "answerEn": "If either parent’s CNIC record still lists them as unmarried, NADRA’s system cannot link a child to both parents. Submit your computerized Nikah Nama first to update marital status.",
+                "answerUr": "اگر والدین کے کارڈ میں ازدواجی حیثیت شادی شدہ درج نہ ہو تو سسٹم بچے کا اندراج روک دیتا ہے؛ پہلے نکاح نامہ دکھا کر سٹیٹس اپڈیٹ کروائیں۔"
+          },
+          {
+                "questionEn": "Is a B-Form mandatory for Matric registration and child passport?",
+                "questionUr": "کیا میٹرک رجسٹریشن اور بچوں کے پاسپورٹ کے لیے بی فارم لازمی ہے؟",
+                "answerEn": "Yes. Both BISE 9th-class registration and DGIP child e-Passport applications strictly require a valid 13-digit NADRA B-Form (CRC) or Juvenile Smart Card.",
+                "answerUr": "جی ہاں، میٹرک بورڈ رجسٹریشن اور بچوں کے ای پاسپورٹ کے لیے نادرا بی فارم لازمی ہے۔"
+          }
     ],
-    "contentEn": "The Child Registration Certificate (CRC), universally referred to as **B-Form**, is the fundamental legal identity record for every child in Pakistan under 18 years of age. Without a valid B-Form, parents cannot admit children to schools, issue minor passports, register health insurance, or process inheritance rights.\n\nNADRA issues the B-Form directly from its central database, mapping the child directly to the parents' registered family tree.\n\n## Step 1: Essential Prerequisite — Union Council Birth Certificate\n\nBefore visiting any NADRA office, parents must complete birth registration at their local **Union Council (UC)**, **Municipal Committee**, or **Cantonment Board**:\n1. Register the child's birth within 60 days of delivery.\n2. Provide hospital birth slip or midwife report.\n3. Obtain the official green **Computerized Birth Certificate** containing a unique UC tracking barcode and child's name in both Urdu and English.\n\n## Documents Required at NADRA Center\n\nWhen visiting NADRA for B-Form issuance, bring:\n- Original Computerized Birth Certificate from Union Council.\n- Original CNIC / Smart CNIC of Father.\n- Original CNIC / Smart CNIC of Mother.\n- Existing B-Form copy (if adding a younger sibling).\n\n> **Important Marriage Record Rule**: NADRA will NOT issue a B-Form if the mother's CNIC is still registered under her father's name (unmarried status in NADRA records). Ensure marital status is updated beforehand by bringing your official Nikkah Nama to the NADRA counter.\n\n## NADRA B-Form Fee Schedule 2026\n\n| Service Type | Processing Tier | Fee Rate | Delivery Timeframe |\n| :--- | :--- | :--- | :--- |\n| **New B-Form (CRC)** | Normal Delivery | **PKR 50** | 31 Working Days |\n| **New B-Form (CRC)** | Executive Counter | **PKR 500** | Same-Day Printout |\n| **Juvenile Smart Card** | Normal Delivery | **PKR 750** | 31 Working Days |\n| **Juvenile Smart Card** | Executive Delivery | **PKR 2,500** | 7 Working Days |\n\n*Official rates verified via [NADRA Official Department](https://www.nadra.gov.pk/).*",
+    "contentEn": "## Step-by-Step B-Form (CRC) Application Process\n\n1. **Obtain Union Council Birth Certificate First:** NADRA no longer accepts hospital slips alone. Register the child's birth at your Union Council, Cantonment Board, or TMA office and collect the **Computerized Birth Registration Certificate**.\n\n2. **Prepare Parent CNICs:** Ensure both parents' CNICs are valid and updated with marital status (\"Married\") in NADRA's database.\n\n3. **Visit NRC or Use Pak-ID:** At least one parent must attend the NADRA Registration Center (or verify biometrics on the Pak-ID app for eligible cases) with the original Union Council Birth Certificate.\n\n4. **Pay the Fee & Collect:** Normal B-Form costs **PKR 50** (approx. 31 days) while Executive costs **PKR 500** (same-day processing at major NRCs).\n\n### Why B-Form Accuracy Matters for Schools, Passports & BISE\n\n- **School & BISE Matric Registration:** 9th-class board registration requires the child's exact 13-digit B-Form number and spelling. Fixing a spelling error later after Matric takes formal board + NADRA correction.\n\n- **Child Passport Requirement:** Under DGIP rules, children under 18 cannot apply for an e-Passport without a computerized NADRA B-Form (or Juvenile Smart Card).\n\n### Common B-Form Objections & Real Fixes\n\n- **Parents' CNICs Still Show \"Single\":** If the parents never updated their marital status at NADRA, the system blocks B-Form entry. Bring your computerized Nikah Nama to update marital status first.\n\n- **Child Aged 10+ Photo Requirement:** For older children applying for a B-Form or Juvenile Card, NADRA requires the child's physical presence for photograph capture.\n\n- **Missing Child in Family Tree:** After your B-Form is issued, pull a [Family Registration Certificate (FRC)](/nadra/family-registration-certificate) to confirm all children appear cleanly under the family record.\n\n### Useful Related Guides\n\n- Turning 18 soon? Read [How to Apply for Your First CNIC](/nadra/cnic-kaise-banaye).\n\n- Track your B-Form printing status via [NADRA Tracking ID Check (8400)](/nadra/nadra-tracking-id-check-online-2026).",
     "contentUr": "چائلڈ رجسٹریشن سرٹیفکیٹ (CRC) جسے **بی فارم** کہا جاتا ہے، 18 سال سے کم عمر تمام بچوں کی قانونی شناخت کی بنیادی سند ہے۔ سکولوں میں داخلے، بچوں کے پاسپورٹ اور فیملی رجسٹریشن کے لیے بی فارم لازمی ہے۔\n\n## پہلا قدم: یونین کونسل برتھ سرٹیفکیٹ\nنادرا سینٹر جانے سے پہلے اپنی یونین کونسل یا کینٹ بورڈ سے کمپیوٹرائزڈ برتھ سرٹیفکیٹ حاصل کریں:\n1. بچے کی پیدائش کا 60 دن کے اندر اندارج کروائیں۔\n2. ہسپتال کی برتھ سلپ اور والد و والدہ کے شناختی کارڈ دیں۔\n3. بارکوڈ والا کمپیوٹرائزڈ برتھ سرٹیفکیٹ حاصل کریں۔\n\n## نادرا سینٹر کے لیے ضروری کاغذات\n- اصل یونین کونسل برتھ سرٹیفکیٹ۔\n- والد کا اصل سمارٹ شناختی کارڈ۔\n- والدہ کا اصل سمارٹ شناختی کارڈ۔\n\n## فیس کی تفصیلات 2026\n- **نارمل بی فارم**: 50 روپے (31 دن)\n- **ایگزیکٹو بی فارم**: 500 روپے (اسی دن پرنٹ)\n- **جووینائل سمارٹ کارڈ**: 750 روپے",
     "relatedSlugs": [
-      "/nadra/cnic-kaise-banaye",
-      "/nadra/family-registration-certificate",
-      "/nadra/nadra-card-fee",
-      "/nadra/cnic-vs-nicop-vs-poc-comparison",
-      "/nadra/death-cancellation-certificate",
-      "/nadra/cnic-name-address-modification"
+          "/nadra/cnic-kaise-banaye",
+          "/nadra/family-registration-certificate",
+          "/nadra/nadra-tracking-id-check-online-2026",
+          "/education/matric-inter-exam-schedule"
     ]
   },
   "nadra-card-fee": {
@@ -3735,16 +3731,16 @@ export const ARTICLES: Record<string, Article> = {
     "slug": "card-renewal-online",
     "fullPath": "/nadra/card-renewal-online",
     "categoryId": "nadra",
-    "titleEn": "NADRA CNIC Renewal Online Guide 2026: Mobile App & Portal Process",
+    "titleEn": "NADRA CNIC Renewal Online Guide 2026: Pak-ID App & Fees",
     "titleUr": "نادرا شناختی کارڈ آن لائن رینیو کروانے کا طریقہ 2026",
     "metaDescriptionEn": "Step-by-step online CNIC renewal guide using the Pak-ID app and web portal. Learn fingerprint scanning tips, photo specs, fee rates (PKR 750), and home delivery timelines.",
     "metaDescriptionUr": "میعاد ختم شدہ نادرا شناختی کارڈ گھر بیٹھے آن لائن رینیو کرنے کی مکمل گائیڈ۔ پاک آئی ڈی موبائل ایپ سے فنگر پرنٹ سکیننگ، تصویر کے قوانین، فیس اور ڈلیوری کا طریقہ۔",
-    "directAnswerEn": "To renew an expired CNIC online in Pakistan or from abroad, download the official Pak-ID mobile app or log in to id.nadra.gov.pk. Create an account, choose \"Renewal\", scan your fingerprints using your smartphone camera, upload a white-background photo, pay the processing fee (Normal PKR 750, Urgent PKR 1,500, Executive PKR 2,500 + delivery), and receive your card at your doorstep.",
+    "directAnswerEn": "Renew an expired or expiring Smart CNIC online via the Pak-ID mobile app or id.nadra.gov.pk without visiting an NRC. Fees are PKR 750 (Normal, 31 days), PKR 1,500 (Urgent, 15 days), or PKR 2,500 (Executive, 7 days), plus courier delivery charges for doorstep delivery.",
     "directAnswerUr": "شناختی کارڈ کی آن لائن تجدید کے لیے پاک آئی ڈی ایپ یا id.nadra.gov.pk پر لاگ ان کریں۔ کارڈ رینیول کا انتخاب کر کے موبائل کیمرے سے فنگر پرنٹس سکین کریں، تصویر اپلوڈ کریں اور آن لائن فیس ادا کر کے گھر پر کارڈ وصول کریں۔",
-    "lastVerified": "September 6, 2026",
+    "lastVerified": "December 2026",
     "officialSource": {
-      "name": "NADRA Pak-ID Web Portal",
-      "url": "https://id.nadra.gov.pk/"
+          "name": "NADRA Pak-ID Online Portal",
+          "url": "https://id.nadra.gov.pk/"
     },
     "author": {
       "name": "Editorial Team",
@@ -3804,43 +3800,44 @@ export const ARTICLES: Record<string, Article> = {
       }
     ],
     "faqs": [
-      {
-        "questionEn": "How long before expiry can I renew my NADRA CNIC?",
-        "questionUr": "شناختی کارڈ کی میعاد ختم ہونے سے کتنے عرصے پہلے تجدید ہو سکتی ہے؟",
-        "answerEn": "You can apply for CNIC renewal up to 6 months (180 days) prior to its official expiration date. Renewing early prevents sudden disruptions to your banking, mobile SIM, or passport services.",
-        "answerUr": "آپ شناختی کارڈ کی میعاد ختم ہونے سے 6 ماہ (180 دن) پہلے آن لائن یا نادرا سینٹر سے تجدید کے لیے درخواست دے سکتے ہیں۔"
-      },
-      {
-        "questionEn": "Why does the Pak-ID app reject my smartphone fingerprint scans?",
-        "questionUr": "پاک آئی ڈی ایپ انگلیوں کے نشانات کی سکیننگ کیوں ریجیکٹ کرتی ہے؟",
-        "answerEn": "Fingerprint scan errors usually happen due to poor lighting, unsteady camera hold, or textured backgrounds. For best results: stand under bright white LED light, hold your smartphone steady 4-6 inches from your hand, and use a dark or contrasting plain background surface.",
-        "answerUr": "موبائل کیمرے سے بائیو میٹرک فیل ہونے کی بڑی وجہ کم روشنی یا ہاتھ کا ہلنا ہے۔ تیز روشنی میں گہرے بیک گراؤنڈ پر انگلیوں کو ساکت رکھ کر سکین کریں۔"
-      },
-      {
-        "questionEn": "Can I change my address or marital status during online renewal?",
-        "questionUr": "کیا آن لائن رینیول کے دوران پتہ یا ازدواجی حیثیت تبدیل ہو سکتی ہے؟",
-        "answerEn": "Yes. During the online application, you can update your current address (with a utility bill scan) or marital status (with a Nikkah Nama scan). However, changing your permanent address or father's name requires visiting a physical NADRA center.",
-        "answerUr": "جی ہاں، موجودہ پتہ یا نکاح نامہ اپلوڈ کر کے ازدواجی حیثیت آن لائن تبدیل ہو سکتی ہے۔ مستقل پتہ یا والد کا نام تبدیل کرنے کے لیے نادرا سینٹر جانا ہوگا۔"
-      },
-      {
-        "questionEn": "What happens if my CNIC expired several years ago?",
-        "questionUr": "اگر شناختی کارڈ کئی سال پہلے ایکسپائر ہو چکا ہو تو کیا ہوگا؟",
-        "answerEn": "Even if your card expired 5 or 10 years ago, there is ZERO financial penalty or surcharge from NADRA. You simply pay the standard renewal fee (PKR 750 for Normal delivery).",
-        "answerUr": "اگر شناختی کارڈ کئی سال پہلے بھی ایکسپائر ہو چکا ہو تو نادرا کوئی جرمانہ وصول نہیں کرتا۔ آپ کو صرف عام رینیول فیس ادا کرنا ہوگی۔"
-      },
-      {
-        "questionEn": "Can overseas Pakistanis use the Pak-ID app for card renewal?",
-        "questionUr": "کیا سمندر پار پاکستانی پاک آئی ڈی ایپ سے کارڈ رینیو کر سکتے ہیں؟",
-        "answerEn": "Yes. Overseas Pakistanis holding a Smart CNIC or NICOP can renew their cards via Pak-ID app or website with international courier delivery to over 150 countries worldwide.",
-        "answerUr": "جی ہاں، سمندر پار پاکستانی بھی پاک آئی ڈی ایپ کے ذریعے دنیا بھر سے اپنے نادرا کارڈ کی آن لائن تجدید کروا سکتے ہیں۔"
-      }
+          {
+                "questionEn": "What is the fee for renewing an expired CNIC online in 2026?",
+                "questionUr": "ایکسپائر شناختی کارڈ آن لائن رینیو کروانے کی فیس کتنی ہے؟",
+                "answerEn": "Online Smart CNIC renewal fees are PKR 750 for Normal (31 days), PKR 1,500 for Urgent (15 days), and PKR 2,500 for Executive (7 days), plus courier delivery charges for doorstep dispatch.",
+                "answerUr": "سمارٹ شناختی کارڈ رینیول کی فیس نارمل 750 روپے، ارجنٹ 1,500 روپے اور ایگزیکٹو 2,500 روپے ہے (کورئیر چارجز الگ)۔"
+          },
+          {
+                "questionEn": "How early can I renew my CNIC before its expiry date?",
+                "questionUr": "شناختی کارڈ ختم ہونے سے کتنے دن پہلے رینیو کروایا جا سکتا ہے؟",
+                "answerEn": "You can apply for CNIC renewal up to 3 to 6 months before the printed expiry date so your bank accounts, SIMs, and passport applications never face a block.",
+                "answerUr": "آپ شناختی کارڈ کی میعاد ختم ہونے سے 3 سے 6 ماہ پہلے بھی آن لائن تجدید کروا سکتے ہیں۔"
+          },
+          {
+                "questionEn": "Why does the Pak-ID app keep failing my fingerprint scan?",
+                "questionUr": "پاک آئی ڈی ایپ میں فنگر پرنٹ سکین بار بار فیل کیوں ہوتا ہے؟",
+                "answerEn": "Poor indoor lighting, a smudged phone lens, or dry fingertips cause most Pak-ID scan failures. Wash and lightly moisturize your fingers, use bright natural daylight, and hold your hand steady over a dark surface.",
+                "answerUr": "کم روشنی، گندے کیمرہ لینز یا خشک انگلیوں کی وجہ سے سکین فیل ہوتا ہے؛ اچھی روشنی میں کیمرہ صاف کر کے دوبارہ کوشش کریں۔"
+          },
+          {
+                "questionEn": "Can I change my name or marital status during an online CNIC renewal?",
+                "questionUr": "کیا آن لائن کارڈ رینیول کے دوران نام یا شادی کا سٹیٹس تبدیل ہو سکتا ہے؟",
+                "answerEn": "Minor address or marital updates with proper scanned documents (like a computerized Nikah Nama) are supported in Pak-ID, whereas major name or date-of-birth changes usually require an in-person NADRA center visit.",
+                "answerUr": "کمپیوٹرائزڈ نکاح نامے کے ساتھ شادی کا سٹیٹس آن لائن اپڈیٹ ہو سکتا ہے، لیکن نام یا تاریخ پیدائش کی بڑی تبدیلی کے لیے سینٹر جانا پڑتا ہے۔"
+          },
+          {
+                "questionEn": "How long does Pak-ID take to deliver a renewed CNIC to my home?",
+                "questionUr": "آن لائن رینیول کے بعد نیا شناختی کارڈ گھر کتنے دن میں پہنچتا ہے؟",
+                "answerEn": "Processing takes roughly 7 working days (Executive), 15 days (Urgent), or 31 days (Normal) after approval, plus 2–4 days for courier delivery. Track dispatch using SMS 8400.",
+                "answerUr": "منظوری کے بعد ایگزیکٹو 7 دن، ارجنٹ 15 دن اور نارمل 31 دن میں تیار ہو کر کورئیر کے ذریعے گھر پہنچتا ہے۔"
+          }
     ],
-    "contentEn": "An expired CNIC causes immediate legal and financial headaches in Pakistan. The moment your identity card expires, your mobile SIM cards face deactivation, bank accounts get frozen for biometric compliance, and government transactions halt.\n\nFortunately, you no longer need to stand in exhausting morning queues at a physical NADRA Registration Center (NRC) to renew an expired card. NADRA's **Pak-ID mobile app** and web portal (`id.nadra.gov.pk`) allow every Pakistani citizen to renew their CNIC 100% online from home with doorstep courier delivery.\n\n## Key Prerequisites for Online CNIC Renewal\n\nTo complete your CNIC renewal online without visiting a branch, ensure you have:\n- An active smartphone with a clear back camera (12MP or higher recommended).\n- Your existing expired (or expiring) 13-digit CNIC number.\n- An active mobile number and email address for OTP verification.\n- Digital payment access via **JazzCash**, **Easypaisa**, or any 1Link bank credit/debit card.\n\n## Step-by-Step Online Renewal Walkthrough\n\n### 1. Account Setup & OTP Verification\nDownload the official **Pak-ID app** from Google Play Store or Apple App Store. Tap \"Create Account\", fill in your full name, email, and Pakistani mobile number. Enter the 6-digit OTP code sent via SMS/email to activate your account.\n\n### 2. Application Category Selection\nOnce logged in, tap **\"New Application\"** -> **\"Identity Document\"** -> **\"CNIC\"** -> **\"Renewal\"**. Enter your 13-digit CNIC number. The system will pull your record from NADRA's central database.\n\n### 3. Smartphone Photography Guidelines\nYou do not need to visit a photo studio! Take a picture using your phone camera inside the app:\n- Stand 3 feet away from a clean, solid white wall.\n- Ensure shadowless white LED room lighting facing your face.\n- Maintain a neutral expression with both ears visible and no spectacles or headwear obscuring facial features.\n\n### 4. Biometric Fingerprint Scanning via Camera\nThis is NADRA's breakthrough technology. The Pak-ID app uses your smartphone camera flash to capture fingerprint ridges:\n1. Hold your hand open with 4 fingers together (index, middle, ring, little) against a contrasting plain dark background.\n2. The app camera will auto-detect your fingertips, turn on the flashlight, and capture green checkmarks across all four fingers.\n3. Repeat for both right and left hands.\n\n### 5. Fee Payment & Doorstep Delivery\nChoose your preferred processing tier (Normal PKR 750, Urgent PKR 1,500, or Executive PKR 2,500) plus a flat PKR 250 local home courier delivery fee. Pay digitally via **JazzCash**, **Easypaisa**, or Bank Debit Card. Once submitted, NADRA dispatches your printed Smart CNIC straight to your residential address!",
+    "contentEn": "## How to Renew Your CNIC Online via Pak-ID\n\n1. Download the official **Pak-ID** app (Android/iOS) or sign in at **https://id.nadra.gov.pk/**.\n\n2. Choose **Renew Identity Card**, select **Smart CNIC**, and enter your 13-digit CNIC number.\n\n3. Capture a live photograph against a **plain white background** (no glasses, shadows, or filters) and scan your fingerprints using your phone's rear camera inside the Pak-ID app.\n\n4. Pay the renewal fee—**PKR 750** (Normal, 31 days), **PKR 1,500** (Urgent, 15 days), or **PKR 2,500** (Executive, 7 days)—plus home courier charges, and save your 12-digit Tracking ID.\n\n### Fingerprint & Photo Troubleshooting on Mobile\n\n- **Blurry Fingerprint Capture:** Wipe your rear camera lens, sit in bright indirect daylight (never direct harsh sun), and hold your hand steady over a plain dark surface so the camera locks focus on the ridges.\n\n- **Photo Rejected for Background/Shadows:** Stand 2 feet in front of a plain white wall with light facing you evenly. Avoid white shirts that blend into the wall.\n\n- **Worn Fingerprints (Elderly Citizens):** If the Pak-ID app fails biometric verification repeatedly after 3 tries, complete the renewal at a NADRA Registration Center where an operator can process biometric exemption.\n\n### Home Delivery vs Center Pickup\n\n- Online Pak-ID applications deliver the new Smart CNIC directly to your listed address via courier—someone at home must receive it with the Tracking ID/CNIC.\n\n- Track dispatch status anytime via SMS **8400** using our [NADRA Tracking ID Guide](/nadra/nadra-tracking-id-check-online-2026).\n\n- Living abroad? Routine overseas renewals move to Pak-ID from January 1, 2027—see our [Overseas Pak-ID Transition Guide](/overseas/overseas-nadra-passport-services-pak-id-online).",
     "contentUr": "میعاد ختم شدہ شناختی کارڈ پاکستان میں فوری پریشانی کا باعث بنتا ہے۔ کارڈ ایکسپائر ہوتے ہی بینک اکاؤنٹس، موبائل سمز اور سرکاری کارروائی معطل ہو جاتی ہے۔\n\nنادرا کے جدید **پاک آئی ڈی پاک پورٹل** (id.nadra.gov.pk) اور موبائل ایپ کے ذریعے اب آپ بغیر نادرا سینٹر گئے گھر بیٹھے 100 فیصد آن لائن شناختی کارڈ کی تجدید کروا سکتے ہیں۔\n\n## آن لائن رینیول کے لیے ضروری اشیاء\n- اچھا موبائل کیمرہ (فنگر پرنٹس اور تصویر کے لیے)۔\n- پرانا 13 ہندسوں والا شناختی کارڈ نمبر۔\n- جاز کیش، ایزی پیسہ یا کریڈٹ کارڈ برائے آن لائن فیس۔\n\n## آن لائن اپلائی کرنے کے 5 آسان مراحل\n1. **پاک آئی ڈی ایپ**: ایپ ڈاؤن لوڈ کر کے اکاؤنٹ بنائیں اور او ٹی پی سے تصدیق کریں۔\n2. **درخواست کا انتخاب**: \"تجدید\" منتخب کر کے اپنا 13 ہندسوں کا شناختی کارڈ نمبر درج کریں۔\n3. **تصویر**: سفید دیوار کے سامنے موبائل سے واضح تصویر بنائیں۔\n4. **فنگر پرنٹس سکیننگ**: کیمرے کی روشنی میں ہاتھوں کی چاروں انگلیاں سکین کریں۔\n5. **فیس کی ادائیگی**: جاز کیش یا ایزی پیسہ سے فیس جمع کروا کر ہوم ڈلیوری حاصل کریں۔",
     "relatedSlugs": [
-      "/nadra/cnic-kaise-banaye",
-      "/nadra/nadra-card-fee",
-      "/nadra/nadra-tracking-id-check-online-2026"
+          "/nadra/cnic-kaise-banaye",
+          "/nadra/nadra-tracking-id-check-online-2026",
+          "/nadra/family-registration-certificate",
+          "/overseas/overseas-nadra-passport-services-pak-id-online"
     ]
   },
   "family-registration-certificate": {
@@ -3851,12 +3848,12 @@ export const ARTICLES: Record<string, Article> = {
     "titleUr": "نادرا ایف آر سی (FRC) فیملی سرٹیفکیٹ آن لائن حاصل کرنے کا طریقہ",
     "metaDescriptionEn": "Complete guide to apply for NADRA Family Registration Certificate (FRC) online or at centers. Learn about FRC by Birth vs Marriage, fee PKR 1,000, and embassy visa uses.",
     "metaDescriptionUr": "نادرا فیملی رجسٹریشن سرٹیفکیٹ (FRC) آن لائن اور سینٹر سے حاصل کرنے کا طریقہ۔ فیس 1000 روپے، بائی برتھ بمقابلہ بائی میرج ایف آر سی اور ضروری کاغذات۔",
-    "directAnswerEn": "Family Registration Certificate (FRC) is an official NADRA document validating your family tree records. It comes in 3 types: By Birth (with parents & siblings), By Marriage (with spouse & children), or By Adoption. Official fee is PKR 1,000. Online applications submitted via id.nadra.gov.pk deliver a verified PDF document directly to your email within hours.",
+    "directAnswerEn": "Apply for a NADRA Family Registration Certificate (FRC) online via the Pak-ID app or id.nadra.gov.pk (PDF emailed immediately) or at any NADRA center. The official fee is PKR 1,000 across Normal/Executive. Choose By Birth (parents & siblings), By Marriage (spouse & children), or By Adoption.",
     "directAnswerUr": "نادرا فیملی رجسٹریشن سرٹیفکیٹ (FRC) خاندان کے افراد کے اندراج کی سرکاری سند ہے۔ یہ تین قسموں میں آتا ہے: والدین اور بہن بھائیوں کے ساتھ (By Birth) یا اہلیہ اور بچوں کے ساتھ (By Marriage)۔ فیس 1000 روپے ہے اور آن لائن اپلائی کرنے پر پی ڈی ایف ایمیل پر مل جاتی ہے۔",
-    "lastVerified": "September 6, 2026",
+    "lastVerified": "December 2026",
     "officialSource": {
-      "name": "Pak-ID FRC Official Portal",
-      "url": "https://id.nadra.gov.pk/family-registration-certificate/"
+          "name": "NADRA Pak-ID Portal",
+          "url": "https://id.nadra.gov.pk/"
     },
     "author": {
       "name": "Editorial Team",
@@ -3916,43 +3913,44 @@ export const ARTICLES: Record<string, Article> = {
       }
     ],
     "faqs": [
-      {
-        "questionEn": "What is the main difference between FRC By Birth and FRC By Marriage?",
-        "questionUr": "بائی برتھ اور بائی میرج ایف آر سی میں کیا فرق ہے؟",
-        "answerEn": "FRC By Birth lists the applicant together with their parents and brothers/sisters (used mostly by unmarried individuals or for family visit visas). FRC By Marriage lists the applicant together with their spouse and children (used by married individuals for family immigration).",
-        "answerUr": "بائی برتھ میں آپ کے ساتھ والد، والدہ اور بہن بھائی شامل ہوتے ہیں۔ بائی میرج میں آپ کے ساتھ آپ کی اہلیہ اور بچے شامل ہوتے ہیں۔"
-      },
-      {
-        "questionEn": "Why is a family member missing from my NADRA FRC preview?",
-        "questionUr": "ایف آر سی میں خاندان کا کوئی فرد غائب کیوں نظر آتا ہے؟",
-        "answerEn": "A member appears missing if: 1) A sibling does not have a registered B-Form or CNIC; 2) A married sister's CNIC was not updated with her husband's details; or 3) A child's birth registration was not linked to the parents' CNICs. Missing links must be updated at a physical NADRA center counter.",
-        "answerUr": "اگر کسی بھائی بہن کا شناختی کارڈ نہ بنا ہو یا شادی شدہ بہن کا ریکارڈ اپڈیٹ نہ ہو تو وہ ایف آر سی میں غائب نظر آ سکتا ہے۔"
-      },
-      {
-        "questionEn": "Can I use an online emailed PDF FRC for embassy visa applications?",
-        "questionUr": "کیا آن لائن پی ڈی ایف ایف آر سی سفارت خانوں میں مقبول ہے؟",
-        "answerEn": "Yes! Emailed PDF FRCs issued by Pak-ID contain an official NADRA digital cryptographic signature and verification QR code. Embassies (Schengen, UK, USA, Canada, UAE) accept this electronic document without requiring physical branch visits.",
-        "answerUr": "جی ہاں، آن لائن پی ڈی ایف ایف آر سی پر نادرا کا کیو آر کوڈ اور ڈیجیٹل مہر ہوتی ہے جو تمام سفارت خانوں میں قابل قبول ہے۔"
-      },
-      {
-        "questionEn": "Can a married woman get an FRC listing her parents and siblings?",
-        "questionUr": "کیا شادی شدہ خاتون اپنے والدین کے ساتھ ایف آر سی بنوا سکتی ہے؟",
-        "answerEn": "Yes! A married woman can apply for an FRC By Birth to prove her relationship with her parents and siblings, as well as an FRC By Marriage for her own family unit.",
-        "answerUr": "جی ہاں، شادی شدہ خاتون بھی اپنے والدین اور بہن بھائیوں کا ثبوت دینے کے لیے بائی برتھ ایف آر سی حاصل کر سکتی ہے۔"
-      },
-      {
-        "questionEn": "What is the fee for an FRC in 2026?",
-        "questionUr": "2026 میں ایف آر سی کی سرکاری فیس کتنی ہے؟",
-        "answerEn": "The official fee for a Family Registration Certificate is strictly PKR 1,000 across both online portal and physical NADRA counters.",
-        "answerUr": "آن لائن پورٹل اور نادرا سینٹر دونوں پر ایف آر سی کی آفیشل فیس صرف 1,000 روپے ہے۔"
-      }
+          {
+                "questionEn": "How much does a NADRA Family Registration Certificate (FRC) cost in 2026?",
+                "questionUr": "نادرا ایف آر سی (FRC) بنوانے کی سرکاری فیس کتنی ہے؟",
+                "answerEn": "The official NADRA fee for an FRC is PKR 1,000 whether you download the instant PDF online via Pak-ID / id.nadra.gov.pk or collect a printed copy at a NADRA Registration Center.",
+                "answerUr": "نادرا ایف آر سی کی سرکاری فیس آن لائن پی ڈی ایف اور نادرا سینٹر دونوں کے لیے 1,000 روپے ہے۔"
+          },
+          {
+                "questionEn": "Which FRC category should I select for a spouse or dependent visa?",
+                "questionUr": "شادی یا فیملی ویزے کے لیے کون سا ایف آر سی بنوانا چاہیے؟",
+                "answerEn": "Select \"By Marriage\" to show yourself, your spouse, and your children. If an embassy asks for your parents and siblings as well, apply separately for a \"By Birth\" FRC.",
+                "answerUr": "شریک حیات اور بچوں کے ویزے کے لیے By Marriage جبکہ والدین اور بہن بھائیوں کے لیے By Birth منتخب کریں۔"
+          },
+          {
+                "questionEn": "Why is my sibling or child missing from the NADRA FRC?",
+                "questionUr": "نادرا ایف آر سی میں میرے بہن بھائی یا بچے کا نام کیوں نہیں آ رہا؟",
+                "answerEn": "A family member only appears on an FRC if they hold a NADRA B-Form, CNIC, or NICOP linked to the same parent CNICs. Issue their B-Form first or get their family tree linked at a NADRA center.",
+                "answerUr": "ایف آر سی میں صرف وہی افراد آتے ہیں جن کا بی فارم یا شناختی کارڈ والدین کے کارڈ سے منسلک ہو۔"
+          },
+          {
+                "questionEn": "Do embassies accept the online PDF printout of an FRC?",
+                "questionUr": "کیا سفارت خانے آن لائن ایف آر سی کا پرنٹ قبول کرتے ہیں؟",
+                "answerEn": "Yes. Online FRCs issued via Pak-ID carry a digital verification barcode and QR code that embassies, MOFA, and banks verify directly.",
+                "answerUr": "جی ہاں، پاک آئی ڈی سے جاری ہونے والا آن لائن ایف آر سی کیو آر کوڈ کے ساتھ ہوتا ہے اور تمام سفارت خانوں میں قابل قبول ہے۔"
+          },
+          {
+                "questionEn": "Can I apply for an FRC if my spouse has not updated marital status on CNIC?",
+                "questionUr": "اگر شریک حیات کے کارڈ پر شادی کا اندراج نہ ہو تو کیا ایف آر سی بن سکتا ہے؟",
+                "answerEn": "No. At least one spouse’s CNIC must be linked to the other in NADRA’s marriage database using your computerized Nikah Nama before a By-Marriage FRC can be generated.",
+                "answerUr": "نہیں، پہلے نکاح نامے کی بنیاد پر نادرا ریکارڈ میں شریک حیات کا اندراج کروانا ضروری ہے۔"
+          }
     ],
-    "contentEn": "The **Family Registration Certificate (FRC)** is one of the most critical legal documents issued by NADRA. It provides official government validation of an applicant's family structure as recorded in the National Data Warehouse.\n\nWhether you are applying for a Schengen visa, US immigrant petition, UK visit visa, court inheritance proceeding, or foreign university sponsorship, foreign embassies strictly require an FRC to verify legal family ties.\n\n## 3 Types of NADRA FRC Certificates\n\nNADRA issues three distinct types of FRC based on your civil relationship status:\n\n1. **FRC By Birth**: Lists the applicant alongside their parents and brothers/sisters. (Ideal for unmarried individuals or students traveling abroad).\n2. **FRC By Marriage**: Lists the applicant alongside their legal spouse and children. (Required for married couples and family visa applications).\n3. **FRC By Adoption**: Lists an adopted child alongside their legally designated guardians certified by court orders.\n\n## Official NADRA FRC Fee Structure 2026\n\n| Service Channel | Format Provided | Official Fee | Processing Time |\n| :--- | :--- | :--- | :--- |\n| **Pak-ID Online Portal** | Cryptographic PDF (Email) | **PKR 1,000** | 1 to 3 Hours |\n| **NADRA Registration Center** | Watermark Printed Document | **PKR 1,000** | Instant Counter Print |\n\n*Confirmed via [NADRA Pak-ID FRC Portal](https://id.nadra.gov.pk/).*",
+    "contentEn": "## Three Types of NADRA FRC (Choose the Right One)\n\n- **By Birth:** Lists you, your parents, and your brothers and sisters. Required when sponsoring parents/siblings or proving family ties for succession.\n\n- **By Marriage:** Lists you, your spouse, and your children. Most commonly requested by UK, Schengen, US, and Gulf embassies for spouse/family visas.\n\n- **By Adoption:** Lists a guardian and legally adopted children registered in NADRA.\n\n### How to Apply Online via Pak-ID or id.nadra.gov.pk\n\n1. Log into **https://id.nadra.gov.pk/** or the **Pak-ID** mobile app and choose **Family Registration Certificate (FRC)**.\n\n2. Select **By Birth**, **By Marriage**, or **By Adoption**, then enter the 13-digit CNIC/B-Form numbers of family members to fetch their records.\n\n3. Review every name, date of birth, and relationship carefully before paying **PKR 1,000** via debit/credit card or e-Sahulat.\n\n4. Download the verified PDF from your portal/email—embassies and banks accept the color printout directly.\n\n### Common FRC Errors & Real Fixes\n\n- **Missing Sibling or Child on FRC:** An FRC only shows members who already hold a CNIC, NICOP, or B-Form linked to the same parent CNICs. Register missing children via [NADRA B-Form (CRC)](/nadra/b-form-kaise-banaye) first.\n\n- **Deceased Parent Showing Without Death Status:** If a parent passed away, register their death via the Union Council and complete a NADRA Death Cancellation Certificate so your FRC stays accurate for embassy or inheritance filings.\n\n- **Spouse Missing Under \"By Marriage\":** Both spouses must have updated their marital status in NADRA using the computerized Nikah Nama before applying for a By-Marriage FRC.\n\n- **Scam Warning:** Never pay third-party agents extra money for an FRC—online PDF issuance at `id.nadra.gov.pk` is instant and costs exactly **PKR 1,000**.",
     "contentUr": "**فیملی رجسٹریشن سرٹیفکیٹ (FRC)** نادرا کی جاری کردہ ایک اہم ترین قانونی سند ہے جو نادرا ڈیٹا بیس کے مطابق آپ کے خاندان کے شجرہ نسب کی تصدیق کرتی ہے۔\n\nویزا درخواستوں (شینگن، برطانیہ، امریکہ) اور جائیداد کے قانونی امور کے لیے ایف آر سی کی کاپی لازمی درکار ہوتی ہے۔\n\n## ایف آر سی کی 3 اقسام\n1. **بائی برتھ (By Birth)**: درخواست دہندہ کے ساتھ والدین اور بہن بھائی شامل ہوتے ہیں۔\n2. **بائی میرج (By Marriage)**: درخواست دہندہ کے ساتھ اہلیہ اور بچے شامل ہوتے ہیں۔\n3. **بائی ایڈاپشن (By Adoption)**: گود لیے گئے بچوں کی قانونی سند۔\n\n## فیس اور کاپی 2026\nآن لائن اور نادرا سینٹر دونوں پر ایف آر سی کی فیس **1,000 روپے** ہے۔ آن لائن اپلائی کرنے پر تصدیق شدہ پی ڈی ایف ایمیل پر موصول ہوتی ہے۔",
     "relatedSlugs": [
-      "/nadra/cnic-kaise-banaye",
-      "/nadra/b-form-kaise-banaye",
-      "/nadra/nadra-card-fee"
+          "/nadra/b-form-kaise-banaye",
+          "/nadra/cnic-kaise-banaye",
+          "/nadra/card-renewal-online",
+          "/nadra/nadra-tracking-id-check-online-2026"
     ]
   },
   "nicop-apply-online": {
