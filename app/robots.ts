@@ -1,14 +1,7 @@
 import { MetadataRoute } from 'next';
 
 const ALLOW_PATHS = ['/', '/_next/static/css/', '/_next/static/chunks/'];
-const DISALLOW_PATHS = [
-  '/api/',
-  '/_next/static/media/',
-  '/scratch/',
-  '/manifest.json',
-  '/site.webmanifest',
-  '/opengraph-image',
-];
+const DISALLOW_PATHS = ['/api/', '/scratch/'];
 
 export default function robots(): MetadataRoute.Robots {
   return {
